@@ -6,9 +6,9 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 31 December 1946 (three volumes, 263 issues): 759 facts on 690 pages (292 seeded), 1,500 held for a page. Unread: 1947 (in progress) and the eight 1907–1912 volumes. See the `Verified:` line.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,006 facts on 903 pages (377 seeded), 2,049 held for a page. Unread: the eight 1907–1912 volumes. See the `Verified:` line.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
-> - **Claimed:** `dailypacificbuil1947fwdo` (January to July 1947; the transcript in progress is `t47.txt` in the project's shared files), by the project run that opened this source (2026-11-27). The 1907–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
+> - **Claimed:** nothing at present; the 1907–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
 > coverage note, and anything the pass learned about getting at the source.
@@ -99,7 +99,9 @@
   29 March 1946, 61 issues): 925 permit applications read from the page images, 1,390 building rows; 293 published on 274 pages, 113 of them seeded; three 1945 rows taken up on those pages. Unfinished: 447 held until the parcel gets a page, 90 held back by rule, 388 with a nearest parcel not accepted, 170 not placed.
 - **Coverage, April to December 1946** (`dailypacificbui41946fwdo`, 1 April –
   24 June and five December issues, 52 issues): 485 permit applications read from the page images, 977 building rows; 139 published on 132 pages, 71 of them seeded; six January to March rows taken up on those pages. Unfinished: 360 held until the parcel gets a page, 165 held back by rule, 225 not accepted, 88 not placed. The reel has no issues for 1 and 9 May, 29 to 31 May, 13 to 20 June or July to mid December. The December issues are filmed as two-page spreads and the list moves about the page: find it by the OCR word "Applications" and follow the column, which can run on at the top of the next one.
-- **Verified:** 2026-11-27 (1945 volume: read 1,250 applications, 1,871 building rows, resolved 321, published 321 on 304 pages. January to March 1946: read 925 applications, 1,390 building rows, resolved 299, published 299 on 279 pages. April to December 1946: read 485 applications, 977 building rows, resolved 139, published 139 on 132 pages. Learned: read the
+- **Coverage, January to July 1947** (`dailypacificbuil1947fwdo`, 2 January –
+  18 July 1947, 87 issues): 983 permit applications read from the page images, 1,467 building rows; 237 published on 228 pages, 85 of them seeded; ten held rows of 1945 and 1946 taken up on those pages. Unfinished: 559 held until the parcel gets a page, 127 held back by rule, 334 not accepted, 210 not placed. The reel has no issues for 25 April to 7 May or 20 June to 16 July. The whole volume is two-page spreads; the list can run over onto the first column of the next leaf (12 May, 6 June, 10 June), and some issues open with a relisting of the day before.
+- **Verified:** 2026-11-27 (1945 volume: read 1,250 applications, 1,871 building rows, resolved 325, published 325 on 308 pages. January to March 1946: read 925 applications, 1,390 building rows, resolved 301, published 301 on 281 pages. April to December 1946: read 485 applications, 977 building rows, resolved 143, published 143 on 136 pages. January to July 1947: read 983 applications, 1,467 building rows, resolved 237, published 237 on 228 pages. Learned: read the
   permit columns from the image, not the OCR; two sheets re-read after the
   transcript was finished, 25 permits, agreed with it on every location,
   name and cost; the page's owner column sometimes names a person whose firm

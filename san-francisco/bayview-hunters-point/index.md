@@ -8,6 +8,7 @@ San Francisco's south-eastern quarter, settled from the 1860s as the industrial 
 - [Amador Street](amador-street/) — 1 building, built 1941.
 - [Arelious Walker Drive](arelious-walker-drive/) — 1 building, built 2017.
 - [Armstrong Avenue](armstrong-avenue/) — 1 building, built 1925.
+- [Augusta Street](augusta-street/) — 1 building, built 1947.
 - [Bay Shore Boulevard](bay-shore-boulevard/) — 1 building, built 1927.
 - [Bishop Street](bishop-street/) — 1 building, built 1922.
 - [Boutwell Street](boutwell-street/) — 1 building, built 1924.

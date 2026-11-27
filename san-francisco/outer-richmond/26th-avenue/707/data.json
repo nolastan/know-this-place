@@ -1,0 +1,97 @@
+{
+  "address": "707 26th Avenue, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/26th-avenue/707/",
+  "apn": "1618001F",
+  "block": "1618",
+  "lot": "001F",
+  "eas_baseid": "310781",
+  "coordinates": {
+    "lat": 37.77601,
+    "lng": -122.485791
+  },
+  "parcel": {
+    "year_built": 1922,
+    "units": 1,
+    "stories": 1,
+    "rooms": 8,
+    "bathrooms": 2,
+    "lot_area_sqft": 2247,
+    "building_area_sqft": 1520,
+    "basement_area_sqft": 140,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Central Richmond",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0000 0707 26TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 49415,
+    "assessed_improvement_value": 91921
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1922",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "8405009",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1984-05-10",
+      "status_date": "1984-06-06",
+      "estimated_cost": 3250,
+      "description": "installation of 14 aluminum windows",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=26TH&street_type=AVE&address_number=707",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1618001F&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1618&lot=001F",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1618001F",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1947-01-22-n36",
+      "name": "Daily Pacific Builder, 22 January 1947",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1947fwdo/page/n36/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1947-01-22",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a dwelling, estimated at $1,200. David Kvistad was named as contractor.",
+      "source": "daily-pacific-builder-1947-01-22-n36"
+    }
+  ]
+}

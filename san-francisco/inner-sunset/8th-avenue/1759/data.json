@@ -1,0 +1,175 @@
+{
+  "address": "1759 8th Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/inner-sunset/8th-avenue/1759/",
+  "apn": "2041011",
+  "block": "2041",
+  "lot": "011",
+  "eas_baseid": "326307",
+  "coordinates": {
+    "lat": 37.755515,
+    "lng": -122.464973
+  },
+  "parcel": {
+    "year_built": 1925,
+    "units": 1,
+    "stories": 2,
+    "rooms": 7,
+    "bathrooms": 2,
+    "bedrooms": 3,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 1760,
+    "basement_area_sqft": 400,
+    "lot_depth_ft": 20,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "Inner Sunset",
+    "analysis_neighborhood": "Inner Sunset",
+    "property_location_raw": "0000 1759 08TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1140719,
+    "assessed_improvement_value": 488878,
+    "last_sale_date": "2020-07-06"
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Resource Evaluation Response",
+    "yearbuilt": "1925",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202409120587",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-09-12",
+      "status_date": "2025-03-05",
+      "estimated_cost": 8000,
+      "revised_cost": 8000,
+      "description": "stucco replacement for the building facade and side wall",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202401234412",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-01-23",
+      "status_date": "2024-05-28",
+      "estimated_cost": 8900,
+      "revised_cost": 8900,
+      "description": "landscaping and replacing (e) fence 8' redwood.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202305016782",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-05-01",
+      "status_date": "2025-04-16",
+      "estimated_cost": 300000,
+      "revised_cost": 300000,
+      "description": "interior remodeling of a 2 story single family house. infill portion (e) 1/f breezeway and (e) 2/f interior lightwell (not visible from the street). no exterior work to be done except widen garage door width.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202303284508",
+      "type": "additions alterations or repairs",
+      "status": "withdrawn",
+      "filed": "2023-03-28",
+      "status_date": "2023-04-17",
+      "estimated_cost": 500000,
+      "description": "interior remodeling of a 2 story single family residence; infill (e) 1st floor breezeway and (e) 2nd fl lightwell; no exterior work to be done except widen garage",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202011138824",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "2020-11-13",
+      "status_date": "2023-03-20",
+      "estimated_cost": 300000,
+      "revised_cost": 300000,
+      "description": "vertical 1 story addition on an existing 2 story building. interior remodeling on ground and second floor. infill portion of existing ground, second floor area.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201011034234",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2010-11-03",
+      "status_date": "2010-11-03",
+      "estimated_cost": 10300,
+      "revised_cost": 10300,
+      "description": "replace 7 windows, visible from the street, no structural changes, max u factor .40",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9003039",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1990-02-14",
+      "status_date": "1990-05-10",
+      "estimated_cost": 5200,
+      "description": "re - roofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8203566",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1982-05-07",
+      "status_date": "1983-03-04",
+      "estimated_cost": 8000,
+      "description": "bldg use: dwg",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=08TH&street_type=AVE&address_number=1759",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2041011&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2041&lot=011",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=2041011",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1947-04-22-n367",
+      "name": "Daily Pacific Builder, 22 April 1947",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1947fwdo/page/n367/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1947-04-22",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a dwelling, estimated at $3,200. Leonard Salomon was named as contractor.",
+      "source": "daily-pacific-builder-1947-04-22-n367"
+    }
+  ]
+}

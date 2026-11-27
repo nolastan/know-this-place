@@ -1,0 +1,127 @@
+{
+  "address": "356–358 Day Street, San Francisco, CA 94131",
+  "path": "/san-francisco/noe-valley/day-street/356/",
+  "apn": "6631015",
+  "block": "6631",
+  "lot": "015",
+  "eas_baseid": "497529",
+  "coordinates": {
+    "lat": 37.742931,
+    "lng": -122.430065
+  },
+  "address_range": "356–358",
+  "street_numbers_on_parcel": [
+    "356",
+    "358"
+  ],
+  "parcel": {
+    "year_built": 1900,
+    "units": 2,
+    "stories": 3,
+    "rooms": 11,
+    "bathrooms": 2,
+    "bedrooms": 6,
+    "lot_area_sqft": 2848,
+    "building_area_sqft": 2640,
+    "basement_area_sqft": 350,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 8,
+    "assessor_neighborhood": "Noe Valley",
+    "analysis_neighborhood": "Noe Valley",
+    "property_location_raw": "0358 0356 DAY                 ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 852414,
+    "assessed_improvement_value": 365318,
+    "last_sale_date": "2020-12-31"
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Resource Evaluation Response",
+    "yearbuilt": "1900",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202601224324",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2026-01-22",
+      "status_date": "2026-01-22",
+      "estimated_cost": 5000,
+      "revised_cost": 15000,
+      "description": "to comply w/ nov# 202173478: in kind bathroom remodel. replace shower & toilet. total 64sqft.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202204081870",
+      "type": "additions alterations or repairs",
+      "status": "approved",
+      "filed": "2022-04-08",
+      "status_date": "2024-04-05",
+      "estimated_cost": 175000,
+      "revised_cost": 638000,
+      "description": "to comply with nov# 202173478. interior remodel of all floors. addition of dormers front & rear facade remodel.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202103055969",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2021-03-05",
+      "status_date": "2021-03-05",
+      "estimated_cost": 1000,
+      "revised_cost": 1000,
+      "description": "to abate complaint 202173478. fix water damage & leaking ceiling. fix bathroom appliances.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=DAY&street_type=ST&address_number=356",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6631015&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6631&lot=015",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6631015",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1947-05-19-n426",
+      "name": "Daily Pacific Builder, 19 May 1947",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1947fwdo/page/n426/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1947-05-19",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a dwelling, estimated at $1,500. Robert P. Kelly was named as contractor.",
+      "source": "daily-pacific-builder-1947-05-19-n426"
+    }
+  ]
+}

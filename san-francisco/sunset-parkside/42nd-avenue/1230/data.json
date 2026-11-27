@@ -1,0 +1,148 @@
+{
+  "address": "1230–1232 42nd Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/42nd-avenue/1230/",
+  "apn": "1709034",
+  "block": "1709",
+  "lot": "034",
+  "eas_baseid": "314510",
+  "coordinates": {
+    "lat": 37.76373,
+    "lng": -122.50153
+  },
+  "address_range": "1230–1232",
+  "street_numbers_on_parcel": [
+    "1230",
+    "1232"
+  ],
+  "parcel": {
+    "year_built": 1947,
+    "units": 2,
+    "stories": 2,
+    "rooms": 11,
+    "bathrooms": 3,
+    "lot_area_sqft": 2996,
+    "building_area_sqft": 2275,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Outer Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "1232 1230 42ND                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 459759,
+    "assessed_improvement_value": 259092,
+    "last_sale_date": "1992-05-01"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1947",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201808177634",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2018-08-17",
+      "status_date": "2018-08-17",
+      "estimated_cost": 8000,
+      "revised_cost": 8000,
+      "description": "replace kitchen cabinets and counter tops. no plumbing or electrical work. no wall removal. re-use existing appliances and fixtures. no changes.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200301034517",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2003-01-03",
+      "status_date": "2003-02-25",
+      "estimated_cost": 1500,
+      "revised_cost": 1500,
+      "description": "replace garage door 13x7",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200212123431",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2002-12-12",
+      "status_date": "2003-10-17",
+      "estimated_cost": 11000,
+      "revised_cost": 11000,
+      "description": "add exercise room and full bath at ground floor",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9206372",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1992-04-20",
+      "status_date": "1992-08-31",
+      "estimated_cost": 990,
+      "description": "repair termite damage at rear framing.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9120024",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1991-10-22",
+      "status_date": "1992-03-12",
+      "estimated_cost": 3500,
+      "description": "kitchen & bathroom remodel",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=42ND&street_type=AVE&address_number=1230",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1709034&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1709&lot=034",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1709034",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1947-02-19-n127",
+      "name": "Daily Pacific Builder, 19 February 1947",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1947fwdo/page/n127/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1947-02-19",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of flats, one of three in the same application, estimated at $10,000 each. The Boyd C. Lindsay Co. was named as contractor.",
+      "source": "daily-pacific-builder-1947-02-19-n127"
+    }
+  ],
+  "building": {
+    "builder": "Boyd C. Lindsay Co."
+  }
+}
