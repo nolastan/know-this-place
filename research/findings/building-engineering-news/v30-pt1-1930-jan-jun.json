@@ -13337,13 +13337,12 @@
    "address_as_written": "42 19th AVE.;",
    "street_number": "42",
    "street_name": "19TH",
-   "description": "A permit was sought for alterations and additions to dwelling, estimated at $1,900. J. M. Andersen was named as contractor.",
+   "description": "A permit was sought for alterations and additions to a dwelling, estimated at $1,900. J. M. Andersen was named as contractor.",
    "extra": {
     "item": "345",
     "section": "Building Permit Applications",
     "heading": "ALTERATIONS",
-    "cost_usd": 1900,
-    "placed_apn": "1340011"
+    "cost_usd": 1900
    },
    "citation": {
     "label": "Building and Engineering News, 22 March 1930",
@@ -13352,16 +13351,23 @@
     "locator": "1930-03-22-n392 : item (345), Building Permit Applications, San Francisco County"
    },
    "raw": {
-    "text": "(345) 42 19th AVE.; alterations and additions to dwelling.. Contractor - J. M. Andersen, 1612 Pacific Ave. $1900",
+    "text": "(345) 42 19th AVE.; alterations and additions to dwelling. Architect - None. Contractor - J. M. Andersen. $1900",
     "ocr_uncertain": true,
     "note": "Rebuilt from the OCR heading and the architect, contractor and cost fields; the owner, sureties and payment schedule are cut."
    },
-   "confidence": "low",
+   "confidence": "high",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-11-15",
-    "method": "Lot built from the block corner on the DPW centrelines and the sf-parcels shapes; street numbers matched exactly in sf-eas-addresses.",
-    "note": "Placed on parcel 1340011 (number; roll year 1906 fits) but not checked against the page image and not published: a single house with no architect named and no page yet, held until another fact gives this parcel a page (research/AGENTS.md, Facts held for a page)."
+    "status": "resolved",
+    "apn": "1340011",
+    "path": "/san-francisco/seacliff/19th-avenue/42/",
+    "eas_address": "42 19TH AVE",
+    "method": "Placed on parcel 1340011 when the record was logged (number; the roll dates the building 1906) and held for a page; taken up on 2026-11-27, when a Daily Pacific Builder permit gave the parcel a page: location, wording, names and cost read against the page image.",
+    "checked_on": "2026-11-27",
+    "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "PENDING"
    }
   },
   {

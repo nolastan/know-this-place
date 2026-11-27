@@ -1,0 +1,173 @@
+{
+  "address": "1060–1064 Noe Street, San Francisco, CA 94114",
+  "path": "/san-francisco/noe-valley/noe-street/1060/",
+  "apn": "3656002",
+  "block": "3656",
+  "lot": "002",
+  "eas_baseid": "437336",
+  "coordinates": {
+    "lat": 37.751945,
+    "lng": -122.432245
+  },
+  "address_range": "1060–1064",
+  "street_numbers_on_parcel": [
+    "1060",
+    "1062",
+    "1064"
+  ],
+  "parcel": {
+    "year_built": 1906,
+    "units": 6,
+    "stories": 3,
+    "rooms": 24,
+    "bathrooms": 6,
+    "lot_area_sqft": 2622,
+    "building_area_sqft": 5130,
+    "use": "Multi-Family Residential",
+    "property_class": "Apartment 5 to 14 Units",
+    "construction_type_code": "D",
+    "zoning": "RH-3",
+    "supervisor_district": 8,
+    "assessor_neighborhood": "Noe Valley",
+    "analysis_neighborhood": "Noe Valley",
+    "property_location_raw": "1064 1060 NOE                 ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 45478,
+    "assessed_improvement_value": 143218
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1906",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202506027657",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-06-02",
+      "status_date": "2025-12-12",
+      "estimated_cost": 11500,
+      "revised_cost": 11500,
+      "description": "re-roof. no hot work",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202502039542",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-02-03",
+      "status_date": "2025-12-12",
+      "estimated_cost": 40000,
+      "revised_cost": 120000,
+      "description": "two units located on the 2nd fl: remodel 2 kitchens (same place) remodel 2 bathrooms (same place) tub, toilet, sink, water heater",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202502039540",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-02-03",
+      "status_date": "2025-12-12",
+      "estimated_cost": 40000,
+      "revised_cost": 120000,
+      "description": "two units located on the 3rd fl: remodel 2 kitchens (same place) remodel 2 bathrooms (same place) tub, toilet, sink, water heater",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202411215478",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-11-21",
+      "status_date": "2025-12-12",
+      "estimated_cost": 40000,
+      "revised_cost": 90400,
+      "description": "remodel of 2 kitchen (same place) two units are located on the 1st floor of building. remodel of 2 bath (same place) bath tub, toilet, and sink.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201706220032",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-06-22",
+      "status_date": "2019-02-26",
+      "estimated_cost": 30000,
+      "revised_cost": 47000,
+      "description": "soft story retrofit per sfebc chapter 4d in accordance with cebc appendix a-4.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8611743",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1986-09-24",
+      "status_date": "1987-01-26",
+      "estimated_cost": 1200,
+      "description": "bring bldg into code",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8406583",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1984-06-19",
+      "status_date": "1984-12-13",
+      "estimated_cost": 400,
+      "description": "repair & replace dryrot & loose boards",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 8,
+    "range": "1984–2025",
+    "shown_on_page": 7,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=NOE&street_type=ST&address_number=1060",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3656002&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3656&lot=002",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3656002",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1907-01-07-n22",
+      "name": "Daily Pacific Builder, 7 January 1907",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1907fwdo/page/n22/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1907-01-07",
+      "kind": "construction",
+      "description": "A building notice was listed for a three-storey frame building of flats with a basement, at a cost of $9,950.",
+      "source": "daily-pacific-builder-1907-01-07-n22"
+    }
+  ]
+}

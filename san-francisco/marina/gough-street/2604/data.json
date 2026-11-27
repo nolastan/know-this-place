@@ -1,0 +1,133 @@
+{
+  "address": "2604 Gough Street, San Francisco, CA 94123",
+  "path": "/san-francisco/marina/gough-street/2604/",
+  "apn": "0545009",
+  "block": "0545",
+  "lot": "009",
+  "eas_baseid": "284854",
+  "coordinates": {
+    "lat": 37.79745,
+    "lng": -122.426817
+  },
+  "parcel": {
+    "year_built": 1907,
+    "units": 1,
+    "stories": 1,
+    "rooms": 4,
+    "bathrooms": 1,
+    "lot_area_sqft": 2748,
+    "building_area_sqft": 1370,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RM-2",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Cow Hollow",
+    "analysis_neighborhood": "Marina",
+    "property_location_raw": "0000 2604 GOUGH               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 2403698,
+    "assessed_improvement_value": 600920,
+    "last_sale_date": "2015-05-29"
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Resource Evaluation Response",
+    "yearbuilt": "1907",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202610280055",
+      "type": "otc alterations permit",
+      "status": "filed",
+      "filed": "2026-10-28",
+      "status_date": "2026-10-28",
+      "estimated_cost": 200000,
+      "revised_cost": 200000,
+      "description": "revision to pa#201508144303. modify floor plans at each level, demo plans, elevation. two story infill addition at southeast corner.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201508144303",
+      "type": "additions alterations or repairs",
+      "status": "issued",
+      "filed": "2015-08-14",
+      "status_date": "2019-02-04",
+      "estimated_cost": 160000,
+      "revised_cost": 800000,
+      "description": "horizontal & vertical addition. modify (e) walls add bed rooms add 5 bath rooms. add wash room. modify elvations new bay windows & roof deck.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9715460",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1997-08-14",
+      "status_date": "2001-07-03",
+      "estimated_cost": 2350,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8915706",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1989-08-25",
+      "status_date": "1990-05-17",
+      "estimated_cost": 3000,
+      "description": "reroof",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=GOUGH&street_type=ST&address_number=2604",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0545009&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0545&lot=009",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0545009",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1907-03-28-n295",
+      "name": "Daily Pacific Builder, 28 March 1907",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1907fwdo/page/n295/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1907-03-26",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a one-storey cottage with a basement, at $2,900. C. J. Potts was named as architect and H. V. Acker as contractor.",
+      "source": "daily-pacific-builder-1907-03-28-n295"
+    }
+  ],
+  "building": {
+    "architect": "C. J. Potts",
+    "builder": "H. V. Acker"
+  }
+}

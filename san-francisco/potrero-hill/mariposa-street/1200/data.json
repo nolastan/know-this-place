@@ -1,0 +1,106 @@
+{
+  "address": "1200 Mariposa Street, San Francisco, CA 94107",
+  "path": "/san-francisco/potrero-hill/mariposa-street/1200/",
+  "apn": "3985010",
+  "block": "3985",
+  "lot": "010",
+  "eas_baseid": "366973",
+  "coordinates": {
+    "lat": 37.764009,
+    "lng": -122.395872
+  },
+  "also_addressed": [
+    "162 TEXAS ST"
+  ],
+  "parcel": {
+    "year_built": 1907,
+    "units": 3,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 3,
+    "bedrooms": 7,
+    "lot_area_sqft": 2500,
+    "building_area_sqft": 2830,
+    "basement_area_sqft": 720,
+    "use": "Multi-Family Residential",
+    "property_class": "2 Dwellings on 1 Parcel 4 units or less",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 10,
+    "assessor_neighborhood": "Potrero Hill",
+    "analysis_neighborhood": "Potrero Hill",
+    "property_location_raw": "0000 1200 MARIPOSA            ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1645127,
+    "assessed_improvement_value": 705052,
+    "last_sale_date": "2017-06-19"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1907",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201501216191",
+      "type": "otc alterations permit",
+      "status": "cancelled",
+      "filed": "2015-01-21",
+      "status_date": "2015-02-23",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "at 1/f: remove illegal dwelling unit, remove kitchen sink, cooking range, dishwasher & bathroom plumbing fixtures. n/a ordinance #155-13",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=MARIPOSA&street_type=ST&address_number=1200",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3985010&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3985&lot=010",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3985010",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1907-01-29-n97",
+      "name": "Daily Pacific Builder, 29 January 1907",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1907fwdo/page/n97/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1907-01-29",
+      "kind": "construction",
+      "description": "A building notice was listed for a two-storey frame building of stores and rooms, at a cost of $9,300. W. G. Syster was named as builder.",
+      "source": "daily-pacific-builder-1907-01-29-n97"
+    }
+  ],
+  "building": {
+    "builder": "W. G. Syster"
+  }
+}

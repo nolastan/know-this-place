@@ -1,0 +1,113 @@
+{
+  "address": "42 19th Avenue, San Francisco, CA 94121",
+  "path": "/san-francisco/seacliff/19th-avenue/42/",
+  "apn": "1340011",
+  "block": "1340",
+  "lot": "011",
+  "eas_baseid": "300695",
+  "coordinates": {
+    "lat": 37.786471,
+    "lng": -122.478416
+  },
+  "parcel": {
+    "year_built": 1906,
+    "units": 1,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 3,
+    "lot_area_sqft": 2500,
+    "building_area_sqft": 1747,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Lake Street",
+    "analysis_neighborhood": "Seacliff",
+    "property_location_raw": "0000 0042 19TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 292846,
+    "assessed_improvement_value": 592543
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1906",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "9718481",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1997-09-19",
+      "status_date": "1997-10-23",
+      "estimated_cost": 6000,
+      "description": "reshingle in kind portions of house,dry rot repairs",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=19TH&street_type=AVE&address_number=42",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1340011&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1340&lot=011",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1340011",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "building-engineering-news-1930-03-22-n392",
+      "name": "Building and Engineering News, 22 March 1930",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer3030cont/page/n392/mode/1up",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1907-04-08-n331",
+      "name": "Daily Pacific Builder, 8 April 1907",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1907fwdo/page/n331/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1930-03-22",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations and additions to a dwelling, estimated at $1,900. J. M. Andersen was named as contractor.",
+      "source": "building-engineering-news-1930-03-22-n392"
+    },
+    {
+      "date": "1907-04-08",
+      "kind": "construction",
+      "description": "A building notice was listed for a one-and-a-half-storey frame dwelling, at a cost of $1,700. A. E. Eliason was named as architect and D. F. McGraw as builder.",
+      "source": "daily-pacific-builder-1907-04-08-n331"
+    }
+  ],
+  "building": {
+    "architect": "A. E. Eliason",
+    "builder": "D. F. McGraw"
+  }
+}

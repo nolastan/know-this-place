@@ -1,0 +1,146 @@
+{
+  "address": "109 Jordan Avenue, San Francisco, CA 94118",
+  "path": "/san-francisco/presidio-heights/jordan-avenue/109/",
+  "apn": "1062002",
+  "block": "1062",
+  "lot": "002",
+  "eas_baseid": "294032",
+  "coordinates": {
+    "lat": 37.783593,
+    "lng": -122.457092
+  },
+  "parcel": {
+    "year_built": 1910,
+    "units": 1,
+    "stories": 2,
+    "rooms": 9,
+    "bathrooms": 3,
+    "lot_area_sqft": 4750,
+    "building_area_sqft": 3224,
+    "lot_depth_ft": 95,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Jordan Park/Laurel Heights",
+    "analysis_neighborhood": "Presidio Heights",
+    "property_location_raw": "0000 0109 JORDAN              AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 517959,
+    "assessed_improvement_value": 431340
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "1910",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Jordan Park Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1900–1920",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "9807651",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1998-04-30",
+      "status_date": "1999-01-11",
+      "estimated_cost": 7685,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9402784",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1994-02-23",
+      "status_date": "1994-10-14",
+      "estimated_cost": 5000,
+      "revised_cost": 7500,
+      "description": "horizontal addition.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8604394",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1986-04-16",
+      "status_date": "1986-10-16",
+      "estimated_cost": 1000,
+      "description": "for plumbing and elctric work",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8600971",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1986-01-28",
+      "status_date": "1986-12-09",
+      "estimated_cost": 40000,
+      "description": "remodel of rear deck",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=JORDAN&street_type=AVE&address_number=109",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1062002&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1062&lot=002",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1062002",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.4570918798225%2037.783593091203706)%27)",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1907-03-06-n218",
+      "name": "Daily Pacific Builder, 6 March 1907",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1907fwdo/page/n218/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1907-03-06",
+      "kind": "construction",
+      "description": "A building notice was listed for a two-storey frame residence, at a cost of $7,000. J. Leonard was named as architect. The San Francisco & Suburban Home Building Society was listed as owner.",
+      "source": "daily-pacific-builder-1907-03-06-n218"
+    }
+  ],
+  "building": {
+    "architect": "J. Leonard"
+  }
+}

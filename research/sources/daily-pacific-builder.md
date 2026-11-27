@@ -6,9 +6,9 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Unread: the eight 1907–1912 volumes. See the `Verified:` line.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Unread: the three 1908 volumes, 1910, and 1911–1912. See the `Verified:` line.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
-> - **Claimed:** nothing at present; the 1907–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
+> - **Claimed:** nothing at present; the 1908–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
 > coverage note, and anything the pass learned about getting at the source.
@@ -101,7 +101,35 @@
   24 June and five December issues, 52 issues): 485 permit applications read from the page images, 977 building rows; 139 published on 132 pages, 71 of them seeded; six January to March rows taken up on those pages. Unfinished: 360 held until the parcel gets a page, 165 held back by rule, 225 not accepted, 88 not placed. The reel has no issues for 1 and 9 May, 29 to 31 May, 13 to 20 June or July to mid December. The December issues are filmed as two-page spreads and the list moves about the page: find it by the OCR word "Applications" and follow the column, which can run on at the top of the next one.
 - **Coverage, January to July 1947** (`dailypacificbuil1947fwdo`, 2 January –
   18 July 1947, 87 issues): 983 permit applications read from the page images, 1,467 building rows; 237 published on 228 pages, 85 of them seeded; ten held rows of 1945 and 1946 taken up on those pages. Unfinished: 559 held until the parcel gets a page, 127 held back by rule, 334 not accepted, 210 not placed. The reel has no issues for 25 April to 7 May or 20 June to 16 July. The whole volume is two-page spreads; the list can run over onto the first column of the next leaf (12 May, 6 June, 10 June), and some issues open with a relisting of the day before.
-- **Verified:** 2026-11-27 (1945 volume: read 1,250 applications, 1,871 building rows, resolved 325, published 325 on 308 pages. January to March 1946: read 925 applications, 1,390 building rows, resolved 301, published 301 on 281 pages. April to December 1946: read 485 applications, 977 building rows, resolved 143, published 143 on 136 pages. January to July 1947: read 983 applications, 1,467 building rows, resolved 237, published 237 on 228 pages. Learned: read the
+- **The 1907 volume** (`dailypacificbuil1907fwdo`) is a different paper in
+  the same binding: four pages a day in the first winter after the fire.
+  The list to read is **"Building Contracts — San Francisco County"**: the
+  contracts recorded the day before (number, owner and contractor, the lot
+  as "Natoma W 205 S 14th S 25xW 80", the work, architect, filing date,
+  payments, total cost) and, in the same numbered run, short building
+  notices ("Erect two-story frame flats", owner, architect, contractor or
+  day's work, cost). It is read from the page image into
+  `/mnt/project-files/daily-pacific-builder/t07.txt` (C contract, B notice;
+  rows under $1,000 and rows with no location left out; private owners
+  never written). Until 4 February the list is on the second leaf of the
+  issue; from 5 February it sits in the left text columns and often runs
+  on to the third leaf; from 18 March it starts on the front page. Entry
+  numbers restart, so key on leaf and row. Chain, from the repo root:
+  `place07.py` (reads the 1907 location layout, passes the printed lot
+  size to the engine, tries renamed streets under today's name),
+  `pick07.py` (sentences, grades, hold rules), `seedprep.py`,
+  `check.py --held`, `seed-list`, `refile.py`, `dpub07.py`.
+  **The Call's lists of the same recorded contracts are already on many
+  pages** (`loc-sf-call-1907-…`): a contract the page already has is not
+  published again, and where this source adds the architect only that line
+  is published. Several trade contracts for one building filed on one day
+  are one fact. A trade contract never sets a building's builder; an
+  architect is credited only from an entry for a new building that gives
+  its storeys. The "Building permits of over $1000 issued" lists were not
+  read: the notices largely repeat them.
+- **Coverage, January to April 1907** (`dailypacificbuil1907fwdo`, 2 January –
+  30 April 1907, 100 issues): 2,220 rows read from the page images (1,175 recorded contracts, 1,045 building notices); 1,574 placed on a parcel; 345 facts covering 405 rows published on 322 pages, 101 of them seeded; six held facts of the two building weeklies and two of the 1945 volume taken up on those pages. Unfinished: 74 held until the parcel gets a page, 183 held back by rule (90 already on the page from the Call, 30 where the roll's storeys contradict the list, 27 not put into a sentence, 20 notices whose contract is the fact kept, 16 others), 909 with a nearest parcel not accepted, 646 not placed. The list of 28 February is torn off the film.
+- **Verified:** 2026-11-27 (1907 volume: read 2,220 rows, resolved 345, published 345 on 322 pages; the sheet of 10 April re-read against the transcript, seven contracts, agreed on location, work, names and cost. 1945 volume: read 1,250 applications, 1,871 building rows, resolved 325, published 325 on 308 pages. January to March 1946: read 925 applications, 1,390 building rows, resolved 301, published 301 on 281 pages. April to December 1946: read 485 applications, 977 building rows, resolved 143, published 143 on 136 pages. January to July 1947: read 983 applications, 1,467 building rows, resolved 237, published 237 on 228 pages. Learned: read the
   permit columns from the image, not the OCR; two sheets re-read after the
   transcript was finished, 25 permits, agreed with it on every location,
   name and cost; the page's owner column sometimes names a person whose firm

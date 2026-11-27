@@ -1,0 +1,174 @@
+{
+  "address": "1650 Jones Street, San Francisco, CA 94133",
+  "path": "/san-francisco/nob-hill/jones-street/1650/",
+  "apn": "0157049",
+  "block": "0157",
+  "lot": "049",
+  "eas_baseid": "278978",
+  "coordinates": {
+    "lat": 37.796628,
+    "lng": -122.415001
+  },
+  "parcel": {
+    "year_built": 1907,
+    "units": 14,
+    "stories": 3,
+    "rooms": 42,
+    "bathrooms": 14,
+    "bedrooms": 14,
+    "lot_area_sqft": 2818,
+    "building_area_sqft": 10200,
+    "use": "Multi-Family Residential",
+    "property_class": "Apartment 5 to 14 Units",
+    "construction_type_code": "D",
+    "zoning": "RM-2",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "Nob Hill",
+    "analysis_neighborhood": "Nob Hill",
+    "property_location_raw": "0000 1650 JONES               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 219097,
+    "assessed_improvement_value": 770384,
+    "assessed_fixtures_value": 708
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1907",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202601133712",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2026-01-13",
+      "status_date": "2026-04-02",
+      "estimated_cost": 1,
+      "revised_cost": 15000,
+      "description": "revision to 202505065918: replace e) footing as shown on detail 1 &2. remove damaged 3 x 4 studs & replace w/ new 4 x 6 stud as requires at lightwell",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202512232506",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-12-23",
+      "status_date": "2026-04-02",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "revision to 202505065918. revise shear walls at grid lines d and e as per field conditions",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202505065918",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2025-05-21",
+      "status_date": "2026-04-02",
+      "estimated_cost": 85000,
+      "revised_cost": 85000,
+      "description": "mandatory soft story retrofit in accordance with city ordinance 66-13, following 2022 cebc chapter 4d and appendix a-4.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202207299565",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-07-29",
+      "status_date": "2023-03-01",
+      "estimated_cost": 18000,
+      "revised_cost": 19010,
+      "description": "to comply w/ ordinance 1103.7.6.1. install (n) fire alarm system as per nfpa 72. install (n) fire alarm panel, manual alarms, smoke detectors horn/strobes & wireless cellular monitoring.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200706063223",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2007-06-06",
+      "status_date": "2008-01-15",
+      "estimated_cost": 30000,
+      "revised_cost": 30000,
+      "description": "renew 2006/11/13/7537 and 200605020450 to continue work",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200611137537",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2006-11-13",
+      "status_date": "2008-07-28",
+      "estimated_cost": 2500,
+      "revised_cost": 2500,
+      "description": "replace/repair in like kind + size windows on 3rd flr and 7 window on 4th flr. u value <.66 complaint#199926076 (not visible from street. revision to app#200605020450.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200605020450",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2006-05-02",
+      "status_date": "2008-07-28",
+      "estimated_cost": 60000,
+      "revised_cost": 60000,
+      "description": "fire damage repair, roof framing 20'x20', exterior wall gft, two units, gyp bd main stair, baths & kitchen replacement units. replace 6 front windows & 3 side windows.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 14,
+    "range": "2006–2026",
+    "shown_on_page": 7,
+    "note": "7 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=JONES&street_type=ST&address_number=1650",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0157049&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0157&lot=049",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0157049",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1907-04-06-n326",
+      "name": "Daily Pacific Builder, 6 April 1907",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1907fwdo/page/n326/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1907-04-06",
+      "kind": "construction",
+      "description": "A building notice was listed for a three-storey frame building of apartments, at a cost of $14,000. D. C. Colman was named as architect. The M. Fisher Co. was listed as owner.",
+      "source": "daily-pacific-builder-1907-04-06-n326"
+    }
+  ],
+  "building": {
+    "architect": "D. C. Colman"
+  }
+}
