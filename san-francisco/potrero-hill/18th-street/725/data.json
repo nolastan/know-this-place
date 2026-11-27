@@ -1,0 +1,105 @@
+{
+  "address": "725 18th Street, San Francisco, CA 94107",
+  "path": "/san-francisco/potrero-hill/18th-street/725/",
+  "apn": "4043013",
+  "block": "4043",
+  "lot": "013",
+  "eas_baseid": "367706",
+  "coordinates": {
+    "lat": 37.762728,
+    "lng": -122.390279
+  },
+  "parcel": {
+    "year_built": 1946,
+    "stories": 1,
+    "rooms": 2,
+    "bathrooms": 1,
+    "lot_area_sqft": 4996,
+    "use": "Industrial",
+    "property_class": "Industrial",
+    "construction_type_code": "S",
+    "zoning": "M2",
+    "supervisor_district": 10,
+    "assessor_neighborhood": "Central Waterfront/Dogpatch",
+    "analysis_neighborhood": "Potrero Hill",
+    "property_location_raw": "0000 0725 18TH                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 77696,
+    "assessed_improvement_value": 155422
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1946",
+    "survey_name": "725 18TH ST.",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201608044225",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2016-08-04",
+      "status_date": "2016-11-08",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "temp shoring, steel column repair",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 2,
+    "range": "2003–2016",
+    "shown_on_page": 1,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=18TH&street_type=ST&address_number=725",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=4043013&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=4043&lot=013",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=4043013",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-03-14-n233",
+      "name": "Daily Pacific Builder, 14 March 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1946fwdo/page/n233/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-03-14",
+      "kind": "construction",
+      "description": "A permit was sought for a Class A steel building, estimated at $7,000. E. G. Ruber & Son were named as contractors.",
+      "source": "daily-pacific-builder-1946-03-14-n233"
+    }
+  ],
+  "building": {
+    "builder": "E. G. Ruber & Son"
+  }
+}

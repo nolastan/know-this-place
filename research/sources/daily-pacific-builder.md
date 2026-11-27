@@ -6,9 +6,9 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** the 1945 volume read (23 May – 28 December 1945, 150 issues): 318 facts on 301 pages (108 seeded), 702 held for a page. Unread: the 1946 and 1947 volumes (three items) and the eight 1907–1912 volumes. See the `Verified:` line.
+> - **Coverage:** read from 23 May 1945 to 29 March 1946 (two volumes, 211 issues): 614 facts on 565 pages (221 seeded), 1,146 held for a page. Unread: April to December 1946, 1947 and the eight 1907–1912 volumes. See the `Verified:` line.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
-> - **Claimed:** the 1946 and 1947 volumes, by the project run that opened this source (2026-11-27). The 1907–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
+> - **Claimed:** `dailypacificbui41946fwdo` (April to December 1946; April read into a transcript in the project's shared files) and the 1947 volume, by the project run that opened this source (2026-11-27). The 1907–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
 > coverage note, and anything the pass learned about getting at the source.
@@ -22,7 +22,12 @@
   "E 31st Ave 150 N Moraga"), the owner, the builder, the architect or
   engineer, the cost and the city's application number. The blocks carry an
   item number until 11 December 1945 and none after. A second list of
-  permits under $1,000, signs and billboards follows and is not read. No
+  permits under $1,000, signs and billboards follows and is not read. From
+  1 February 1946 the page changes: "Building Permit Applications", $500
+  and over, one short paragraph a permit with no application number, and
+  after it "Building Permits Granted", which repeats the applications a few
+  days later and is not read (it is a second reading where the first is
+  doubtful). No
   other source on the site covers the city's permits of 1945–1947; the city's
   own permit data begins decades later.
 - **Where:** Internet Archive, microfilm scanned for the San Francisco Public
@@ -60,7 +65,8 @@
   incinerators, temporary platforms) is skipped. Scripts are in the project's
   shared files under `daily-pacific-builder/` (not in the repository):
   `scan.py`, `col.py`, `parse.py`, `conv.py`, `dplace.py`, `dpick.py`,
-  `dpub.py`, with `seedprep.py` and `refile.py` from
+  `dpub.py`, `dtakeup.py` (this source's own held rows, once the parcel has
+  a page), with `seedprep.py` and `refile.py` from
   `building-industrial-news/`.
 - **People:** architects, engineers, builders and firms are published.
   **Owners who are private individuals are never published and never
@@ -68,7 +74,9 @@
   the owner is the builder and the owner is a private person, the builder is
   cut too, with one exception: a person who applied as owner and builder for
   new buildings three or more times in the volume is a builder by trade and
-  is named as the builder. A firm or institution the page lists as owner is
+  is named as the builder. A contractor the page gives at the owner's own
+  address, where the name is not a firm, is kept only if it is on two or
+  more jobs in the volume. A firm or institution the page lists as owner is
   given as "listed as owner"; on an alteration that is often the tenant
   business, which is why the wording stays with the listing. Estates, trusts
   and pairs of surnames with nothing to show they are a firm are cut.
@@ -82,12 +90,17 @@
   is printed "Peralta St"), so the street type is ignored where the name has
   only one. About a quarter of the printed street numbers have no address
   row today, mostly downtown and in the Western Addition, where the
-  buildings are gone.
+  buildings are gone. On 18 April 1946 a clipping was cut from the page
+  before filming and most of the list is lost. The permit page is not
+  always leaf 4k+1: Friday issues run to eight pages and the count slips.
 - **Coverage, 1945** (`dailypacificbuil1945fwdo`, 23 May – 28 December 1945,
   150 issues): 1,250 permit applications read from the page images, 1,871 building rows; 1,551 placed on a parcel; 318 published on 301 pages, 108 of them seeded. Unfinished: 702 placed plain houses and small alterations held until the parcel gets a page, 126 held back by rule (applications whose locations do not add up, minor work, contradictions with the roll), 440 with a nearest parcel not accepted, 285 not placed.
-- **Verified:** 2026-11-27 (1945 volume: read 1,250 applications, 1,871 building rows, resolved 318, published 318 on 301 pages. Learned: read the
+- **Coverage, January to March 1946** (`dailypacificbuil1946fwdo`, 2 January –
+  29 March 1946, 61 issues): 925 permit applications read from the page images, 1,390 building rows; 293 published on 274 pages, 113 of them seeded; three 1945 rows taken up on those pages. Unfinished: 447 held until the parcel gets a page, 90 held back by rule, 388 with a nearest parcel not accepted, 170 not placed.
+- **Verified:** 2026-11-27 (1945 volume: read 1,250 applications, 1,871 building rows, resolved 321, published 321 on 304 pages. January to March 1946: read 925 applications, 1,390 building rows, resolved 293, published 293 on 274 pages. Learned: read the
   permit columns from the image, not the OCR; two sheets re-read after the
   transcript was finished, 25 permits, agreed with it on every location,
   name and cost; the page's owner column sometimes names a person whose firm
   is the builder, so a firm that is owner and builder is published as the
-  builder only.)
+  builder only; from February 1946 the granted list a few days later is a
+  free second reading of a doubtful application.)

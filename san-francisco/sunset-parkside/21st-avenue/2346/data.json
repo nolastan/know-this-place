@@ -1,0 +1,118 @@
+{
+  "address": "2346 21st Avenue, San Francisco, CA 94116",
+  "path": "/san-francisco/sunset-parkside/21st-avenue/2346/",
+  "apn": "2349030",
+  "block": "2349",
+  "lot": "030",
+  "eas_baseid": "335233",
+  "coordinates": {
+    "lat": 37.743937,
+    "lng": -122.477575
+  },
+  "parcel": {
+    "year_built": 1946,
+    "units": 2,
+    "stories": 2,
+    "rooms": 12,
+    "bathrooms": 3,
+    "lot_area_sqft": 2996,
+    "building_area_sqft": 2803,
+    "basement_area_sqft": 325,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Parkside",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "0000 2346 21ST                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 75286,
+    "assessed_improvement_value": 192010
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1946",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200503097102",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2005-03-09",
+      "status_date": "2005-03-17",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "revision of permit app 200412020519- relocate washer & dryer & laundry sink, change new window size",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200412020519",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2004-12-02",
+      "status_date": "2005-03-17",
+      "estimated_cost": 22000,
+      "revised_cost": 22000,
+      "description": "add 2 bathrooms, 1 bathroom and laundry in g/f level-all interior work",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 3,
+    "range": "2004–2010",
+    "shown_on_page": 2,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=21ST&street_type=AVE&address_number=2346",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2349030&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2349&lot=030",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=2349030",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-02-19-n157",
+      "name": "Daily Pacific Builder, 19 February 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1946fwdo/page/n157/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-02-19",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of flats, one of ten in the same application, estimated at $9,700 each. Henry Doelger Builder, Inc. was named as contractor.",
+      "source": "daily-pacific-builder-1946-02-19-n157"
+    }
+  ],
+  "building": {
+    "builder": "Henry Doelger Builder, Inc."
+  }
+}

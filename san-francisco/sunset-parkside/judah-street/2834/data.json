@@ -1,0 +1,137 @@
+{
+  "address": "2834–2836 Judah Street, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/judah-street/2834/",
+  "apn": "1788017",
+  "block": "1788",
+  "lot": "017",
+  "eas_baseid": "453177",
+  "coordinates": {
+    "lat": 37.761258,
+    "lng": -122.492636
+  },
+  "address_range": "2834–2836",
+  "street_numbers_on_parcel": [
+    "2834",
+    "2836"
+  ],
+  "parcel": {
+    "year_built": 1946,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "lot_area_sqft": 3500,
+    "building_area_sqft": 2400,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-3",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Central Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "2836 2834 JUDAH               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 42475,
+    "assessed_improvement_value": 82216
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1946",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202012019941",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-12-01",
+      "status_date": "2021-02-16",
+      "estimated_cost": 15000,
+      "revised_cost": 15000,
+      "description": "new stucco",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201301158021",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2013-01-15",
+      "status_date": "2013-01-25",
+      "estimated_cost": 13750,
+      "revised_cost": 13750,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200304152260",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2003-04-15",
+      "status_date": "2003-04-15",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "kitchen remodel,install electrical panel,replace cabinets,install granite,plumbing,replace flooring,",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9020134",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1990-10-01",
+      "status_date": "1991-04-18",
+      "estimated_cost": 7690,
+      "description": "vinly siding to upper rear wall, stairwell walls.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=JUDAH&street_type=ST&address_number=2834",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1788017&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1788&lot=017",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1788017",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-03-05-n201",
+      "name": "Daily Pacific Builder, 5 March 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1946fwdo/page/n201/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-03-05",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of flats, one of thirteen in the same application, estimated at $10,000 each. Henry Doelger Builder, Inc. was named as contractor.",
+      "source": "daily-pacific-builder-1946-03-05-n201"
+    }
+  ],
+  "building": {
+    "builder": "Henry Doelger Builder, Inc."
+  }
+}
