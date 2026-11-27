@@ -1,0 +1,156 @@
+{
+  "address": "2935 Pacheco Street, San Francisco, CA 94116",
+  "path": "/san-francisco/sunset-parkside/pacheco-street/2935/",
+  "apn": "2153052",
+  "block": "2153",
+  "lot": "052",
+  "eas_baseid": "331005",
+  "coordinates": {
+    "lat": 37.749572,
+    "lng": -122.491861
+  },
+  "parcel": {
+    "year_built": 1947,
+    "units": 1,
+    "stories": 2,
+    "rooms": 7,
+    "bathrooms": 2,
+    "bedrooms": 3,
+    "lot_area_sqft": 2509,
+    "building_area_sqft": 1750,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Parkside",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "0000 2935 PACHECO             ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 616664,
+    "assessed_improvement_value": 369134,
+    "last_sale_date": "2014-08-29"
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1947",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201605318696",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2016-05-31",
+      "status_date": "2018-05-30",
+      "estimated_cost": 1000,
+      "revised_cost": 10000,
+      "description": "1/f: remodel downtstairs bathroom. replace bath tub and toilet. patch tiles as needed and replace sink.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201512044181",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-12-04",
+      "status_date": "2016-02-19",
+      "estimated_cost": 4600,
+      "revised_cost": 4600,
+      "description": "reroofing.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201509025900",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-09-02",
+      "status_date": "2016-03-07",
+      "estimated_cost": 5000,
+      "revised_cost": 18000,
+      "description": "remodel kitchen and one bathroom at main floor",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201412043063",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-12-04",
+      "status_date": "2016-03-07",
+      "estimated_cost": 1000,
+      "revised_cost": 1000,
+      "description": "remove illegal kitchen, remove existing partition walls, separate permit for electrical and plumbing permit only for removal illegal kitchen.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9213715",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1992-08-14",
+      "status_date": "1992-11-10",
+      "estimated_cost": 8000,
+      "revised_cost": 12000,
+      "description": "misc-stairways, tub wc & basin to sewer, relocate wh, etc",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9118989",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1991-10-08",
+      "status_date": "1992-01-14",
+      "estimated_cost": 3200,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=PACHECO&street_type=ST&address_number=2935",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2153052&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2153&lot=052",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=2153052",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-05-13-n148",
+      "name": "Daily Pacific Builder, 13 May 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui41946fwdo/page/n148/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-05-13",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame dwelling, one of four in the same application, estimated at $6,000 each. C. W. Claudius was named as architect.",
+      "source": "daily-pacific-builder-1946-05-13-n148"
+    }
+  ],
+  "building": {
+    "architect": "C. W. Claudius"
+  }
+}

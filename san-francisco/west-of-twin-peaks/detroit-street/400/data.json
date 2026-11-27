@@ -1,0 +1,145 @@
+{
+  "address": "400 Detroit Street, San Francisco, CA 94131",
+  "path": "/san-francisco/west-of-twin-peaks/detroit-street/400/",
+  "apn": "3118024",
+  "block": "3118",
+  "lot": "024",
+  "eas_baseid": "354519",
+  "coordinates": {
+    "lat": 37.730839,
+    "lng": -122.444088
+  },
+  "parcel": {
+    "year_built": 1946,
+    "units": 1,
+    "stories": 1,
+    "rooms": 5,
+    "bathrooms": 2,
+    "bedrooms": 2,
+    "lot_area_sqft": 1546,
+    "building_area_sqft": 1544,
+    "basement_area_sqft": 469,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "Sunnyside",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0400 DETROIT             ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 518525,
+    "assessed_improvement_value": 384113,
+    "last_sale_date": "2004-09-28"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1946",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202506178880",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-06-17",
+      "status_date": "2026-01-28",
+      "estimated_cost": 8000,
+      "revised_cost": 28192,
+      "description": "bathroom remodel including new light fixtures, new flooring, new vanity. bring bathroom up to code. like for like.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202505055759",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-05-05",
+      "status_date": "2025-05-21",
+      "estimated_cost": 15460,
+      "revised_cost": 15460,
+      "description": "re-roofing: remove and replace roofing material / existing roofing material (in-kind)",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201005182713",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2010-05-18",
+      "status_date": "2010-08-04",
+      "estimated_cost": 12800,
+      "revised_cost": 30000,
+      "description": "legalize (e) study room and full bath inckuding enlargements at garage level. repair or replace damaged siding's sheathing and ground floor rear. replace 2 windows and 2 exterior doors at ground floor.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9316874",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1993-09-28",
+      "status_date": "1994-01-26",
+      "estimated_cost": 4200,
+      "description": "tear off to boards, install 1 ply glass base",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9313437",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1993-08-09",
+      "status_date": "1994-01-26",
+      "estimated_cost": 1200,
+      "description": "pest repairs per comstock pest report #53929 #2, 3, 4",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=DETROIT&street_type=ST&address_number=400",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3118024&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3118&lot=024",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3118024",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-04-10-n38",
+      "name": "Daily Pacific Builder, 10 April 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui41946fwdo/page/n38/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-04-10",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling, one of four in the same application, estimated at $5,000 each. Sam Postil was named as architect.",
+      "source": "daily-pacific-builder-1946-04-10-n38"
+    }
+  ],
+  "building": {
+    "architect": "Sam Postil"
+  }
+}

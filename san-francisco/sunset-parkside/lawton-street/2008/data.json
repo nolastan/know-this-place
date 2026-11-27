@@ -1,0 +1,100 @@
+{
+  "address": "2008 Lawton Street, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/lawton-street/2008/",
+  "apn": "1872011A",
+  "block": "1872",
+  "lot": "011A",
+  "eas_baseid": "321506",
+  "coordinates": {
+    "lat": 37.757871,
+    "lng": -122.484528
+  },
+  "parcel": {
+    "year_built": 1946,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "lot_area_sqft": 2495,
+    "building_area_sqft": 2400,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Central Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "2010 2008 LAWTON              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 875496,
+    "assessed_improvement_value": 583664
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1946",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200205317962",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2002-05-31",
+      "status_date": "2002-05-31",
+      "estimated_cost": 30000,
+      "revised_cost": 30000,
+      "description": "minor fire damage repair,no structural at front wall.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=LAWTON&street_type=ST&address_number=2008",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1872011A&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1872&lot=011A",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1872011A",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-04-23-n82",
+      "name": "Daily Pacific Builder, 23 April 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui41946fwdo/page/n82/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-04-23",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of flats, one of two in the same application, estimated at $10,000 each. Henry Doelger Builder, Inc. was named as contractor.",
+      "source": "daily-pacific-builder-1946-04-23-n82"
+    }
+  ],
+  "building": {
+    "builder": "Henry Doelger Builder, Inc."
+  }
+}

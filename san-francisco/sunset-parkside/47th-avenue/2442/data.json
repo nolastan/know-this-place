@@ -1,0 +1,133 @@
+{
+  "address": "2442 47th Avenue, San Francisco, CA 94116",
+  "path": "/san-francisco/sunset-parkside/47th-avenue/2442/",
+  "apn": "2379033",
+  "block": "2379",
+  "lot": "033",
+  "eas_baseid": "336494",
+  "coordinates": {
+    "lat": 37.740909,
+    "lng": -122.505305
+  },
+  "parcel": {
+    "year_built": 1946,
+    "units": 1,
+    "stories": 1,
+    "rooms": 5,
+    "bathrooms": 1,
+    "lot_area_sqft": 2996,
+    "building_area_sqft": 1162,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Outer Parkside",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "0000 2442 47TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 32551,
+    "assessed_improvement_value": 34161
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1946",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201507151522",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2015-07-15",
+      "status_date": "2015-07-15",
+      "estimated_cost": 6100,
+      "revised_cost": 6100,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200202219638",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2002-02-21",
+      "status_date": "2002-06-21",
+      "estimated_cost": 2800,
+      "revised_cost": 2800,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200105048386",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2001-05-04",
+      "status_date": "2001-09-28",
+      "estimated_cost": 3000,
+      "revised_cost": 3000,
+      "description": "repair damage stucco & dry-rot at front of building",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8818390",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1988-11-18",
+      "status_date": "1989-01-06",
+      "estimated_cost": 800,
+      "description": "replace new sheerock insulation in the existing room",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=47TH&street_type=AVE&address_number=2442",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2379033&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2379&lot=033",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=2379033",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-05-03-n119",
+      "name": "Daily Pacific Builder, 3 May 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui41946fwdo/page/n119/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-05-03",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling, one of two in the same application, estimated at $5,500 each. Sam Postil was named as architect and Strawther Co., Inc. as contractor.",
+      "source": "daily-pacific-builder-1946-05-03-n119"
+    }
+  ],
+  "building": {
+    "architect": "Sam Postil",
+    "builder": "Strawther Co., Inc."
+  }
+}

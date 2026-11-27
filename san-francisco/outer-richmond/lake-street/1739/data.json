@@ -1,0 +1,128 @@
+{
+  "address": "1739 Lake Street, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/lake-street/1739/",
+  "apn": "1378031",
+  "block": "1378",
+  "lot": "031",
+  "eas_baseid": "301800",
+  "coordinates": {
+    "lat": 37.785808,
+    "lng": -122.478333
+  },
+  "parcel": {
+    "year_built": 1947,
+    "units": 4,
+    "stories": 2,
+    "rooms": 16,
+    "bathrooms": 5,
+    "bedrooms": 4,
+    "lot_area_sqft": 2500,
+    "building_area_sqft": 3220,
+    "use": "Multi-Family Residential",
+    "property_class": "Apartment 4 units or less",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Lake Street",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0000 1739 LAKE                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 170733,
+    "assessed_improvement_value": 259122
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1947",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201005172563",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2010-05-17",
+      "status_date": "2011-10-21",
+      "estimated_cost": 15000,
+      "revised_cost": 50000,
+      "description": "add wood deck @ two units. remove 2 partition walls @ one unit, w/ kitchen remodeling. remove partition wall @ one unit, add 1 full bath.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201003188465",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2010-03-18",
+      "status_date": "2011-10-21",
+      "estimated_cost": 18000,
+      "revised_cost": 18000,
+      "description": "two units-kitchen remodeling, no change to exhaust system, at least 50% high efficacy lighting by wattage",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9014462",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1990-07-23",
+      "status_date": "1991-10-10",
+      "estimated_cost": 1000,
+      "description": "bring building into full compliance with the provision",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 4,
+    "range": "1990–2010",
+    "shown_on_page": 3,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=LAKE&street_type=ST&address_number=1739",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1378031&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1378&lot=031",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1378031",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-12-17-n257",
+      "name": "Daily Pacific Builder, 17 December 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui41946fwdo/page/n257/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-12-17",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of apartments, estimated at $23,000. L. H. Netherton was named as contractor.",
+      "source": "daily-pacific-builder-1946-12-17-n257"
+    }
+  ],
+  "building": {
+    "builder": "L. H. Netherton"
+  }
+}

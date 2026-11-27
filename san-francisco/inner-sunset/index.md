@@ -11,6 +11,7 @@ The blocks between Golden Gate Park and Mount Sutro, laid out along the Muni N-J
 - [15th Avenue](15th-avenue/) — 2 buildings, built 1913–1927.
 - [16th Avenue](16th-avenue/) — 8 buildings, built 1900–1926.
 - [17th Avenue](17th-avenue/) — 4 buildings, built 1924–1931.
+- [17th Street](17th-street/) — 1 building, built 1946.
 - [18th Avenue](18th-avenue/) — 5 buildings, built 1907–1963.
 - [19th Avenue](19th-avenue/) — 2 buildings, built 1912–1963.
 - [20th Avenue](20th-avenue/) — 4 buildings, built 1927–1950.

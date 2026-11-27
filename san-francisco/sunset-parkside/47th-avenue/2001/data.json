@@ -1,0 +1,109 @@
+{
+  "address": "2001 47th Avenue, San Francisco, CA 94116",
+  "path": "/san-francisco/sunset-parkside/47th-avenue/2001/",
+  "apn": "2167001",
+  "block": "2167",
+  "lot": "001",
+  "eas_baseid": "331395",
+  "coordinates": {
+    "lat": 37.74903,
+    "lng": -122.506469
+  },
+  "parcel": {
+    "year_built": 1946,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 1,
+    "bedrooms": 2,
+    "lot_area_sqft": 2062.5,
+    "building_area_sqft": 1325,
+    "basement_area_sqft": 300,
+    "lot_depth_ft": 82.5,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Outer Parkside",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "0000 2001 47TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 29722,
+    "assessed_improvement_value": 38502
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1946",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202312142561",
+      "type": "otc alterations permit",
+      "status": "filed",
+      "filed": "2023-12-14",
+      "status_date": "2023-12-14",
+      "estimated_cost": 3000,
+      "revised_cost": 0,
+      "description": "construction of 6 ft 11 in wooden fence along north side of the property. dig post holes approx. every 8-10'. set 4x6 pressure treated lumber posts in concrete and connect with 2x12 kickboards. attach pressure treated 2x4' to top of post to set frame.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 3,
+    "range": "2006–2023",
+    "shown_on_page": 1,
+    "note": "2 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=47TH&street_type=AVE&address_number=2001",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2167001&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2167&lot=001",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=2167001",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-04-12-n50",
+      "name": "Daily Pacific Builder, 12 April 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui41946fwdo/page/n50/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-04-12",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling, one of four in the same application, estimated at $5,000 each. C. W. Claudius was named as architect.",
+      "source": "daily-pacific-builder-1946-04-12-n50"
+    }
+  ],
+  "building": {
+    "architect": "C. W. Claudius"
+  }
+}

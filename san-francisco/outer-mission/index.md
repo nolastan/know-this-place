@@ -17,6 +17,7 @@ A residential district south of the Mission proper, built up in the first decade
 - [Gloria Court](gloria-court/) — 2 buildings, built 1927.
 - [Harrington Street](harrington-street/) — A 1908 house recorded as Jerry Garcia's home with his grandparents after 1947.
 - [Lawrence Avenue](lawrence-avenue/) — 1 building, built 1900.
+- [Milan Terrace](milan-terrace/) — 1 building, built 1929.
 - [Milton Street](milton-street/) — 1 building, built 1923.
 - [Mission Street](mission-street/) — 1 building, built 1963.
 - [Norton Street](norton-street/) — 1 building, built 1906.
@@ -32,6 +33,7 @@ A residential district south of the Mission proper, built up in the first decade
 - [San Jose Avenue](san-jose-avenue/) — The San Francisco and San Mateo Railway's 1901 Geneva car barn, a San Francisco landmark since 1985.
 - [Santa Rosa Avenue](santa-rosa-avenue/) — 1 building, built 1952.
 - [Santa Ynez Avenue](santa-ynez-avenue/) — 1 building, built 1926.
+- [Sears Street](sears-street/) — 3 buildings, built 1946.
 - [Seneca Avenue](seneca-avenue/) — 1 building, built 1997.
 - [Sergeant John V Young Street](sergeant-john-v-young-street/) — The Ingleside police station, built 1909-1910 on land ceded from Balboa Park.
 - [Sickles Avenue](sickles-avenue/) — 1 building, built 1922.

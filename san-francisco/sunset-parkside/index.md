@@ -56,6 +56,7 @@ The city's Sunset/Parkside analysis neighborhood — the avenues laid out across
 - [Morningside Drive](morningside-drive/) — 1 building, built 1951.
 - [Noriega Street](noriega-street/) — 3 buildings, built 1932–1949.
 - [Ortega Street](ortega-street/) — 1 building, built 1943.
+- [Pacheco Street](pacheco-street/) — 4 buildings, built 1947.
 - [Quintara Street](quintara-street/) — 1 building, built 1966.
 - [Rivera Street](rivera-street/) — 1 building, built 1941.
 - [Riverton Drive](riverton-drive/) — 1 building, built 1948.

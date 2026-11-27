@@ -26,6 +26,7 @@ San Francisco's south-eastern quarter, settled from the 1860s as the industrial 
 - [Egbert Avenue](egbert-avenue/) — 2 buildings, built 1900–1910.
 - [Elmira Street](elmira-street/) — 1 building, built 1950.
 - [Evans Avenue](evans-avenue/) — 1 building, built 1978.
+- [Fairfax Avenue](fairfax-avenue/) — 1 building, built 1900.
 - [Fitzgerald Avenue](fitzgerald-avenue/) — 1 building, built 1962.
 - [Gilman Avenue](gilman-avenue/) — 1 building, built 1925.
 - [Goettingen Street](goettingen-street/) — 1 building, built 1907.

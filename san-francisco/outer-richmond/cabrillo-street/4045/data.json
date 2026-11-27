@@ -1,0 +1,112 @@
+{
+  "address": "4045 Cabrillo Street, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/cabrillo-street/4045/",
+  "apn": "1684004N",
+  "block": "1684",
+  "lot": "004N",
+  "eas_baseid": "313817",
+  "coordinates": {
+    "lat": 37.773471,
+    "lng": -122.502323
+  },
+  "parcel": {
+    "year_built": 1947,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "lot_area_sqft": 1137.5,
+    "building_area_sqft": 2250,
+    "lot_depth_ft": 45.5,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Outer Richmond",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0000 4045 CABRILLO            ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 47791,
+    "assessed_improvement_value": 82216
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1947",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200704128618",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2007-04-12",
+      "status_date": "2007-05-08",
+      "estimated_cost": 6682,
+      "revised_cost": 6682,
+      "description": "install vinyl siding on back of home. not visible from street.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200611036873",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2006-11-03",
+      "status_date": "2007-05-08",
+      "estimated_cost": 9400,
+      "revised_cost": 9400,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=CABRILLO&street_type=ST&address_number=4045",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1684004N&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1684&lot=004N",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1684004N",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-04-01-n6",
+      "name": "Daily Pacific Builder, 1 April 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui41946fwdo/page/n6/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-04-01",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of flats, one of twenty in the same application, estimated at $10,000 each. Henry Doelger Builder, Inc. was named as contractor.",
+      "source": "daily-pacific-builder-1946-04-01-n6"
+    }
+  ],
+  "building": {
+    "builder": "Henry Doelger Builder, Inc."
+  }
+}

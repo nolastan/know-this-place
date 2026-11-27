@@ -1,0 +1,122 @@
+{
+  "address": "3925–3927 25th Street, San Francisco, CA 94114",
+  "path": "/san-francisco/noe-valley/25th-street/3925/",
+  "apn": "6549043",
+  "block": "6549",
+  "lot": "043",
+  "eas_baseid": "453353",
+  "coordinates": {
+    "lat": 37.749815,
+    "lng": -122.427887
+  },
+  "address_range": "3925–3927",
+  "street_numbers_on_parcel": [
+    "3925",
+    "3927"
+  ],
+  "parcel": {
+    "year_built": 1900,
+    "units": 2,
+    "stories": 2,
+    "rooms": 11,
+    "bathrooms": 2,
+    "lot_area_sqft": 2901,
+    "building_area_sqft": 2700,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 8,
+    "assessor_neighborhood": "Noe Valley",
+    "analysis_neighborhood": "Noe Valley",
+    "property_location_raw": "3927 3925 25TH                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 39240,
+    "assessed_improvement_value": 45249
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1900",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201607253199",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2016-07-25",
+      "status_date": "2016-08-09",
+      "estimated_cost": 13250,
+      "revised_cost": 13250,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9101314",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1991-01-29",
+      "status_date": "1991-05-02",
+      "estimated_cost": 220000,
+      "description": "retaining walls, foundations",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8922618",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1989-11-20",
+      "status_date": "1991-04-24",
+      "estimated_cost": 12000,
+      "description": "e.w.o. (s)",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=25TH&street_type=ST&address_number=3925",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6549043&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6549&lot=043",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6549043",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-04-24-n86",
+      "name": "Daily Pacific Builder, 24 April 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui41946fwdo/page/n86/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-04-24",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a flat and apartments, estimated at $1,500.",
+      "source": "daily-pacific-builder-1946-04-24-n86"
+    }
+  ]
+}
