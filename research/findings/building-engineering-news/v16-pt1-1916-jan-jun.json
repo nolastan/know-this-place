@@ -8213,13 +8213,12 @@
    "date_precision": "day",
    "kind": "alteration",
    "address_as_written": "W WEBSTER 25 S Fulton",
-   "description": "A permit was sought for alterations: general alterations and repairs for dwlg, estimated at $500. The owner was the Metropolis Invst. Co.",
+   "description": "A permit was sought for general alterations and repairs to a dwelling, estimated at $500. The owner was the Metropolis Invst. Co.",
    "extra": {
     "item": "123",
     "section": "Building Permit Applications",
     "heading": "REPAIRS",
-    "cost_usd": 500,
-    "placed_apn": "0797002"
+    "cost_usd": 500
    },
    "citation": {
     "label": "Building and Engineering News, 16 February 1916",
@@ -8228,16 +8227,23 @@
     "locator": "1916-02-16-n250 : item (123), Building Permit Applications, San Francisco County"
    },
    "raw": {
-    "text": "(123) W WEBSTER 25 S Fulton. General alterations and repairs for dwlg.. Architect - None. Day's work. <:;OST. $500",
+    "text": "(423) W WEBSTER 25 S Fulton. General alterations and repairs for dwlg. Owner - Metropolis Invst. Co. $500",
     "ocr_uncertain": true,
     "note": "Rebuilt from the OCR heading and the architect, contractor and cost fields; the owner, sureties and payment schedule are cut."
    },
-   "confidence": "low",
+   "confidence": "high",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-11-15",
-    "method": "Lot built from the block corner on the DPW centrelines and the sf-parcels shapes; street numbers matched exactly in sf-eas-addresses.",
-    "note": "Placed on parcel 0797002 (line:point-split:on; roll year 1896 fits) but not checked against the page image and not published: a single house with no architect named and no page yet, held until another fact gives this parcel a page (research/AGENTS.md, Facts held for a page)."
+    "status": "resolved",
+    "apn": "0797002",
+    "path": "/san-francisco/hayes-valley/webster-street/753/",
+    "eas_address": "753 WEBSTER ST",
+    "method": "Placed on parcel 0797002 when the record was logged (line:point-split:on; the roll dates the building 1896) and held for a page; taken up on 2026-11-27, when a Daily Pacific Builder permit gave the parcel a page: location, wording, names and cost read against the page image.",
+    "checked_on": "2026-11-27",
+    "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "PENDING"
    }
   },
   {
