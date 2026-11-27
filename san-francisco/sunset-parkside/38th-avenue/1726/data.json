@@ -1,0 +1,90 @@
+{
+  "address": "1726 38th Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/38th-avenue/1726/",
+  "apn": "2012040",
+  "block": "2012",
+  "lot": "040",
+  "eas_baseid": "325076",
+  "coordinates": {
+    "lat": 37.75467,
+    "lng": -122.496598
+  },
+  "parcel": {
+    "year_built": 1945,
+    "units": 1,
+    "stories": 1,
+    "rooms": 5,
+    "bathrooms": 1,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 1093,
+    "lot_depth_ft": 20,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Outer Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "0000 1726 38TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 32551,
+    "assessed_improvement_value": 47564
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1945",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=38TH&street_type=AVE&address_number=1726",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2012040&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2012&lot=040",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=2012040",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-06-21-n91",
+      "name": "Daily Pacific Builder, 21 June 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n91/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-06-21",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling, estimated at $4,500. B. K. Dobkowitz was named as architect and the Superior Building Co. as contractor.",
+      "source": "daily-pacific-builder-1945-06-21-n91"
+    }
+  ],
+  "building": {
+    "architect": "B. K. Dobkowitz",
+    "builder": "Superior Building Co."
+  }
+}

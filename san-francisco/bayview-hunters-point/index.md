@@ -70,6 +70,7 @@ San Francisco's south-eastern quarter, settled from the 1860s as the industrial 
 - [Rankin Street](rankin-street/) — 1 building, built 1962.
 - [Revere Avenue](revere-avenue/) — 1 building, built 1900.
 - [Rickard Street](rickard-street/) — 1 building.
+- [Salinas Avenue](salinas-avenue/) — 4 buildings, built 1945–1946.
 - [San Bruno Avenue](san-bruno-avenue/) — 1 building, built 1906.
 - [Scotia Avenue](scotia-avenue/) — 1 building, built 1945.
 - [Selby Street](selby-street/) — 1 building, built 1951.

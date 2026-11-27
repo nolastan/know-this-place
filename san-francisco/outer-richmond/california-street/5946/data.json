@@ -1,0 +1,122 @@
+{
+  "address": "5946–5948 California Street, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/california-street/5946/",
+  "apn": "1381020",
+  "block": "1381",
+  "lot": "020",
+  "eas_baseid": "466467",
+  "coordinates": {
+    "lat": 37.784289,
+    "lng": -122.481524
+  },
+  "address_range": "5946–5948",
+  "street_numbers_on_parcel": [
+    "5946",
+    "5948"
+  ],
+  "parcel": {
+    "year_built": 1946,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "lot_area_sqft": 2495,
+    "building_area_sqft": 2250,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RM-1",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Lake Street",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "5948 5946 CALIFORNIA          ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 53527,
+    "assessed_improvement_value": 81017
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1946",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202404029143",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-04-02",
+      "status_date": "2025-03-12",
+      "estimated_cost": 8500,
+      "revised_cost": 8500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201109194998",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2011-09-19",
+      "status_date": "2011-09-19",
+      "estimated_cost": 10500,
+      "revised_cost": 10500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 3,
+    "range": "2010–2024",
+    "shown_on_page": 2,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=CALIFORNIA&street_type=ST&address_number=5946",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1381020&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1381&lot=020",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1381020",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-10-01-n383",
+      "name": "Daily Pacific Builder, 1 October 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n383/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-10-01",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of flats, one of five in the same application, estimated at $8,800 each. Henry Doelger, Inc. was named as contractor.",
+      "source": "daily-pacific-builder-1945-10-01-n383"
+    }
+  ],
+  "building": {
+    "builder": "Henry Doelger, Inc."
+  }
+}

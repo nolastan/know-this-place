@@ -26,6 +26,7 @@ Merced Heights, the ridge between them, was mostly built after World War II.
 - [Ellington Avenue](ellington-avenue/) — 1 building, built 1917.
 - [Farallones Street](farallones-street/) — 1 building, built 1948.
 - [Faxon Avenue](faxon-avenue/) — 1 building, built 1930.
+- [Garfield Street](garfield-street/) — 1 building, built 1946.
 - [Grafton Avenue](grafton-avenue/) — 1 building, built 1915.
 - [Granada Avenue](granada-avenue/) — 1 building, built 1989.
 - [Harold Avenue](harold-avenue/) — 1 building, built 1924.
@@ -54,6 +55,7 @@ Merced Heights, the ridge between them, was mostly built after World War II.
 - [Randolph Street](randolph-street/) — 1 building, built 1907.
 - [Sadowa Street](sadowa-street/) — 1 building, built 1910.
 - [Sagamore Street](sagamore-street/) — 1 building, built 1890.
+- [Saint Charles Avenue](saint-charles-avenue/) — 4 buildings, built 1945.
 - [San Jose Avenue](san-jose-avenue/) — 1 building, built 1912.
 - [Sargent Street](sargent-street/) — 1 building, built 1928.
 - [Shields Street](shields-street/) — 1 building, built 1930.

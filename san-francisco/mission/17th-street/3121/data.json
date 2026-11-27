@@ -1,0 +1,115 @@
+{
+  "address": "3121 17th Street, San Francisco, CA 94110",
+  "path": "/san-francisco/mission/17th-street/3121/",
+  "apn": "3574078",
+  "block": "3574",
+  "lot": "078",
+  "eas_baseid": "360234",
+  "coordinates": {
+    "lat": 37.763429,
+    "lng": -122.415779
+  },
+  "parcel": {
+    "year_built": 1932,
+    "stories": 1,
+    "rooms": 4,
+    "lot_area_sqft": 4800,
+    "building_area_sqft": 4800,
+    "use": "Industrial",
+    "property_class": "Industrial",
+    "construction_type_code": "C",
+    "zoning": "M1",
+    "supervisor_district": 9,
+    "assessor_neighborhood": "Inner Mission",
+    "analysis_neighborhood": "Mission",
+    "property_location_raw": "0000 3121 17TH                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 328672,
+    "assessed_improvement_value": 559645
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1932",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201502138377",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-02-13",
+      "status_date": "2015-03-09",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "new floor sheathing, remove and replace damaged flooring. n/a for the maher.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9512710",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1995-08-11",
+      "status_date": "1995-10-23",
+      "estimated_cost": 800,
+      "description": "widen existing driveway for parking lot",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8811633",
+      "type": "sign - erect",
+      "status": "expired",
+      "filed": "1988-08-12",
+      "status_date": "1989-03-28",
+      "estimated_cost": 400,
+      "description": "erect sign",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=17TH&street_type=ST&address_number=3121",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3574078&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3574&lot=078",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3574078",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-09-14-n339",
+      "name": "Daily Pacific Builder, 14 September 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n339/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-09-14",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a cleaning establishment, estimated at $5,000. The Wm. Horstmeyer Co. was named as contractor. Perfection Curtain Cleaners was listed as owner.",
+      "source": "daily-pacific-builder-1945-09-14-n339"
+    }
+  ]
+}

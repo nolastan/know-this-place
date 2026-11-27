@@ -1,0 +1,111 @@
+{
+  "address": "3095–3097 Turk Boulevard, San Francisco, CA 94118",
+  "path": "/san-francisco/lone-mountain/turk-boulevard/3095/",
+  "apn": "1143012",
+  "block": "1143",
+  "lot": "012",
+  "eas_baseid": "295573",
+  "coordinates": {
+    "lat": 37.77726,
+    "lng": -122.456646
+  },
+  "address_range": "3095–3097",
+  "street_numbers_on_parcel": [
+    "3095",
+    "3097"
+  ],
+  "parcel": {
+    "year_built": 1946,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "lot_area_sqft": 1589,
+    "building_area_sqft": 2130,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Lone Mountain",
+    "analysis_neighborhood": "Lone Mountain/USF",
+    "property_location_raw": "3097 3095 TURK                BL0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 32769,
+    "assessed_improvement_value": 82906
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1946",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200209196934",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2002-09-19",
+      "status_date": "2002-10-08",
+      "estimated_cost": 6480,
+      "revised_cost": 6480,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 2,
+    "range": "2002–2015",
+    "shown_on_page": 1,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=TURK&street_type=BLVD&address_number=3095",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1143012&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1143&lot=012",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1143012",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-09-04-n311",
+      "name": "Daily Pacific Builder, 4 September 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n311/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-09-04",
+      "kind": "construction",
+      "description": "A permit was sought for a two-family dwelling, one of twelve in the same application, estimated at $8,800 each. Henry Doelger was named as builder.",
+      "source": "daily-pacific-builder-1945-09-04-n311"
+    }
+  ],
+  "building": {
+    "builder": "Henry Doelger"
+  }
+}

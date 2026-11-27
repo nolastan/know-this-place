@@ -1,0 +1,118 @@
+{
+  "address": "622–624 25th Avenue, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/25th-avenue/622/",
+  "apn": "1567029A",
+  "block": "1567",
+  "lot": "029A",
+  "eas_baseid": "468685",
+  "coordinates": {
+    "lat": 37.777671,
+    "lng": -122.48423
+  },
+  "address_range": "622–624",
+  "street_numbers_on_parcel": [
+    "622",
+    "624"
+  ],
+  "parcel": {
+    "year_built": 1946,
+    "units": 2,
+    "stories": 2,
+    "rooms": 12,
+    "bathrooms": 3,
+    "bedrooms": 5,
+    "lot_area_sqft": 3579.6,
+    "building_area_sqft": 2866,
+    "basement_area_sqft": 418,
+    "lot_depth_ft": 20,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "WOO",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Central Richmond",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0624 0622 25TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 135718,
+    "assessed_improvement_value": 258264
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1946",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200504150090",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2005-04-15",
+      "status_date": "2005-08-10",
+      "estimated_cost": 18000,
+      "revised_cost": 18000,
+      "description": "to add one bedroom, one playroom, half bathroom and one laundry room on (e) g/f flor lower unit use",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8209161",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1982-11-05",
+      "status_date": "1983-04-06",
+      "estimated_cost": 2500,
+      "description": "bldg use: dwg.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=25TH&street_type=AVE&address_number=622",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1567029A&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1567&lot=029A",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1567029A",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-10-01-n383",
+      "name": "Daily Pacific Builder, 1 October 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n383/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-10-01",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of flats, one of five in the same application, estimated at $8,800 each. Henry Doelger, Inc. was named as contractor.",
+      "source": "daily-pacific-builder-1945-10-01-n383"
+    }
+  ],
+  "building": {
+    "builder": "Henry Doelger, Inc."
+  }
+}

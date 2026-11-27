@@ -1,0 +1,111 @@
+{
+  "address": "624 Randolph Street, San Francisco, CA 94132",
+  "path": "/san-francisco/oceanview-merced-ingleside/randolph-street/624/",
+  "apn": "7085022",
+  "block": "7085",
+  "lot": "022",
+  "eas_baseid": "414989",
+  "coordinates": {
+    "lat": 37.71451,
+    "lng": -122.468493
+  },
+  "parcel": {
+    "year_built": 1946,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "lot_area_sqft": 2495,
+    "building_area_sqft": 2300,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Ingleside Heights",
+    "analysis_neighborhood": "Oceanview/Merced/Ingleside",
+    "property_location_raw": "0626 0624 RANDOLPH            ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 30920,
+    "assessed_improvement_value": 70894
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1946",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202405091754",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-05-09",
+      "status_date": "2024-08-08",
+      "estimated_cost": 50000,
+      "revised_cost": 100000,
+      "description": "two units: kitchen and 3-fixture bath. remodel in kind at both units. no structural alteration. tot of 2 kitchen and 2 bath remodels.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201204178427",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2012-04-17",
+      "status_date": "2012-05-02",
+      "estimated_cost": 7000,
+      "revised_cost": 7000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=RANDOLPH&street_type=ST&address_number=624",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=7085022&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=7085&lot=022",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=7085022",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-12-14-n623",
+      "name": "Daily Pacific Builder, 14 December 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n623/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-12-14",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of flats, estimated at $7,950. A. Nelson was named as builder.",
+      "source": "daily-pacific-builder-1945-12-14-n623"
+    }
+  ],
+  "building": {
+    "builder": "A. Nelson"
+  }
+}
