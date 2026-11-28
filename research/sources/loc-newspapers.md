@@ -65,6 +65,15 @@
   Lincoln Way, I Irving, J Judah, M Moraga, O Ortega: the Call's 1897-1904
   readings had shifted fifteen of them one letter, corrected before any was
   published.)
+> - **Verified:** 2026-11-28 (the *Call*'s 1895-96 list, batch `dogtown`
+  (March 1895-April 1896): printed in the Morning Call's form, "Owner with
+  Contractor, to build on …", with no "(owner)" marker, so `extract.py`
+  finds nothing; cut with `mc/mcblocks85.py`, read into `H95.py`, entries by
+  `mc/mkentries85.py 1895`. 256 blocks, 18 entries taken into
+  `sn85066387-1895-building-contracts.json`, 2 published: the Richard E.
+  Queen house's main contract (2212 Sacramento, Mahoney Bros., $27,095,
+  June 1895) and a cottage at 57 Noe; 1 held. `dogtown` ends in April 1896;
+  May 1896-mid 1897 would be in another batch, not looked for.)
 > - **Verified:** 2026-11-28 (the *Call*'s 1905 Builders' Contracts as far
   as `felix`, `plasse` and `oasis` hold them (January-June, August): 391
   entries read by hand into `sn85066387-1905-building-contracts.json` (227
