@@ -19,8 +19,13 @@
   the lot covers has a building the roll dates after 1900. Learned: the
   pre-fire list prints the owner first and the lot after the cross street,
   the same shape `norm.py` reads; hand-reading 271 entries took less time
-  than fixing an auto-parser for the OCR's street names. 1897 and 1900-05
-  are next on the same route.)
+  than fixing an auto-parser for the OCR's street names. 1900-05 is next on
+  the same route.)
+> - **Verified:** 2026-11-28 (the *Call*'s 1897 Builders' Contracts list,
+  from `fredsplace_ver01` and `idyllwild_ver01`: the list starts only in
+  mid-August 1897 and runs a few entries a day; 31 entries, 20 findings in
+  `sn85066387-1897-building-contracts.json`, 1 published (4417 18th Street),
+  19 unresolved.)
 > - **Verified:** 2026-11-28 (the *Call*'s 1899 Builders' Contracts list,
   from `exeter_ver01`, `joshuaTree_ver01` and `carlsbad_ver01`: 359 entries
   on 138 pages read by hand into `sn85066387-1899-building-contracts.json`;
