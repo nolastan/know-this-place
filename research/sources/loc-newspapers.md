@@ -26,6 +26,14 @@
   mid-August 1897 and runs a few entries a day; 31 entries, 20 findings in
   `sn85066387-1897-building-contracts.json`, 1 published (4417 18th Street),
   19 unresolved.)
+> - **Verified:** 2026-11-28 (the *Call*'s Builders' Contracts for January
+  and December 1903 and for 1904 as far as `darwin` holds it (February-April,
+  June-December): 50 and 272 entries read by hand into
+  `sn85066387-1903-building-contracts.json` (30 findings, 1 published, the
+  Fairmont's steel erection declined as a second contract, 3 held) and
+  `sn85066387-1904-building-contracts.json` (159 findings, 11 published, 29
+  held; 6 left unresolved where the roll's storeys disagree or the lot
+  burned). 1905 (`felix`, `plasse`, `oasis`) is not yet read.)
 > - **Verified:** 2026-11-28 (the *Call*'s 1902 Builders' Contracts list,
   January-October, the months `carmel`, `darwin` and `quincy` hold: 220
   entries read by hand into `sn85066387-1902-building-contracts.json`; 107
