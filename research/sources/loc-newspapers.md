@@ -26,6 +26,17 @@
   mid-August 1897 and runs a few entries a day; 31 entries, 20 findings in
   `sn85066387-1897-building-contracts.json`, 1 published (4417 18th Street),
   19 unresolved.)
+> - **Verified:** 2026-11-28 (the *Call*'s 1901 Builders' Contracts list,
+  January-July from `brea_ver01`, August-December from `carmel_ver01`,
+  `darwin_ver01` and `quincy_ver01`: 355 entries read by hand into
+  `sn85066387-1901-building-contracts.json`; 215 findings. 13 published,
+  among them Most Holy Redeemer Church (110 Diamond, Devlin's frame church),
+  and three whose pages already credited the architect the entry names
+  (1964 Pacific, Havens; 1345 McAllister and 2250 Vallejo, Dunn). 24 held,
+  178 unresolved. A three-story building for William Keith by Willis Polk
+  on Washington west of Lyon lands on a third of the Swedenborgian Church's
+  parcel and is left unresolved. The batches also hold January-October 1902
+  and most of 1904, extracted to `txt/`; `darwin` is kept in `tar/`.)
 > - **Verified:** 2026-11-28 (the *Call*'s 1900 Builders' Contracts list,
   from `albion_ver01` and `brea_ver01`: 335 entries read by hand into
   `sn85066387-1900-building-contracts.json`; 173 findings, the rest
