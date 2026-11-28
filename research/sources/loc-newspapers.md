@@ -34,6 +34,25 @@
   `sn85066387-1904-building-contracts.json` (159 findings, 11 published, 29
   held; 6 left unresolved where the roll's storeys disagree or the lot
   burned).)
+> - **Verified:** 2026-11-28 (the *Morning Call*'s (`sn94052989`) Builders'
+  Contracts list, found in the `kaweah` batch: the column runs 1890-1894 under
+  the same heading, but before mid-1894 it prints only the lot, no building.
+  1894 (May-November) read by hand: 81 entries in
+  `sn94052989-1894-building-contracts.json`, 8 published, among them the
+  Whittier house's main contract (2090 Jackson, O. E. Brady, $45,036), the
+  Gibbs house's carpentry (2622 Jackson) and St. Mark's Lutheran Church's
+  (1111 O'Farrell); 3 held. Most entries give an offset with no lot size and
+  stay unresolved. Scripts: `/mnt/project-files/call-1898/mc/` (`mcblocks.py`
+  cuts the blocks, `H94m.py` the readings, `mkentries.py` the entries file;
+  `place2.py` and `mkfind.py` run with `Y=1894m`). Text extracted to
+  `txt/sn94052989/`. Then `hemet` (May-June 1891, January and September
+  1892, July 1893-May 1894): 108 entries with a measured lot or a named
+  building read into `sn94052989-1893-building-contracts.json`, 12
+  published, among them two 1893 city buildings (1152 Oak by R. Doyle & Son,
+  3022 Washington by W. S. Wickersham), Trinity Episcopal Church's fittings
+  (1668 Bush) and St. Mark's brick church contract (1111 O'Farrell, by
+  name); 14 held. A run-in entry's raw span is cut at its amount; check every
+  span for the next owner's name before publishing.)
 > - **Verified:** 2026-11-28 (the *Call*'s 1905 Builders' Contracts as far
   as `felix`, `plasse` and `oasis` hold them (January-June, August): 391
   entries read by hand into `sn85066387-1905-building-contracts.json` (227
