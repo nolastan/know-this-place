@@ -44,8 +44,11 @@
   contract under another owner's entry is numbered 1000 above its entry
   (`H05.py`); a Julia Morgan dwelling at Washington and Cherry (3899
   Washington, parcel 0992030) is held for a page. July and September-December
-  1905 are in no batch on disk; September 1903 (`felix`) is extracted and
-  unread.)
+  1905 are in no batch on disk. September 1903 (`felix`, 29 entries) was
+  read the same day and appended to the 1903 file as entries 50-78: 3 more
+  published, the Hotel Drisco's 1903 main contract on 2901 Pacific, the
+  Flood Building's cabinets on 870 Market by name, and St. Anne's Home's
+  laundry as site history on 300 Lake.)
 > - **Verified:** 2026-11-28 (the *Call*'s 1902 Builders' Contracts list,
   January-October, the months `carmel`, `darwin` and `quincy` hold: 220
   entries read by hand into `sn85066387-1902-building-contracts.json`; 107
