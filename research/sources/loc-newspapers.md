@@ -26,6 +26,14 @@
   mid-August 1897 and runs a few entries a day; 31 entries, 20 findings in
   `sn85066387-1897-building-contracts.json`, 1 published (4417 18th Street),
   19 unresolved.)
+> - **Verified:** 2026-11-28 (the *Call*'s 1902 Builders' Contracts list,
+  January-October, the months `carmel`, `darwin` and `quincy` hold: 220
+  entries read by hand into `sn85066387-1902-building-contracts.json`; 107
+  findings. 5 published: 866 Capp, 1588 Union, 930 Hayes (the Alamo
+  apartments), Clara Hellman Heller's Krafft house at 2020 Jackson, and, by
+  name, the October 1902 clearing of the Fair lot for the Fairmont Hotel
+  (Reid Bros.). 14 held, 88 unresolved. Downtown most of the year's big jobs
+  (the St. Francis, the Mutual Savings Bank) are in the burned district.)
 > - **Verified:** 2026-11-28 (the *Call*'s 1901 Builders' Contracts list,
   January-July from `brea_ver01`, August-December from `carmel_ver01`,
   `darwin_ver01` and `quincy_ver01`: 355 entries read by hand into
