@@ -6,8 +6,8 @@
  "coverage": {
   "unit": "PDF pages",
   "examined": 1072,
-  "mentions": 52,
-  "remaining": "About 130 sheets on parcels with no page were parsed from the OCR but not read against their images (list in /mnt/project-files/sfra-comparable-sales/nopage.txt); read them when a parcel gets a page. About 65 sheets did not reach a parcel from the OCR address, and the land-sale sheets of 5036 and 5037 mostly lack a street number. The acquisition appraisals, SFH371-5001 to 5029, are unread.",
+  "mentions": 53,
+  "remaining": "The sheets on parcels with no page were read from their images on 2026-11-28 and are held in comparable-sales-1966-1970-held. About 65 sheets did not reach a parcel from the OCR address, and the land-sale sheets of 5036 and 5037 mostly lack a street number.",
   "note": "Sheets on an existing page whose sale details are hidden under the pasted photograph (945-47 Oak, 2712 California, 726 Fillmore, 380 Page, 541-43 Oak, 505 Divisadero) and one too faint to read (537-39 Gough) are left out. Repeat sheets of the same sale (5038 pp. 29 and 31) are counted once."
  },
  "findings": [
@@ -2244,6 +2244,49 @@
     "status": "unresolved",
     "checked_on": "2026-11-25",
     "note": "Placed on parcel 1159009 by the sheet's block and lot (roll year 1937 fits), read against the page image; a sale alone does not earn a page, so it is held until another fact gives this parcel a page."
+   }
+  },
+  {
+   "id": "comparable-sales-1966-1970-0053",
+   "date": "1970-06-17",
+   "date_precision": "day",
+   "kind": "sale",
+   "address_as_written": "780-90 Page St",
+   "street_number": "780",
+   "street_name": "PAGE",
+   "street_type": "ST",
+   "description": "Sold for $117,000, deed recorded June 17, 1970. The Redevelopment Agency's appraisers, filing it as a comparable sale, described a four-story wood-frame apartment house of fifteen units on the northeast corner of Page and Pierce, concrete foundation, rustic exterior with a stucco and brick facade, steam heat; about 9,556 square feet plus a partial basement; good condition.",
+   "extra": {
+    "record_date": "1970",
+    "assessor_block_as_recorded": "844",
+    "assessor_lot_as_recorded": "15",
+    "year_built_as_recorded": null,
+    "sale_price": 117000,
+    "deed_recorded": "1970-06-17",
+    "item": "SFH371-5032"
+   },
+   "citation": {
+    "label": "San Francisco Redevelopment Agency, Western Addition Comparable Sales (1970) (SFH 371-5032), PDF page 133",
+    "url": "https://archive.org/details/SFH371-5032/page/n132/mode/1up",
+    "corpus_path": "research/corpora/sfra-property-summaries/comparable-sales/SFH371-5032.pdf",
+    "locator": "PDF page 133"
+   },
+   "raw": {
+    "text": "780-90 Page Street ... Block 844 / Lot 15 ... RECORDED 6/17/70 PRICE $117,000",
+    "note": "Read by eye from the page image and paraphrased. Private grantors and grantees are not transcribed; income and occupancy are left out. The sheet calls the building 58 years old in 1970."
+   },
+   "confidence": "high",
+   "resolution": {
+    "status": "resolved",
+    "apn": "0844015",
+    "path": "/san-francisco/haight-ashbury/page-street/780/",
+    "checked_on": "2026-11-28",
+    "by_hand": true,
+    "method": "The sheet's block 844 lot 15 is parcel 0844015, which has had a page since this batch was first read."
+   },
+   "publish": {
+    "status": "published",
+    "pr": "794"
    }
   }
  ]
