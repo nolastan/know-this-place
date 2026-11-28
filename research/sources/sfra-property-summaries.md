@@ -7,7 +7,7 @@
 >
 > - **Kind:** scanned survey forms and file papers, read from page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — hand-filled forms whose OCR is noise; nothing in them is findable by address.
-> - **Coverage:** the 7 Property Summary items (724 PDF pages), the 9 House Moves items (438), the 10 Parcel Appraisal Reports (1,388), the 50-building conservation study (40) all 23 Yerba Buena items (568) read whole, and the nine comparable-sales volumes 5030 to 5038 (1,072) parsed, with every sheet that reaches a page or a held parcel read against its image; the four-volume Market Data Study, 5020 to 5023 (868 pages, 278 sales), front pages read by eye and every used price read against its image; the 1962-64 A-2 acquisition appraisals 5001 to 5013 (1,188 sheets) parsed, with every sheet that reaches a page read against its image; the later appraisals 5014 to 5016, 5018, 5019 and 5024 to 5029 scanned, their 1976-78 comparable sales on pages published.
+> - **Coverage:** the 7 Property Summary items (724 PDF pages), the 9 House Moves items (438), the 10 Parcel Appraisal Reports (1,388), the 50-building conservation study (40) all 23 Yerba Buena items (568) read whole, and the nine comparable-sales volumes 5030 to 5038 (1,072) parsed, with every sheet that reaches a page or a parcel read against its image; the four-volume Market Data Study, 5020 to 5023 (868 pages, 278 sales), front pages read by eye and every used price read against its image; the 1962-64 A-2 acquisition appraisals 5001 to 5013 (1,188 sheets) parsed, with every sheet that reaches a page read against its image; the later appraisals 5014 to 5016, 5018, 5019 and 5024 to 5029 scanned, their 1976-78 comparable sales on pages published.
 > - **Local corpus:** `research/corpora/sfra-property-summaries/`
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -138,16 +138,20 @@
   (`conservation-study-1962`, 2026-11-24); and the last eight Yerba Buena
   items, 5055 to 5060, 5077 and 5078 (`yerba-buena-photo-items`, 2026-11-24).
   The comparable-sales volumes, 5030 to 5038 (`comparable-sales-1966-1970`,
-  2026-11-25): about 130 sheets on parcels with no page were parsed from the
-  OCR but not read against their images (list in
-  `/mnt/project-files/sfra-comparable-sales/nopage.txt`).
+  2026-11-25, then `-held`, 2026-11-28): the 137 sheets on parcels with no
+  page were read from their images; 100 held (4 of them on parcels already
+  holding another fact), 1 published on 780 Page (seeded since), 15 repeat
+  sheets, 11 with the sale hidden under the photograph, 8 already recorded
+  in the first pass, and 2 dropped (the lot is now split among several
+  parcels).
   The Market Data Study, 5020 to 5023 (`market-data-1965-1969`, 2026-11-28):
   about 77 sheets whose address reached neither a page nor a standing building
   were not hand-read.
   The 1962-64 acquisition appraisals, 5001 to 5013
-  (`acquisition-appraisals-1962-1964`, 2026-11-28): about 146 sheets on
-  standing parcels with no page were parsed but not read against their images
-  (three held). The later A-2 appraisals, 5014 to 5029 (`later-appraisals-1975-1978`,
+  (`acquisition-appraisals-1962-1964`, then `-held`, 2026-11-28): the 124
+  sheets on standing parcels with no page read from the images, 115 held
+  (43 of them on parcels already holding another fact), 9 dropped as
+  misplaced; about 730 sheets reached no parcel or several and are unread. The later A-2 appraisals, 5014 to 5029 (`later-appraisals-1975-1978`,
   2026-11-28): only their comparable sales on pages were taken; 5014's 85
   parcels of 1963 and the single-parcel reports were not read further. Take the **comparable-sales volumes
   first** (5030 to 5038, 1969-70, about 1,100 pages): a comparable sale is a
