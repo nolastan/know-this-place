@@ -52,7 +52,19 @@
   3022 Washington by W. S. Wickersham), Trinity Episcopal Church's fittings
   (1668 Bush) and St. Mark's brick church contract (1111 O'Farrell, by
   name); 14 held. A run-in entry's raw span is cut at its amount; check every
-  span for the next owner's name before publishing.)
+  span for the next owner's name before publishing. Then `garberville`
+  (May 1892-March 1895, with gaps) and `oakland` (June 1890-August 1891): 96
+  blocks, 29 entries read into `sn94052989-1892-building-contracts.json`, 7
+  published: two fitting contracts for the Hibernia Bank (1 Jones, 1891-92,
+  by name, the bank having survived the fire), the Edward Coleman house's
+  concrete work (1701 Franklin, 1895), Trinity Presbyterian Church's
+  millwork (3261 23rd, 1891, let by the Howard Street Presbyterian Church),
+  the French Hospital's boilers (4131 Geary, 1894, site history), 351
+  Divisadero (1890) and 727 Capp (1894); 5 held. A `CUT` dict in the H file
+  trims a span that runs into the next owner. Sunset lettered streets are H
+  Lincoln Way, I Irving, J Judah, M Moraga, O Ortega: the Call's 1897-1904
+  readings had shifted fifteen of them one letter, corrected before any was
+  published.)
 > - **Verified:** 2026-11-28 (the *Call*'s 1905 Builders' Contracts as far
   as `felix`, `plasse` and `oasis` hold them (January-June, August): 391
   entries read by hand into `sn85066387-1905-building-contracts.json` (227
