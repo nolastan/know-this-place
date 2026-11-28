@@ -26,6 +26,18 @@
   mid-August 1897 and runs a few entries a day; 31 entries, 20 findings in
   `sn85066387-1897-building-contracts.json`, 1 published (4417 18th Street),
   19 unresolved.)
+> - **Verified:** 2026-11-28 (the *Call*'s 1900 Builders' Contracts list,
+  from `albion_ver01` and `brea_ver01`: 335 entries read by hand into
+  `sn85066387-1900-building-contracts.json`; 173 findings, the rest
+  sub-contracts, repeats or cut locations. 9 published: seven on a roll year
+  of 1900-02 (174 19th Avenue, 3460 Clay, 2828 Folsom, 190 Hermann, 1031
+  Stanyan, 3020 Pacific, 919 South Van Ness, printed "Howard street") and two
+  placed by name: Alvinza Hayward's eleven-story steel frame on the Kohl
+  Building, 400 Montgomery, and Fanny Stevenson's Willis Polk house at Hyde
+  and Lombard, seeded as 2319 Hyde with a second fact from the Russian Hill
+  Neighbors' tour notes (it survived 1906). 11 held, 153 unresolved, 1 left
+  unresolved as pre-fire in the burned district (1736 Larkin). James L.
+  Flood's 1900 house on Broadway is not 2222 Broadway, his 1912-13 mansion.)
 > - **Verified:** 2026-11-28 (the *Call*'s 1899 Builders' Contracts list,
   from `exeter_ver01`, `joshuaTree_ver01` and `carlsbad_ver01`: 359 entries
   on 138 pages read by hand into `sn85066387-1899-building-contracts.json`;
