@@ -6,6 +6,21 @@
 >
 > - **Kind:** newspaper OCR corpus · **Tier:** secondary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
+> - **Verified:** 2026-11-28 (the *Call*'s 1898 Builders' Contracts list,
+  from `ahwahnee_ver01`'s OCR: found by its heading and split on "(owner)",
+  271 entries on 129 pages read by hand into
+  `sn85066387-1898-building-contracts.json`; 207 findings, 64 entries left
+  out as sub-contracts, repeats or cut locations. Placed with the pre-1909 lot
+  engine (`/mnt/project-files/pre1909/`, scripts in
+  `/mnt/project-files/call-1898/`): 11 published on 11 pages, among them the
+  Wells Fargo Building at 71 Second (placed by name, it survived 1906), 2518
+  Jackson (Salfield & Kohlberg) and 2518 Pacific (Frank S. Van Trees); 1
+  declined, 20 held for a page, 175 unresolved, mostly because the one parcel
+  the lot covers has a building the roll dates after 1900. Learned: the
+  pre-fire list prints the owner first and the lot after the cross street,
+  the same shape `norm.py` reads; hand-reading 271 entries took less time
+  than fixing an auto-parser for the OCR's street names. 1897, 1899 and
+  1900-05 are next on the same route.)
 > - **Verified:** 2026-11-19 (the rest of the re-test chain in one pass:
   the 1910 `offsets` file and the 1911, 1912 and 1913 real-estate and
   building-contract batches, whose 456 corner.py placements carried no corner
