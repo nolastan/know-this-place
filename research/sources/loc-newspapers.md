@@ -19,8 +19,20 @@
   the lot covers has a building the roll dates after 1900. Learned: the
   pre-fire list prints the owner first and the lot after the cross street,
   the same shape `norm.py` reads; hand-reading 271 entries took less time
-  than fixing an auto-parser for the OCR's street names. 1897, 1899 and
-  1900-05 are next on the same route.)
+  than fixing an auto-parser for the OCR's street names. 1897 and 1900-05
+  are next on the same route.)
+> - **Verified:** 2026-11-28 (the *Call*'s 1899 Builders' Contracts list,
+  from `exeter_ver01`, `joshuaTree_ver01` and `carlsbad_ver01`: 359 entries
+  on 138 pages read by hand into `sn85066387-1899-building-contracts.json`;
+  241 findings, 118 left out as sub-contracts, repeats (27 May reprints the
+  week's list) or cut locations. 6 published: 2366 Broadway, 92 Henry, 137
+  Noe, and three placed by name, the Spreckels Temple of Music (Giletti's
+  concrete contract of 23 June 1899), the church of St. Francis of Assisi
+  (Devlin's 1899 cementing of the brick walls) and the Montgomery Block as
+  site history on 600 Montgomery; 2 declined (900 22nd Street, whose page
+  credits another builder), 20 held, 213 unresolved. The William G. Irwin
+  and John D. Spreckels houses of 1899 (Reid Bros.) stood where the roll now
+  dates buildings of 1961 and 1928, so they stay unresolved.)
 > - **Verified:** 2026-11-19 (the rest of the re-test chain in one pass:
   the 1910 `offsets` file and the 1911, 1912 and 1913 real-estate and
   building-contract batches, whose 456 corner.py placements carried no corner
