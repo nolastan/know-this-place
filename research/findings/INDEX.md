@@ -211,7 +211,7 @@ sit in — the three it touched most, and how many in all.
 | `loc-newspapers/sn85066387-1913-jan-jul-building-contracts.json` | 731 | 1.4 MB | 1912–1913 | 129 | 100 | `tenderloin`, `mission`, `south-of-market` +21 |
 | `loc-newspapers/sn85066387-1913-real-estate.json` | 59 | 101 KB | 1913 | 25 | 21 | `east-cut`, `tenderloin`, `inner-richmond` +11 |
 | `loc-newspapers/sn94052989-1892-building-contracts.json` | 29 | 49 KB | 1890–1895 | 7 | 7 | `tenderloin`, `mission`, `pacific-heights` +2 |
-| `loc-newspapers/sn94052989-1893-building-contracts.json` | 108 | 159 KB | 1891–1894 | 12 | 12 | `mission`, `hayes-valley`, `western-addition` +3 |
+| `loc-newspapers/sn94052989-1893-building-contracts.json` | 108 | 158 KB | 1891–1894 | 12 | 12 | `mission`, `hayes-valley`, `western-addition` +3 |
 | `loc-newspapers/sn94052989-1894-building-contracts.json` | 81 | 117 KB | 1894 | 8 | 6 | `pacific-heights`, `castro`, `tenderloin` +1 |
 | `noehill/districts.json` | 465 | 807 KB | 1851–1941 | 421 | 265 | `nob-hill`, `tenderloin`, `mission` +9 |
 | `noehill/landmark-pages.json` | 154 | 246 KB | 1841–2023 | 128 | 103 | `financial-district`, `chinatown`, `pacific-heights` +22 |
