@@ -33,7 +33,19 @@
   Fairmont's steel erection declined as a second contract, 3 held) and
   `sn85066387-1904-building-contracts.json` (159 findings, 11 published, 29
   held; 6 left unresolved where the roll's storeys disagree or the lot
-  burned). 1905 (`felix`, `plasse`, `oasis`) is not yet read.)
+  burned).)
+> - **Verified:** 2026-11-28 (the *Call*'s 1905 Builders' Contracts as far
+  as `felix`, `plasse` and `oasis` hold them (January-June, August): 391
+  entries read by hand into `sn85066387-1905-building-contracts.json` (227
+  findings, 26 published, 39 held, 2 declined where the page credits another
+  architect or builder: the Century Club's January 1905 contract names
+  Schulze & Brown, the page Julia Morgan). 16 left unresolved where the
+  roll's storeys disagree, 4 where the lot burned. Learned: a run-in second
+  contract under another owner's entry is numbered 1000 above its entry
+  (`H05.py`); a Julia Morgan dwelling at Washington and Cherry (3899
+  Washington, parcel 0992030) is held for a page. July and September-December
+  1905 are in no batch on disk; September 1903 (`felix`) is extracted and
+  unread.)
 > - **Verified:** 2026-11-28 (the *Call*'s 1902 Builders' Contracts list,
   January-October, the months `carmel`, `darwin` and `quincy` hold: 220
   entries read by hand into `sn85066387-1902-building-contracts.json`; 107
