@@ -7,7 +7,7 @@
 >
 > - **Kind:** municipal weekly (scanned volumes, Internet Archive OCR) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — 18 volumes of about 3.5 MB of OCR text each, reachable only item by item; nothing indexes a building in them.
-> - **Coverage:** the Board of Supervisors' garage, filling-station and parking-station permits on final passage, 1910-1925 (18 volumes), read; public-building dedications, cornerstones, contracts and acceptances 1909-1924 swept (154 windows); everything else unread.
+> - **Coverage:** the Board of Supervisors' garage, filling-station and parking-station permits on final passage, 1910-1925 (18 volumes), read; public-building dedications, cornerstones, contracts and acceptances 1909-1924 swept (154 windows) and in the 1929-1937 monthly; everything else unread.
 > - **Local corpus:** `research/corpora/sf-municipal-record/` (IA `_djvu.txt`, one file per volume)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -34,7 +34,7 @@
   `municipalrecord151922sanf`, `municipalrecord161923sanf`,
   `municipalrecordc192417sanf` and `municipalrecord1819sanf` (1918-1925). Later
   years are `sanfranciscomuni…` items titled *San Francisco Municipal Record*
-  (1929-1937), unread. Download `https://archive.org/download/<id>/<id>_djvu.txt`;
+  (1929-1937, a monthly; vols 3, 5-7, 9-11 in the set). Download `https://archive.org/download/<id>/<id>_djvu.txt`;
   cite `https://archive.org/details/<id>`.
 - **How to get at it:** `/mnt/project-files/municipal-record/`: `permits.py`
   reads every "Permits Granted and Finally Passed" / "Final Passage" list (up
@@ -77,7 +77,7 @@
   parking stations (`permits-1908-1925`). Not read: the laundry, boiler,
   oil-tank, stable and furnace permits; the Board of Public Works and Board of
   Education digests (school and firehouse contracts, which may overlap
-  `sf-municipal-reports`); the 1929-1937 *San Francisco Municipal Record*. Public buildings
+  `sf-municipal-reports`); the 1929-1937 *San Francisco Municipal Record* beyond its public buildings (`public-buildings-1929-1937`, 7 volumes swept the same way). Public buildings
   (`public-buildings-1909-1924`): a regex sweep for a named school, library,
   firehouse, police station or hospital within reach of "dedicated", "corner
   stone", "contract awarded" or "accepted"; the weekly Board of Public Works
@@ -102,3 +102,12 @@
   numbers and the "week ended" statistics around it, not by the nearest
   header; an announcement of a coming "Sunday" dates to that Sunday. One
   issue prints the Main Library's architect as "Pelham" for Kelham.)
+- **Verified:** 2026-11-29 (*San Francisco Municipal Record* monthly,
+  1929-1937, 7 volumes: public buildings → 10 facts on 8 pages: the
+  dedications of Winfield Scott (1930), Aptos and James Lick junior high
+  schools (1932), the Health Building (December 1932), the War Memorial's
+  cornerstones (Armistice Day 1931), Engine House No. 49's bids (June 1930),
+  Portola Playground's field house, and the Exposition Auditorium's 1914
+  cornerstone. Learned: the monthly is mostly essays and advertising; it
+  carries one Bureau of Architecture construction report (May 1930), and no
+  permit lists, so the garage-permit method does not carry over.)
