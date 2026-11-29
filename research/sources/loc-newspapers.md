@@ -81,6 +81,21 @@
   December 1896, by name) and 1083 York. The Call's list is now read from
   March 1895 to August 1905 as far as the batches hold it; January-July 1897
   prints no list.)
+> - **Verified:** 2026-11-29 (the *Call*'s 1909 Saturday real-estate pages,
+  between the 1906 page and the 1910 section: 74 OCR pages, found by their
+  headings; 615 candidate passages scanned and about 90 read against the
+  page. 39 findings in `sn85066387-1909-real-estate.json`: 24 published on
+  24 pages by corner, offset or name with `corner.py` — among them the
+  Emerson Building (135 Powell, Albert Pissis, for the minstrel Billy
+  Emerson's widow), the Gallatin Building leased to Newbegin's, the
+  Heineman "toothpick" on Bush, the Fredericks building on the Pacific Union
+  Club's old site (D. H. Burnham & Co.), Charles M. Plum & Co. opening in the
+  Nuttall Building, the Wieland Building (Tosca's, 240 Columbus), the Hammam
+  baths, the Home Telephone exchanges on Grant and at 17th and Albion, the
+  Denman School's plans and the city hospital's Tharp-Rixford group, and
+  G. W. Kelham's share in the earlier Bohemian Club clubhouse (site history); 4 held; 11
+  unresolved. The block-face entries with an architect but no offset are
+  left for a later `corner.py` batch.)
 > - **Verified:** 2026-11-28 (the *Call*'s 1905 Builders' Contracts as far
   as `felix`, `plasse` and `oasis` hold them (January-June, August): 391
   entries read by hand into `sn85066387-1905-building-contracts.json` (227
