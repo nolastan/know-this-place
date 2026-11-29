@@ -217,3 +217,13 @@ the creator field. None is worth a run, for the reasons given:
 - **Housing Authority commission minutes**, 1974-2005: see the
   `sf-housing-authority` dossier. Samples from 1974-76, 1995 and 1998 turned up
   modernization and accessibility contracts and almost nothing else.
+- **The Architect (1906-1909), Building Review (1919-1923), Pacific Coast
+  Architect (1920s)** (`architect190<n>sanf`, `buildingreview…sanf`,
+  `pacificcoastarch2<n>192sanf`). The SFPL "The Architect" items are in fact
+  *The Architect and Engineer of California*, already read in full as
+  `architect-engineer-california`. Building Review and Pacific Coast
+  Architect are plate journals: their San Francisco content is captions of
+  buildings whose architects are already on the pages (Hunter-Dulin, Mark
+  Hopkins, PG&E, Temple Emanu-El). A sweep of all 14 items on 2026-11-29
+  found 221 attribution sentences and no new building news; corpus in
+  `research/corpora/sf-arch-journals/`.
