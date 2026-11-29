@@ -7,7 +7,7 @@
 >
 > - **Kind:** business weekly (scanned volumes, Internet Archive OCR) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — 20 volumes of 2-4 MB of OCR each, reachable item by item.
-> - **Coverage:** 1920-1932 swept for building sentences with a street address (20 volumes); corners, unresolved numbers and the successor *Bay Region Business* unread.
+> - **Coverage:** 1920-1932 swept for building sentences with a street address (20 volumes); the successor *Bay Region Business* 1944-1962 swept the same way (20 volumes); corners and unresolved numbers unread.
 > - **Local corpus:** `research/corpora/sf-business/` (IA `_djvu.txt`, one file per volume)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -59,3 +59,16 @@
   at 720 California, the S. S. White dental company at 450 Sutter, Samuel
   Altshuler's Willard battery building at 480 Second. Learned: the roll-year
   check makes "new building" claims safe to place.)
+- **Verified:** 2026-11-29 (*Bay Region Business*, 1944-1962, 20 items
+  `bayregionbusines…sanf` and `architectenginee5/61948-49sanf` in the same SFPL
+  collection, no 1953 volume found: `sweep2.py` with the later header forms
+  found only 35 building sentences, because the 1950s weekly is mostly
+  Chamber news and its business column is short notes. 27 targets, 10
+  published on 10 pages (Bethlehem Steel's 100 California, Western
+  Machinery's 650 Fifth, U.S. Rubber's 6025 Third, Abercrombie & Fitch at 220
+  Post, the National Automobile Club at 65 Battery, the Chamber's own 333
+  Pine), 6 held for a page (Comstock Apartments at 1333 Jones, 1080 Chestnut's
+  time capsule, Parke-Davis at 130 Ninth). Learned: a volume's OCR runs
+  mastheads into the middle of an issue, so take the issue date from the
+  masthead or running heads either side of the item, not the nearest
+  preceding header; sweep dates were wrong for a third of items.)
