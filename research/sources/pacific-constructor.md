@@ -7,7 +7,7 @@
 >
 > - **Kind:** construction trade weekly (scanned volumes, Internet Archive OCR) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — 7 to 15 MB of OCR per volume, item by item; nothing indexes an address in it.
-> - **Coverage:** vols. 15-21 (late 1931 to early 1939), all 7 SFPL items extracted; numbered addresses placed; corner and offset locations not yet placed.
+> - **Coverage:** vols. 15-21 (late 1931 to early 1939), all 7 SFPL items extracted; numbered addresses placed; named buildings among the corner and offset reports placed by hand; corner-located houses, flats and stores not placed.
 > - **Local corpus:** `research/corpora/pacific-constructor/` (IA `_djvu.txt`, one file per volume)
 
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -32,7 +32,8 @@
   `https://archive.org/details/<id>`.
 - **How to get at it:** `/mnt/project-files/pacific-constructor/extract.py`
   takes every "Cost, $… SAN FRANCISCO." headline with its fields, dated by
-  the page-header date line (a date alone on a line); `build.py` groups the
+  the page-header date line (a date alone on a line, kept only when it sits
+  within 40 days of its neighbours); `build.py` groups the
   reports that give a street number into one draft finding per address for
   `resolve_eas.py fetch/apply`; descriptions are then written by hand
   (`descs.py`) and `curate.py` publishes them.
@@ -51,6 +52,16 @@
     before publishing.
   - Drop alterations to buildings the roll dates after the report: the
     building altered is gone.
+  - A date alone on a line is not always the page header: bid and opening
+    dates are set the same way ("June 30, 1934." inside a 1933 volume), and a
+    few pages are misbound. The first pass dated by the nearest such line and
+    misdated about 350 reports (5 published findings were re-dated with
+    `fixdates.py`); `extract.py` now keeps a date only near the median of the
+    four on either side. Check a report against its repeats when the
+    month matters.
+  - The named-building reports (a corner plus "Hotel St. Francis", "Marina
+    Junior High School") are the best of the corner reports: `descs2.py` /
+    `curate2.py` place them by hand on the page for that building.
 - **Citation label:** "Pacific Constructor, July 1935" with the item URL; the
   locator gives the first report's date and how many reports there were.
 
@@ -61,4 +72,12 @@
   store at 1041 Market by Hyman & Appleton (1933), Miller & Pflueger at the
   Bal Tabarin and the Frank Nolan Drayage Co., Julia Morgan's two jobs at
   300 Page and 2423 Polk, Wurster, Gutterson and Kelham residence work, and
-  the SPCA's animal hospital by D. D. Stone.)
+  the SPCA's animal hospital by D. D. Stone.) Second pass the same day: the
+  1,143 corner/offset reports naming an architect and not a house, deduplicated
+  to 760 and read; 60 placed by building name on 53 pages
+  (`projects-1932-1939-named.json`): Richard Neutra at the Schlage Lock factory
+  and the Stecher-Traung lithograph plant, Julia Morgan's raising of the Hearst
+  Building, Roller's Central Tower contract, the Hotel Empire conversion of
+  the William Taylor Hotel, the Federal Building's $2,513,000 contract, the
+  Grace Cathedral nave bays, the Japanese Y.M.C.A. and Buddhist church, and
+  school contracts (Sunshine, Francis Scott Key, St. Emydius, St. Philip's).
