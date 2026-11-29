@@ -139,3 +139,7 @@ batch, 2232 Webster's 1967 rezoning, was taken up on a page seeded here.)
   got a page, so its two held permits were published as site history: an
   automobile parking station on the corner (30 April 1928) and a gasoline
   filling station (22 April 1929).
+
+- **2026-11-28, not pursued:** volumes 1–2 (1906–07) sampled: post-fire
+  resolutions and permits for temporary buildings, almost none at a lot that
+  still holds the same building.

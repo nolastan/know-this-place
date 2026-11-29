@@ -6,6 +6,123 @@
 >
 > - **Kind:** newspaper OCR corpus · **Tier:** secondary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
+> - **Verified:** 2026-11-28 (the *Call*'s 1898 Builders' Contracts list,
+  from `ahwahnee_ver01`'s OCR: found by its heading and split on "(owner)",
+  271 entries on 129 pages read by hand into
+  `sn85066387-1898-building-contracts.json`; 207 findings, 64 entries left
+  out as sub-contracts, repeats or cut locations. Placed with the pre-1909 lot
+  engine (`/mnt/project-files/pre1909/`, scripts in
+  `/mnt/project-files/call-1898/`): 11 published on 11 pages, among them the
+  Wells Fargo Building at 71 Second (placed by name, it survived 1906), 2518
+  Jackson (Salfield & Kohlberg) and 2518 Pacific (Frank S. Van Trees); 1
+  declined, 20 held for a page, 175 unresolved, mostly because the one parcel
+  the lot covers has a building the roll dates after 1900. Learned: the
+  pre-fire list prints the owner first and the lot after the cross street,
+  the same shape `norm.py` reads; hand-reading 271 entries took less time
+  than fixing an auto-parser for the OCR's street names. 1900-05 is next on
+  the same route.)
+> - **Verified:** 2026-11-28 (the *Call*'s 1897 Builders' Contracts list,
+  from `fredsplace_ver01` and `idyllwild_ver01`: the list starts only in
+  mid-August 1897 and runs a few entries a day; 31 entries, 20 findings in
+  `sn85066387-1897-building-contracts.json`, 1 published (4417 18th Street),
+  19 unresolved.)
+> - **Verified:** 2026-11-28 (the *Call*'s Builders' Contracts for January
+  and December 1903 and for 1904 as far as `darwin` holds it (February-April,
+  June-December): 50 and 272 entries read by hand into
+  `sn85066387-1903-building-contracts.json` (30 findings, 1 published, the
+  Fairmont's steel erection declined as a second contract, 3 held) and
+  `sn85066387-1904-building-contracts.json` (159 findings, 11 published, 29
+  held; 6 left unresolved where the roll's storeys disagree or the lot
+  burned).)
+> - **Verified:** 2026-11-28 (the *Morning Call*'s (`sn94052989`) Builders'
+  Contracts list, found in the `kaweah` batch: the column runs 1890-1894 under
+  the same heading, but before mid-1894 it prints only the lot, no building.
+  1894 (May-November) read by hand: 81 entries in
+  `sn94052989-1894-building-contracts.json`, 8 published, among them the
+  Whittier house's main contract (2090 Jackson, O. E. Brady, $45,036), the
+  Gibbs house's carpentry (2622 Jackson) and St. Mark's Lutheran Church's
+  (1111 O'Farrell); 3 held. Most entries give an offset with no lot size and
+  stay unresolved. Scripts: `/mnt/project-files/call-1898/mc/` (`mcblocks.py`
+  cuts the blocks, `H94m.py` the readings, `mkentries.py` the entries file;
+  `place2.py` and `mkfind.py` run with `Y=1894m`). Text extracted to
+  `txt/sn94052989/`. Then `hemet` (May-June 1891, January and September
+  1892, July 1893-May 1894): 108 entries with a measured lot or a named
+  building read into `sn94052989-1893-building-contracts.json`, 12
+  published, among them two 1893 city buildings (1152 Oak by R. Doyle & Son,
+  3022 Washington by W. S. Wickersham), Trinity Episcopal Church's fittings
+  (1668 Bush) and St. Mark's brick church contract (1111 O'Farrell, by
+  name); 14 held. A run-in entry's raw span is cut at its amount; check every
+  span for the next owner's name before publishing. Then `garberville`
+  (May 1892-March 1895, with gaps) and `oakland` (June 1890-August 1891): 96
+  blocks, 29 entries read into `sn94052989-1892-building-contracts.json`, 7
+  published: two fitting contracts for the Hibernia Bank (1 Jones, 1891-92,
+  by name, the bank having survived the fire), the Edward Coleman house's
+  concrete work (1701 Franklin, 1895), Trinity Presbyterian Church's
+  millwork (3261 23rd, 1891, let by the Howard Street Presbyterian Church),
+  the French Hospital's boilers (4131 Geary, 1894, site history), 351
+  Divisadero (1890) and 727 Capp (1894); 5 held. A `CUT` dict in the H file
+  trims a span that runs into the next owner. Sunset lettered streets are H
+  Lincoln Way, I Irving, J Judah, M Moraga, O Ortega: the Call's 1897-1904
+  readings had shifted fifteen of them one letter, corrected before any was
+  published.)
+> - **Verified:** 2026-11-28 (the *Call*'s 1905 Builders' Contracts as far
+  as `felix`, `plasse` and `oasis` hold them (January-June, August): 391
+  entries read by hand into `sn85066387-1905-building-contracts.json` (227
+  findings, 26 published, 39 held, 2 declined where the page credits another
+  architect or builder: the Century Club's January 1905 contract names
+  Schulze & Brown, the page Julia Morgan). 16 left unresolved where the
+  roll's storeys disagree, 4 where the lot burned. Learned: a run-in second
+  contract under another owner's entry is numbered 1000 above its entry
+  (`H05.py`); a Julia Morgan dwelling at Washington and Cherry (3899
+  Washington, parcel 0992030) is held for a page. July and September-December
+  1905 are in no batch on disk. September 1903 (`felix`, 29 entries) was
+  read the same day and appended to the 1903 file as entries 50-78: 3 more
+  published, the Hotel Drisco's 1903 main contract on 2901 Pacific, the
+  Flood Building's cabinets on 870 Market by name, and St. Anne's Home's
+  laundry as site history on 300 Lake.)
+> - **Verified:** 2026-11-28 (the *Call*'s 1902 Builders' Contracts list,
+  January-October, the months `carmel`, `darwin` and `quincy` hold: 220
+  entries read by hand into `sn85066387-1902-building-contracts.json`; 107
+  findings. 5 published: 866 Capp, 1588 Union, 930 Hayes (the Alamo
+  apartments), Clara Hellman Heller's Krafft house at 2020 Jackson, and, by
+  name, the October 1902 clearing of the Fair lot for the Fairmont Hotel
+  (Reid Bros.). 14 held, 88 unresolved. Downtown most of the year's big jobs
+  (the St. Francis, the Mutual Savings Bank) are in the burned district.)
+> - **Verified:** 2026-11-28 (the *Call*'s 1901 Builders' Contracts list,
+  January-July from `brea_ver01`, August-December from `carmel_ver01`,
+  `darwin_ver01` and `quincy_ver01`: 355 entries read by hand into
+  `sn85066387-1901-building-contracts.json`; 215 findings. 13 published,
+  among them Most Holy Redeemer Church (110 Diamond, Devlin's frame church),
+  and three whose pages already credited the architect the entry names
+  (1964 Pacific, Havens; 1345 McAllister and 2250 Vallejo, Dunn). 24 held,
+  178 unresolved. A three-story building for William Keith by Willis Polk
+  on Washington west of Lyon lands on a third of the Swedenborgian Church's
+  parcel and is left unresolved. The batches also hold January-October 1902
+  and most of 1904, extracted to `txt/`; `darwin` is kept in `tar/`.)
+> - **Verified:** 2026-11-28 (the *Call*'s 1900 Builders' Contracts list,
+  from `albion_ver01` and `brea_ver01`: 335 entries read by hand into
+  `sn85066387-1900-building-contracts.json`; 173 findings, the rest
+  sub-contracts, repeats or cut locations. 9 published: seven on a roll year
+  of 1900-02 (174 19th Avenue, 3460 Clay, 2828 Folsom, 190 Hermann, 1031
+  Stanyan, 3020 Pacific, 919 South Van Ness, printed "Howard street") and two
+  placed by name: Alvinza Hayward's eleven-story steel frame on the Kohl
+  Building, 400 Montgomery, and Fanny Stevenson's Willis Polk house at Hyde
+  and Lombard, seeded as 2319 Hyde with a second fact from the Russian Hill
+  Neighbors' tour notes (it survived 1906). 11 held, 153 unresolved, 1 left
+  unresolved as pre-fire in the burned district (1736 Larkin). James L.
+  Flood's 1900 house on Broadway is not 2222 Broadway, his 1912-13 mansion.)
+> - **Verified:** 2026-11-28 (the *Call*'s 1899 Builders' Contracts list,
+  from `exeter_ver01`, `joshuaTree_ver01` and `carlsbad_ver01`: 359 entries
+  on 138 pages read by hand into `sn85066387-1899-building-contracts.json`;
+  241 findings, 118 left out as sub-contracts, repeats (27 May reprints the
+  week's list) or cut locations. 6 published: 2366 Broadway, 92 Henry, 137
+  Noe, and three placed by name, the Spreckels Temple of Music (Giletti's
+  concrete contract of 23 June 1899), the church of St. Francis of Assisi
+  (Devlin's 1899 cementing of the brick walls) and the Montgomery Block as
+  site history on 600 Montgomery; 2 declined (900 22nd Street, whose page
+  credits another builder), 20 held, 213 unresolved. The William G. Irwin
+  and John D. Spreckels houses of 1899 (Reid Bros.) stood where the roll now
+  dates buildings of 1961 and 1928, so they stay unresolved.)
 > - **Verified:** 2026-11-19 (the rest of the re-test chain in one pass:
   the 1910 `offsets` file and the 1911, 1912 and 1913 real-estate and
   building-contract batches, whose 456 corner.py placements carried no corner
