@@ -7,7 +7,7 @@
 >
 > - **Kind:** annual city directory (scanned, Internet Archive OCR) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one 12 MB OCR file per year; nothing indexes it by address.
-> - **Coverage:** 1915 (year ending June 1915) classified Apartment Houses and Hotels lists read: 189 names placed. 1926 and 1929 lists read against each other: 39 more; 1920 and 1922 the same way: 36 more.
+> - **Coverage:** 1915 (year ending June 1915) classified Apartment Houses and Hotels lists read: 189 names placed. 1926 and 1929 lists read against each other: 39 more; 1920 and 1922 the same way: 36 more; Polk's 1935 and 1937: 93 more.
 > - **Local corpus:** `research/corpora/crocker-langley-directories/` (IA `_djvu.txt`, gitignored)
 
 - **What:** the annual San Francisco directory (Crocker-Langley to 1929,
@@ -35,6 +35,7 @@
   entry at another number on the same parcel is missed.
 - **1926 and 1929:** `parse2.py` reads `crockerlangleysa1926sanf` and `crockerlangleysa1929dire` (no commas, much noisier OCR: Haleht for Haight, Byde for Hyde) and keeps only name, number and street that read identically in both; `curate2.py` publishes those on buildings the roll dates 1925 or earlier as "In 1926 the building was an apartment house called the Cornelius; it still carried the name in 1929." Of 904 and 1,683 parsed entries, 236 agree and 39 were new to their pages. Page images or a cleaner OCR would recover far more.
 - **1920 and 1922:** `parse3.py` and `curate3.py` do the same for `crockerlangleysa0000hscr` (1920) and `crockerlangleysa0000vari_p8m6` (1922), on buildings dated 1919 or earlier. Here the OCR runs the Architects list into the apartments column, and architects are listed identically both years, so the 51 agreeing new names were read by hand and the architects and firms (Julia Morgan, John Reid Jr., Welsh & Carey ...) dropped. Several pages now show a name change (the Langham to the Dunloe at 141 Eddy, the Brunhilde to the Crocker at 857 Ellis).
+- **1935 and 1937:** `parse4.py` and `curate4.py` (`polkscrockerlang1935dire`, `polkscrockerlang1937dire`; the list is headed Apartment Buildings), on buildings dated 1934 or earlier: 548 agree, 101 new, 93 kept after reading.
 - **Next:** other years (1910, 1920, 1926, 1935) for the same two lists,
   which would date name changes; the office-building list.
-- **Verified:** 2026-11-29 (189 apartment-house and hotel names on 189 pages from 1915; 39 more from 1926-29 and 36 from 1920-22.)
+- **Verified:** 2026-11-29 (189 apartment-house and hotel names on 189 pages from 1915; 39 more from 1926-29 36 from 1920-22 and 93 from 1935-37.)
