@@ -99,4 +99,11 @@
   Presidio Ave."): 108 corners through `corner.py --batch` with `quad`, year
   and storeys; 9 had a lot passing, of which only Earle Bertz's store at 3296
   Sacramento (lot 3,492 sq ft against the report's 35 by 100) was new and on
-  a page. It went into the named batch, now 67 on 60 pages.
+  a page. It went into the named batch. The same quadrant test with
+  `built_by` over the corner alterations naming an architect put 8 more on
+  pages (W. D. Peugh's added storey on the Schenley warehouse at 900 Battery,
+  Hyman & Appleton's Lachman Bros. marquee at 2001 Mission, Meussdorffer's
+  remodel of the Bristol Hotel at 48 Mason, among them): the named batch is
+  now 75 on 67 pages. Its `raw.text` keeps only the report's own fields: an
+  owner only when it is a firm, and each field cut where the next report's
+  text runs in.
