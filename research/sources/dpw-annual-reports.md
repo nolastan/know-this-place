@@ -7,7 +7,7 @@
 >
 > - **Kind:** city department annual reports (scanned, Internet Archive OCR) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — 1 MB OCR files in the SFPL collection; the completion dates and costs of individual city buildings are not online elsewhere.
-> - **Coverage:** Bureau of Architecture sections of the 1948-1974 items read for new buildings, reconstructions and the larger remodellings (the 1960s and 1970s narratives through a sentence filter, `sentences.py`); 53 facts on 49 pages.
+> - **Coverage:** Bureau of Architecture sections of the 1948-1974 items read for new buildings, reconstructions and the larger remodellings (the 1960s and 1970s narratives through a sentence filter, `sentences.py`); 53 facts on 49 pages. The 1966-78 volumes were then read beyond the firehouses (`curate2.py`, batch `public-works-1966-1978`): 31 more facts on 31 pages, among them recreation buildings, park places and the Bureau of Engineering's mini-park lists.
 > - **Local corpus:** `research/corpora/dpw-annual-reports/` (IA `_djvu.txt`, gitignored)
 
 - **What:** the yearly report of the San Francisco Department of Public
@@ -43,11 +43,11 @@
   completion, opening, demolition or fire; the section runs from the first
   "BUREAU OF ARCHITECTURE" heading to the next bureau. The 1974 item covers
   fiscal 1974-75, `annualreportofd1973sanf_2` fiscal 1973-74.
+- **1966-78 beyond the firehouses:** `curate2.py` holds health centres (Bayview, 1967), the Southeast police station's 1973 reopening at 2300 3rd Street, the Ocean View recreation centre's rehabilitation after a gym fire (1972), the de Young's Asian Wing (1966), the Palace of Fine Arts' final cost (1968), recreation-building alterations and fires of 1976-78 (Sharon Building, Herz, St. Mary's), and the mini-parks completed by mid-1971 (Table I) and mid-1973 (21 complete). The 1973 mini-park cost column cannot be paired with its names with confidence (the OCR splits it), so no costs are given. Place pages with no parcel (Potrero Hill and Prentiss mini-parks) cannot carry a finding. Source ids follow the item year (`dpw-annual-report-1972`, `-1976` for fiscal 1976-77, `-1977` for 1977-78).
 - **Left:** new buildings with no page (see the findings file's coverage
   note: 1948-bond schools such as Ulloa, Miraloma, Hillcrest and Sunnydale;
   firehouses at 676 Howard, 19th and Folsom, Drumm and Commercial, 446
-  Jessie); the 1962-77 volumes beyond their firehouse tables (school bond
-  status, hospital and Laguna Honda jobs, the 1969, 1972 and 1973 cards);
+  Jessie); the hospital and Laguna Honda jobs;
   the 1944 volume; the Bureau of Engineering reports.
 - **Verified:** 2026-11-29 (53 facts on 49 pages: completion dates and costs
   of the 1952 bond's new firehouses, 23 December 1955 to 1961, and its eleven
