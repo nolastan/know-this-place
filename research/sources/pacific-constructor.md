@@ -7,7 +7,7 @@
 >
 > - **Kind:** construction trade weekly (scanned volumes, Internet Archive OCR) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — 7 to 15 MB of OCR per volume, item by item; nothing indexes an address in it.
-> - **Coverage:** vols. 15-21 (late 1931 to early 1939), all 7 SFPL items extracted; numbered addresses placed; named buildings among the corner and offset reports placed by hand; corner-located houses, flats and stores not placed.
+> - **Coverage:** vols. 15-21 (late 1931 to early 1939), all 7 SFPL items extracted; numbered addresses placed; named buildings among the corner and offset reports placed by hand; corner-located houses, flats and stores placed only where an offset is given (49 held).
 > - **Local corpus:** `research/corpora/pacific-constructor/` (IA `_djvu.txt`, one file per volume)
 
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -88,3 +88,10 @@
   Building; the St. Francis's Mural Room; the Richmond Masonic hall), making
   66 on 59 pages. The rest are Marina and Richmond apartments on lots with no
   page, or corners where no lot matched the roll year and storeys.
+  Then the offset reports for new construction ("N Fourteenth St 169 W
+  Guerrero St"): 193 distinct locations measured with `corner.py --batch
+  --json` (`curate3.py`, `projects-1932-1939-offsets.json`); 56 had exactly
+  one lot passing the frontage, side, centreline and roll-year tests. 7 of
+  those are on pages and were published (H. C. Baumann's 14th Street
+  apartments and Chestnut Street market, John J. Foley's Sacred Heart convent,
+  and four contractor credits); the other 49 are held for a page.
