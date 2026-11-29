@@ -81,6 +81,18 @@
   December 1896, by name) and 1083 York. The Call's list is now read from
   March 1895 to August 1905 as far as the batches hold it; January-July 1897
   prints no list.)
+> - **Verified:** 2026-11-29 (the *Call*'s 1895-1905 building news outside
+  the Builders' Contracts lists, from the OCR already on disk: a scripted
+  search for an architect within 500 characters of a corner, side or offset
+  found 524 passages, 201 after dropping notices to bidders, out-of-town news
+  and repeats. About two thirds are contract-list entries the 1895-1905
+  batches already read, and most of the rest are downtown buildings the 1906
+  fire took. 13 findings in `sn85066387-1895-1905-building-news.json`: 4
+  published — Shea & Shea's plans for Holy Cross church (1820 Eddy, 1897)
+  and St. Paul's (1660 Church, 1900), the Hahnemann hospital contract
+  (3698 California, 1905, Meyers & Ward), and Eugene de Sabla's purchase of
+  Frederick Meyer's house at 1916 Octavia (1902); 9 unresolved, among them
+  Reid Brothers' William G. Irwin house and William Mooser's Broadway lot.)
 > - **Verified:** 2026-11-29 (the *Call*'s 1907-08 building news outside
   the Building Contracts lists, April 1907 to December 1908 from `indio` and
   `llano`; June 1907 and July 1908 are not in the batches. A scripted search
