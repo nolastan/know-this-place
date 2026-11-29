@@ -72,8 +72,15 @@
   `mc/mkentries85.py 1895`. 256 blocks, 18 entries taken into
   `sn85066387-1895-building-contracts.json`, 2 published: the Richard E.
   Queen house's main contract (2212 Sacramento, Mahoney Bros., $27,095,
-  June 1895) and a cottage at 57 Noe; 1 held. `dogtown` ends in April 1896;
-  May 1896-mid 1897 would be in another batch, not looked for.)
+  June 1895) and a cottage at 57 Noe; 1 held. `dogtown` ends in April 1896.)
+> - **Verified:** 2026-11-29 (the *Call*'s May-December 1896 list, batches
+  `carlsbad` and `joshuaTree`, same form: 110 blocks, nearly every entry an
+  offset with no lot size. 2 taken into
+  `sn85066387-1896-building-contracts.json`, both published: William B.
+  Bourn's interior work on the Bourn Mansion (2550 Webster, $12,000,
+  December 1896, by name) and 1083 York. The Call's list is now read from
+  March 1895 to August 1905 as far as the batches hold it; January-July 1897
+  prints no list.)
 > - **Verified:** 2026-11-28 (the *Call*'s 1905 Builders' Contracts as far
   as `felix`, `plasse` and `oasis` hold them (January-June, August): 391
   entries read by hand into `sn85066387-1905-building-contracts.json` (227
