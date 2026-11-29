@@ -7,8 +7,8 @@
 >
 > - **Kind:** city department annual reports (scanned, Internet Archive OCR) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — 1 MB OCR files in the SFPL collection; the completion dates and costs of individual city buildings are not online elsewhere.
-> - **Coverage:** Bureau of Architecture sections of the 1948-1974 items read for new buildings, reconstructions and the larger remodellings (the 1960s and 1970s narratives through a sentence filter, `sentences.py`); 53 facts on 49 pages. The 1966-78 volumes were then read beyond the firehouses (`curate2.py`, batch `public-works-1966-1978`): 31 more facts on 31 pages, among them recreation buildings, park places and the Bureau of Engineering's mini-park lists.
-> - **Local corpus:** `research/corpora/dpw-annual-reports/` (IA `_djvu.txt`, gitignored)
+> - **Coverage:** Bureau of Architecture sections of the 1948-1974 items read for new buildings, reconstructions and the larger remodellings (the 1960s and 1970s narratives through a sentence filter, `sentences.py`); 53 facts on 49 pages. The 1966-78 volumes were then read beyond the firehouses (`curate2.py`, batch `public-works-1966-1978`): 31 more facts on 31 pages, among them recreation buildings, park places and the Bureau of Engineering's mini-park lists. The later reports (`annualreportdep1978sanf_0`, `annualreportdep1982sanf_0`, `annualreportdep1995sanf_0`, `annualreportdepa1998sanf`, `annualreportdepa2002sanf`; each binds several fiscal years, found by the 'JUNE 30, 19xx' cover lines) give yearly highlights: `curate3.py`, batch `public-works-1979-2006`, 23 facts on 23 pages (Golden Gate Park restorations of the 1980s, the Police Academy conversion, the Beach Chalet's 1996 restoration, the 1990s fire-station bond work, 1999 playground rebuilds).
+> - **Local corpus:** `research/corpora/dpw-annual-reports/` (IA `_djvu.txt`, gitignored; the 1978-2002 items too)
 
 - **What:** the yearly report of the San Francisco Department of Public
   Works. The City Architect's Bureau of Architecture designed or supervised
