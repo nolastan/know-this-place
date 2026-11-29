@@ -5,8 +5,8 @@
  "notes": "Third pass over Pacific Constructor vols. 15-21: new-construction reports that locate the work by a side, a distance and a corner, measured against the lots with corner.py --batch (193 distinct locations). A report is placed only where exactly one lot passes the frontage, side, centreline and roll-year tests. Owners who are people are left out and cut from raw.text.",
  "coverage": {
   "unit": "locations",
-  "examined": 193,
-  "mentions": 56,
+  "examined": 210,
+  "mentions": 59,
   "remaining": "Corner-only reports (no offset) for houses and flats, and 'near' or block-face reports, are not placed.",
   "note": "Scripts in /mnt/project-files/pacific-constructor/ (curate3.py); batch input built from pc2.jsonl."
  },
@@ -1546,6 +1546,57 @@
    "id": "projects-1932-1939-offsets-0032",
    "date": "1935-03",
    "date_precision": "month",
+   "kind": "alteration",
+   "street_name": "HARRISON",
+   "address_as_written": "E Harrison St. 182 S 20th Street. Repair fire damage to tire shop.",
+   "extra": {
+    "item": "pacificconstruct1835asso",
+    "report_date": "1935-03-18",
+    "pos": 2596016,
+    "status": "Owner. Contract Awarded.",
+    "corner_entry": {
+     "id": "x1826",
+     "a": "HARRISON",
+     "b": "20TH ST",
+     "dir": "S",
+     "offset": 182,
+     "side": "E",
+     "built_by": 1935
+    },
+    "placed_apn": "4084029",
+    "cross_street_name": "20TH",
+    "cross_street_type": "ST",
+    "side": "E",
+    "direction": "S",
+    "offset_ft": 182
+   },
+   "citation": {
+    "label": "Pacific Constructor, March 1935",
+    "url": "https://archive.org/details/pacificconstruct1835asso",
+    "corpus_path": "research/corpora/pacific-constructor/pacificconstruct1835asso.txt",
+    "locator": "issue of 1935-03-18, offset 2596016"
+   },
+   "raw": {
+    "text": "REPAIR SHOP Cost, $5000 SAN FRANCISCO. E Harrison St. 182 S 20th Street. Repair fire damage to tire shop. Architect — Not Given. Contractor — H. E. Rahlmann. 251 Kearny St."
+   },
+   "description": "H. E. Rahlmann repaired fire damage to the tire shop here.",
+   "confidence": "medium",
+   "resolution": {
+    "status": "resolved",
+    "apn": "4084029",
+    "path": "/san-francisco/mission/harrison-street/2417/",
+    "method": "corner.py --batch: E side of HARRISON, 182 ft S of 20TH ST; the one lot whose measured frontage starts within 4 ft of the offset (182-234 ft), on the stated side by centroid and centreline, with roll year 1931 no later than the report (2417 HARRISON ST).",
+    "by_hand": true,
+    "checked_on": "2026-11-29"
+   },
+   "publish": {
+    "status": "published"
+   }
+  },
+  {
+   "id": "projects-1932-1939-offsets-0033",
+   "date": "1935-03",
+   "date_precision": "month",
    "kind": "construction",
    "street_name": "BAKER",
    "address_as_written": "W Baker St. 114 N Union Street. Two-story and basement frame and stucco residence.",
@@ -1592,7 +1643,55 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0033",
+   "id": "projects-1932-1939-offsets-0034",
+   "date": "1935-05",
+   "date_precision": "month",
+   "kind": "alteration",
+   "street_name": "PACIFIC",
+   "address_as_written": "N Pacific 114 W Taylor Street. Repair fire damage to flats.",
+   "extra": {
+    "item": "pacificconstruct1835asso",
+    "report_date": "1935-05-08",
+    "pos": 4084496,
+    "status": "Contract Awarded.",
+    "corner_entry": {
+     "id": "x1942",
+     "a": "PACIFIC",
+     "b": "TAYLOR",
+     "dir": "W",
+     "offset": 114,
+     "side": "N",
+     "built_by": 1935
+    },
+    "placed_apn": "0157010",
+    "cross_street_name": "TAYLOR",
+    "side": "N",
+    "direction": "W",
+    "offset_ft": 114
+   },
+   "citation": {
+    "label": "Pacific Constructor, May 1935",
+    "url": "https://archive.org/details/pacificconstruct1835asso",
+    "corpus_path": "research/corpora/pacific-constructor/pacificconstruct1835asso.txt",
+    "locator": "issue of 1935-05-08, offset 4084496"
+   },
+   "raw": {
+    "text": "REPAIR FLATS Cost, $2000 SAN FRANCISCO. N Pacific 114 W Taylor Street. Repair fire damage to flats. Owner — Estate of Isabella J. Benson. 1130 PaciHc Street. Architect — Not Given. Contractor — D. Capellelti, 608 Hampshire Street."
+   },
+   "description": "",
+   "confidence": "medium",
+   "resolution": {
+    "status": "unresolved",
+    "method": "corner.py --batch: N side of PACIFIC, 114 ft W of TAYLOR; the one lot whose measured frontage starts within 4 ft of the offset (115-138 ft), on the stated side by centroid and centreline, with roll year 1902 no later than the report (1126 PACIFIC AVE).",
+    "checked_on": "2026-11-29",
+    "note": "Held for a page: placed on parcel 0157010 (1126 PACIFIC AVE), which has no page, and a single building report does not earn one."
+   },
+   "publish": {
+    "status": "pending"
+   }
+  },
+  {
+   "id": "projects-1932-1939-offsets-0035",
    "date": "1935-05",
    "date_precision": "month",
    "kind": "construction",
@@ -1641,7 +1740,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0034",
+   "id": "projects-1932-1939-offsets-0036",
    "date": "1935-06",
    "date_precision": "month",
    "kind": "construction",
@@ -1691,7 +1790,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0035",
+   "id": "projects-1932-1939-offsets-0037",
    "date": "1935-06",
    "date_precision": "month",
    "kind": "construction",
@@ -1740,7 +1839,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0036",
+   "id": "projects-1932-1939-offsets-0038",
    "date": "1935-06",
    "date_precision": "month",
    "kind": "construction",
@@ -1790,7 +1889,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0037",
+   "id": "projects-1932-1939-offsets-0039",
    "date": "1935-06",
    "date_precision": "month",
    "kind": "construction",
@@ -1839,7 +1938,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0038",
+   "id": "projects-1932-1939-offsets-0040",
    "date": "1935-08",
    "date_precision": "month",
    "kind": "construction",
@@ -1888,7 +1987,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0039",
+   "id": "projects-1932-1939-offsets-0041",
    "date": "1935-08",
    "date_precision": "month",
    "kind": "construction",
@@ -1938,7 +2037,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0040",
+   "id": "projects-1932-1939-offsets-0042",
    "date": "1935-08",
    "date_precision": "month",
    "kind": "construction",
@@ -1988,7 +2087,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0041",
+   "id": "projects-1932-1939-offsets-0043",
    "date": "1935-08",
    "date_precision": "month",
    "kind": "construction",
@@ -2037,7 +2136,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0042",
+   "id": "projects-1932-1939-offsets-0044",
    "date": "1936-01",
    "date_precision": "month",
    "kind": "construction",
@@ -2088,7 +2187,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0043",
+   "id": "projects-1932-1939-offsets-0045",
    "date": "1936-02",
    "date_precision": "month",
    "kind": "construction",
@@ -2138,7 +2237,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0044",
+   "id": "projects-1932-1939-offsets-0046",
    "date": "1936-02",
    "date_precision": "month",
    "kind": "construction",
@@ -2188,7 +2287,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0045",
+   "id": "projects-1932-1939-offsets-0047",
    "date": "1936-05",
    "date_precision": "month",
    "kind": "construction",
@@ -2240,7 +2339,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0046",
+   "id": "projects-1932-1939-offsets-0048",
    "date": "1937-01",
    "date_precision": "month",
    "kind": "construction",
@@ -2289,7 +2388,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0047",
+   "id": "projects-1932-1939-offsets-0049",
    "date": "1937-03",
    "date_precision": "month",
    "kind": "construction",
@@ -2340,7 +2439,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0048",
+   "id": "projects-1932-1939-offsets-0050",
    "date": "1937-04",
    "date_precision": "month",
    "kind": "construction",
@@ -2390,7 +2489,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0049",
+   "id": "projects-1932-1939-offsets-0051",
    "date": "1937-06",
    "date_precision": "month",
    "kind": "construction",
@@ -2439,7 +2538,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0050",
+   "id": "projects-1932-1939-offsets-0052",
    "date": "1937-11",
    "date_precision": "month",
    "kind": "construction",
@@ -2491,7 +2590,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0051",
+   "id": "projects-1932-1939-offsets-0053",
    "date": "1937-12",
    "date_precision": "month",
    "kind": "construction",
@@ -2540,7 +2639,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0052",
+   "id": "projects-1932-1939-offsets-0054",
    "date": "1937-12",
    "date_precision": "month",
    "kind": "construction",
@@ -2589,7 +2688,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0053",
+   "id": "projects-1932-1939-offsets-0055",
    "date": "1938-01",
    "date_precision": "month",
    "kind": "construction",
@@ -2638,7 +2737,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0054",
+   "id": "projects-1932-1939-offsets-0056",
    "date": "1938-02",
    "date_precision": "month",
    "kind": "construction",
@@ -2687,7 +2786,57 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0055",
+   "id": "projects-1932-1939-offsets-0057",
+   "date": "1938-03",
+   "date_precision": "month",
+   "kind": "construction",
+   "street_name": "STOCKTON",
+   "address_as_written": "W Stockton St. 40 S Bush St. Addition of 8-story Class B annex addition to apartment house.",
+   "extra": {
+    "item": "pacificconstruct2139asso",
+    "report_date": "1938-03-07",
+    "pos": 2386324,
+    "status": "Contract Awarded",
+    "corner_entry": {
+     "id": "x4321",
+     "a": "STOCKTON",
+     "b": "BUSH",
+     "dir": "S",
+     "offset": 40,
+     "side": "W",
+     "built_by": 1938
+    },
+    "placed_apn": "0285003",
+    "cross_street_name": "BUSH",
+    "side": "W",
+    "direction": "S",
+    "offset_ft": 40
+   },
+   "citation": {
+    "label": "Pacific Constructor, March 1938",
+    "url": "https://archive.org/details/pacificconstruct2139asso",
+    "corpus_path": "research/corpora/pacific-constructor/pacificconstruct2139asso.txt",
+    "locator": "issue of 1938-03-07, offset 2386324"
+   },
+   "raw": {
+    "text": "APARTMENT ADDN. Cost, $40000 SAN FRANCISCO. W Stockton St. 40 S Bush St. Addition of 8-story Class B annex addition to apartment house. Architect — Geo. W. Travis, 604 Mission Street. Contractor — John Bush, 1349 Clayton Street. To."
+   },
+   "description": "George W. Travis designed an eight-storey Class B annex to the apartment house here; John Bush took the contract.",
+   "confidence": "medium",
+   "resolution": {
+    "status": "resolved",
+    "apn": "0285003",
+    "path": "/san-francisco/chinatown/stockton-street/423/",
+    "method": "corner.py --batch: W side of STOCKTON, 40 ft S of BUSH; the one lot whose measured frontage starts within 4 ft of the offset (41-139 ft), on the stated side by centroid and centreline, with roll year 1911 no later than the report (423 STOCKTON ST).",
+    "by_hand": true,
+    "checked_on": "2026-11-29"
+   },
+   "publish": {
+    "status": "published"
+   }
+  },
+  {
+   "id": "projects-1932-1939-offsets-0058",
    "date": "1938-03",
    "date_precision": "month",
    "kind": "construction",
@@ -2737,7 +2886,7 @@
    }
   },
   {
-   "id": "projects-1932-1939-offsets-0056",
+   "id": "projects-1932-1939-offsets-0059",
    "date": "1938-07",
    "date_precision": "month",
    "kind": "construction",

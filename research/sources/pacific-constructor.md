@@ -94,7 +94,11 @@
   one lot passing the frontage, side, centreline and roll-year tests. 7 of
   those are on pages and were published (H. C. Baumann's 14th Street
   apartments and Chestnut Street market, John J. Foley's Sacred Heart convent,
-  and four contractor credits); the other 49 are held for a page. Last, the
+  and four contractor credits); the other 49 are held for a page. The
+  17 alterations given by an offset, run the same way with `built_by`, added
+  George W. Travis's eight-storey annex to the Natalia Apartments (423
+  Stockton) and a fire repair at 2417 Harrison, with one more held: 9
+  published, 50 held. `corner.py --retest` passes all 9. Last, the
   corner-quadrant reports for new buildings ("NE cor. Sacramento St. and
   Presidio Ave."): 108 corners through `corner.py --batch` with `quad`, year
   and storeys; 9 had a lot passing, of which only Earle Bertz's store at 3296
