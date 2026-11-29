@@ -1,0 +1,89 @@
+# sf-municipal-record — *Municipal Record*, the city's weekly (primary)
+
+> **Research dossier.** Rules: [../AGENTS.md](../AGENTS.md) · traps:
+> [../LESSONS.md](../LESSONS.md) · register:
+> [../SOURCES.md](../SOURCES.md) · cited on pages by the source id
+> `sf-municipal-record-<issue date>`, e.g. `sf-municipal-record-1920-04-22`.
+>
+> - **Kind:** municipal weekly (scanned volumes, Internet Archive OCR) · **Tier:** primary · **Status:** open
+> - **Search-invisibility:** high — 18 volumes of about 3.5 MB of OCR text each, reachable only item by item; nothing indexes a building in them.
+> - **Coverage:** the Board of Supervisors' garage, filling-station and parking-station permits on final passage, 1910-1925 (18 volumes), read; everything else unread.
+> - **Local corpus:** `research/corpora/sf-municipal-record/` (IA `_djvu.txt`, one file per volume)
+>
+> Update this dossier at the end of every pass — the `Verified:` line, the
+> coverage note, and anything the pass learned about getting at the source.
+
+- **What:** The *Municipal Record*, a weekly the City and County of San
+  Francisco published from 1908 to the 1930s: each Thursday issue digests the
+  Board of Supervisors' Monday meeting, the Board of Public Works, the Board of
+  Education and the other commissions, with reports and tables. For buildings
+  the useful part is the Supervisors' permit lists ("Supervisors Act on
+  Petitions for Permits", later "Action on Permits"), which name the permittee
+  and the premises for public garages, automobile supply stations (filling
+  stations), automobile parking stations, laundries, boilers, oil-storage tanks,
+  stables and furnaces. It fills the years the Board's own Journal of
+  Proceedings is missing from the Internet Archive (vols 3-20, 1908-1925; see
+  [sf-supervisors-journal](sf-supervisors-journal.md), whose 1926-31 garage
+  permits are the same series).
+- **Where:** Internet Archive, San Francisco Public Library collection
+  `sanfranciscopubliclibrary`. Items `municipalrecordc119081909sanf` and
+  `municipalrecordc219081909sanf` (1908-09), `municipalrecordc19103sanf` to
+  `municipalrecordc191710sanf` (1910-1917, vols 3-10),
+  `municipalrecord111918sanf`, `municipalrecord121919sanf`,
+  `municipalrecordc192013sanf`, `municipalrecord141921sanf`,
+  `municipalrecord151922sanf`, `municipalrecord161923sanf`,
+  `municipalrecordc192417sanf` and `municipalrecord1819sanf` (1918-1925). Later
+  years are `sanfranciscomuni…` items titled *San Francisco Municipal Record*
+  (1929-1937), unread. Download `https://archive.org/download/<id>/<id>_djvu.txt`;
+  cite `https://archive.org/details/<id>`.
+- **How to get at it:** `/mnt/project-files/municipal-record/`: `permits.py`
+  reads every "Permits Granted and Finally Passed" / "Final Passage" list (up
+  to the next "Referred", "Denied", "Passed to Print" or capitalised heading),
+  splits it at its kind headings ("Public Garage —", "Automobile Supply —") and
+  writes one row per entry, dated by the nearest preceding Thursday issue
+  heading; `mk.py` groups the rows by site and use and writes the findings;
+  `resolve_eas.py fetch/apply` places the numbered addresses; `corner.py
+  --batch --json` with `built_by` set to the permit year tests the corners and
+  offsets; `place.py` applies the corner rule (nearest parcel on the quadrant,
+  within 80 ft and 25 ft nearer than the next) and the offset rule (exactly one
+  parcel on the record's side beginning within 4 ft of the printed offset);
+  `publish.py --write` with `MR_PR` puts them on the pages.
+- **What is actually usable:** One fact per site and use, the earliest grant:
+  "The Board of Supervisors granted a permit to operate a public garage here."
+  A transfer reads "was operating here by this date". Example entry, issue of
+  18 March 1920: "Permits Granted and Finally Passed. Public Garage — California Motor
+  Sales Co., at 1825 Sacramento street; also to store 600 gallons of gasoline."
+  About a third give a street number, a third a corner, a third an offset along
+  a block face.
+- **Cautions:**
+  - The lists come in three stages a week apart: referred to committee,
+    recommended and passed to print, granted and finally passed. Only the last
+    is a grant; denials and referrals are left out.
+  - OCR breaks the kind headings ("S^abJes—" for "Stables—"); a broken heading
+    once let a run of stable permits inherit the automobile-supply heading
+    above it. The heading pattern accepts any non-space run, and an entry that
+    mentions horses or cows is dropped.
+  - The issue is dated Thursday; the meeting it reports is the Monday before.
+    The finding is dated to the issue.
+  - Permit grants to an existing building say nothing about when it was built;
+    the corner and offset tests take any roll year up to the permit's.
+- **People:** permittees are mostly individuals and are left out; a firm
+  (Standard Oil Company, Union Oil Company, a "… Garage" or "… Motor Co.") is
+  named. Laundry and stable permits name private people almost without
+  exception and were not extracted.
+- **Citation label:** "Municipal Record (San Francisco), March 18, 1920" with the
+  item URL.
+- **Coverage:** permits of 1910-1925 read for garages, supply stations and
+  parking stations (`permits-1908-1925`). Not read: the laundry, boiler,
+  oil-tank, stable and furnace permits; the Board of Public Works and Board of
+  Education digests (school and firehouse contracts, which may overlap
+  `sf-municipal-reports`); the 1929-1937 *San Francisco Municipal Record*.
+
+- **Verified:** 2026-11-29 (18 volumes, 1908-1925: 363 sites with a garage,
+  supply-station or parking-station grant on final passage → 45 published
+  on pages, 18 held for a page, the rest unplaced: about a third give a
+  corner, which places only when one parcel standing by then is clearly
+  nearest the crossing, and many numbered addresses are numbers the city no
+  longer has. Learned: the offset rule finds the garages SF Planning still
+  names (the Butterick Garage at 840 Sutter, the State Garage at 818
+  Leavenworth), and the heading-carry trap above.)
