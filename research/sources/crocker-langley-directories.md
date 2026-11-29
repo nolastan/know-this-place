@@ -7,7 +7,7 @@
 >
 > - **Kind:** annual city directory (scanned, Internet Archive OCR) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one 12 MB OCR file per year; nothing indexes it by address.
-> - **Coverage:** 1915 (year ending June 1915) classified Apartment Houses and Hotels lists read: 189 names placed. 1926 and 1929 lists read against each other: 39 more; 1920 and 1922 the same way: 36 more; Polk's 1935 and 1937: 93 more; 1941 and 1943: 35 more; 1910 and 1912: 14 more.
+> - **Coverage:** 1915 (year ending June 1915) classified Apartment Houses and Hotels lists read: 189 names placed. 1926 and 1929 lists read against each other: 39 more; 1920 and 1922 the same way: 36 more; Polk's 1935 and 1937: 93 more; 1941 and 1943: 35 more; 1910 and 1912: 14 more; 1945-46 and 1948-49: 38 more.
 > - **Local corpus:** `research/corpora/crocker-langley-directories/` (IA `_djvu.txt`, gitignored)
 
 - **What:** the annual San Francisco directory (Crocker-Langley to 1929,
@@ -38,6 +38,7 @@
 - **1935 and 1937:** `parse4.py` and `curate4.py` (`polkscrockerlang1935dire`, `polkscrockerlang1937dire`; the list is headed Apartment Buildings), on buildings dated 1934 or earlier: 548 agree, 101 new, 93 kept after reading.
 - **1941 and 1943:** `parse5.py` and `curate5.py` (`polkscrockerlang1941dire`, `polkscrockerlang1943dire`), on buildings dated 1940 or earlier: 386 agree, 47 new, 35 kept after reading. Names already on a page with "St." (from 1935) are now matched with or without the point.
 - **1910 and 1912:** `parse6.py` and `curate6.py` (`crockerlangleysa1910sanf`, `crockerlangleysa1912sanfrich`; Apartment Houses from about line 514,590 and 511,075, Hotels 549,522 and 549,094), on buildings dated 1909 or earlier: 227 agree, but most were already on their pages from 1915; 14 new.
+- **1945-46 and 1948-49:** `parse7.py` and `curate7.py` (`polkscrockerlang194546dire`, `polkscrockerlang194849dire`), on buildings dated 1944 or earlier: 518 agree, 50 new, 38 kept; spelling variants of a name already on the page (Penreth for Penreath, Lolo Bell) dropped.
 - **Next:** other years (1910, 1920, 1926, 1935) for the same two lists,
   which would date name changes; the office-building list.
-- **Verified:** 2026-11-29 (189 apartment-house and hotel names on 189 pages from 1915; 39 more from 1926-29 36 from 1920-22 93 from 1935-37 35 from 1941-43 and 14 from 1910-12.)
+- **Verified:** 2026-11-29 (189 apartment-house and hotel names on 189 pages from 1915; 39 more from 1926-29 36 from 1920-22 93 from 1935-37 35 from 1941-43 14 from 1910-12 and 38 from 1945-49.)
