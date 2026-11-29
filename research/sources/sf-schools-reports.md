@@ -7,7 +7,7 @@
 >
 > - **Kind:** annual reports of the Superintendent / Board of Education (scanned volumes, Internet Archive OCR) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one OCR file per volume, reachable only item by item.
-> - **Coverage:** 1924-25 to 1928-29 and 1929-30 to 1930-31 read; 1936, 1947-55 and 1955-67 skimmed for building sections (little that is new); 1854-1917 downloaded, unread.
+> - **Coverage:** 1924-25 to 1928-29 and 1929-30 to 1930-31 read; 1936, 1947-55 and 1955-67 skimmed for building sections (little that is new); 1904-1917 volume: the 1908-09 list of schools lost in April 1906 read (5 site-history facts on 4 pages, batch `losses-1906`); the rest of 1854-1917 downloaded, unread.
 > - **Local corpus:** `research/corpora/sf-schools-reports/` (IA `_djvu.txt`, 48 items)
 
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -68,3 +68,4 @@
   Report* lists the 35 projects of the 1948 bond program with locations but no
   architects or costs; the 1955-67 reports give project status tables. None
   of those three was worth a pass.
+- **1906 losses (2026-11-29):** the 1908-09 report, inside `annualreporto19041917sanf` (about line 23600), lists the 30 school buildings destroyed by the fire or damaged by the earthquake, each with block, construction, year and cost. Only blocks that are still the same school's lot are placed (Jean Parker's synagogue-turned-school, Hancock 1866, Adams 1875, Girls' High 1892 and its razing). The list gives blocks, not lots: leave entries whose school moved or whose corner is not given.
