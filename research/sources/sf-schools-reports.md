@@ -1,0 +1,63 @@
+# sf-schools-reports — Annual Reports of the San Francisco public schools (primary)
+
+> **Research dossier.** Rules: [../AGENTS.md](../AGENTS.md) · traps:
+> [../LESSONS.md](../LESSONS.md) · register:
+> [../SOURCES.md](../SOURCES.md) · cited on pages by the source id
+> `sf-schools-reports-<year the fiscal year ends>`, e.g. `sf-schools-reports-1926`.
+>
+> - **Kind:** annual reports of the Superintendent / Board of Education (scanned volumes, Internet Archive OCR) · **Tier:** primary · **Status:** open
+> - **Search-invisibility:** high — one OCR file per volume, reachable only item by item.
+> - **Coverage:** 1924-25 to 1928-29 read (one volume); 1854-1917, 1930, 1936, 1947-55 and 1955-67 downloaded, unread.
+> - **Local corpus:** `research/corpora/sf-schools-reports/` (IA `_djvu.txt`, 48 items)
+
+> Update this dossier at the end of every pass — the `Verified:` line, the
+> coverage note, and anything the pass learned about getting at the source.
+
+- **What:** The annual reports of the San Francisco public schools: the
+  Superintendent of Public Schools' reports (1858-1891), the *Annual Report
+  of the Public Schools of the City and County of San Francisco* (1892-1929),
+  the superintendent's reports of 1930 and 1936, the *School Progress Report*
+  1947-55 and the *Report of the San Francisco Public Schools* 1955-67. For
+  buildings, the useful parts are the yearly lists of new school buildings:
+  before 1906 with contractor, Board of Education architect (Thomas J. Welsh
+  in the 1880s), contract price and acceptance and dedication dates; in
+  1924-26 the Bureau of Architecture's own report, reprinted, with every
+  contract let, its cost and a description of the building; in 1926-29 the
+  buildings completed and begun with their costs.
+- **Where:** Internet Archive, SFPL collection: `annualreportofsu<year>sanf`
+  (1858-1891), `annualreportofpu<year>sanf` (1892-96),
+  `annualreporto18971903sanf`, `annualreporto19041917sanf`,
+  `annualreporto19241929sanf`, `sanfranciscopubl1930sanf`,
+  `sanfranciscopubl1936sanf`, `schoolprogressre1947sanf`,
+  `reportofsanfran<years>sanf` (1955-67). Download
+  `https://archive.org/download/<id>/<id>_djvu.txt`; cite
+  `https://archive.org/details/<id>`.
+- **How to get at it:** grep the volume for "BUREAU OF ARCHITECTURE",
+  "contracts were awarded", "Buildings Completed", "Projects Begun", and
+  (pre-1906) "erected during the year" and "contract price"; read the section
+  by hand. `/mnt/project-files/sf-schools-bulletin/curate_reports.py` writes
+  the findings and page entries.
+- **What is actually usable:** "Alamo School: Location: Clement Street
+  between 22nd and 23rd Avenues; elementary school of twenty-four (24) class
+  rooms … faced with brick and ornamented with architectural terra cotta"
+  with the contract price; completion costs by fiscal year.
+- **Cautions:**
+  - Dates are fiscal years (July-June). Date a fact to the year the fiscal
+    year ends, with the fiscal year in the text.
+  - Several 1920s schools have since moved or been renamed (Douglas-Everett
+    opened as Sanchez; Le Conte is now Leonard R. Flynn; the 1925 Francis
+    Scott Key addition was on the old site between Irving and Judah). Place
+    by the bounding streets the report gives, not by today's school name.
+  - Teachers and principals are named throughout and are left out.
+  - The pre-1906 sites are mostly no longer schools; placing them needs the
+    parcel the street description fits, and most will have no page.
+- **Citation label:** "Annual Report of the Public Schools of San Francisco,
+  fiscal year 1925-26" with the item URL and the section in the locator.
+
+- **Verified:** 2026-11-29 (1924-29 volume: 28 findings, 24 published on
+  20 pages, 4 held (Cabrillo, Hawthorne, Guadalupe annex, E. R. Taylor).
+  They include the contracts for the High School of Commerce wings, the
+  new Mission High School, Galileo's additional units with their observatory
+  dome, Alamo, Le Conte, Alvarado, Lafayette, Edison, West Portal and the
+  Douglas-Everett (Sanchez) school, and the Commerce athletic field on the
+  block where Davies Symphony Hall now stands.)
