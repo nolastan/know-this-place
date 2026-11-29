@@ -7,7 +7,7 @@
 >
 > - **Kind:** department history and consultant's station study (scanned, Internet Archive OCR) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — scanned city reports in the SFPL collection.
-> - **Coverage:** the 1967 *Historical Review, 1849-1967* and the 1969 Gage-Babcock station study read whole. The Board of Fire Commissioners' annual reports 1869-1901 (IA `annualreportofbo<year>sanf`, `reportofboardoff<year>sanf`) are unread.
+> - **Coverage:** the 1967 *Historical Review, 1849-1967* and the 1969 Gage-Babcock station study read whole. The Board of Fire Commissioners' annual reports 1869-1901 (IA `annualreportofbo<year>sanf`, `reportofboardoff<year>sanf`) are unread except for the 1899-1901 company rosters, which give each company's house by number: batch `company-quarters-1899-1901`, 3 facts (Engine 2 at 410 Bush and Truck 8 at 38 Bluxome as site history, Engine 24 at 449 Douglass); scripts `/mnt/project-files/sffd-houses.py`, `sffd-houses-curate.py` (env `FD_PR`).
 > - **Local corpus:** `research/corpora/sffd-reports/` (IA `_djvu.txt`)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
