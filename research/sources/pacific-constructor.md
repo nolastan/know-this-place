@@ -94,4 +94,9 @@
   one lot passing the frontage, side, centreline and roll-year tests. 7 of
   those are on pages and were published (H. C. Baumann's 14th Street
   apartments and Chestnut Street market, John J. Foley's Sacred Heart convent,
-  and four contractor credits); the other 49 are held for a page.
+  and four contractor credits); the other 49 are held for a page. Last, the
+  corner-quadrant reports for new buildings ("NE cor. Sacramento St. and
+  Presidio Ave."): 108 corners through `corner.py --batch` with `quad`, year
+  and storeys; 9 had a lot passing, of which only Earle Bertz's store at 3296
+  Sacramento (lot 3,492 sq ft against the report's 35 by 100) was new and on
+  a page. It went into the named batch, now 67 on 60 pages.
