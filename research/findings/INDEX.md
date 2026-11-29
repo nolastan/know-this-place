@@ -346,7 +346,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-library-commission-minutes/branch-libraries-1954-1974.json` | 27 | 39 KB | 1954–1973 | 23 | 23 | `japantown`, `sunset-parkside`, `west-of-twin-peaks` +5 |
 | `sf-library-commission-minutes/branch-libraries-1975-1997.json` | 22 | 31 KB | 1976–1997 | 22 | 22 | `bernal-heights`, `chinatown`, `haight-ashbury` +7 |
 | `sf-library-commission-minutes/branch-libraries-2002-2010.json` | 14 | 20 KB | 2002–2010 | 14 | 14 | `inner-richmond`, `outer-mission`, `west-of-twin-peaks` +10 |
-| `sf-municipal-record/permits-1908-1925.json` | 363 | 508 KB | 1910–1926 | 45 | 45 | `tenderloin`, `nob-hill`, `mission` +15 |
+| `sf-municipal-record/permits-1908-1925.json` | 363 | 510 KB | 1910–1926 | 45 | 45 | `tenderloin`, `nob-hill`, `mission` +15 |
 | `sf-municipal-record/public-buildings-1909-1924.json` | 26 | 40 KB | 1909–1924 | 26 | 26 | `mission`, `russian-hill`, `potrero-hill` +11 |
 | `sf-municipal-record/public-buildings-1929-1937.json` | 10 | 18 KB | 1914–1932 | 10 | 10 | `tenderloin`, `portola`, `marina` +3 |
 | `sf-municipal-reports/bond-accounts-1913-1914.json` | 6 | 10 KB | 1914 | 5 | 5 | `inner-sunset`, `noe-valley`, `chinatown` +2 |
