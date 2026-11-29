@@ -3679,3 +3679,12 @@ procedure is in [RUNBOOK.md](RUNBOOK.md).
   record also measures the lot, the measurement wins: the roster's "38
   Bluxome" is today's 36. (2026-11-29,
   [sources/sffd-reports.md](sources/sffd-reports.md))
+- **Minutes are read by their headings first.** A commission's minutes run
+  to tens of thousands of lines a year, mostly people talking; the
+  resolutions are the facts. Extract every `RESOLUTION NO.` heading with its
+  title, filter the titles for building words (demolish, construct,
+  acquire, dispose, name, fire, earthquake), and read only those bodies:
+  50 volumes of Housing Authority minutes became 2,314 headings, 182 bodies
+  and 19 facts in one sitting. Take the adoption date from the resolution
+  itself — the nearest meeting header can be the next meeting's. (2026-11-29,
+  [sources/sf-housing-authority.md](sources/sf-housing-authority.md))
