@@ -81,3 +81,10 @@
   the William Taylor Hotel, the Federal Building's $2,513,000 contract, the
   Grace Cathedral nave bays, the Japanese Y.M.C.A. and Buddhist church, and
   school contracts (Sunshine, Francis Scott Key, St. Emydius, St. Philip's).
+  A third look the same day took the 58 corner reports of $10,000 or more for
+  non-house work that the second pass had not placed, and ran `corner.py` on
+  each: 6 more placed (the Haight Theatre remodel, then on the Straight
+  Theater's lot; the Venetian Bakery; the Portalhurst church; the Flood
+  Building; the St. Francis's Mural Room; the Richmond Masonic hall), making
+  66 on 59 pages. The rest are Marina and Richmond apartments on lots with no
+  page, or corners where no lot matched the roll year and storeys.
