@@ -7,7 +7,7 @@
 >
 > - **Kind:** city department annual reports (scanned, Internet Archive OCR) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — 1 MB OCR files in the SFPL collection; the completion dates and costs of individual city buildings are not online elsewhere.
-> - **Coverage:** Bureau of Architecture sections of the 1948-1974 items read for new buildings, reconstructions and the larger remodellings (the 1960s and 1970s narratives through a sentence filter, `sentences.py`); 45 facts on 43 pages.
+> - **Coverage:** Bureau of Architecture sections of the 1948-1974 items read for new buildings, reconstructions and the larger remodellings (the 1960s and 1970s narratives through a sentence filter, `sentences.py`); 53 facts on 49 pages.
 > - **Local corpus:** `research/corpora/dpw-annual-reports/` (IA `_djvu.txt`, gitignored)
 
 - **What:** the yearly report of the San Francisco Department of Public
@@ -32,7 +32,7 @@
   before adding, so it can be rerun.
 - **Cautions:** the OCR splits table columns, so amounts and dates can land
   far from their names; pair them only where a subtotal checks (the 1957
-  firehouse table sums exactly). Tables reclassify: 1325 Leavenworth is a
+  firehouse table sums exactly). The 1956 school bond table of June 1962 counts Clarendon and Jose Ortega schools complete a year before they were dedicated, so those were left out. Tables reclassify: 1325 Leavenworth is a
   reconstruction in 1957 and a new firehouse in 1958 and 1959. A "Completion
   Date" on a card can be a projection (Spring 1971 in a 1969 report); keep
   only dates the report could have known. Most of the appendix is repairs,
@@ -49,7 +49,7 @@
   Jessie); the 1962-77 volumes beyond their firehouse tables (school bond
   status, hospital and Laguna Honda jobs, the 1969, 1972 and 1973 cards);
   the 1944 volume; the Bureau of Engineering reports.
-- **Verified:** 2026-11-29 (45 facts on 43 pages: completion dates and costs
+- **Verified:** 2026-11-29 (53 facts on 49 pages: completion dates and costs
   of the 1952 bond's new firehouses, 23 December 1955 to 1961, and its eleven
   reconstructions; the 1964 bond's Engine 28 and 43 houses; Engine 36's 1973
   station; the Sansome Street house that replaced Drumm Street; the Parkside
