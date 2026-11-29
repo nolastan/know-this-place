@@ -3668,3 +3668,14 @@ procedure is in [RUNBOOK.md](RUNBOOK.md).
   of an entry already on the page, a storey or unit count the roll
   contradicts. *A held row's description is a parse, not a reading; never
   publish one on its parse.* (2026-11-28)
+- **The 1909 renumbering was not the only one, and a city's own roster
+  shows it.** The fire department's rosters moved Pacific Avenue 1616→1648 and
+  Oak 1120→1152 between 1895 and 1899, with smaller shifts on McAllister,
+  Post, Bush and California — and the 1899 numbers are today's. A run with a
+  serial source that lists the same institution every year (fire companies,
+  schools, churches, post offices) can **date a renumbering by watching one
+  occupant's number change**, and can trust a pre-1909 number only from the
+  first year it matches a building other sources identify. And where the
+  record also measures the lot, the measurement wins: the roster's "38
+  Bluxome" is today's 36. (2026-11-29,
+  [sources/sffd-reports.md](sources/sffd-reports.md))
