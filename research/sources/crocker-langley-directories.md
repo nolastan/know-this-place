@@ -1,0 +1,38 @@
+# crocker-langley-directories — Crocker-Langley San Francisco city directories (primary)
+
+> **Research dossier.** Rules: [../AGENTS.md](../AGENTS.md) · traps:
+> [../LESSONS.md](../LESSONS.md) · register:
+> [../SOURCES.md](../SOURCES.md) · cited on pages by the source id
+> `crocker-langley-<year>`, e.g. `crocker-langley-1915`.
+>
+> - **Kind:** annual city directory (scanned, Internet Archive OCR) · **Tier:** primary · **Status:** open
+> - **Search-invisibility:** high — one 12 MB OCR file per year; nothing indexes it by address.
+> - **Coverage:** 1915 (year ending June 1915) classified Apartment Houses and Hotels lists read: 189 names placed.
+> - **Local corpus:** `research/corpora/crocker-langley-directories/` (IA `_djvu.txt`, gitignored)
+
+- **What:** the annual San Francisco directory (Crocker-Langley to 1929,
+  then Polk's Crocker-Langley to the 1950s): an alphabetical list of
+  residents and firms and a classified business section. Residents are
+  people and barred. What a building page can use is the classified lists
+  that name buildings: **Apartment Houses** and **Hotels** (name, number,
+  street), and office buildings.
+- **Items:** about 50 years on the Internet Archive, e.g.
+  `crockerlangleysa0000unse_s4a3` (1915), `crockerlangleysa1910sanf`,
+  `crockerlangleysa1926sanf`, `polkscrockerlang1935dire`. Search
+  `title:(crocker-langley) AND title:(san francisco)`.
+- **Method (1915):** `/mnt/project-files/crocker-langley/parse.py` cuts the
+  two lists by line range (Apartment Houses from about line 708,221,
+  Hotels from 750,895 in the 1915 OCR), parses `Name, number street`, maps
+  the street to the repo's street directories and keeps exact number
+  matches; `curate.py` keeps those whose roll year is 1914 or earlier and
+  whose page does not already carry the name, as "In 1915 the building was
+  an apartment house called the Aberdeen."
+- **Cautions:** the directory for the year ending June 1915 was canvassed in
+  1914, so a building the roll dates 1915 may postdate the listing; leave
+  it. OCR garbles some names (Driscoil, Haleyon, Treylclay); fix only the
+  obvious, drop the rest. Some addresses carry two names in one list (550
+  Fell, 2044 Mission): drop both. Only the page's own number matches; an
+  entry at another number on the same parcel is missed.
+- **Next:** other years (1910, 1920, 1926, 1935) for the same two lists,
+  which would date name changes; the office-building list.
+- **Verified:** 2026-11-29 (189 apartment-house and hotel names on 189 pages.)
