@@ -240,7 +240,7 @@ sit in — the three it touched most, and how many in all.
 | `nrhp-nominations/uptown-tenderloin-notable-residents.json` | 9 | 18 KB | 1878–1969 | 9 | 9 | `tenderloin`, `nob-hill` |
 | `nrhp-nominations/uptown-tenderloin-section8.json` | 10 | 21 KB | 1902–1925 | 8 | 7 | `tenderloin`, `south-of-market` |
 | `pacific-constructor/projects-1932-1939-named.json` | 77 | 128 KB | 1932–1938 | 77 | 77 | `nob-hill`, `tenderloin`, `south-of-market` +27 |
-| `pacific-constructor/projects-1932-1939-offsets.json` | 56 | 95 KB | 1933–1938 | 7 | 7 | `mission`, `south-of-market`, `hayes-valley` +2 |
+| `pacific-constructor/projects-1932-1939-offsets.json` | 56 | 103 KB | 1933–1938 | 7 | 7 | `mission`, `south-of-market`, `hayes-valley` +2 |
 | `pacific-constructor/projects-1932-1939.json` | 51 | 84 KB | 1932–1938 | 51 | 51 | `pacific-heights`, `financial-district`, `nob-hill` +15 |
 | `sf-art-commission-minutes/art-commission-1932-1948.json` | 11 | 19 KB | 1934–1947 | 11 | 11 | `sunset-parkside`, `glen-park`, `marina` +7 |
 | `sf-art-commission-minutes/art-commission-1949-1959.json` | 31 | 55 KB | 1949–1959 | 31 | 31 | `hayes-valley`, `sunset-parkside`, `bayview-hunters-point` +19 |
