@@ -7,7 +7,7 @@
 >
 > - **Kind:** municipal weekly (scanned volumes, Internet Archive OCR) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — 18 volumes of about 3.5 MB of OCR text each, reachable only item by item; nothing indexes a building in them.
-> - **Coverage:** the Board of Supervisors' garage, filling-station and parking-station permits on final passage, 1910-1925 (18 volumes), read; everything else unread.
+> - **Coverage:** the Board of Supervisors' garage, filling-station and parking-station permits on final passage, 1910-1925 (18 volumes), read; public-building dedications, cornerstones, contracts and acceptances 1909-1924 swept (154 windows); everything else unread.
 > - **Local corpus:** `research/corpora/sf-municipal-record/` (IA `_djvu.txt`, one file per volume)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -77,7 +77,11 @@
   parking stations (`permits-1908-1925`). Not read: the laundry, boiler,
   oil-tank, stable and furnace permits; the Board of Public Works and Board of
   Education digests (school and firehouse contracts, which may overlap
-  `sf-municipal-reports`); the 1929-1937 *San Francisco Municipal Record*.
+  `sf-municipal-reports`); the 1929-1937 *San Francisco Municipal Record*. Public buildings
+  (`public-buildings-1909-1924`): a regex sweep for a named school, library,
+  firehouse, police station or hospital within reach of "dedicated", "corner
+  stone", "contract awarded" or "accepted"; the weekly Board of Public Works
+  construction-progress reports (1914-25) were read only for completed-and-accepted entries.
 
 - **Verified:** 2026-11-29 (18 volumes, 1908-1925: 363 sites with a garage,
   supply-station or parking-station grant on final passage → 45 published
@@ -87,3 +91,14 @@
   longer has. Learned: the offset rule finds the garages SF Planning still
   names (the Butterick Garage at 840 Sutter, the State Garage at 818
   Leavenworth), and the heading-carry trap above.)
+- **Verified:** 2026-11-29 (public buildings, 1909-1924: 154 event windows
+  read, plus the completed-and-accepted entries of the monthly
+  construction reports → 26 facts on 19 pages, the ones new to a page that exists: the old
+  Main Library's cornerstone (22 April 1916) and dedication (15 February
+  1917), the San Francisco Hospital's cornerstone and dedication, Lowell,
+  Patrick Henry, Fairmount, Jefferson, Galileo and Argonne schools, Engine
+  House No. 28, the Noe Valley and Park branch libraries, Pacific Heights School. Learned: Thursday
+  headers are often missing from the OCR, so date an item by the page
+  numbers and the "week ended" statistics around it, not by the nearest
+  header; an announcement of a coming "Sunday" dates to that Sunday. One
+  issue prints the Main Library's architect as "Pelham" for Kelham.)
