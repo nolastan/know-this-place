@@ -7,7 +7,7 @@
 >
 > - **Kind:** city department annual reports (scanned, Internet Archive OCR) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — 1 MB OCR files in the SFPL collection; the completion dates and costs of individual city buildings are not online elsewhere.
-> - **Coverage:** Bureau of Architecture sections of the 1948, 1951, 1955, 1959, 1967, 1970, 1973 and 1974 items read for new buildings, reconstructions and the larger remodellings; 34 facts on 32 pages.
+> - **Coverage:** Bureau of Architecture sections of the 1948-1974 items read for new buildings, reconstructions and the larger remodellings (the 1960s and 1970s narratives through a sentence filter, `sentences.py`); 45 facts on 43 pages.
 > - **Local corpus:** `research/corpora/dpw-annual-reports/` (IA `_djvu.txt`, gitignored)
 
 - **What:** the yearly report of the San Francisco Department of Public
@@ -38,13 +38,18 @@
   only dates the report could have known. Most of the appendix is repairs,
   painting and roofing; leave those. City staff named in the text are left
   out.
+- **1960s-70s narratives:** `sentences.py FILE START END` prints the
+  sentences of a volume's Bureau of Architecture section that report a
+  completion, opening, demolition or fire; the section runs from the first
+  "BUREAU OF ARCHITECTURE" heading to the next bureau. The 1974 item covers
+  fiscal 1974-75, `annualreportofd1973sanf_2` fiscal 1973-74.
 - **Left:** new buildings with no page (see the findings file's coverage
   note: 1948-bond schools such as Ulloa, Miraloma, Hillcrest and Sunnydale;
   firehouses at 676 Howard, 19th and Folsom, Drumm and Commercial, 446
   Jessie); the 1962-77 volumes beyond their firehouse tables (school bond
   status, hospital and Laguna Honda jobs, the 1969, 1972 and 1973 cards);
   the 1944 volume; the Bureau of Engineering reports.
-- **Verified:** 2026-11-29 (34 facts on 32 pages: completion dates and costs
+- **Verified:** 2026-11-29 (45 facts on 43 pages: completion dates and costs
   of the 1952 bond's new firehouses, 23 December 1955 to 1961, and its eleven
   reconstructions; the 1964 bond's Engine 28 and 43 houses; Engine 36's 1973
   station; the Sansome Street house that replaced Drumm Street; the Parkside
