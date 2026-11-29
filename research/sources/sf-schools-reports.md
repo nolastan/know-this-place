@@ -7,7 +7,7 @@
 >
 > - **Kind:** annual reports of the Superintendent / Board of Education (scanned volumes, Internet Archive OCR) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one OCR file per volume, reachable only item by item.
-> - **Coverage:** 1924-25 to 1928-29 read (one volume); 1854-1917, 1930, 1936, 1947-55 and 1955-67 downloaded, unread.
+> - **Coverage:** 1924-25 to 1928-29 and 1929-30 to 1930-31 read; 1936, 1947-55 and 1955-67 skimmed for building sections (little that is new); 1854-1917 downloaded, unread.
 > - **Local corpus:** `research/corpora/sf-schools-reports/` (IA `_djvu.txt`, 48 items)
 
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -60,4 +60,11 @@
   new Mission High School, Galileo's additional units with their observatory
   dome, Alamo, Le Conte, Alvarado, Lafayette, Edison, West Portal and the
   Douglas-Everett (Sanchez) school, and the Commerce athletic field on the
-  block where Davies Symphony Hall now stands.)
+  block where Davies Symphony Hall now stands.) Same day, the 1929-31
+  volume (`sanfranciscopubl1930sanf`): 6 published on 6 pages (Balboa's
+  second unit, Roosevelt's Indian-pattern brick and cost, Aptos, James Lick,
+  West Portal, Girls High's 1931 wing). The 1936 report is mostly the Sunshine
+  School controversy and Field Act repairs; the 1947-55 *School Progress
+  Report* lists the 35 projects of the 1948 bond program with locations but no
+  architects or costs; the 1955-67 reports give project status tables. None
+  of those three was worth a pass.
