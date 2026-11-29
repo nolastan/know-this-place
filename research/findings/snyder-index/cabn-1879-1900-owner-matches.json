@@ -1,0 +1,147 @@
+{
+ "source_id": "snyder-index",
+ "batch": "cabn-1879-1900-owner-matches",
+ "read_on": "2026-11-29",
+ "notes": "John William Snyder's Index of San Francisco Building, 1879-1900 (1973, 2 vols), which lists every 'Building Intelligence' contract in the California Architect & Building News (and its 1879-81 predecessors) under the architect's name, with type, location, owner and cost. 11,985 entries were parsed (parse.py). Locations are corners or 'near X' with no number and no lot size, and only 39 give a street number, so the corner rule cannot place them. Instead match.py looked for pages on the named streets with a roll year within three years whose text names the entry's owner: 146 hits, read by hand. Only entries where owner, building and architect all agree with the page are published; entries whose architect disagrees with the page (Gaughran House, Ohabai Shalome, the Kohl Building) were left out.",
+ "coverage": {
+  "unit": "entries",
+  "examined": 11985,
+  "mentions": 4,
+  "remaining": "The rest cannot be placed without a lot size or number: an architect attribution for a surviving Victorian needs the owner's name on the page or a parcel history from another source. The index is a ready list for any later pass that finds an original owner.",
+  "note": "Scripts in /mnt/project-files/snyder-index/ (parse.py, match.py, curate.py)."
+ },
+ "findings": [
+  {
+   "id": "cabn-1879-1900-owner-matches-0001",
+   "date": "1893-12-20",
+   "date_precision": "day",
+   "kind": "alteration",
+   "address_as_written": "Valencia near 23rd",
+   "description": "Contracts were let to designs by Michael J. Welsh for Martin Fragley's livery stable here: $2,467 for raising and moving a one-storey frame building and $1,200 for an addition to the frame stable.",
+   "extra": {
+    "cabn_citation": "CABN V.XIV, n.12, December 20, 1893, p.144",
+    "architect_heading": "Michael J. Welsh",
+    "item": "indexofsanfranci02snyd"
+   },
+   "citation": {
+    "label": "California Architect & Building News, December 20, 1893, as indexed in J. W. Snyder, Index of San Francisco Building, 1879-1900",
+    "url": "https://archive.org/details/indexofsanfranci02snyd",
+    "corpus_path": "research/corpora/snyder-index/indexofsanfranci02snyd.txt",
+    "locator": "under Michael J. Welsh: CABN V.XIV, n.12, December 20, 1893, p.144"
+   },
+   "raw": {
+    "text": "Raising & moving 1 story frame building, Valencia near 23rd. Martin Fragley. $2,467. Addition to frame stable, Valencia near 23rd. Martin Fragley $1,200."
+   },
+   "confidence": "high",
+   "resolution": {
+    "status": "resolved",
+    "apn": "3644003",
+    "path": "/san-francisco/mission/valencia-street/1220/",
+    "method": "Placed by name: the owner and building the entry names are the ones the page records, at that corner, and the page already credits Michael J. Welsh; the roll year agrees.",
+    "checked_on": "2026-11-29"
+   },
+   "publish": {
+    "status": "published"
+   }
+  },
+  {
+   "id": "cabn-1879-1900-owner-matches-0002",
+   "date": "1897-05-20",
+   "date_precision": "day",
+   "kind": "building contract",
+   "address_as_written": "Fillmore near Fell",
+   "description": "The contracts for the brick Sacred Heart Church, designed by Thomas J. Welsh for Archbishop Patrick W. Riordan, were let: $34,636 for the brick church, $8,230 for carpentry and glazing, $6,500 for ironwork, $4,569 for grading and concrete, $2,200 for slating and tinning and $508 for plumbing.",
+   "extra": {
+    "cabn_citation": "CABN V.XVIII, n.5, May 20, 1897, p.60",
+    "architect_heading": "Thomas J. Welsh",
+    "item": "indexofsanfranci02snyd"
+   },
+   "citation": {
+    "label": "California Architect & Building News, May 20, 1897, as indexed in J. W. Snyder, Index of San Francisco Building, 1879-1900",
+    "url": "https://archive.org/details/indexofsanfranci02snyd",
+    "corpus_path": "research/corpora/snyder-index/indexofsanfranci02snyd.txt",
+    "locator": "under Thomas J. Welsh: CABN V.XVIII, n.5, May 20, 1897, p.60"
+   },
+   "raw": {
+    "text": "Brick church, Fillmore near Fell, P.W. Riordan, $34,636. Carpenter work & glazing, Fillmore near Fell, P.W. Riordan, $8,230. Slating & tinning, $2,200. Iron work, $6,500. Grading & concrete work, $4,569. Plumbing, $508."
+   },
+   "confidence": "high",
+   "resolution": {
+    "status": "resolved",
+    "apn": "0828022",
+    "path": "/san-francisco/hayes-valley/fillmore-street/554/",
+    "method": "Placed by name: the owner and building the entry names are the ones the page records, at that corner, and the page already credits Thomas J. Welsh; the roll year agrees.",
+    "checked_on": "2026-11-29"
+   },
+   "publish": {
+    "status": "published"
+   }
+  },
+  {
+   "id": "cabn-1879-1900-owner-matches-0003",
+   "date": "1889-08-15",
+   "date_precision": "day",
+   "kind": "building contract",
+   "address_as_written": "McAllister & Jones",
+   "description": "The first contract for the Hibernia Bank, designed by Pissis & Moore, was let: its concrete foundation, at $6,000.",
+   "extra": {
+    "cabn_citation": "CABN V.X, n.8, August 15, 1889, p.116",
+    "architect_heading": "Pissis & Moore",
+    "item": "indexofsanfranci02snyd"
+   },
+   "citation": {
+    "label": "California Architect & Building News, August 15, 1889, as indexed in J. W. Snyder, Index of San Francisco Building, 1879-1900",
+    "url": "https://archive.org/details/indexofsanfranci02snyd",
+    "corpus_path": "research/corpora/snyder-index/indexofsanfranci02snyd.txt",
+    "locator": "under Pissis & Moore: CABN V.X, n.8, August 15, 1889, p.116"
+   },
+   "raw": {
+    "text": "Concrete foundation, McAllister & Jones, Hibernia Savings & Loan Society, $6,000."
+   },
+   "confidence": "high",
+   "resolution": {
+    "status": "resolved",
+    "apn": "0349003",
+    "path": "/san-francisco/tenderloin/jones-street/1/",
+    "method": "Placed by name: the owner and building the entry names are the ones the page records, at that corner, and the page already credits Pissis & Moore; the roll year agrees.",
+    "checked_on": "2026-11-29"
+   },
+   "publish": {
+    "status": "published"
+   }
+  },
+  {
+   "id": "cabn-1879-1900-owner-matches-0004",
+   "date": "1889-06-15",
+   "date_precision": "day",
+   "kind": "building contract",
+   "address_as_written": "corner Pierce & Pine",
+   "description": "The contract for the Old Ladies' Home, designed by A. Page Brown for Mary Ann Crocker, was let at $115,000.",
+   "extra": {
+    "cabn_citation": "CABN V.X, n.6, June 15, 1889, p.90",
+    "architect_heading": "Arthur Page Brown",
+    "item": "indexofsanfranci01snyd"
+   },
+   "citation": {
+    "label": "California Architect & Building News, June 15, 1889, as indexed in J. W. Snyder, Index of San Francisco Building, 1879-1900",
+    "url": "https://archive.org/details/indexofsanfranci01snyd",
+    "corpus_path": "research/corpora/snyder-index/indexofsanfranci01snyd.txt",
+    "locator": "under Arthur Page Brown: CABN V.X, n.6, June 15, 1889, p.90"
+   },
+   "raw": {
+    "text": "Building for Old Ladies' Home, corner Pierce & Pine, Mary Ann Crocker. $115,000."
+   },
+   "confidence": "high",
+   "resolution": {
+    "status": "resolved",
+    "apn": "0657037",
+    "path": "/san-francisco/pacific-heights/pine-street/2501/",
+    "method": "Placed by name: the owner and building the entry names are the ones the page records, at that corner, and the page already credits Arthur Page Brown; the roll year agrees.",
+    "checked_on": "2026-11-29"
+   },
+   "publish": {
+    "status": "published"
+   }
+  }
+ ]
+}
