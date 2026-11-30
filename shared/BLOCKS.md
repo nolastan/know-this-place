@@ -57,7 +57,7 @@ UPPERCASE = from this page's `data.json` / `shared/site-config.json`.
   </div>
 </div>
 <main> … COMPOSE BLOCKS … </main>
-<footer class="site-footer"> … sources · feedback-cta · colophon … </footer>
+<footer class="site-footer"> … sources · feedback-cta · colophon · land-ack … </footer>
 </body>
 </html>
 ```
@@ -90,7 +90,7 @@ and the site-wide indexes (`addresses.geojson`, `corpus.jsonl`) for AI agents;
 keep it in step if a field it names is renamed.
 
 The JSON-LD, the `<footer>`
-sources/feedback/colophon, and the **FEEDBACK_URL** are identical on every page
+sources/feedback/colophon/land acknowledgement, and the **FEEDBACK_URL** are identical on every page
 — `render_html` writes them from `data.json` and `shared/site-config.json`, so
 there is nothing to copy. `validate.py` enforces canonical, description,
 breadcrumb, footer, JSON-LD, the four icon links, and the prefilled feedback
