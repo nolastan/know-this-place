@@ -5,9 +5,9 @@
 > [../SOURCES.md](../SOURCES.md) · cited on pages by the source id
 > `sf-housing-authority-<IA item>`, e.g. `sf-housing-authority-roadtogoldenager1960hous`.
 >
-> - **Kind:** annual reports and commission minutes (scanned, Internet Archive OCR) · **Tier:** primary · **Status:** open
+> - **Kind:** annual reports and commission minutes (scanned, Internet Archive OCR) · **Tier:** primary · **Status:** done
 > - **Search-invisibility:** high — scanned SFPL government documents, no index by project or address.
-> - **Coverage:** annual reports 1939-43 (bound together) and the 1960 twentieth-anniversary report read. Annual reports 1944-46, the 1980s-90s executive director's reports and the commission minutes 1974-2005 (about 50 volumes) unread.
+> - **Coverage:** every annual report on IA (1st–8th, 1939–1947) and the 1960 report read; the Commission's minutes on IA (1963, 1974–2005: 50 volumes with text) read for their resolutions. Left: the routine modernization contracts (deliberately not taken), and the 1996–2001 years, which IA barely holds.
 > - **Local corpus:** `research/corpora/sf-housing-authority/` (IA `_djvu.txt`, one per item)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -54,4 +54,32 @@
   project number (`CAL 1-2`, `CAL 1-18(2)`), and the rest is budgets, travel and
   income limits. Low yield per volume; read only for demolitions and the HOPE VI
   rebuildings if returned to.
-- **Verified:** 2026-11-25 (annual reports 1939-43 and 1960 report read; 17 curated findings).
+- 2026-11-29 — annual reports 1944, 1945, 1947 (war housing at Hunters
+  Point, all temporary, no parcels) and the 2nd and 5th reports re-read for
+  the architects of projects not yet built: 2 findings
+  (`annual-reports-1940-1947`) — Merchant & Tantau for the first Bernal
+  Dwellings, Pflueger & Hobart for the first Hunters View, as site history.
+  The 5th report's project table also gives Glen Crags (Peugh & Page) and De
+  Haro Plaza (Stone & Rogers), never built.
+- 2026-11-29 — commission minutes, all 50 volumes with text: resolution
+  headings extracted mechanically (`RESOLUTION NO.` then the capitalised
+  title up to `WHEREAS`; the adoption date from `DATE ADOPTED`, else the
+  nearest meeting date, which can be a page off — use the year where the two
+  disagree), 2,314 of them; 182 matched demolition, construction,
+  acquisition, disposition, naming, fire or earthquake and were read in full.
+  19 facts on 10 pages (`minutes-1974-2005`): the 1976 offer for the
+  International Hotel and the 1979 abandonment of its taking; 951 Eddy's
+  acquisition, the 1995 St. Paulus fire and its rebuilding; Clementina
+  Towers' earthquake repair; the 1982 Alice Griffith demolitions; the
+  Valencia Gardens Bufano conservation and HOPE VI rebuilding; Bernal
+  Dwellings' and Yerba Buena Plaza East's HOPE VI grants and architects;
+  North Beach Place's planning grant; 895 Pacific; 75–77 Coleridge.
+- **Minutes cautions:** a resolution is filed under a project number (`CAL
+  1-21`); the address appears only now and then (Clementina Towers is 320/330
+  Clementina in a 2004 resolution). The minutes are dense with people —
+  tenants addressing the commission, staff presenting, residents on
+  committees — and none of it is taken. The 1989–2005 volumes repeat each
+  resolution two or three times (agenda, minutes, attached copy).
+- **Verified:** 2026-11-29 (annual reports 1939–47 and 1960, and the 1963,
+  1974–2005 minutes read; 38 findings across three files, all published.)
+- **Verified (earlier):** 2026-11-25 (annual reports 1939-43 and 1960 report read; 17 curated findings).
