@@ -1,0 +1,165 @@
+{
+  "address": "55 Junipero Serra Boulevard, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/junipero-serra-boulevard/55/",
+  "apn": "3098013",
+  "block": "3098",
+  "lot": "013",
+  "eas_baseid": "354049",
+  "coordinates": {
+    "lat": 37.733743,
+    "lng": -122.470997
+  },
+  "parcel": {
+    "year_built": 1923,
+    "units": 1,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 2,
+    "lot_area_sqft": 5423,
+    "building_area_sqft": 2618,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0055 JUNIPERO SERRA      BL0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1430914,
+    "assessed_improvement_value": 613244,
+    "last_sale_date": "2012-08-20"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1923",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "201303212741",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2013-03-21",
+      "status_date": "2013-12-04",
+      "estimated_cost": 35000,
+      "revised_cost": 35000,
+      "description": "in master bedroom move bearing wall and replace with beam. add non bearing wall to create walkin closet. replace extg window with french doors. extend deck to new doors.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201301097631",
+      "type": "otc alterations permit",
+      "status": "cancelled",
+      "filed": "2013-01-09",
+      "status_date": "2013-05-14",
+      "estimated_cost": 1500,
+      "revised_cost": 1500,
+      "description": "repair and replace damaged area of ground level(less than 24\" above ground) deck. deck in rear. less than 50% repair. all work in kind.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200108135865",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2001-08-13",
+      "status_date": "2001-09-25",
+      "estimated_cost": 23200,
+      "revised_cost": 23200,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9826298",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1998-12-28",
+      "status_date": "1999-06-18",
+      "estimated_cost": 9000,
+      "description": "kitchen remodel-repl (e)cabinets,appliances & floor",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9202269",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1992-02-13",
+      "status_date": "1992-07-24",
+      "estimated_cost": 5000,
+      "description": "renew expired app #9113983",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9113983",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1991-08-06",
+      "status_date": "1992-02-26",
+      "estimated_cost": 5000,
+      "description": "horizontal addition",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=JUNIPERO%20SERRA&street_type=BLVD&address_number=55",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3098013&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3098&lot=013",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3098013",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.47099706528383%2037.7337428732115)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1923",
+      "kind": "construction",
+      "description": "Designed by the architect Harold G. Stoner.",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

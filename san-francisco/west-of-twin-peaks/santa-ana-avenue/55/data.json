@@ -1,0 +1,176 @@
+{
+  "address": "55 Santa Ana Avenue, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/santa-ana-avenue/55/",
+  "apn": "3072021",
+  "block": "3072",
+  "lot": "021",
+  "eas_baseid": "353258",
+  "coordinates": {
+    "lat": 37.735919,
+    "lng": -122.467796
+  },
+  "parcel": {
+    "lot_area_sqft": 797,
+    "use": "Miscellaneous/Mixed-Use",
+    "property_class": "Vacant Lot Residential",
+    "construction_type_code": "NA",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0055 SANTA ANA           AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 4145,
+    "last_sale_date": "2023-06-29"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202401103746",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-01-10",
+      "status_date": "2024-03-04",
+      "estimated_cost": 6800,
+      "revised_cost": 6800,
+      "description": "replace centeral heating system ductwork (in same location). less than 25'",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202203311288",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2022-03-31",
+      "status_date": "2022-05-26",
+      "estimated_cost": 14500,
+      "revised_cost": 14500,
+      "description": "replace (7) windows on both sides all visable from the street all wood double hungs with continuous ogee lugs (sdl) grids to match extg pattern in extg openings.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201404113017",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-04-11",
+      "status_date": "2014-06-02",
+      "estimated_cost": 6800,
+      "revised_cost": 9000,
+      "description": "2/f: full bath remodel - no structural work, no walls to be removed.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201305096518",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2013-05-09",
+      "status_date": "2014-03-13",
+      "estimated_cost": 80000,
+      "revised_cost": 90000,
+      "description": "horizontal addition on 1st fl, vertical on 2nd fl. add 11 sq ft in rear of 1st flr, remodel kitchen. add 48 sq ft on second flr, remodel bathroom, move laundry to 2nd flr.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201303212702",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2013-03-21",
+      "status_date": "2013-03-21",
+      "estimated_cost": 9800,
+      "revised_cost": 9800,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201110277804",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2011-10-27",
+      "status_date": "2011-10-27",
+      "estimated_cost": 5252,
+      "revised_cost": 5252,
+      "description": "window replacement of 5 (five) west facing windows. same size & location.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9116182",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1991-09-03",
+      "status_date": "1991-11-13",
+      "estimated_cost": 4000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 8,
+    "range": "1991–2024",
+    "shown_on_page": 7,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SANTA%20ANA&street_type=AVE&address_number=55",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3072021&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3072&lot=021",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3072021",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46779585386851%2037.73591932229816)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1927",
+      "kind": "construction",
+      "description": "Designed by the architect Frank W. Dakin.",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

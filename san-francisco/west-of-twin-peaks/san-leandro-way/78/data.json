@@ -1,0 +1,168 @@
+{
+  "address": "78 San Leandro Way, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/san-leandro-way/78/",
+  "apn": "3070010",
+  "block": "3070",
+  "lot": "010",
+  "eas_baseid": "353213",
+  "coordinates": {
+    "lat": 37.735201,
+    "lng": -122.469092
+  },
+  "parcel": {
+    "year_built": 1922,
+    "units": 1,
+    "stories": 2,
+    "rooms": 9,
+    "bathrooms": 2,
+    "bedrooms": 4,
+    "lot_area_sqft": 5009,
+    "building_area_sqft": 3295,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0078 SAN LEANDRO         WY0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 2915116,
+    "assessed_improvement_value": 1249333,
+    "last_sale_date": "2018-05-25"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1922",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202409090350",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-09-09",
+      "status_date": "2024-09-25",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "voluntary earthquake retrofit work in accordance with fema p-1100 at crawl space",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202406174659",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-06-17",
+      "status_date": "2025-02-25",
+      "estimated_cost": 51360,
+      "revised_cost": 51360,
+      "description": "install (1) semi circular fixed wooden sash into (e) frame of (e)fixed window - street facing. install (7) single casement wooden sashes into (e) frame - street facing. install (4) double casement wooden sashes into (e) frames - street facing. all (12) sashes replaced in kind to match.(u=0.3 max)",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201806061144",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-06-06",
+      "status_date": "2018-10-12",
+      "estimated_cost": 20000,
+      "revised_cost": 20000,
+      "description": "install (14) windows w/ all wood windows (e) are wood in-kind. (6) on side/(8) in rear. no size change/ ufactor < 0.32. sdl. comply w/cec 150.2 (b)1b.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201310300605",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2013-10-30",
+      "status_date": "2014-10-14",
+      "estimated_cost": 11970,
+      "revised_cost": 11970,
+      "description": "replace 6 windows like for like with andersen paintable composite windows, not visible from the street. u factor .40. bedroom to comply with egress",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200205317956",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2002-05-31",
+      "status_date": "2002-09-11",
+      "estimated_cost": 20000,
+      "revised_cost": 20000,
+      "description": "alter bathroom, stair & kitchen, change (e) furnace room to (n) hall",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9906198",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1999-03-31",
+      "status_date": "1999-04-20",
+      "estimated_cost": 15000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SAN%20LEANDRO&street_type=WAY&address_number=78",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3070010&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3070&lot=010",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3070010",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46909166427797%2037.735201433147544)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1922",
+      "kind": "construction",
+      "description": "Designed by the architect Charles F. Strothoff.",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

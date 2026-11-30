@@ -1,0 +1,167 @@
+{
+  "address": "149 Terrace Drive, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/terrace-drive/149/",
+  "apn": "3076052",
+  "block": "3076",
+  "lot": "052",
+  "eas_baseid": "353363",
+  "coordinates": {
+    "lat": 37.736818,
+    "lng": -122.463998
+  },
+  "parcel": {
+    "year_built": 1927,
+    "units": 1,
+    "stories": 2,
+    "rooms": 7,
+    "bathrooms": 2,
+    "bedrooms": 2,
+    "lot_area_sqft": 4791,
+    "building_area_sqft": 1784,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0149 TERRACE             DR0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 2154252,
+    "assessed_improvement_value": 923250,
+    "last_sale_date": "2021-08-24"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1927",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "201907297250",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-07-29",
+      "status_date": "2019-09-18",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "voluntary seismic strengthening at accessible areas of original foundation. work to be performed according to plan set a.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200601101855",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2006-01-10",
+      "status_date": "2007-02-06",
+      "estimated_cost": 7000,
+      "revised_cost": 7000,
+      "description": "construction of front yard walks, steps, & seat walls all under 3'-0\" in height.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200403057921",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2004-03-05",
+      "status_date": "2004-08-19",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "renew app #200204113781",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200204113781",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "2002-04-11",
+      "status_date": "2004-05-17",
+      "estimated_cost": 175000,
+      "revised_cost": 175000,
+      "description": "construction of single story rear yard addition. of 364 sqft. addition of power room on 1st flr & 2r",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200004217842",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "2000-04-21",
+      "status_date": "2001-07-19",
+      "estimated_cost": 100000,
+      "description": "add rear dwelling,1 single story for 6 ft into rear yard",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9207040",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1992-04-30",
+      "status_date": "1992-08-31",
+      "estimated_cost": 5000,
+      "description": "replace shower pan,new bath tile pedestal sink,gutters,walkw",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=TERRACE&street_type=DR&address_number=149",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3076052&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3076&lot=052",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3076052",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46399816590872%2037.73681805062553)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1927",
+      "kind": "construction",
+      "description": "Designed by the architects Masten & Hurd.",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

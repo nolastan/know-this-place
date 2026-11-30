@@ -1,0 +1,190 @@
+{
+  "address": "195 San Anselmo Avenue, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/san-anselmo-avenue/195/",
+  "apn": "3076016",
+  "block": "3076",
+  "lot": "016",
+  "eas_baseid": "353341",
+  "coordinates": {
+    "lat": 37.736092,
+    "lng": -122.464457
+  },
+  "parcel": {
+    "year_built": 1926,
+    "units": 1,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 3,
+    "lot_area_sqft": 5954,
+    "building_area_sqft": 3400,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0195 SAN ANSELMO         AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 3325000,
+    "assessed_improvement_value": 1425000,
+    "last_sale_date": "2021-05-14"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1926",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "200108226593",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2001-08-22",
+      "status_date": "2003-06-20",
+      "estimated_cost": 100000,
+      "revised_cost": 100000,
+      "description": "kchn remodel/relocate powderroom/new rear deck/new stair to remodel family room",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9212659",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1992-07-29",
+      "status_date": "1992-10-28",
+      "estimated_cost": 10114,
+      "description": "termite dry rot repairs",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9210524",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1992-06-26",
+      "status_date": "1992-10-26",
+      "estimated_cost": 495,
+      "description": "install aluminum windows",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9122900",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1991-12-03",
+      "status_date": "1991-12-17",
+      "estimated_cost": 500,
+      "description": "voluntary seismic upgrade install holdowns, bold to (e) stud",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9120912",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1991-11-04",
+      "status_date": "1991-12-23",
+      "estimated_cost": 18100,
+      "description": "replace fixtures in kind,alter bath",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8309497",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1983-09-22",
+      "status_date": "1983-12-15",
+      "estimated_cost": 2000,
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8308873",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1983-09-08",
+      "status_date": "1984-03-27",
+      "estimated_cost": 42500,
+      "description": "remove existing entry walk and terrace. remove existing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SAN%20ANSELMO&street_type=AVE&address_number=195",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3076016&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3076&lot=016",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3076016",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46445742786476%2037.7360921845303)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1926",
+      "kind": "construction",
+      "description": "Designed by the architect Charles F. Strothoff.",
+      "source": "nrhp-draft-st-francis-wood"
+    },
+    {
+      "date": "1974",
+      "kind": "alteration",
+      "description": "Interior alterations by Higley.",
+      "source": "nrhp-draft-st-francis-wood"
+    },
+    {
+      "date": "1988",
+      "kind": "alteration",
+      "description": ": interior alterations by Werner & Sullivan.",
+      "source": "nrhp-draft-st-francis-wood"
+    },
+    {
+      "date": "2001",
+      "kind": "alteration",
+      "description": "Interior remodel by Locus.",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

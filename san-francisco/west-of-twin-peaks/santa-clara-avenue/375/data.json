@@ -1,0 +1,175 @@
+{
+  "address": "375 Santa Clara Avenue, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/santa-clara-avenue/375/",
+  "apn": "3104013",
+  "block": "3104",
+  "lot": "013",
+  "eas_baseid": "354146",
+  "coordinates": {
+    "lat": 37.733688,
+    "lng": -122.465727
+  },
+  "parcel": {
+    "year_built": 1940,
+    "units": 1,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 3,
+    "bedrooms": 3,
+    "lot_area_sqft": 4229,
+    "building_area_sqft": 2894,
+    "basement_area_sqft": 486,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0375 SANTA CLARA         AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 798377,
+    "assessed_improvement_value": 589601,
+    "last_sale_date": "1998-06-12"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1940",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202406073971",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-06-07",
+      "status_date": "2024-10-21",
+      "estimated_cost": 20000,
+      "revised_cost": 20000,
+      "description": "replace damaged concrete corner with in kind concrete column, work to be done at lower floor garage opening. work does not affect public right-of-way",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201702018374",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-02-01",
+      "status_date": "2018-03-13",
+      "estimated_cost": 40000,
+      "revised_cost": 40000,
+      "description": "remodel of kitchen, powder room, & extend outdoor deck. minimal re-framing work & no work on load-bearing walls. new appliances, fixtures, fittings & materials. 4 new windows, 1 new exterior door. extend outdoor deck",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200806033492",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2008-06-03",
+      "status_date": "2008-06-23",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "renew pa#200203121222 for final inspeciton.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200209247364",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2002-09-24",
+      "status_date": "2002-10-04",
+      "estimated_cost": 4250,
+      "revised_cost": 4250,
+      "description": "demo at bsmt & garage for new family room,bath & laundry. soft demo only.no structural work.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200203121222",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "2002-03-12",
+      "status_date": "2004-05-18",
+      "estimated_cost": 100000,
+      "revised_cost": 100000,
+      "description": "02nd flr additon @ rear @ (e) deck over (e) enclosed space basement remodel, stair from basement to",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9103678",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1991-03-07",
+      "status_date": "1992-03-05",
+      "estimated_cost": 12000,
+      "description": "install one u.l. labeled cheney co. mfd. stairway",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SANTA%20CLARA&street_type=AVE&address_number=375",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3104013&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3104&lot=013",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3104013",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46572653786768%2037.73368773962762)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1940",
+      "kind": "construction",
+      "description": "Designed by the architect Donnell E. Jaekle.",
+      "source": "nrhp-draft-st-francis-wood"
+    },
+    {
+      "date": "2002",
+      "kind": "alteration",
+      "description": "Interior remodel by Locus Architecture.",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

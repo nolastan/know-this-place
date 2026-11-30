@@ -1,0 +1,186 @@
+{
+  "address": "101 Santa Paula Avenue, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/santa-paula-avenue/101/",
+  "apn": "3011A021",
+  "block": "3011A",
+  "lot": "021",
+  "eas_baseid": "352010",
+  "coordinates": {
+    "lat": 37.737886,
+    "lng": -122.463037
+  },
+  "parcel": {
+    "year_built": 1937,
+    "units": 1,
+    "stories": 3,
+    "rooms": 10,
+    "bathrooms": 3,
+    "bedrooms": 4,
+    "lot_area_sqft": 5584,
+    "building_area_sqft": 3575,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0101 SANTA PAULA         AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 2788344,
+    "assessed_improvement_value": 1195004,
+    "last_sale_date": "2020-11-13"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1937",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202009234830",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-09-23",
+      "status_date": "2021-01-11",
+      "estimated_cost": 75000,
+      "revised_cost": 1,
+      "description": "to obtain final inspection for work approved under permit application #9805919; all work is complete; all inspector sign off obtained before cover up",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202009234838",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-09-23",
+      "status_date": "2021-01-11",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "to obtain final inspection for work approved under 3 permit applications: #9826371, #9908738 & #200407128517; all inspections obtained and signed off before cover up; all work is complete",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200407128517",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2004-07-12",
+      "status_date": "2010-02-02",
+      "estimated_cost": 4600,
+      "revised_cost": 4600,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9908738",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1999-05-05",
+      "status_date": "1999-09-05",
+      "estimated_cost": 1,
+      "description": "provision to appn. 9805919-provide as builts for roof detail",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9826371",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1998-12-29",
+      "status_date": "1999-04-29",
+      "estimated_cost": 1,
+      "description": "revise pa#9805919s-remove 2nd story wall dividing 2 bedrooms",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9805919S",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1998-04-07",
+      "status_date": "1999-09-01",
+      "estimated_cost": 75000,
+      "description": "horizontal addition",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9621720",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1996-11-07",
+      "status_date": "1997-05-17",
+      "estimated_cost": 1400,
+      "description": "horizontal addition",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9618358",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1996-09-26",
+      "status_date": "1997-02-04",
+      "estimated_cost": 2000,
+      "description": "dry rot repair to small room on south side of house",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SANTA%20PAULA&street_type=AVE&address_number=101",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3011A021&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3011A&lot=021",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3011A021",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46303652515786%2037.737886125788094)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1937",
+      "kind": "construction",
+      "description": "Designed by the architect John Davis Young.",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

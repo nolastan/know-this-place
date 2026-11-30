@@ -1,0 +1,192 @@
+{
+  "address": "153 Terrace Drive, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/terrace-drive/153/",
+  "apn": "3076051",
+  "block": "3076",
+  "lot": "051",
+  "eas_baseid": "484362",
+  "coordinates": {
+    "lat": 37.736715,
+    "lng": -122.463861
+  },
+  "parcel": {
+    "year_built": 1925,
+    "units": 1,
+    "stories": 3,
+    "rooms": 9,
+    "bathrooms": 3,
+    "bedrooms": 4,
+    "lot_area_sqft": 5092,
+    "building_area_sqft": 2844,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0153 TERRACE             DR0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1970274,
+    "assessed_improvement_value": 788103,
+    "last_sale_date": "2008-05-29"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1925",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "200807318083",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2008-07-31",
+      "status_date": "2008-07-31",
+      "estimated_cost": 12000,
+      "revised_cost": 12000,
+      "description": "termite report# 2358. eliminate dry rot of foundation sills & install a concrete cap to bring above grade level.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200103093947",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2001-03-09",
+      "status_date": "2001-03-21",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "renew 2000/10/31/4502. for inspectionsignature.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200010314502",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2000-10-31",
+      "status_date": "2001-03-21",
+      "estimated_cost": 1000,
+      "revised_cost": 1000,
+      "description": "windows to be single glazed and window #3 to be simi to #4 n/fireplace rev ap#9810243s1",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9916110",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1999-08-06",
+      "status_date": "1999-09-13",
+      "estimated_cost": 18500,
+      "description": "tear off intall plywood 30lb felt",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9810243S",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1998-06-04",
+      "status_date": "2001-04-19",
+      "estimated_cost": 75000,
+      "description": "horizontal addition",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9807956",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1998-05-04",
+      "status_date": "1998-11-23",
+      "estimated_cost": 30000,
+      "description": "kitchen remodel/bath remodel/window replaced",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8407580",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1984-07-13",
+      "status_date": "1985-04-15",
+      "estimated_cost": 2740,
+      "description": "repair dry rot in chimney butress",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8400982",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1984-01-26",
+      "status_date": "1984-03-16",
+      "estimated_cost": 3650,
+      "description": "repair dry rot, etc.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=TERRACE&street_type=DR&address_number=153",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3076051&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3076&lot=051",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3076051",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46386102815109%2037.73671528830039)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1925",
+      "kind": "construction",
+      "description": "Designed by the architects Masten & Hurd.",
+      "source": "nrhp-draft-st-francis-wood"
+    },
+    {
+      "date": "1937",
+      "kind": "alteration",
+      "description": "Addition by Julia Morgan.",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

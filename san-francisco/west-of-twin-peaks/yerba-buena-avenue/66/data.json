@@ -1,0 +1,169 @@
+{
+  "address": "66 Yerba Buena Avenue, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/yerba-buena-avenue/66/",
+  "apn": "3076041",
+  "block": "3076",
+  "lot": "041",
+  "eas_baseid": "353359",
+  "coordinates": {
+    "lat": 37.737213,
+    "lng": -122.464033
+  },
+  "parcel": {
+    "year_built": 1964,
+    "units": 1,
+    "stories": 2,
+    "rooms": 7,
+    "bathrooms": 3,
+    "lot_area_sqft": 5488,
+    "building_area_sqft": 2566,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0066 YERBA BUENA         AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1971678,
+    "assessed_improvement_value": 845003,
+    "last_sale_date": "2018-09-17"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1964",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202407247137",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-07-24",
+      "status_date": "2024-08-02",
+      "estimated_cost": 18000,
+      "revised_cost": 18000,
+      "description": "replace ductwork (less than 25 ft) for hvac systems (attic and crawlspace).",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202209142454",
+      "type": "otc alterations permit",
+      "status": "cancelled",
+      "filed": "2022-09-14",
+      "status_date": "2026-01-23",
+      "estimated_cost": 650000,
+      "revised_cost": 0,
+      "description": "full gut remodel upgrade (e) , plumbing + radiant 3 bathrooms, kitchen, 1 new window, electrical updating 3 new floors throughout and demo (e) brick fireplace chimney.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201703141383",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-03-14",
+      "status_date": "2017-03-20",
+      "estimated_cost": 13200,
+      "revised_cost": 13200,
+      "description": "dry rot repair eastside of building facing neighbor's yard, below kitchen window 3'x5' section, side wall 4'x8' section, west side chimney siding, rear wall & chinmey 6'x6' foot section, replace in kind.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201703060776",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-03-06",
+      "status_date": "2017-03-20",
+      "estimated_cost": 21000,
+      "revised_cost": 21000,
+      "description": "dryrot repair to eastside of bldg. facing neighbors yard approximately 10' x 25' foot section, replace in kind. work not visible from street. n/a maher ordinance",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200706214709",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2007-06-21",
+      "status_date": "2007-10-23",
+      "estimated_cost": 32500,
+      "revised_cost": 32500,
+      "description": "replace 4 windows and 3 doors not facing street. repair water damage interior at ground floor.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 6,
+    "range": "2007–2024",
+    "shown_on_page": 5,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=YERBA%20BUENA&street_type=AVE&address_number=66",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3076041&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3076&lot=041",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3076041",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46403329356984%2037.737213351289)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1963",
+      "kind": "construction",
+      "description": "Built by Ever’s Construction Company.",
+      "source": "nrhp-draft-st-francis-wood"
+    },
+    {
+      "date": "1963",
+      "kind": "alteration",
+      "description": "This house was built in and appears to have been altered. It has new stucco finish and.",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

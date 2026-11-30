@@ -1,0 +1,135 @@
+{
+  "address": "25 San Jacinto Way, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/san-jacinto-way/25/",
+  "apn": "3078031",
+  "block": "3078",
+  "lot": "031",
+  "eas_baseid": "353464",
+  "coordinates": {
+    "lat": 37.734972,
+    "lng": -122.463043
+  },
+  "parcel": {
+    "year_built": 1976,
+    "units": 1,
+    "stories": 2,
+    "rooms": 9,
+    "bathrooms": 3,
+    "lot_area_sqft": 6860,
+    "building_area_sqft": 3276,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0025 SAN JACINTO         WY0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 2274745,
+    "assessed_improvement_value": 1515885,
+    "last_sale_date": "2017-04-13"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1976",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "201903215947",
+      "type": "additions alterations or repairs",
+      "status": "issued",
+      "filed": "2019-03-21",
+      "status_date": "2019-08-16",
+      "estimated_cost": 193000,
+      "revised_cost": 193000,
+      "description": "backyard - concrete retaining walls and staris, outdoor kitchen, firepit sideyard - stone on concrete stairs frontyard - paver driveway",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201709067045",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-09-06",
+      "status_date": "2018-05-11",
+      "estimated_cost": 8000,
+      "revised_cost": 40000,
+      "description": "replace (2) existing sliding doors & 1 (e) window. new rear patio on grade. replace (1) existing window with a sliding door.all work on lower level only. all exterior windows to be replaced with custom wood windows. paint finish to match existing exterior paint to match existing.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201706270442",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-06-27",
+      "status_date": "2018-05-11",
+      "estimated_cost": 50000,
+      "revised_cost": 70000,
+      "description": "remodel of extg kitchen, powder room on lower level and remodel of 2 bathrooms on upper level. no exterior work as part of this permit.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SAN%20JACINTO&street_type=WAY&address_number=25",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3078031&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3078&lot=031",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3078031",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.4630431034412%2037.73497224897619)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1974",
+      "kind": "construction",
+      "description": "Designed by the architects Shaw & Peterson.",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

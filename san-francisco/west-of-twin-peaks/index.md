@@ -92,9 +92,12 @@ The city's West of Twin Peaks analysis neighborhood, the residence parks and tra
 - [San Andreas Way](san-andreas-way/) — 1 building, built 1941; 1 in the St. Francis Wood Historic District.
 - [San Anselmo Avenue](san-anselmo-avenue/) — 1 building, built 1942; 1 in the St. Francis Wood Historic District.
 - [San Benito Way](san-benito-way/) — 1 building, built 2001; 1 in the St. Francis Wood Historic District.
+- [San Buenaventura Way](san-buenaventura-way/) — 13 buildings, built 1924–1965; 13 in the St. Francis Wood Historic District.
 - [San Felipe Avenue](san-felipe-avenue/) — 1 building, built 1949.
 - [San Fernando Way](san-fernando-way/) — 1 building, built 1923; 1 in the Balboa Terrace Historic District.
+- [San Jacinto Way](san-jacinto-way/) — 6 buildings, built 1938–1983; 6 in the St. Francis Wood Historic District.
 - [San Leandro Way](san-leandro-way/) — 1 building, built 1923; 1 in the St. Francis Wood Historic District.
+- [San Lorenzo Way](san-lorenzo-way/) — 8 buildings, built 1918–1931; 8 in the St. Francis Wood Historic District.
 - [San Marcos Avenue](san-marcos-avenue/) — 6 buildings, built 1933–1965; 6 in the Forest Hill Historic District.
 - [San Pablo Avenue](san-pablo-avenue/) — 1 building, built 1964; 1 in the St. Francis Wood Historic District.
 - [San Rafael Way](san-rafael-way/) — 1 building, built 1935; 1 in the St. Francis Wood Historic District.
