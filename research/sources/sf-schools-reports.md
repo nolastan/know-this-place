@@ -7,7 +7,7 @@
 >
 > - **Kind:** annual reports of the Superintendent / Board of Education (scanned volumes, Internet Archive OCR) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one OCR file per volume, reachable only item by item.
-> - **Coverage:** 1924-25 to 1928-29 and 1929-30 to 1930-31 read; 1936, 1947-55 and 1955-67 skimmed for building sections (little that is new); 1904-1917 volume: the 1908-09 list of schools lost in April 1906 read (5 site-history facts on 4 pages, batch `losses-1906`); the rest of 1854-1917 downloaded, unread.
+> - **Coverage:** 1924-25 to 1928-29 and 1929-30 to 1930-31 read; 1936, 1947-55 and 1955-67 skimmed for building sections (little that is new); 1904-1917 volume: the 1908-09 list of schools lost in April 1906 read (5 site-history facts on 4 pages, batch `losses-1906`); 1870-1897: the New School Houses sections and the 1896-97 property list read (16 facts on 12 pages, batch `school-reports-1870-1897`); the rest of 1854-1917 downloaded, skimmed only.
 > - **Local corpus:** `research/corpora/sf-schools-reports/` (IA `_djvu.txt`, 48 items)
 
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -69,3 +69,18 @@
   architects or costs; the 1955-67 reports give project status tables. None
   of those three was worth a pass.
 - **1906 losses (2026-11-29):** the 1908-09 report, inside `annualreporto19041917sanf` (about line 23600), lists the 30 school buildings destroyed by the fire or damaged by the earthquake, each with block, construction, year and cost. Only blocks that are still the same school's lot are placed (Jean Parker's synagogue-turned-school, Hancock 1866, Adams 1875, Girls' High 1892 and its razing). The list gives blocks, not lots: leave entries whose school moved or whose corner is not given.
+- **1870-1897 (2026-11-30):** the yearly *New School Houses* sections
+  (1870, 1875, 1878, 1879, 1881, 1882, 1888, 1889, 1893; find them with
+  `grep -n -i "situated on\|contract price"`) give each new building's
+  builder, architect, contract price and acceptance date. The key to placing
+  them is the 1896-97 report's *Names and Locations of Schools and
+  Description of School Property* (`annualreporto18971903sanf`, about line
+  3030, pp. 44-51): every school with its lot (block and size), building,
+  year built and cost. Schools were renamed often (Sanchez Street Primary
+  became Everett, Spring Valley Primary became Sherman, the Tyler Street
+  School Golden Gate, the Point Lobos School's building Sutro, Noe and
+  Temple James Lick), and the list's year and cost tie a report's building to
+  its later name. 16 facts on 12 pages that are still schools on the same
+  site, as site history. Most other sites are no longer schools; the batch's
+  `coverage.remaining` lists them. Script and reading files in
+  `/mnt/project-files/sf-schools-reports-pre1906/`.
