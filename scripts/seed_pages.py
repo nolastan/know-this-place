@@ -5083,6 +5083,12 @@ def render_place_html(rec: dict) -> str:
 # exemption says whether the owner lives there.
 UNIT_FILE = "unit.json"
 UNIT_DIR = re.compile(r"^unit-[a-z0-9-]+$")
+# A unit page stays live and linked for the reader who wants that one flat,
+# but it is kept out of search indexes and out of the sitemap (#757): some
+# fourteen thousand near-identical pages of roll figures would weigh on how
+# a search engine judges the building pages that carry the history. "follow"
+# so a crawler that lands on one still walks on to its building.
+UNIT_ROBOTS = '<meta name="robots" content="noindex, follow">'
 
 # The closed vocabulary of a unit page. The building's facts are the
 # building's: a unit carries only what differs from one flat to the next.
@@ -5367,6 +5373,7 @@ def render_unit_html(rec: dict) -> str:
   <title>{esc(title_full)}, {esc(city_name)} — Know This Place</title>
   <meta name="description" content="{esca(desc)}">
   <link rel="canonical" href="{SITE}{rec['path']}">
+  {UNIT_ROBOTS}
 {data_link(rec['path'], 'unit.json')}
 {ICON_LINKS}
 {CSS_LINK}

@@ -32,6 +32,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 # a check that reads the repo should not leave files in it either way.
 sys.dont_write_bytecode = True
 import seed_pages  # noqa: E402
+import build_sitemap  # noqa: E402  — which pages the sitemap leaves out
 from seed_pages import ADDRESS_DIR  # noqa: E402  — an address dir: 123, 123a
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -1143,8 +1144,9 @@ def main() -> int:
             rel_dir = "/" + html_path.parent.relative_to(ROOT).as_posix() + "/"
             if html_path.parent == ROOT:
                 rel_dir = "/"
-            if rel_dir not in listed and not forwarding(
-                    html_path.read_text(encoding="utf-8")):
+            if rel_dir in listed or build_sitemap.left_out(html_path.parent):
+                continue
+            if not forwarding(html_path.read_text(encoding="utf-8")):
                 err(html_path, "not in the sitemap — run scripts/build_sitemap.py")
         # And nothing in the sitemap that has stopped existing: a submitted
         # URL that 404s is a crawl error Search Console reports against the
