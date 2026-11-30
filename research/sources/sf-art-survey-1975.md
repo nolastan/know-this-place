@@ -42,3 +42,11 @@
   Chalet, Embarcadero Center 1, Alcoa Building plaza, KRON-TV, Ghirardelli
   Square and others with no page). Churches: 87 works in 46 churches → 71
   published on 34 pages, 6 already on the page, 10 unplaced or held.
+  2026-11-30, batch `civic-art-guide-1989`: the Arts Commission's 1989
+  *San Francisco Civic Art Collection: A Guided Tour* (SFPL copy,
+  `sanfranciscocivi00arts`), which carries the collection on to the Art
+  Enrichment works of 1975-88 and the parks' monuments. 183 entries in
+  districts 1-6 (the airport district is outside the city) checked against
+  each place's page; 31 entries on 22 pages for works not already there
+  (related works at one place grouped). Parser and facts in
+  `/mnt/project-files/south-end-1989/civic_*.py`.
