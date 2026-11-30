@@ -1,0 +1,61 @@
+{
+  "address": "487 Vallejo Street, San Francisco, CA 94133",
+  "path": "/san-francisco/north-beach/vallejo-street/479/unit-487/",
+  "apn": "0144086",
+  "block": "0144",
+  "lot": "086",
+  "parcel": {
+    "building_area_sqft": 629,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 477360,
+    "assessed_improvement_value": 318240,
+    "last_sale_date": "2023-11-06"
+  },
+  "permits": [
+    {
+      "number": "202305117587",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-05-11",
+      "status_date": "2023-08-18",
+      "estimated_cost": 17500,
+      "revised_cost": 17500,
+      "description": "remove and replace hardwood floors, kitchen cabinets, drywall , baseboards, repaint , new garden door slab, replace cast iron drain section (root intrusion) , in wall electric and plumbing to remain if code compliant. no wall alteration.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200612129667",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2006-12-12",
+      "status_date": "2007-09-13",
+      "estimated_cost": 12000,
+      "revised_cost": 12000,
+      "description": "replace sheetrock in ceiling (lowest level). install new hardwood floor, remodel bathroom & remodel kitchen. bathroom: flourescent lights only. or lights controlled by o.s. kitchen: 50% of light wattage must be flourescent. work within the lowest uint only. no structural work.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 3,
+    "range": "2006–2023",
+    "shown_on_page": 2,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0144086&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0144&street_number=487",
+      "retrieved": "2026-11-30"
+    }
+  ]
+}

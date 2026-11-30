@@ -1,0 +1,73 @@
+{
+  "address": "1909 Stockton Street, San Francisco, CA 94133",
+  "path": "/san-francisco/north-beach/stockton-street/1907/unit-1909/",
+  "apn": "0063031",
+  "block": "0063",
+  "lot": "031",
+  "parcel": {
+    "building_area_sqft": 2340,
+    "rooms": 6,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1653832,
+    "assessed_improvement_value": 1653832,
+    "last_sale_date": "2016-10-13"
+  },
+  "permits": [
+    {
+      "number": "202211176775",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-11-17",
+      "status_date": "2023-03-14",
+      "estimated_cost": 18508,
+      "revised_cost": 18508,
+      "description": "replacing 1 patio door non-street visible same size and location u factor less than 0.30 (n) wood",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201003168326",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2010-03-16",
+      "status_date": "2010-03-29",
+      "estimated_cost": 500,
+      "revised_cost": 500,
+      "description": "lower 6 sprinkler in ground floor remodel to accommodate new ceiling height",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200906170631",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2009-06-17",
+      "status_date": "2010-03-29",
+      "estimated_cost": 26000,
+      "revised_cost": 26000,
+      "description": "remodel lower level work room incl. excavation, conversion (e) storage to work room with half bath.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 6,
+    "range": "2009–2022",
+    "shown_on_page": 3,
+    "note": "3 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0063031&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0063&street_number=1909",
+      "retrieved": "2026-11-30"
+    }
+  ]
+}

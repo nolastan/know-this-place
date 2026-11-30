@@ -1,0 +1,119 @@
+{
+  "address": "1650–1656 Mason Street, San Francisco, CA 94133",
+  "path": "/san-francisco/chinatown/mason-street/1650/",
+  "apn": "0129024",
+  "block": "0129",
+  "lot": "024",
+  "eas_baseid": "278247",
+  "coordinates": {
+    "lat": 37.798817,
+    "lng": -122.412006
+  },
+  "address_range": "1650–1656",
+  "street_numbers_on_parcel": [
+    "1650",
+    "1652",
+    "1654",
+    "1656"
+  ],
+  "parcel": {
+    "year_built": 1925,
+    "units": 4,
+    "stories": 2,
+    "rooms": 15,
+    "bathrooms": 4,
+    "lot_area_sqft": 2395,
+    "building_area_sqft": 3936,
+    "use": "Multi-Family Residential",
+    "property_class": "Apartment 4 units or less",
+    "construction_type_code": "D",
+    "zoning": "RM-2",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "North Beach",
+    "analysis_neighborhood": "Chinatown",
+    "property_location_raw": "0000 1652 MASON               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 76412,
+    "assessed_improvement_value": 176466
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1925",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "9111982",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1991-07-09",
+      "status_date": "1991-07-30",
+      "estimated_cost": 17425,
+      "description": "refoofing.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8910631",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1989-06-20",
+      "status_date": "1989-07-21",
+      "estimated_cost": 810,
+      "description": "remove 1 panel door at penthouse/insall 1 solid core door",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 3,
+    "range": "1989–2009",
+    "shown_on_page": 2,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=MASON&street_type=ST&address_number=1650",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0129024&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0129&lot=024",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0129024",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-north-beach",
+      "name": "Draft National Register of Historic Places nomination, North Beach Historic District (2025), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission",
+      "label": "Draft National Register nomination, North Beach Historic District (2025), California Office of Historic Preservation",
+      "query": "https://ohp.parks.ca.gov/pages/1067/files/CA_San%20Francisco_North%20Beach%20Historic%20District_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1923",
+      "kind": "construction",
+      "description": "Designed by the architect Louis Traverso and built by G. Ghezzi.",
+      "source": "nrhp-draft-north-beach"
+    }
+  ]
+}

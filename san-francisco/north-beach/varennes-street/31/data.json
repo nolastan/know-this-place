@@ -1,0 +1,143 @@
+{
+  "address": "31–33 Varennes Street, San Francisco, CA 94133",
+  "path": "/san-francisco/north-beach/varennes-street/31/",
+  "apn": "0115030",
+  "block": "0115",
+  "lot": "030",
+  "eas_baseid": "421447",
+  "coordinates": {
+    "lat": 37.800211,
+    "lng": -122.406835
+  },
+  "address_range": "31–33",
+  "street_numbers_on_parcel": [
+    "31",
+    "33"
+  ],
+  "parcel": {
+    "year_built": 1986,
+    "units": 3,
+    "stories": 2,
+    "rooms": 11,
+    "bathrooms": 4,
+    "bedrooms": 3,
+    "lot_area_sqft": 1800,
+    "building_area_sqft": 2880,
+    "lot_depth_ft": 60,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-3",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "Telegraph Hill",
+    "analysis_neighborhood": "North Beach",
+    "property_location_raw": "0000 0031 VARENNES            ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 288741,
+    "assessed_improvement_value": 577898
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "1986",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Upper Grant Avenue Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1906–1925",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "201102170496",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2011-02-17",
+      "status_date": "2011-02-17",
+      "estimated_cost": 6500,
+      "revised_cost": 6500,
+      "description": "repair ceiling and walls. interior painting. to comply with nov #201192102 dated 2/7/2011. sheet rock repair less than 5% of entire bldg.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8503068",
+      "type": "demolitions",
+      "status": "complete",
+      "filed": "1985-03-28",
+      "status_date": "1985-07-25",
+      "description": "demolition",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8413119",
+      "type": "new construction wood frame",
+      "status": "complete",
+      "filed": "1984-12-12",
+      "status_date": "1987-04-15",
+      "estimated_cost": 307000,
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 4,
+    "range": "1984–2011",
+    "shown_on_page": 3,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=VARENNES&street_type=ST&address_number=31",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0115030&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0115&lot=030",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0115030",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.40683482871431%2037.80021107655186)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-north-beach",
+      "name": "Draft National Register of Historic Places nomination, North Beach Historic District (2025), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission",
+      "label": "Draft National Register nomination, North Beach Historic District (2025), California Office of Historic Preservation",
+      "query": "https://ohp.parks.ca.gov/pages/1067/files/CA_San%20Francisco_North%20Beach%20Historic%20District_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1906",
+      "kind": "construction",
+      "description": "Designed by the architect Shaw Co. and built by The Shaw Co.",
+      "source": "nrhp-draft-north-beach"
+    }
+  ]
+}

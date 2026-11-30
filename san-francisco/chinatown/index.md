@@ -10,6 +10,7 @@ The oldest Chinese community in North America, on the slopes above Portsmouth Sq
 - [Broadway](broadway/) — 4 buildings, built 1907; 4 in the Jackson Square Historic District Extension.
 - [Brooklyn Place](brooklyn-place/) — 1 building, built 1928; 1 in the Chinatown Historic District.
 - [California Street](california-street/) — 1 building, built 1908.
+- [Card Alley](card-alley/) — 4 buildings, built 1907–1912.
 - [Clay Street](clay-street/) — 1 building, built 1900.
 - [Columbus Avenue](columbus-avenue/) — 17 buildings, built 1907–1915; 2 in the Jackson Square Historic District.
 - [Commercial Street](commercial-street/) — 1 building, built 1923; 1 in the Chinatown Historic District.
@@ -25,6 +26,7 @@ The oldest Chinese community in North America, on the slopes above Portsmouth Sq
 - [John Street](john-street/) — 1 building, built 1929.
 - [Joice Street](joice-street/) — 2 buildings, built 1908–1910.
 - [Kearny Street](kearny-street/) — 1 building, built 1905.
+- [Kenneth Rexroth Place](kenneth-rexroth-place/) — 2 buildings, built 1906–1911.
 - [Mason Street](mason-street/) — 4 buildings, built 1907–1911.
 - [Montgomery Street](montgomery-street/) — 1 building, built 1906; 1 in the Jackson Square Historic District.
 - [Pacific Avenue](pacific-avenue/) — 3 buildings, built 1950–1969.

@@ -1,0 +1,171 @@
+{
+  "address": "517–523 Union Street, San Francisco, CA 94133",
+  "path": "/san-francisco/north-beach/union-street/517/",
+  "apn": "0116046",
+  "block": "0116",
+  "lot": "046",
+  "eas_baseid": "437727",
+  "coordinates": {
+    "lat": 37.800388,
+    "lng": -122.407946
+  },
+  "address_range": "517–523",
+  "street_numbers_on_parcel": [
+    "517",
+    "519",
+    "521",
+    "523"
+  ],
+  "parcel": {
+    "year_built": 1906,
+    "units": 7,
+    "stories": 2,
+    "rooms": 21,
+    "bathrooms": 5,
+    "lot_area_sqft": 3097,
+    "building_area_sqft": 5080,
+    "use": "Multi-Family Residential",
+    "property_class": "Apartment 5 to 14 Units",
+    "construction_type_code": "D",
+    "zoning": "RM-2",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "Telegraph Hill",
+    "analysis_neighborhood": "North Beach",
+    "property_location_raw": "0523 0517 UNION               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1180082,
+    "assessed_improvement_value": 710890,
+    "last_sale_date": "2004-06-04"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "1906",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Upper Grant Avenue Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1906–1925",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202601224356",
+      "type": "otc alterations permit",
+      "status": "cancelled",
+      "filed": "2026-01-22",
+      "status_date": "2026-07-21",
+      "estimated_cost": 3000,
+      "revised_cost": 3000,
+      "description": "rear bldg: replace windows, printing inside, in-kind like for like. on the brannam place street side with fiberglass single hung windows within the same opening.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200602074025",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2006-02-07",
+      "status_date": "2006-03-24",
+      "estimated_cost": 1200,
+      "revised_cost": 1200,
+      "description": "repair connecting stairs, repair in kind, no new work, repair work will be less than 25 percent to comply with nov no. 200563978, item no. 2",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200204083351",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2002-04-08",
+      "status_date": "2002-08-09",
+      "estimated_cost": 2000,
+      "revised_cost": 2000,
+      "description": "repair front stair hallway cracks plaster wall repair rear yard dry rotted stair ways less than 50%",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9302049",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1993-02-08",
+      "status_date": "1993-06-16",
+      "estimated_cost": 1800,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9302053",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1993-02-08",
+      "status_date": "1993-06-16",
+      "estimated_cost": 3900,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8108555",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1981-10-01",
+      "status_date": "1983-03-04",
+      "estimated_cost": 3000,
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=UNION&street_type=ST&address_number=517",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0116046&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0116&lot=046",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0116046",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.40794633284247%2037.800388440642514)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-north-beach",
+      "name": "Draft National Register of Historic Places nomination, North Beach Historic District (2025), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission",
+      "label": "Draft National Register nomination, North Beach Historic District (2025), California Office of Historic Preservation",
+      "query": "https://ohp.parks.ca.gov/pages/1067/files/CA_San%20Francisco_North%20Beach%20Historic%20District_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1906",
+      "kind": "construction",
+      "description": "Designed by the architect Ivan C. Satterlee and built by W. F. Fitzpatrick & Son.",
+      "source": "nrhp-draft-north-beach"
+    }
+  ]
+}
