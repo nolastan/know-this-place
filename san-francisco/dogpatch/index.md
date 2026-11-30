@@ -8,6 +8,7 @@ The flat blocks east of Interstate 280 between Mariposa Street and Islais Creek,
 - [22nd Street](22nd-street/) — 13 buildings, built 1900–1920; 13 in the Dogpatch Historic District.
 - [3rd Street](3rd-street/) — 5 buildings, built 1900–1947; 3 in the Dogpatch Historic District.
 - [3rd Street](illinois-street/) — 1 building, built 2002; 1 in the Third Street Industrial District.
+- [Michigan Street](michigan-street/) — 1 building, built 1952.
 - [Minnesota Street](minnesota-street/) — 9 buildings, built 1900–1907; 9 in the Dogpatch Historic District.
 - [Tennessee Street](tennessee-street/) — 38 buildings, built 1890–1989; 38 in the Dogpatch Historic District.
 

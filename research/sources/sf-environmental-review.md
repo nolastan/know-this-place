@@ -916,3 +916,24 @@
   prints on its own first pages; and **`seed-list` corrects a path the resolver
   formed**, which is how 46 Kearny Street's fact reached the page its parcel
   actually has.)
+
+- **Verified:** 2026-11-30 (`st-peters-technical-memo-2007`: ESA's draft
+  historic resources technical memorandum for the St. Peter's Church
+  relocation project, `stpetersepiscopa2007sanf`, SFPL copy. 3 facts on 420
+  and 430 29th Avenue that the project's DEIR batch did not carry: the 1913
+  builders Brandon & Lawson, the 1989 nave damage, and the rectory's 1921
+  architect H. G. Bauman and builder Meyer Bao. The 2008 evaluation response
+  (`stpetersepiscopa2320sanf`) adds nothing.)
+- **Verified:** 2026-11-30 (`ferry-building-complex-eir-1982`: the Ferry
+  Building complex DEIR, EE 81.63, October 1982, `ferrybuildingcom1982sanf`.
+  Its Appendix C chronology restates the 1978 Page guidelines (used under
+  historic-structure-reports); 3 facts it adds: the 1927 gallery-bay second
+  floor and the 1961-62 flat deck on the Ferry Building, and the 1918 second
+  floor on the Agriculture Building. Conflict noted in that page's unknowns:
+  this EIR names the 1933 tenant as the U.S. Department of Agriculture.)
+- **Verified:** 2026-11-30 (`court-of-appeals-hearing-1992`: transcript of
+  the GSA's Section 106 public information meeting of November 16, 1992 on
+  the Post Office and Court of Appeals at 7th and Mission,
+  `rehabilitationre1992maes`. 2 facts on 95 7th Street: the 1989 closure and
+  the 1990 choice of Skidmore, Owings & Merrill for the base-isolation
+  repair. The rest is public comment.)

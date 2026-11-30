@@ -45,3 +45,16 @@
   Pissis, Ward & Blohme, Mathews and Lansburgh, Mathews's suit over the
   likeness to Cass Gilbert's Detroit library, the Piazzoni murals' two
   installations, and Harry A. Thomsen Jr.'s Phelan lobby.)
+
+- **Verified:** 2026-11-30 (`ferry-building-guidelines-1978`: Charles Hall
+  Page & Associates, *Union Depot & Ferry House: Design Guidelines for
+  Restoration and Adaptive Use of the Ferry Building*, San Francisco Port
+  Commission, July 1978, SFPL copy on the Internet Archive,
+  `uniondepotferryh1978sanf`. Its historical overview (pp. 9-18) gives the
+  alterations: state offices finished 1903, the tower refaced after 1906,
+  the 1915 exposition changes, the 1917 footbridge (scrapped 1942), the 1955
+  World Trade Center rebuilding of the north wing, the 1958 removal of the
+  baggage annex and the 1961-62 office conversion of the south wing. 8 facts
+  on the one page; the bond, Brown and Swain, the opening and the 1956
+  remodel were already there. The rest of the report is element-by-element
+  description and design guidance.)

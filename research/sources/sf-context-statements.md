@@ -6125,3 +6125,32 @@ extracted and must not be. Nothing else on the form is a private individual.
   compared with the sf-parcels `mapblklot` of the finding's own parcel; 17
   seeded lot lists were corrected with `seed_pages.py condo --lots`.
 
+
+- **Verified:** 2026-11-30 (`south-end-proposal-1989`: Paul A. Lord Jr.'s
+  *A Proposal for a South End Historic District* for the Landmarks
+  Preservation Advisory Board, March 1989, SFPL copy on the Internet Archive,
+  `proposalforsouth1989lord`. Its building-specific section is a form per
+  lot: name, original use, owner and tenant, date built, architect or
+  builder, alterations. 75 forms, 56 contributory with a date; 46 published
+  on 46 pages, 6 held, 2 unplaced (512 First, 156-164 Townsend), 2 declined
+  as repeating the page. Ratings and National Register status not used.
+  Learned: in the ARCHITECT/BUILDER line the OCR turns the "X" mark into
+  "JL"; a mark before BUILDER means architect, after it builder. Names need
+  OCR repair against known firms (Heiman for "Helman", Hornlein, Tilden,
+  Righetti). Parser and facts in `/mnt/project-files/south-end-1989/`.)
+
+- **Verified:** 2026-11-30 (`central-waterfront-survey-2001`: the SFPL copy
+  of the Central Waterfront Cultural Resources Survey on the Internet Archive,
+  `centralwaterfron00sanf`, is the one with the building forms the Planning
+  PDF lacks (see "The Central Waterfront statement" above): 79 DPR 523
+  forms, split on the "Page 1 of N Resource name" header. 50 facts from 47
+  forms; 40 published on 31 pages, 20 of them seeded (a form is a full
+  building history, so it earns a page where the building still stands);
+  9 held (the building replaced since 2001, or the address gone), 1 unplaced (3240 Third: EAS and the form's
+  block 9900 lot 84 disagree). **Remaining:** the 30 Pier 68/70 Bethlehem
+  Steel forms (16-45) and forms 0-2 (Twigg boatworks, Pier 66, Bluepeter),
+  all on Port land with no page; take them up if Pier 70 (4046001) gets a
+  page. Learned: a form's header block/lot can belong to a neighbouring form,
+  so place by the narrative address and use the block/lot only where the
+  address is gone; owner blocks were stripped at the split. Scripts in
+  `/mnt/project-files/central-waterfront-2001/`.)
