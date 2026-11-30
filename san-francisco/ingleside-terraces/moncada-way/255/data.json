@@ -1,0 +1,145 @@
+{
+  "address": "255 Moncada Way, San Francisco, CA 94127",
+  "path": "/san-francisco/ingleside-terraces/moncada-way/255/",
+  "apn": "6907005",
+  "block": "6907",
+  "lot": "005",
+  "eas_baseid": "408250",
+  "coordinates": {
+    "lat": 37.72796,
+    "lng": -122.469281
+  },
+  "parcel": {
+    "year_built": 1935,
+    "units": 1,
+    "stories": 2,
+    "rooms": 7,
+    "bathrooms": 1,
+    "lot_area_sqft": 7588,
+    "building_area_sqft": 1811,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "Ingleside Terrace",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0255 MONCADA             WY0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1514327,
+    "assessed_improvement_value": 903663,
+    "last_sale_date": "2015-06-17"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "1935",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Ingleside Terrace Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1910–1930",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "201804307693",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-04-30",
+      "status_date": "2019-02-22",
+      "estimated_cost": 5000,
+      "revised_cost": 16000,
+      "description": "revision to 201708033741 convert 231 sf garage to bedroom, remove garage dr & install window, provide bike parking @ mudroom. convert (e) bath * closet to 1/2 bath & full bath. add closet @ (e) bedroom maher na",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201708033741",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-08-03",
+      "status_date": "2019-02-22",
+      "estimated_cost": 84000,
+      "revised_cost": 170000,
+      "description": "1st fl - convert storage to 840 sf of conditioned rooms with mudroom, family room, bedroom, bath. replace furnace & water heater. replace interior stairs to 2nd floor. remove exterior wood stairs @ south elevation. excavate 18\" down at crawl space.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201706098884",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-06-09",
+      "status_date": "2019-02-22",
+      "estimated_cost": 32000,
+      "revised_cost": 32000,
+      "description": "remove walls @ kitchen/dining & remodel kitchen @2nd flr. n/a for maher.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201601066407",
+      "type": "additions alterations or repairs",
+      "status": "withdrawn",
+      "filed": "2016-01-06",
+      "status_date": "2017-04-19",
+      "estimated_cost": 440000,
+      "description": "reconfigure rooms @ 3 levels & horizontal addition add 3 story addition @ rear. 1st fl to include garage, family room, study & bath. 2nd fl to include living, dining, kitche, 1 & 1/2baths, bedroom, 2 decks. 3rd fl to include 3 bedrooms. 2 baths, laundry rm. n/a for maher ordinance no 155-13.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=MONCADA&street_type=WAY&address_number=255",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6907005&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6907&lot=005",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6907005",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46928102282693%2037.72795958912096)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-ingleside-terraces",
+      "name": "Page & Turnbull, draft National Register of Historic Places nomination, Ingleside Terraces Historic District (January 2025, revised November 2025), section 7, prepared for the California State Historical Resources Commission",
+      "label": "Draft National Register nomination, Ingleside Terraces Historic District (2025), California Office of Historic Preservation",
+      "query": "https://ohp.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_Ingleside%20Terraces%20Historic%20District_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1935",
+      "kind": "construction",
+      "description": "Tudor Revival house designed by the architect Martin J. Rist and built by A.J. Wilke.",
+      "source": "nrhp-draft-ingleside-terraces"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "address": "167 Corona Street, San Francisco, CA 94127",
+  "path": "/san-francisco/ingleside-terraces/corona-street/167/",
+  "apn": "6919005",
+  "block": "6919",
+  "lot": "005",
+  "eas_baseid": "408558",
+  "coordinates": {
+    "lat": 37.724775,
+    "lng": -122.46655
+  },
+  "parcel": {
+    "year_built": 1923,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 1,
+    "bedrooms": 3,
+    "lot_area_sqft": 5662,
+    "building_area_sqft": 1500,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "Ingleside Terrace",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0167 CORONA              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 97474,
+    "assessed_improvement_value": 267826
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "1923",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Ingleside Terrace Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1910–1930",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "201711093628",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2017-11-09",
+      "status_date": "2017-11-20",
+      "estimated_cost": 20720,
+      "revised_cost": 20720,
+      "description": "reroofing - replace shingles on gabled portion of roof in kind. terracotta tiles at front to remain.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200810245099",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2008-10-24",
+      "status_date": "2009-02-27",
+      "estimated_cost": 133000,
+      "revised_cost": 133000,
+      "description": "new bathroom w/linen closet in same location as (e) bathroom, new built in cabinets at fireplace in living room, new replacement windows on side of house, insulate open walls, attic and some floor area. refinish wood floors. paint interior, one new bathroom window on back of house",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9824273",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1998-11-24",
+      "status_date": "1999-01-06",
+      "estimated_cost": 12000,
+      "description": "rebuild stairs & landing at front of house",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9823392",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1998-11-12",
+      "status_date": "1999-01-06",
+      "estimated_cost": 4000,
+      "description": "remove section of stucco to repair dryrot at sw corner of ho",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9715226",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1997-08-12",
+      "status_date": "1998-05-29",
+      "estimated_cost": 6300,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9119480",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1991-10-15",
+      "status_date": "1991-12-23",
+      "estimated_cost": 12000,
+      "description": "kitchen remodeling",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 7,
+    "range": "1991–2017",
+    "shown_on_page": 6,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=CORONA&street_type=ST&address_number=167",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6919005&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6919&lot=005",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6919005",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46654951298638%2037.72477514605618)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-ingleside-terraces",
+      "name": "Page & Turnbull, draft National Register of Historic Places nomination, Ingleside Terraces Historic District (January 2025, revised November 2025), section 7, prepared for the California State Historical Resources Commission",
+      "label": "Draft National Register nomination, Ingleside Terraces Historic District (2025), California Office of Historic Preservation",
+      "query": "https://ohp.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_Ingleside%20Terraces%20Historic%20District_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1923",
+      "kind": "construction",
+      "description": "Mediterranean Revival house built by Clifford S. Allred, its first owner.",
+      "source": "nrhp-draft-ingleside-terraces"
+    }
+  ]
+}

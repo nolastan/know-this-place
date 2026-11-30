@@ -4,9 +4,9 @@
 > [../LESSONS.md](../LESSONS.md) · register:
 > [../SOURCES.md](../SOURCES.md) · cited on pages by the source id `nrhp-nominations`.
 >
-> - **Kind:** PDF reports (federal nomination forms) · **Tier:** primary · **Status:** done
+> - **Kind:** PDF reports (federal nomination forms) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — the listings are indexed everywhere; the forms are not. A search for a street number returns the Wikipedia list entry and the NPS map pin, never the paragraph inside the PDF that dates the building and names its architect.
-> - **Coverage:** every San Francisco listing in the NPS index is read — all certified through 2023, including three the index returns only by envelope, plus the Civic Center district the index omits and the Uptown Tenderloin Historic District (08001407) in full. The 2020-2023 listings are read from OHP's drafts and 77000334 from the National Archives scan, since npgallery serves both a placeholder. One listing could not be read anywhere: 01000281 (San Francisco Maritime National Historic Site) is undigitized at NPS and its NARA file holds only a locator card recording the missing folder. 1,364 findings, 1,210 resolved, 1,151 published.
+> - **Coverage:** every San Francisco listing in the NPS index is read — all certified through 2023, including three the index returns only by envelope, plus the Civic Center district the index omits and the Uptown Tenderloin Historic District (08001407) in full. The 2020-2023 listings are read from OHP's drafts and 77000334 from the National Archives scan, since npgallery serves both a placeholder. One listing could not be read anywhere: 01000281 (San Francisco Maritime National Historic Site) is undigitized at NPS and its NARA file holds only a locator card recording the missing folder. 1,364 findings, 1,210 resolved, 1,151 published. **Pending drafts** (not listings) are now being read as their own batches: the Ingleside Terraces Historic District draft (2025) is done, North Beach is next.
 > - **Local corpus:** `research/corpora/nrhp-nominations/` (one PDF and one `.txt` per reference number, plus `index-san-francisco.json` and `state.json`)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -369,6 +369,26 @@ URL. Worked example:
   the Raymond Hotel Apartments, Kinmon Gakuen, the North Beach and Ingleside
   Terraces districts, St. Francis Wood, George Washington High School) — a
   lead for a separate batch, since a pending draft is not a listing.
+- **Pending district drafts (2026-11-30).** The Wayback Machine is unreachable
+  from the cloud sessions now, so the CDX trick above fails; a site-restricted
+  web search for `ohp.parks.ca.gov pages 1067 files San Francisco` finds the
+  drafts instead. **Ingleside Terraces Historic District** (Page & Turnbull,
+  January 2025, revised November 2025; 237 pages) has a section 7 inventory
+  of 777 items, each with an APN, a date and, where the original permit
+  survives, `Architect:`, `Builder:` and `Owner:` lines (joined as
+  `Builder/Owner` and the like). Its APNs agreed with EAS on 455 of 456
+  numbered items. Batch `ingleside-terraces-draft-2025`: 457 findings, one per
+  item naming an architect or builder, 456 published on 456 pages, **412 of
+  them seeded** (Stan chose seeding over holding, 2026-11-30), all filed under
+  `ingleside-terraces`. An owner named alone (178 items) gives no finding;
+  URICO (the Urban Realty Improvement Company, the developer) is a company and
+  is named. 180 Urbano Drive is held: the draft's APN 6914011 and EAS's
+  6914008 disagree. Seven B&EN facts held on the seeded parcels are left for
+  that source's uptake (`check.py --held pages`). Contributor status,
+  alterations and the condition notes are not used. Cite as a draft, source
+  id `nrhp-draft-ingleside-terraces`. The Raymond Hotel Apartments and Western
+  Manufacturing drafts were already read under 2020-2023; the Alberta Candy
+  Factory draft is now the 296,087-byte placeholder.
 - **San Francisco Planning's review packets are a second route.** As a
   Certified Local Government the city reviews every nomination; the Historic
   Preservation Commission packet for the case (`…CRV.pdf` under

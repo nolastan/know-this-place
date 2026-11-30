@@ -1,0 +1,148 @@
+{
+  "address": "440 Monticello Street, San Francisco, CA 94127",
+  "path": "/san-francisco/ingleside-terraces/monticello-street/440/",
+  "apn": "6926013",
+  "block": "6926",
+  "lot": "013",
+  "eas_baseid": "408739",
+  "coordinates": {
+    "lat": 37.722301,
+    "lng": -122.470257
+  },
+  "parcel": {
+    "year_built": 1925,
+    "units": 1,
+    "stories": 1,
+    "rooms": 10,
+    "bathrooms": 4,
+    "bedrooms": 5,
+    "lot_area_sqft": 5135,
+    "building_area_sqft": 2374,
+    "basement_area_sqft": 1024,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "Ingleside Terrace",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0440 MONTICELLO          ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1102358,
+    "assessed_improvement_value": 472434,
+    "last_sale_date": "2009-08-21"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "1925",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Ingleside Terrace Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1910–1930",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202501037700",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-01-03",
+      "status_date": "2025-05-05",
+      "estimated_cost": 14589,
+      "revised_cost": 14589,
+      "description": "reroofing (torch down ) flat roof",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200801162576",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2008-01-16",
+      "status_date": "2008-04-30",
+      "estimated_cost": 20000,
+      "revised_cost": 20000,
+      "description": "new patio retaining wall detail,replace front portion foot/slab. 1st fl revise side window sizes, re-arrange bath & laundry, add closet,sauna rm, enlarge front bedrm.2nd floor: re-arrange kitchen/dinning with living room, keep (e) front door, relocate furnace & add 5 skylt. rev.200711168654",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200712241211",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2007-12-24",
+      "status_date": "2008-05-07",
+      "estimated_cost": 15000,
+      "revised_cost": 12500,
+      "description": "revision to application 200711168354, switch kitchen & bedroom location on 2nd floor, add steps to rear deck & patio, repair exterior stairs and stucco. new footing detail(revision to the rear retaining wall under separate permit).",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200711168354",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2007-11-16",
+      "status_date": "2008-05-07",
+      "estimated_cost": 80000,
+      "revised_cost": 80000,
+      "description": "1/f: upgrade partial foundation, partition floor, 2 bedrooms, 2 baths, family room & laundry room. 2/f: relocate kitchen & bath, add full bath & relocate interior staircase. new deck at rear 2/f.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=MONTICELLO&street_type=ST&address_number=440",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6926013&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6926&lot=013",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6926013",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.47025674561299%2037.72230117787468)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-ingleside-terraces",
+      "name": "Page & Turnbull, draft National Register of Historic Places nomination, Ingleside Terraces Historic District (January 2025, revised November 2025), section 7, prepared for the California State Historical Resources Commission",
+      "label": "Draft National Register nomination, Ingleside Terraces Historic District (2025), California Office of Historic Preservation",
+      "query": "https://ohp.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_Ingleside%20Terraces%20Historic%20District_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1925",
+      "kind": "construction",
+      "description": "Mediterranean Revival house designed and built by G.W. Morris, also its first owner.",
+      "source": "nrhp-draft-ingleside-terraces"
+    }
+  ]
+}
