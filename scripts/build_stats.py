@@ -510,6 +510,7 @@ def render(s):
   to rebuild it from the repository.</p>
   <p class="colophon">Know This Place is an
   <a href="{REPO}">open source</a> project by <a href="https://stanfordrosenthal.com">Stanford Rosenthal</a>.</p>
+  <p class="land-ack">Created with care in Yelamu, also known as San Francisco, on the unceded, traditional Tribal lands of the Ramaytush &amp; Muwekma Ohlone people.</p>
 </footer>
 </body>
 </html>

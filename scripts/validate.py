@@ -126,6 +126,8 @@ def check_html(html_path: Path, html: str, is_address: bool) -> None:
         err(html_path, "missing breadcrumb nav")
     if 'class="site-footer"' not in html:
         err(html_path, "missing site footer")
+    elif 'class="land-ack"' not in html:
+        err(html_path, "footer missing the land acknowledgement")
 
     if is_address:
         # One page, one timeline. Splitting the permits off from the historical

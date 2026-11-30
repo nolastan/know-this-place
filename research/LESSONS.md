@@ -3688,3 +3688,14 @@ procedure is in [RUNBOOK.md](RUNBOOK.md).
   and 19 facts in one sitting. Take the adoption date from the resolution
   itself — the nearest meeting header can be the next meeting's. (2026-11-29,
   [sources/sf-housing-authority.md](sources/sf-housing-authority.md))
+
+- **A report that names a building but gives no address can still be placed:
+  run `check.py --find "<building name>"` first.** The 1946 DPW report says only
+  that "the Butler Building" was being rebuilt for I. Magnin. `--find` turned up
+  two *Building and Engineering News* permits (1917, 1918) at "SW Geary and
+  Stockton". That corner is block 0314, whose page already recorded I. Magnin.
+  The findings corpus is a gazetteer of old building names. The unresolved
+  entries count too, because they keep the corner as the source wrote it. Name
+  both sources in `resolution.method`. The same goes for a municipal "Car Barn"
+  or a "Pumping Station #1": the page's own earlier record is the second
+  witness.
