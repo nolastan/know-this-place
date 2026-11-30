@@ -20,6 +20,19 @@ the newest lastmod among the pages below them, so a hub is "modified" exactly
 when something it lists is. A page with no date to stand on gets no <lastmod>
 rather than a guessed one.
 
+Two kinds of page are published but left out (#757), so the sitemap names
+the pages worth a search engine's time and not the templated mass around them:
+
+- condominium unit pages, which also carry `noindex, follow`
+  (`seed_pages.UNIT_ROBOTS`): a few roll figures for one flat, near-identical
+  across fourteen thousand pages;
+- address pages whose every source is one of the standard city datasets
+  (`CITY_DATASETS`): assessor, permits, planning, addressing. Those facts are
+  already on the city's own sites. The page comes back into the sitemap on
+  the next build after research or the news adds any other source to it.
+
+Both stay live, linked from their hubs and buildings, and on the map.
+
 No <changefreq> or <priority>: Google ignores both, and a field nothing reads
 is a field that can only be wrong.
 
@@ -43,6 +56,15 @@ HUB_ITEM = re.compile(r'<li><a href="([^"]+)"')
 
 
 NOINDEX = '<meta name="robots" content="noindex">'
+UNIT_DIR = re.compile(r"^unit-[a-z0-9-]+$")  # seed_pages.UNIT_DIR
+# The bulk datasets every address page is seeded from (DATA-SOURCES.md). A
+# page cited to these alone says nothing the assessor, DBI and Planning do not
+# already publish. Deliberately not here: a registered business, a POPOS or a
+# 1% art piece, which put something on the page a reader came for.
+CITY_DATASETS = frozenset({
+    "sf-eas-addresses", "sf-assessor-roll", "sf-assessor-roll-building",
+    "sf-building-permits", "sf-planning", "sf-parcels", "sf-historic-districts",
+})
 
 
 def forwards(html_path: Path) -> bool:
@@ -51,6 +73,27 @@ def forwards(html_path: Path) -> bool:
     not a page to submit: its canonical is the park."""
     with html_path.open(encoding="utf-8") as f:
         return NOINDEX in f.read(600)
+
+
+def city_data_only(data: dict) -> bool:
+    """Whether an address page's data.json cites nothing but city datasets."""
+    ids = {s.get("id") for s in data.get("sources") or [] if isinstance(s, dict)}
+    return bool(ids) and ids <= CITY_DATASETS
+
+
+def left_out(page_dir: Path) -> bool:
+    """Whether a published page is kept out of the sitemap (#757): a unit
+    page, or an address page with nothing but city data. validate.py asks the
+    same question before it calls a page missing from the sitemap."""
+    if UNIT_DIR.match(page_dir.name):
+        return True
+    if not ADDRESS_DIR.match(page_dir.name):
+        return False
+    try:
+        data = json.loads((page_dir / "data.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return False  # a page we cannot read is listed; validate.py complains
+    return isinstance(data, dict) and city_data_only(data)
 
 
 def page_dirs() -> list:
@@ -171,9 +214,13 @@ def main() -> None:
     cache = {}
     lastmod = {d: resolve_lastmod(d, own, below, cache) for d in dirs}
 
+    # A hub's lastmod above still rolls up every page it lists, listed here or
+    # not: the hub changed when they did.
+    held = {d for d in dirs if left_out(d)}
     groups = {}
     for d in dirs:
-        groups.setdefault(group_of(d), []).append(d)
+        if d not in held:
+            groups.setdefault(group_of(d), []).append(d)
 
     # hubs first, then the districts, then the neighborhoods in order — the
     # same top-down reading order the site itself has.
@@ -199,9 +246,13 @@ def main() -> None:
     for f in stale:
         f.unlink()
 
-    undated = sum(1 for d in dirs if not lastmod[d])
+    listed = [d for d in dirs if d not in held]
+    undated = sum(1 for d in listed if not lastmod[d])
+    units = sum(1 for d in held if UNIT_DIR.match(d.name))
     print(f"sitemap.xml written with {len(index)} child sitemap(s), "
-          f"{len(dirs)} URL(s) total")
+          f"{len(listed)} URL(s) total")
+    print(f"     left out: {units} unit page(s), "
+          f"{len(held) - units} city-data-only address page(s)")
     if undated:
         print(f"     {undated} page(s) with no source date carry no <lastmod>")
     for f in stale:
