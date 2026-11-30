@@ -258,3 +258,19 @@ and the African American context statement, 5 held on parcels with no page,
 709 Castro unplaced. Not used: the 1900 directory residents it lists. The
 Market Street Masonry district report (appendix M) is eight buildings already
 covered by their own landmark and register reports.
+
+## Batch 7: LM337-LM358 (2026-11-30)
+
+DataSF `97yj-54sx` now runs to **LM358**: 22 landmarks of the Family Zoning
+Plan landmark program, all finally passed by the Board on 1 September 2026
+(ordinances 163-26 to 185-26). The `designationdocument` links go to the
+M-Files vault (`citypln-m-extnl.sfgov.org/external/link.ashx?...`) and serve
+the ordinance, not the fact sheet; the facts are its Section 3(b) summary,
+a paragraph per landmark. Traps: **LM343 (11 Piedmont Street) links to LM342's
+ordinance**, so it is not read; DataSF gives LM338 as 99 Divisadero while the
+ordinance says 99 Castro (parcel 2610001 is 99 Divisadero in EAS, where
+Divisadero becomes Castro), and LM352 as 787 Buena Vista West where the
+ordinance says 737. 51 findings, 48 published on 21 pages, 3 of them seeded
+(LM339 1200 Dolores, LM341 181 Buena Vista East, LM355 394 Fair Oaks), 3
+declined as repeats. Source ids `article-10-lm<n>`. **Next:** LM343's own
+ordinance (169-26), and LM359 onward.
