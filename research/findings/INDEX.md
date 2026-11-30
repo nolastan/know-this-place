@@ -353,7 +353,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-context-statements/soma-district-records.json` | 219 | 398 KB | 1896–1997 | 193 | 125 | `south-of-market`, `east-cut`, `mission` +5 |
 | `sf-context-statements/soma-filipino-heritage.json` | 153 | 281 KB | 1900–2011 | 113 | 69 | `south-of-market`, `east-cut`, `chinatown` +11 |
 | `sf-context-statements/soma-survey.json` | 1,493 | 3.7 MB | 2010 | 1,414 | 1,096 | `south-of-market`, `mission`, `east-cut` +2 |
-| `sf-context-statements/south-end-proposal-1989.json` | 56 | 99 KB | 1867–1935 | 48 | 46 | `south-beach`, `east-cut`, `south-of-market` +1 |
+| `sf-context-statements/south-end-proposal-1989.json` | 56 | 100 KB | 1867–1935 | 48 | 46 | `south-beach`, `east-cut`, `south-of-market` +1 |
 | `sf-context-statements/south-of-market-hcs.json` | 155 | 276 KB | 1853–2008 | 122 | 108 | `south-of-market`, `east-cut`, `mission` +4 |
 | `sf-context-statements/sunset-builders-hcs.json` | 158 | 327 KB | 1896–1968 | 144 | 143 | `sunset-parkside`, `inner-sunset`, `west-of-twin-peaks` +5 |
 | `sf-context-statements/survey-forms-alterations.json` | 102 | 193 KB | 1911–2009 | 50 | 37 | `western-addition`, `tenderloin`, `hayes-valley` +4 |
