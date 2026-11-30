@@ -931,3 +931,9 @@
   floor and the 1961-62 flat deck on the Ferry Building, and the 1918 second
   floor on the Agriculture Building. Conflict noted in that page's unknowns:
   this EIR names the 1933 tenant as the U.S. Department of Agriculture.)
+- **Verified:** 2026-11-30 (`court-of-appeals-hearing-1992`: transcript of
+  the GSA's Section 106 public information meeting of November 16, 1992 on
+  the Post Office and Court of Appeals at 7th and Mission,
+  `rehabilitationre1992maes`. 2 facts on 95 7th Street: the 1989 closure and
+  the 1990 choice of Skidmore, Owings & Merrill for the base-isolation
+  repair. The rest is public comment.)

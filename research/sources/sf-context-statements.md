@@ -6143,9 +6143,10 @@ extracted and must not be. Nothing else on the form is a private individual.
   of the Central Waterfront Cultural Resources Survey on the Internet Archive,
   `centralwaterfron00sanf`, is the one with the building forms the Planning
   PDF lacks (see "The Central Waterfront statement" above): 79 DPR 523
-  forms, split on the "Page 1 of N Resource name" header. 46 facts from 47
-  forms; 15 published on 11 pages, 30 held for pages (most of Dogpatch's
-  industrial lots have none), 1 unplaced (3240 Third: EAS and the form's
+  forms, split on the "Page 1 of N Resource name" header. 50 facts from 47
+  forms; 40 published on 31 pages, 20 of them seeded (a form is a full
+  building history, so it earns a page where the building still stands);
+  9 held (the building replaced since 2001, or the address gone), 1 unplaced (3240 Third: EAS and the form's
   block 9900 lot 84 disagree). **Remaining:** the 30 Pier 68/70 Bethlehem
   Steel forms (16-45) and forms 0-2 (Twigg boatworks, Pier 66, Bluepeter),
   all on Port land with no page; take them up if Pier 70 (4046001) gets a
