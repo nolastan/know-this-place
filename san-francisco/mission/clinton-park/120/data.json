@@ -1,0 +1,105 @@
+{
+  "address": "120 Clinton Park, San Francisco, CA 94103",
+  "path": "/san-francisco/mission/clinton-park/120/",
+  "apn": "3533168",
+  "block": "3533",
+  "lot": "168",
+  "eas_baseid": "358371",
+  "coordinates": {
+    "lat": 37.76933,
+    "lng": -122.422913
+  },
+  "parcel": {
+    "year_built": 1923,
+    "stories": 3,
+    "rooms": 4,
+    "bathrooms": 1,
+    "bedrooms": 1,
+    "lot_area_sqft": 1925,
+    "building_area_sqft": 630,
+    "lot_depth_ft": 70,
+    "use": "Single Family Residential",
+    "property_class": "Condominium",
+    "construction_type_code": "NA",
+    "zoning": "RM-1",
+    "supervisor_district": 9,
+    "assessor_neighborhood": "Mission Dolores",
+    "analysis_neighborhood": "Mission",
+    "property_location_raw": "0000 0120 CLINTON             PK0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 477885,
+    "assessed_improvement_value": 318589,
+    "last_sale_date": "2018-01-17"
+  },
+  "permits": [
+    {
+      "number": "201906214113",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2019-06-21",
+      "status_date": "2019-06-21",
+      "estimated_cost": 10271,
+      "revised_cost": 10271,
+      "description": "replace (3) front dh windows with marvin ultimate; aluminum-clad wood windows (ogees optional); non-visible windows (5) any material okay",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200705302533",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2007-05-30",
+      "status_date": "2007-07-24",
+      "estimated_cost": 14000,
+      "revised_cost": 14000,
+      "description": "comply with report 3r-4756.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200003275403",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2000-03-27",
+      "status_date": "2000-04-25",
+      "revised_cost": 8500,
+      "description": "termite repair",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=CLINTON&street_type=PARK&address_number=120",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3533168&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3533&lot=168",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-dpr-forms-3533039",
+      "name": "State of California DPR 523 form for 120-124 Clinton Park, via SF Planning",
+      "label": "State of California DPR 523 form, via SF Planning",
+      "query": "https://sfplanninggis.org/docs/DPRForms/3533039.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1923",
+      "kind": "construction",
+      "description": "Built in 1923 by T. P. Obrian.",
+      "source": "sf-dpr-forms-3533039"
+    }
+  ]
+}

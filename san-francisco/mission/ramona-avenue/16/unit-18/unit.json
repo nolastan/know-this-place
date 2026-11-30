@@ -1,0 +1,56 @@
+{
+  "address": "18 Ramona Avenue, San Francisco, CA 94103",
+  "path": "/san-francisco/mission/ramona-avenue/16/unit-18/",
+  "apn": "3545109",
+  "block": "3545",
+  "lot": "109",
+  "parcel": {
+    "building_area_sqft": 1303,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 189484,
+    "assessed_improvement_value": 200854
+  },
+  "permits": [
+    {
+      "number": "202205113967",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2022-05-11",
+      "status_date": "2022-05-11",
+      "estimated_cost": 9000,
+      "revised_cost": 9000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201308225031",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2013-08-22",
+      "status_date": "2013-10-09",
+      "estimated_cost": 9000,
+      "revised_cost": 9000,
+      "description": "kitchen remodel; replace countertops, installation of hardwood floor (cabinets to remain); replace water heater & furnace; to comply with cec 150(k) 8",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3545109&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3545&street_number=18",
+      "retrieved": "2026-11-30"
+    }
+  ]
+}

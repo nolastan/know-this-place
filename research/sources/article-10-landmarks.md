@@ -239,3 +239,37 @@ Theater's architect (Reid Brothers; Deichmann was the 1941 remodel), One Montgom
 Building's and Sam Jordan's Bar's mislabelled "designation" entries, and **22 Beaver
 Street's page, which named a current resident** out of a context statement — the
 designation report says she still lives there. **Next:** LM301 onward.
+
+## Landmark district reports (batch `duboce-park-district`, 2026-11-30)
+
+The individual-landmark index (`97yj-54sx`) leaves out the Article 10
+**landmark districts**. Their ordinances are the Planning Code's Article 10
+appendices, served at
+`sfplanninggis.org/docs/landmarks_and_districts/article%2010%20appendix%20<B-N>.pdf`
+(A is 404): B Jackson Square through N Duboce Park. Most are 1970s-80s
+ordinance scans with prose boundaries and no building table (E, H, J, K, L
+have no text layer at all), so they give almost nothing per address. The one
+modern report read is the **Duboce Park Landmark District** (2012, in the HPC
+case report `commissions.sfplanning.org/hpcpackets/2011.0683Lv1.pdf`): no
+per-building table either, but its development history credits builders by
+address. 15 findings, 6 published on 6 pages (source id
+`article-10-duboce-park-district`), 3 declined as repeats of the biographies
+and the African American context statement, 5 held on parcels with no page,
+709 Castro unplaced. Not used: the 1900 directory residents it lists. The
+Market Street Masonry district report (appendix M) is eight buildings already
+covered by their own landmark and register reports.
+
+## Batch 7: LM337-LM358 (2026-11-30)
+
+DataSF `97yj-54sx` now runs to **LM358**: 22 landmarks of the Family Zoning
+Plan landmark program, all finally passed by the Board on 1 September 2026
+(ordinances 163-26 to 185-26). The `designationdocument` links go to the
+M-Files vault (`citypln-m-extnl.sfgov.org/external/link.ashx?...`) and serve
+the ordinance, not the fact sheet; the facts are its Section 3(b) summary,
+a paragraph per landmark. Traps: **LM343 (11 Piedmont Street) links to LM342's
+ordinance**; its own (169-26) is at `media.api.sf.gov/documents/o0169-26.pdf`; DataSF gives LM338 as 99 Divisadero while the
+ordinance says 99 Castro (parcel 2610001 is 99 Divisadero in EAS, where
+Divisadero becomes Castro), and LM352 as 787 Buena Vista West where the
+ordinance says 737. 53 findings, 50 published on 22 pages, 4 of them seeded
+(LM339 1200 Dolores, LM341 181 Buena Vista East, LM343 11 Piedmont, LM355 394 Fair Oaks; two held Victorian Alliance facts taken up with them), 3
+declined as repeats. Source ids `article-10-lm<n>`. **Next:** LM359 onward.
