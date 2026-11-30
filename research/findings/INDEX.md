@@ -246,7 +246,7 @@ sit in — the three it touched most, and how many in all.
 | `noehill/landmark-pages.json` | 154 | 246 KB | 1841–2023 | 128 | 103 | `financial-district`, `chinatown`, `pacific-heights` +22 |
 | `nrhp-nominations/bush-cottage-row-district.json` | 19 | 47 KB | 1874–1882 | 19 | 19 | `pacific-heights`, `japantown` |
 | `nrhp-nominations/civic-center-district.json` | 17 | 34 KB | 1913–1966 | 17 | 10 | `tenderloin`, `nob-hill` |
-| `nrhp-nominations/ingleside-terraces-draft-2025.json` | 457 | 931 KB | 1910–1987 | 456 | 456 | `ingleside-terraces`, `west-of-twin-peaks`, `oceanview-merced-ingleside` +1 |
+| `nrhp-nominations/ingleside-terraces-draft-2025.json` | 457 | 939 KB | 1910–1987 | 456 | 456 | `ingleside-terraces`, `west-of-twin-peaks`, `oceanview-merced-ingleside` +1 |
 | `nrhp-nominations/liberty-street-district.json` | 33 | 73 KB | 1869–1965 | 31 | 31 | `mission` |
 | `nrhp-nominations/listed-1966-1979.json` | 56 | 98 KB | 1782–1978 | 32 | 26 | `pacific-heights`, `haight-ashbury`, `western-addition` +10 |
 | `nrhp-nominations/listed-1980-1989.json` | 63 | 118 KB | 1871–1988 | 56 | 45 | `pacific-heights`, `south-of-market`, `mission` +12 |
