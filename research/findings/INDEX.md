@@ -273,8 +273,8 @@ sit in — the three it touched most, and how many in all.
 | `sf-art-commission-minutes/art-commission-1967-1969.json` | 15 | 25 KB | 1967–1969 | 13 | 13 | `golden-gate-park`, `bayview-hunters-point`, `excelsior` +6 |
 | `sf-art-commission-minutes/art-commission-1970-1983.json` | 36 | 58 KB | 1967–1983 | 36 | 36 | `mission`, `west-of-twin-peaks`, `bernal-heights` +12 |
 | `sf-art-commission-minutes/art-commission-works-of-art-1934-1941.json` | 26 | 45 KB | 1934–1941 | 26 | 26 | `outer-richmond`, `north-beach`, `west-of-twin-peaks` +8 |
-| `sf-art-survey-1975/art-in-buildings-1975.json` | 207 | 539 KB | 1908–1975 | 179 | 118 | `financial-district`, `north-beach`, `tenderloin` +22 |
-| `sf-art-survey-1975/art-in-churches-1975.json` | 87 | 148 KB | 1894–1975 | 77 | 71 | `nob-hill`, `pacific-heights`, `castro` +15 |
+| `sf-art-survey-1975/art-in-buildings-1975.json` | 207 | 541 KB | 1908–1975 | 179 | 118 | `financial-district`, `north-beach`, `tenderloin` +22 |
+| `sf-art-survey-1975/art-in-churches-1975.json` | 87 | 149 KB | 1894–1975 | 77 | 71 | `nob-hill`, `pacific-heights`, `castro` +15 |
 | `sf-bay-guardian/sf-bay-guardian-1966-1976.json` | 54 | 79 KB | 1918–1976 | 41 | 41 | `chinatown`, `south-of-market`, `north-beach` +12 |
 | `sf-bay-guardian/sf-bay-guardian-1977-1986.json` | 21 | 33 KB | 1977–1985 | 15 | 15 | `financial-district`, `tenderloin`, `south-of-market` +8 |
 | `sf-bay-guardian/sf-bay-guardian-1988-1994.json` | 35 | 55 KB | 1970–1994 | 28 | 28 | `mission`, `hayes-valley`, `tenderloin` +6 |
@@ -549,8 +549,8 @@ sit in — the three it touched most, and how many in all.
 | `spur-popos-guide/popos-guide.json` | 56 | 86 KB | 1959–2008 | 54 | 3 | `east-cut`, `financial-district`, `south-beach` +2 |
 | `town-talk/building-news-1906-1917.json` | 12 | 21 KB | 1906–1917 | 2 | 2 | `nob-hill`, `south-beach` |
 | `underwriters-fire-patrol/fires-1907-1910.json` | 4 | 6 KB | 1907–1910 | 4 | 4 | `north-beach`, `south-of-market`, `mission` |
-| `victorian-alliance/house-tours-1975-2018.json` | 188 | 356 KB | 1850–2009 | 112 | 112 | `mission`, `hayes-valley`, `castro` +14 |
-| `victorian-alliance/house-tours-more.json` | 101 | 215 KB | 1870–2002 | 53 | 49 | `mission`, `castro`, `western-addition` +4 |
+| `victorian-alliance/house-tours-1975-2018.json` | 188 | 358 KB | 1850–2009 | 112 | 112 | `mission`, `hayes-valley`, `castro` +14 |
+| `victorian-alliance/house-tours-more.json` | 101 | 216 KB | 1870–2002 | 53 | 49 | `mission`, `castro`, `western-addition` +4 |
 | `war-memorial-trustees/performing-arts-center-1947-2012.json` | 18 | 27 KB | 1947–2010 | 18 | 18 | `tenderloin`, `hayes-valley` |
 
 ## Manifests
