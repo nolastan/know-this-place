@@ -427,6 +427,16 @@ URL. Worked example:
   are not taken. Where the draft's APN and EAS differ, the draft's APN is a
   transposed digit (3103A032 for 3013A032) and EAS wins. Source id
   `nrhp-draft-st-francis-wood`.
+- **Single-property drafts (batch `ohp-single-drafts`).** Bellaire Tower
+  (2026), Lane Medical Library (2024), Fireman's Fund Insurance Company Home
+  Office (2018; EAS files 3333 California on the page at 3301) and the
+  California Register draft for 310 7th Street (2016) read for dated facts:
+  22 published on 5 pages, including the builder of the Marina Junior High
+  auditorium. Each is cited under its own source id (`nrhp-draft-…`,
+  `cr-draft-310-7th-street`). George Washington High School, Compton's
+  Cafeteria, Kinmon Gakuen and the Palace of Fine Arts drafts are fetched but
+  read only to their summaries, since their pages already carry those
+  histories; a closer pass could still find dated alterations.
 - **San Francisco Planning's review packets are a second route.** As a
   Certified Local Government the city reviews every nomination; the Historic
   Preservation Commission packet for the case (`…CRV.pdf` under
