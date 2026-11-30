@@ -1,0 +1,123 @@
+{
+  "address": "2440 3rd Street, San Francisco, CA 94107",
+  "path": "/san-francisco/dogpatch/3rd-street/2440/",
+  "apn": "4108003J",
+  "block": "4108",
+  "lot": "003J",
+  "eas_baseid": "369176",
+  "coordinates": {
+    "lat": 37.758687,
+    "lng": -122.388698
+  },
+  "parcel": {
+    "year_built": 1937,
+    "stories": 1,
+    "rooms": 7,
+    "bathrooms": 2,
+    "lot_area_sqft": 6416,
+    "building_area_sqft": 6840,
+    "use": "Industrial",
+    "property_class": "Industrial",
+    "construction_type_code": "D",
+    "zoning": "M2",
+    "supervisor_district": 10,
+    "assessor_neighborhood": "Central Waterfront/Dogpatch",
+    "analysis_neighborhood": "Potrero Hill",
+    "property_location_raw": "0000 2440 03RD                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1894256,
+    "assessed_improvement_value": 811824,
+    "last_sale_date": "2021-04-22"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District, Historic Survey Result",
+    "yearbuilt": "1937",
+    "survey_name": "2440 THIRD ST.",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Third Street Industrial District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1900–1948 / 1872–1958",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202506168757",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-06-16",
+      "status_date": "2025-09-29",
+      "estimated_cost": 100000,
+      "revised_cost": 100000,
+      "description": "barrier removal for new entry including a recessed window/door system with outswing door, level exterior and interior entry landing , complaint entry stair and adjacent motorized lift.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9407655",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1994-05-13",
+      "status_date": "1995-05-13",
+      "estimated_cost": 42755,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=03RD&street_type=ST&address_number=2440",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=4108003J&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=4108&lot=003J",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=4108003J",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.38869822364522%2037.75868658252471)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "central-waterfront-survey-2001",
+      "name": "San Francisco Planning Department, Central Waterfront Cultural Resources Survey (2001), DPR 523 building forms",
+      "label": "San Francisco Planning, Central Waterfront survey (2001), building forms (Internet Archive)",
+      "query": "https://archive.org/details/centralwaterfron00sanf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1937",
+      "kind": "construction",
+      "description": "A machine shop designed by its first owner, the machinist Lester J. Bertsch, and built in 1937 by Barrett & Hilp; Otto J. Gintelman designed the southward extension of 1942. The Hanley Coinwrap Co. moved in in the late 1940s.",
+      "source": "central-waterfront-survey-2001"
+    }
+  ]
+}
