@@ -1,0 +1,183 @@
+{
+  "address": "150 San Benito Way, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/san-benito-way/150/",
+  "apn": "3102006",
+  "block": "3102",
+  "lot": "006",
+  "eas_baseid": "354107",
+  "coordinates": {
+    "lat": 37.733958,
+    "lng": -122.467345
+  },
+  "parcel": {
+    "year_built": 1922,
+    "units": 1,
+    "stories": 2,
+    "rooms": 9,
+    "bathrooms": 3,
+    "lot_area_sqft": 5500,
+    "building_area_sqft": 2940,
+    "lot_depth_ft": 10,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0150 SAN BENITO          WY0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 248535,
+    "assessed_improvement_value": 331430
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1922",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202509084753",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-09-08",
+      "status_date": "2025-09-26",
+      "estimated_cost": 32850,
+      "revised_cost": 32850,
+      "description": "re-roofing: tear off the existing old roofing materials approximately 2,350 sq/ft, install #30 base sheet nailed down as new underlayment, install new composite shingles nailed down as final surface, all flashings will be replaced new. no hot work.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202509084812",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2025-09-08",
+      "status_date": "2025-09-08",
+      "estimated_cost": 14900,
+      "revised_cost": 14900,
+      "description": "replace 1 door and 6 windows, back of home, non street visible, wood for wood window replacement.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200407068098",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2004-07-06",
+      "status_date": "2010-02-10",
+      "estimated_cost": 13500,
+      "revised_cost": 13500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9308853",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1993-05-26",
+      "status_date": "1993-12-07",
+      "estimated_cost": 2600,
+      "description": "dry rot repairs landing by staircase",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8507679",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1985-07-19",
+      "status_date": "1985-11-27",
+      "estimated_cost": 2000,
+      "description": "construct a deck to existing house",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8311477",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1983-11-10",
+      "status_date": "1984-03-27",
+      "estimated_cost": 6000,
+      "description": "construct bay window adjacent to existing kitchen",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 7,
+    "range": "1983–2025",
+    "shown_on_page": 6,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SAN%20BENITO&street_type=WAY&address_number=150",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3102006&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3102&lot=006",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3102006",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46734459989655%2037.7339578809974)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1922",
+      "kind": "construction",
+      "description": "Designed by the architect Julius Berge (designer).",
+      "source": "nrhp-draft-st-francis-wood"
+    },
+    {
+      "date": "1968",
+      "kind": "alteration",
+      "description": "First interior remodel by Norman H. Dyer.",
+      "source": "nrhp-draft-st-francis-wood"
+    },
+    {
+      "date": "1983",
+      "kind": "alteration",
+      "description": "Second interior remodel by William Hong.",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

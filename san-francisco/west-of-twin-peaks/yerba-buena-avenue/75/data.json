@@ -1,0 +1,155 @@
+{
+  "address": "75 Yerba Buena Avenue, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/yerba-buena-avenue/75/",
+  "apn": "3076A006",
+  "block": "3076A",
+  "lot": "006",
+  "eas_baseid": "353381",
+  "coordinates": {
+    "lat": 37.737652,
+    "lng": -122.463793
+  },
+  "parcel": {
+    "year_built": 1926,
+    "units": 1,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 3,
+    "lot_area_sqft": 6259,
+    "building_area_sqft": 2639,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0075 YERBA BUENA         AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1145366,
+    "assessed_improvement_value": 252506,
+    "last_sale_date": "1990-12-07"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1926",
+    "survey_name": "ALVAREZ HOUSE",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202308104135",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-08-10",
+      "status_date": "2024-03-19",
+      "estimated_cost": 25000,
+      "revised_cost": 25000,
+      "description": "primary (one) bathroom remodel. replace in kind.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200610255955",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2006-10-25",
+      "status_date": "2007-05-02",
+      "estimated_cost": 7500,
+      "revised_cost": 7500,
+      "description": "repair dryrotted window sills, deck sheathing deck membrane and rotted 6x6 beam below. replace in like and kind. enlarge existing roofdrain. no structural work. location at rear garage roof deck.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9201998",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1992-02-07",
+      "status_date": "1992-08-20",
+      "estimated_cost": 1,
+      "description": "renew permit appl. 9101242",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9102395",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1991-02-13",
+      "status_date": "1992-08-20",
+      "estimated_cost": 12000,
+      "description": "remodel existing guest bath. non/structural.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9101242",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1991-01-28",
+      "status_date": "1992-08-20",
+      "estimated_cost": 39000,
+      "description": "kitchen remodel, move (1) window, add (1) french door",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=YERBA%20BUENA&street_type=AVE&address_number=75",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3076A006&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3076A&lot=006",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3076A006",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46379328544883%2037.73765158966185)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1926",
+      "kind": "construction",
+      "description": "Designed by the architects Julia Morgan (with Joy & LeFeaver).",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "address": "30 San Leandro Way, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/san-leandro-way/30/",
+  "apn": "3070004",
+  "block": "3070",
+  "lot": "004",
+  "eas_baseid": "353207",
+  "coordinates": {
+    "lat": 37.736022,
+    "lng": -122.469167
+  },
+  "parcel": {
+    "year_built": 1918,
+    "units": 1,
+    "stories": 3,
+    "rooms": 11,
+    "bathrooms": 3,
+    "bedrooms": 4,
+    "lot_area_sqft": 4499,
+    "building_area_sqft": 3031,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0030 SAN LEANDRO         WY0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1290817,
+    "assessed_improvement_value": 971238,
+    "last_sale_date": "2010-03-10"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1918",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202108186617",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2021-08-18",
+      "status_date": "2022-07-05",
+      "estimated_cost": 69470,
+      "revised_cost": 69470,
+      "description": "develop basement rooms: one bedroom, one bath, laundry, media room. add sheer walls & holdowns, and thickened slab ftgs. repair dryot on south wall. no window changes. no work other floors. (extg furnace and water heater remain) general mep upgrades.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201701267949",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-01-26",
+      "status_date": "2017-07-19",
+      "estimated_cost": 41000,
+      "revised_cost": 41000,
+      "description": "reconfigure 2nd flr only: add third bedroom, remodel 2 (e) bathrooms add office. family room to remain. add plywood panels to 4 walls. no window changes. no work on other floors. general mep upgrades. no change to exterior.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8900027",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1989-01-03",
+      "status_date": "1989-06-01",
+      "estimated_cost": 6000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SAN%20LEANDRO&street_type=WAY&address_number=30",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3070004&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3070&lot=004",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3070004",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46916728608197%2037.73602162022406)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1919",
+      "kind": "construction",
+      "description": "Designed by the architect Gertrude Comfort.",
+      "source": "nrhp-draft-st-francis-wood"
+    },
+    {
+      "date": "1976",
+      "kind": "alteration",
+      "description": "Added second story to one-story rear portion, second alteration.",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

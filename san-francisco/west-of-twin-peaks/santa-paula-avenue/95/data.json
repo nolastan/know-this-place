@@ -1,0 +1,133 @@
+{
+  "address": "95 Santa Paula Avenue, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/santa-paula-avenue/95/",
+  "apn": "3013017",
+  "block": "3013",
+  "lot": "017",
+  "eas_baseid": "352057",
+  "coordinates": {
+    "lat": 37.738307,
+    "lng": -122.463171
+  },
+  "parcel": {
+    "year_built": 1951,
+    "units": 1,
+    "stories": 1,
+    "rooms": 8,
+    "bathrooms": 3,
+    "lot_area_sqft": 6860,
+    "building_area_sqft": 2983,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0095 SANTA PAULA         AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 176690,
+    "assessed_improvement_value": 87510
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1951",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202608126463",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2026-08-12",
+      "status_date": "2026-08-12",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "replace existing steel garage door, in kind. no rough opening changes. provide 200 sq.in. openings for ventilation at garage door.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202601284717",
+      "type": "additions alterations or repairs",
+      "status": "issued",
+      "filed": "2026-02-10",
+      "status_date": "2026-04-07",
+      "estimated_cost": 147000,
+      "revised_cost": 385000,
+      "description": "interior remodel with new kitchen, 2 new bathrooms, replace windows/doors in-kind per st. francis wood hoa guidelines/approval letter. convert 583 sf of (e) space to an adu per ca state program. note: electrical permit to upgrade pg&e service & panel, add recessed lights, ground outlets is opened.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202510318628",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "2025-10-31",
+      "status_date": "2025-11-17",
+      "estimated_cost": 147000,
+      "description": "interior remodel with new kitchen, 2 new bathrooms, replace windows / doors in kind per saint francis wood hoa approval letter. convert 583 sf of (e) space to an adu per ca state program. note: electrical permit to upgrade pge service & panel, add recessed lights, grounding outlets is opened.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SANTA%20PAULA&street_type=AVE&address_number=95",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3013017&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3013&lot=017",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3013017",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46317108404334%2037.738306634062944)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1951",
+      "kind": "construction",
+      "description": "Designed by the architect Edmund DeMartini.",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

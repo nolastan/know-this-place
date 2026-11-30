@@ -1,0 +1,147 @@
+{
+  "address": "260 Santa Clara Avenue, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/santa-clara-avenue/260/",
+  "apn": "3073009",
+  "block": "3073",
+  "lot": "009",
+  "eas_baseid": "353295",
+  "coordinates": {
+    "lat": 37.735724,
+    "lng": -122.466619
+  },
+  "parcel": {
+    "year_built": 1924,
+    "units": 1,
+    "stories": 3,
+    "rooms": 9,
+    "bathrooms": 4,
+    "bedrooms": 5,
+    "lot_area_sqft": 4996,
+    "building_area_sqft": 2362,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0260 SANTA CLARA         AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1345220,
+    "assessed_improvement_value": 1249338,
+    "last_sale_date": "2010-12-21"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1924",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202401194294",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-01-19",
+      "status_date": "2024-06-18",
+      "estimated_cost": 60000,
+      "revised_cost": 134576,
+      "description": "kitchen remodel with the removal and replacement of all fixtures; 2 baths remodel with the removal and replacement of all fixtures; add a new masterbath to new location and existing both to be walk in closet; replace 1 1 window like for like in the master bath",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202010055890",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2020-10-05",
+      "status_date": "2021-09-20",
+      "estimated_cost": 1000,
+      "revised_cost": 1000,
+      "description": "revision to approved permit: 2018-0910-9504 and 2019-0925-2664-existing window at laundry to remain-change door to sliding door-shift stair toward yard per plan",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201909252664",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-09-25",
+      "status_date": "2021-09-20",
+      "estimated_cost": 40000,
+      "revised_cost": 50000,
+      "description": "revision to bpa# 2018-0910-9504; at basement level. remove (e) concrete slab and lower ceiling from 7'-4\" to 7'-8\", consgtruct new bedroom, stucy and relocate laundry and bathroom.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201809109504",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-09-10",
+      "status_date": "2021-09-20",
+      "estimated_cost": 89000,
+      "revised_cost": 150000,
+      "description": "basement - (n) bathroom; (n) opening from basement to yard. 1st fl - expand (e) deck, & new stair; 2nd fl - modify (e) bathroom & laundry.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SANTA%20CLARA&street_type=AVE&address_number=260",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3073009&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3073&lot=009",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3073009",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.4666190721271%2037.735724051063386)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1923",
+      "kind": "construction",
+      "description": "Designed by the architect B. Cooper Corbett.",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

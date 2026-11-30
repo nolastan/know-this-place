@@ -1,0 +1,172 @@
+{
+  "address": "1700 Monterey Boulevard, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/monterey-boulevard/1700/",
+  "apn": "3102011",
+  "block": "3102",
+  "lot": "011",
+  "eas_baseid": "354112",
+  "coordinates": {
+    "lat": 37.733276,
+    "lng": -122.467289
+  },
+  "parcel": {
+    "year_built": 1925,
+    "units": 1,
+    "stories": 2,
+    "rooms": 7,
+    "bathrooms": 3,
+    "bedrooms": 4,
+    "lot_area_sqft": 4957,
+    "building_area_sqft": 2960,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 1700 MONTEREY            BL0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 2357899,
+    "assessed_improvement_value": 1010526,
+    "last_sale_date": "2019-11-21"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1925",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "200404151344",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2004-04-15",
+      "status_date": "2004-05-07",
+      "estimated_cost": 20500,
+      "revised_cost": 20500,
+      "description": "repair dry rot at front entrance and back of main house also at garage. install reinforced concrete",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9927109",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1999-12-28",
+      "status_date": "2001-03-18",
+      "estimated_cost": 8700,
+      "revised_cost": 8700,
+      "description": "construct new retaining wall",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9923476",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1999-11-03",
+      "status_date": "2001-03-18",
+      "estimated_cost": 7800,
+      "revised_cost": 7800,
+      "description": "replace roof floor joists to be used as balcony",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9805588",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1998-04-01",
+      "status_date": "1998-11-19",
+      "estimated_cost": 10000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9111137",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1991-06-25",
+      "status_date": "1991-11-05",
+      "estimated_cost": 3000,
+      "description": "dry rot repair work",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8605362",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1986-05-07",
+      "status_date": "1986-05-16",
+      "estimated_cost": 324,
+      "description": "install aluminum windows",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=MONTEREY&street_type=BLVD&address_number=1700",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3102011&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3102&lot=011",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3102011",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46728926890262%2037.733275796211025)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1924",
+      "kind": "construction",
+      "description": "Designed by the architect Roland Irving Stringham.",
+      "source": "nrhp-draft-st-francis-wood"
+    },
+    {
+      "date": "1932",
+      "kind": "alteration",
+      "description": "Upper porch enclosed by Albert Larsen.",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

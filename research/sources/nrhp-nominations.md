@@ -6,7 +6,7 @@
 >
 > - **Kind:** PDF reports (federal nomination forms) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — the listings are indexed everywhere; the forms are not. A search for a street number returns the Wikipedia list entry and the NPS map pin, never the paragraph inside the PDF that dates the building and names its architect.
-> - **Coverage:** every San Francisco listing in the NPS index is read — all certified through 2023, including three the index returns only by envelope, plus the Civic Center district the index omits and the Uptown Tenderloin Historic District (08001407) in full. The 2020-2023 listings are read from OHP's drafts and 77000334 from the National Archives scan, since npgallery serves both a placeholder. One listing could not be read anywhere: 01000281 (San Francisco Maritime National Historic Site) is undigitized at NPS and its NARA file holds only a locator card recording the missing folder. 1,364 findings, 1,210 resolved, 1,151 published. **Pending drafts** (not listings) are now being read as their own batches: the Ingleside Terraces and North Beach Historic District drafts (2025) are done.
+> - **Coverage:** every San Francisco listing in the NPS index is read — all certified through 2023, including three the index returns only by envelope, plus the Civic Center district the index omits and the Uptown Tenderloin Historic District (08001407) in full. The 2020-2023 listings are read from OHP's drafts and 77000334 from the National Archives scan, since npgallery serves both a placeholder. One listing could not be read anywhere: 01000281 (San Francisco Maritime National Historic Site) is undigitized at NPS and its NARA file holds only a locator card recording the missing folder. 1,364 findings, 1,210 resolved, 1,151 published. **Pending drafts** (not listings) are now being read as their own batches: the Ingleside Terraces and North Beach Historic District drafts (2025) are done, and so is St. Francis Wood (listed 2022, 100007846), which the 2020-2023 era batch had missed.
 > - **Local corpus:** `research/corpora/nrhp-nominations/` (one PDF and one `.txt` per reference number, plus `index-san-francisco.json` and `state.json`)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -406,6 +406,27 @@ URL. Worked example:
   draft's parcel, an address spanning two parcels, a condominium (1540 Grant),
   and two where the draft's APN and EAS disagree (21 Krausgrill, 1915
   Stockton). Source id `nrhp-draft-north-beach`.
+- **Retired drafts are still served by OHP's mirror, `demo2.parks.ca.gov`.**
+  When `ohp.parks.ca.gov/pages/1067/files/<name>.pdf` returns the 296,087-byte
+  "archived document" placeholder, the same path on `demo2.parks.ca.gov`
+  returned the full draft for all six tried on 2026-11-30 (St. Francis Wood,
+  Kinmon Gakuen, Fireman's Fund, Lane Medical Library, 310 7th Street, Palace
+  of Fine Arts). The Actions Taken pages (`?page_id=` 28481, 29421, 29767,
+  29965, 30292, 30293, 30705, 31124, 31364, 31808, 31993, 24479) link every
+  San Francisco draft by name, so they replace the Wayback CDX listing.
+- **St. Francis Wood Historic District** (architecture + history, llc, July
+  2021, revised January 2022; listed 30 June 2022, 100007846; 287 pages).
+  Section 7 has 591 items: `APN BL/Lot` (sometimes `BL/ Lot:` or no `APN`),
+  `Original Architect: …, Original Builder: …, Original Owner: …` on one line,
+  then short dated alteration lines (`Remodel by Alan Higgins 1978`, `Moved on
+  its own lot, 1954 for Portola Drive widening`). EAS spells the boulevard
+  `SAINT FRANCIS BLVD` (`--alias "ST. FRANCIS=SAINT FRANCIS"`). Batch
+  `st-francis-wood-draft`: 760 findings (540 construction, 220 dated
+  alterations), all resolved; 740 published on 547 pages, **511 seeded**,
+  20 declined as already on the page. Bare alteration lines ("Addition 1960")
+  are not taken. Where the draft's APN and EAS differ, the draft's APN is a
+  transposed digit (3103A032 for 3013A032) and EAS wins. Source id
+  `nrhp-draft-st-francis-wood`.
 - **San Francisco Planning's review packets are a second route.** As a
   Certified Local Government the city reviews every nomination; the Historic
   Preservation Commission packet for the case (`…CRV.pdf` under

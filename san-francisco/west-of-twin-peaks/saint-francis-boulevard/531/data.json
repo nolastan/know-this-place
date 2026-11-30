@@ -1,0 +1,172 @@
+{
+  "address": "531 Saint Francis Boulevard, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/saint-francis-boulevard/531/",
+  "apn": "3074008",
+  "block": "3074",
+  "lot": "008",
+  "eas_baseid": "484370",
+  "coordinates": {
+    "lat": 37.735323,
+    "lng": -122.465687
+  },
+  "parcel": {
+    "year_built": 1928,
+    "units": 1,
+    "stories": 2,
+    "rooms": 9,
+    "bathrooms": 1,
+    "lot_area_sqft": 8293,
+    "building_area_sqft": 5272,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0531 SAINT FRANCIS       BL0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1351153,
+    "assessed_improvement_value": 900760,
+    "last_sale_date": "1988-11-04"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1928",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "9902536",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1999-02-09",
+      "status_date": "1999-06-10",
+      "estimated_cost": 3200,
+      "description": "non structural of wood decay repair-rev to 09826514",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9901705",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1999-01-27",
+      "status_date": "1999-08-27",
+      "estimated_cost": 3000,
+      "description": "add work under appn. 9826514 for installation of steel beam",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9826514",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1998-12-31",
+      "status_date": "1999-08-27",
+      "estimated_cost": 38000,
+      "description": "remodel (e) kitchen new cabients counter tops and appliance",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9622893",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1996-11-25",
+      "status_date": "1997-03-25",
+      "estimated_cost": 100,
+      "description": "renew appln #9511744",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9511744",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1995-07-27",
+      "status_date": "1996-07-27",
+      "estimated_cost": 45000,
+      "description": "remodel 4 existing bathrooms",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9114728",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1991-08-15",
+      "status_date": "1992-03-23",
+      "estimated_cost": 5000,
+      "description": "build new retaining walls. re. #9113829.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9113829",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1991-08-05",
+      "status_date": "1992-03-23",
+      "estimated_cost": 8000,
+      "description": "termite repair",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SAINT%20FRANCIS&street_type=BLVD&address_number=531",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3074008&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3074&lot=008",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3074008",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46568706496228%2037.73532287956495)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1928",
+      "kind": "construction",
+      "description": "Designed by the architects Bolles & Schroepfer.",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

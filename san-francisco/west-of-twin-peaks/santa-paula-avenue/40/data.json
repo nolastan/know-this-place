@@ -1,0 +1,163 @@
+{
+  "address": "40 Santa Paula Avenue, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/santa-paula-avenue/40/",
+  "apn": "3013A005",
+  "block": "3013A",
+  "lot": "005",
+  "eas_baseid": "352074",
+  "coordinates": {
+    "lat": 37.739411,
+    "lng": -122.463546
+  },
+  "parcel": {
+    "year_built": 1923,
+    "units": 1,
+    "stories": 1,
+    "rooms": 7,
+    "bathrooms": 2,
+    "lot_area_sqft": 4691,
+    "building_area_sqft": 1860,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0040 SANTA PAULA         AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 407167,
+    "assessed_improvement_value": 237778,
+    "last_sale_date": "1996-07-23"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1923",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202208029719",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-08-02",
+      "status_date": "2022-09-13",
+      "estimated_cost": 30960,
+      "revised_cost": 30960,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9818342",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1998-09-14",
+      "status_date": "1998-11-05",
+      "estimated_cost": 950,
+      "description": "install 2 replacement windows both in bedrm-not visible",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9623573",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1996-12-06",
+      "status_date": "1999-02-25",
+      "estimated_cost": 1200,
+      "description": "enlarge lower levl bedrm,add closet,add window",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9622580",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1996-11-20",
+      "status_date": "1999-02-25",
+      "estimated_cost": 500,
+      "description": "interior remodel",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9613257",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1996-07-23",
+      "status_date": "1997-01-23",
+      "estimated_cost": 11850,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9613203",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1996-07-22",
+      "status_date": "1997-01-22",
+      "estimated_cost": 11500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SANTA%20PAULA&street_type=AVE&address_number=40",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3013A005&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3013A&lot=005",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3013A005",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.4635455727554%2037.739410951357684)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1923",
+      "kind": "construction",
+      "description": "Designed by the architect Earle B. Bertz.",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

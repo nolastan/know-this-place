@@ -1,0 +1,137 @@
+{
+  "address": "155 San Leandro Way, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/san-leandro-way/155/",
+  "apn": "3101014",
+  "block": "3101",
+  "lot": "014",
+  "eas_baseid": "354098",
+  "coordinates": {
+    "lat": 37.733879,
+    "lng": -122.468468
+  },
+  "parcel": {
+    "year_built": 1925,
+    "units": 1,
+    "stories": 2,
+    "rooms": 9,
+    "bathrooms": 3,
+    "bedrooms": 5,
+    "lot_area_sqft": 4996,
+    "building_area_sqft": 3312,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0155 SAN LEANDRO         WY0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 2411486,
+    "assessed_improvement_value": 1033493,
+    "last_sale_date": "2020-03-09"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1925",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202207279360",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-07-27",
+      "status_date": "2022-09-26",
+      "estimated_cost": 15000,
+      "revised_cost": 15000,
+      "description": "remove walls at nook. new beams.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202206166460",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-06-16",
+      "status_date": "2022-09-26",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "drywall, flooring, and kitchen counters repair. no change to layout. work in kitchen.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SAN%20LEANDRO&street_type=WAY&address_number=155",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3101014&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3101&lot=014",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3101014",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46846773386764%2037.73387917292239)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1925",
+      "kind": "construction",
+      "description": "Designed by the architect Anthony J. Horstmannn.",
+      "source": "nrhp-draft-st-francis-wood"
+    },
+    {
+      "date": "1954",
+      "kind": "alteration",
+      "description": "Addition at rear.",
+      "source": "nrhp-draft-st-francis-wood"
+    },
+    {
+      "date": "1975",
+      "kind": "alteration",
+      "description": "Interior remodel and foundation repair.",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

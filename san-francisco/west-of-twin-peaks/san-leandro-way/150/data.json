@@ -1,0 +1,157 @@
+{
+  "address": "150 San Leandro Way, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/san-leandro-way/150/",
+  "apn": "3100006",
+  "block": "3100",
+  "lot": "006",
+  "eas_baseid": "354074",
+  "coordinates": {
+    "lat": 37.733869,
+    "lng": -122.469003
+  },
+  "parcel": {
+    "year_built": 1924,
+    "units": 1,
+    "stories": 2,
+    "rooms": 7,
+    "bathrooms": 3,
+    "bedrooms": 4,
+    "lot_area_sqft": 5039,
+    "building_area_sqft": 2553,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0150 SAN LEANDRO         WY0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 2291940,
+    "assessed_improvement_value": 982260,
+    "last_sale_date": "2024-01-31"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1924",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202411044285",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-11-04",
+      "status_date": "2025-07-10",
+      "estimated_cost": 9000,
+      "revised_cost": 9000,
+      "description": "rev 202408198929-replace (2) wd windows at first floor. side bathroom awning window w/wood and (2) divided lines. rear kitchen window enlargement (9\" increase ) to 65\" w by 55 h w/wd and (6) divided lites. exterior trim to match (e) design and color",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202410092636",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-10-09",
+      "status_date": "2024-11-20",
+      "estimated_cost": 64600,
+      "revised_cost": 64600,
+      "description": "reroofing.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202408198929",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-08-19",
+      "status_date": "2025-07-10",
+      "estimated_cost": 66000,
+      "revised_cost": 66000,
+      "description": "renovation to single family residence. 1st fl - reconfigure kitchen fixtures. enlarge opening btwn itchen/dining rm; 2nd fl - new walk-in closet for primary bedrm. reconfigure (2) bathroom fixtures. remove closet wall for bedroom study;",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202407247179",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-07-24",
+      "status_date": "2025-07-10",
+      "estimated_cost": 60000,
+      "revised_cost": 136743,
+      "description": "1 kitchen & 3 bathrooms remodel. all in kind. no moving walls. all fixtures to remain in same location. kitchen approx. 144 sq ft. each bathrooom approx. 40 sq ft.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9613675",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1996-07-29",
+      "status_date": "1997-01-27",
+      "estimated_cost": 12800,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SAN%20LEANDRO&street_type=WAY&address_number=150",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3100006&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3100&lot=006",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3100006",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.469002951028%2037.73386851995695)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1924",
+      "kind": "construction",
+      "description": "Designed by the architect Earle B. Bertz.",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

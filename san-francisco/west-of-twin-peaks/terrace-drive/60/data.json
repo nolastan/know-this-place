@@ -1,0 +1,172 @@
+{
+  "address": "60 Terrace Drive, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/terrace-drive/60/",
+  "apn": "3072A026",
+  "block": "3072A",
+  "lot": "026",
+  "eas_baseid": "353282",
+  "coordinates": {
+    "lat": 37.737534,
+    "lng": -122.466843
+  },
+  "parcel": {
+    "year_built": 1916,
+    "units": 1,
+    "stories": 1,
+    "rooms": 7,
+    "bathrooms": 3,
+    "bedrooms": 4,
+    "lot_area_sqft": 3998,
+    "building_area_sqft": 1605,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0060 TERRACE             DR0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 407167,
+    "assessed_improvement_value": 400727,
+    "last_sale_date": "1996-08-30"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1916",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202409241507",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-09-24",
+      "status_date": "2025-08-19",
+      "estimated_cost": 25000,
+      "revised_cost": 25000,
+      "description": "re-roofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202011108618",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-11-10",
+      "status_date": "2021-01-21",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "replace doors and windows. no windows visible from the street. no doors visible from the street.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "20000127418",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "2000-01-27",
+      "status_date": "2001-05-03",
+      "estimated_cost": 75000,
+      "revised_cost": 75000,
+      "description": "adding a second level to one level home-include some demolition-two internal walls and buindg a stai",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9818109",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1998-09-10",
+      "status_date": "1999-01-27",
+      "estimated_cost": 1000,
+      "description": "horizontal addition",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9816773",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1998-08-24",
+      "status_date": "1999-01-27",
+      "estimated_cost": 2500,
+      "description": "sheetrock wall inside,provide chip board &change metal windw",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9618931",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1996-10-03",
+      "status_date": "1998-01-03",
+      "estimated_cost": 30000,
+      "description": "horizontal addition",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=TERRACE&street_type=DR&address_number=60",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3072A026&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3072A&lot=026",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3072A026",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46684292038628%2037.737534350379946)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1916",
+      "kind": "construction",
+      "description": "Designed by the architect Henry H. Gutterson.",
+      "source": "nrhp-draft-st-francis-wood"
+    },
+    {
+      "date": "1968",
+      "kind": "alteration",
+      "description": "Rear and second-story additions.",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}

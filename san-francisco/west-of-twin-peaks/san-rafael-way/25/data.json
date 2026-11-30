@@ -1,0 +1,153 @@
+{
+  "address": "25 San Rafael Way, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/san-rafael-way/25/",
+  "apn": "3099017",
+  "block": "3099",
+  "lot": "017",
+  "eas_baseid": "354068",
+  "coordinates": {
+    "lat": 37.734307,
+    "lng": -122.470233
+  },
+  "parcel": {
+    "year_built": 1988,
+    "units": 1,
+    "stories": 2,
+    "rooms": 9,
+    "bedrooms": 5,
+    "lot_area_sqft": 4420,
+    "building_area_sqft": 3230,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "St. Francis Wood",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0025 SAN RAFAEL          WY0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 420212,
+    "assessed_improvement_value": 493867
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District",
+    "yearbuilt": "1988",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "St. Francis Wood Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1912–1954",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "200406156395",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2004-06-15",
+      "status_date": "2004-10-13",
+      "estimated_cost": 6500,
+      "revised_cost": 6500,
+      "description": "repair dry rot change to framing members in s.w. front corner of bldg and deck above as necessary",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200308182327",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2003-08-18",
+      "status_date": "2003-12-01",
+      "estimated_cost": 17800,
+      "revised_cost": 17800,
+      "description": "repair dry rot /tormite damage to back and side wall of building re build-re stucco to finish",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200204103557",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2002-04-10",
+      "status_date": "2003-04-09",
+      "estimated_cost": 15000,
+      "revised_cost": 15000,
+      "description": "remodeiling two bathrms on 2nd floor",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9817930",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1998-09-08",
+      "status_date": "1999-01-08",
+      "estimated_cost": 1883,
+      "description": "replace 2 windows no change to size not visible fr st",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8607318",
+      "type": "new construction wood frame",
+      "status": "expired",
+      "filed": "1986-06-20",
+      "status_date": "1991-01-29",
+      "estimated_cost": 200000,
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SAN%20RAFAEL&street_type=WAY&address_number=25",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3099017&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3099&lot=017",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3099017",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.47023329600565%2037.73430709082435)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-st-francis-wood",
+      "name": "Draft National Register of Historic Places nomination, St. Francis Wood Historic District (architecture + history, llc, July 2021, revised January 2022), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission (listed 30 June 2022, reference 100007846)",
+      "label": "Draft National Register nomination, St. Francis Wood Historic District (2022), California Office of Historic Preservation",
+      "query": "https://demo2.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_St%20Francis%20Wood_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1986",
+      "kind": "construction",
+      "description": "Designed by the architects Kwan & Associates (Engineer).",
+      "source": "nrhp-draft-st-francis-wood"
+    }
+  ]
+}
