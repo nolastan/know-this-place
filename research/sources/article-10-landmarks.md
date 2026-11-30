@@ -239,3 +239,22 @@ Theater's architect (Reid Brothers; Deichmann was the 1941 remodel), One Montgom
 Building's and Sam Jordan's Bar's mislabelled "designation" entries, and **22 Beaver
 Street's page, which named a current resident** out of a context statement — the
 designation report says she still lives there. **Next:** LM301 onward.
+
+## Landmark district reports (batch `duboce-park-district`, 2026-11-30)
+
+The individual-landmark index (`97yj-54sx`) leaves out the Article 10
+**landmark districts**. Their ordinances are the Planning Code's Article 10
+appendices, served at
+`sfplanninggis.org/docs/landmarks_and_districts/article%2010%20appendix%20<B-N>.pdf`
+(A is 404): B Jackson Square through N Duboce Park. Most are 1970s-80s
+ordinance scans with prose boundaries and no building table (E, H, J, K, L
+have no text layer at all), so they give almost nothing per address. The one
+modern report read is the **Duboce Park Landmark District** (2012, in the HPC
+case report `commissions.sfplanning.org/hpcpackets/2011.0683Lv1.pdf`): no
+per-building table either, but its development history credits builders by
+address. 15 findings, 6 published on 6 pages (source id
+`article-10-duboce-park-district`), 3 declined as repeats of the biographies
+and the African American context statement, 5 held on parcels with no page,
+709 Castro unplaced. Not used: the 1900 directory residents it lists. The
+Market Street Masonry district report (appendix M) is eight buildings already
+covered by their own landmark and register reports.
