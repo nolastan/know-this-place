@@ -1,0 +1,33 @@
+{
+  "address": "565 14th Street, San Francisco, CA 94103",
+  "path": "/san-francisco/mission/14th-street/565/unit-2/",
+  "unit": "2",
+  "apn": "3545115",
+  "block": "3545",
+  "lot": "115",
+  "parcel": {
+    "building_area_sqft": 977,
+    "rooms": 4
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 432802,
+    "assessed_improvement_value": 436018,
+    "last_sale_date": "2005-08-26"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3545115&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3545&unit=2",
+      "retrieved": "2026-11-30"
+    }
+  ]
+}

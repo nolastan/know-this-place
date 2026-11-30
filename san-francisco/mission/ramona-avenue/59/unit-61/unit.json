@@ -1,0 +1,45 @@
+{
+  "address": "61 Ramona Avenue, San Francisco, CA 94103",
+  "path": "/san-francisco/mission/ramona-avenue/59/unit-61/",
+  "apn": "3545130",
+  "block": "3545",
+  "lot": "130",
+  "parcel": {
+    "building_area_sqft": 1445,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 430782,
+    "assessed_improvement_value": 287184
+  },
+  "permits": [
+    {
+      "number": "202605121095",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2026-05-12",
+      "status_date": "2026-05-29",
+      "estimated_cost": 15000,
+      "revised_cost": 15000,
+      "description": "reroofing no hot works",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3545130&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3545&street_number=61",
+      "retrieved": "2026-11-30"
+    }
+  ]
+}
