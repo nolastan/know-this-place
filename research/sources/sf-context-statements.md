@@ -6125,3 +6125,16 @@ extracted and must not be. Nothing else on the form is a private individual.
   compared with the sf-parcels `mapblklot` of the finding's own parcel; 17
   seeded lot lists were corrected with `seed_pages.py condo --lots`.
 
+
+- **Verified:** 2026-11-30 (`south-end-proposal-1989`: Paul A. Lord Jr.'s
+  *A Proposal for a South End Historic District* for the Landmarks
+  Preservation Advisory Board, March 1989, SFPL copy on the Internet Archive,
+  `proposalforsouth1989lord`. Its building-specific section is a form per
+  lot: name, original use, owner and tenant, date built, architect or
+  builder, alterations. 75 forms, 56 contributory with a date; 46 published
+  on 46 pages, 6 held, 2 unplaced (512 First, 156-164 Townsend), 2 declined
+  as repeating the page. Ratings and National Register status not used.
+  Learned: in the ARCHITECT/BUILDER line the OCR turns the "X" mark into
+  "JL"; a mark before BUILDER means architect, after it builder. Names need
+  OCR repair against known firms (Heiman for "Helman", Hornlein, Tilden,
+  Righetti). Parser and facts in `/mnt/project-files/south-end-1989/`.)
