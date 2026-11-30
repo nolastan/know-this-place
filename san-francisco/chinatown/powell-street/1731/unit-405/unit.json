@@ -1,0 +1,35 @@
+{
+  "address": "1731 Powell Street, San Francisco, CA 94133",
+  "path": "/san-francisco/chinatown/powell-street/1731/unit-405/",
+  "unit": "405",
+  "apn": "0101067",
+  "block": "0101",
+  "lot": "067",
+  "parcel": {
+    "building_area_sqft": 1303,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 923250,
+    "assessed_improvement_value": 615500,
+    "last_sale_date": "2021-10-29"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0101067&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0101&unit=405",
+      "retrieved": "2026-11-30"
+    }
+  ]
+}

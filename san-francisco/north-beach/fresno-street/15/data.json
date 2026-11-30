@@ -1,0 +1,124 @@
+{
+  "address": "15–17 Fresno Street, San Francisco, CA 94133",
+  "path": "/san-francisco/north-beach/fresno-street/15/",
+  "apn": "0145026",
+  "block": "0145",
+  "lot": "026",
+  "eas_baseid": "448416",
+  "coordinates": {
+    "lat": 37.798537,
+    "lng": -122.405929
+  },
+  "address_range": "15–17",
+  "street_numbers_on_parcel": [
+    "15",
+    "17"
+  ],
+  "parcel": {
+    "year_built": 1900,
+    "units": 2,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 3,
+    "lot_area_sqft": 1150,
+    "building_area_sqft": 2120,
+    "lot_depth_ft": 57.5,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RM-1",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "Telegraph Hill",
+    "analysis_neighborhood": "North Beach",
+    "property_location_raw": "0000 0015 FRESNO              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1003610,
+    "assessed_improvement_value": 669070,
+    "last_sale_date": "2005-03-03"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1900",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200906261467",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2009-06-26",
+      "status_date": "2009-09-29",
+      "estimated_cost": 15000,
+      "revised_cost": 15000,
+      "description": "comply with physical inspection report #cc5596",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9817576",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1998-09-02",
+      "status_date": "1999-01-29",
+      "estimated_cost": 2500,
+      "description": "revise pa#9717608 replace/upgrd roof &structure/instll washe",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9717608",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1997-09-10",
+      "status_date": "1998-02-04",
+      "estimated_cost": 3500,
+      "description": "replace(e)b.u.r. built up roofing membrane upgrade(e)structr",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=FRESNO&street_type=ST&address_number=15",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0145026&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0145&lot=026",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0145026",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-north-beach",
+      "name": "Draft National Register of Historic Places nomination, North Beach Historic District (2025), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission",
+      "label": "Draft National Register nomination, North Beach Historic District (2025), California Office of Historic Preservation",
+      "query": "https://ohp.parks.ca.gov/pages/1067/files/CA_San%20Francisco_North%20Beach%20Historic%20District_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1907",
+      "kind": "construction",
+      "description": "Built by Frank Varela.",
+      "source": "nrhp-draft-north-beach"
+    }
+  ]
+}

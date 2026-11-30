@@ -1,0 +1,173 @@
+{
+  "address": "420 Monticello Street, San Francisco, CA 94127",
+  "path": "/san-francisco/ingleside-terraces/monticello-street/420/",
+  "apn": "6926011",
+  "block": "6926",
+  "lot": "011",
+  "eas_baseid": "408737",
+  "coordinates": {
+    "lat": 37.722049,
+    "lng": -122.470325
+  },
+  "parcel": {
+    "year_built": 1925,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 1,
+    "lot_area_sqft": 5510,
+    "building_area_sqft": 1550,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "Ingleside Terrace",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0420 MONTICELLO          ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1015504,
+    "assessed_improvement_value": 435214,
+    "last_sale_date": "2016-08-26"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "1925",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Ingleside Terrace Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1910–1930",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "S20251007168",
+      "status": "withdrawn",
+      "filed": "2025-10-10",
+      "status_date": "2025-10-15",
+      "estimated_cost": 10530,
+      "revised_cost": 10530,
+      "description": "solar permit: installing 13 solar pv modules, 405 watts per module, total no. of rating 5.265 kw. mounted: roof, ballasted: n, including 1 energy storage unit, with 13.5 kwh each in capacity, ess units will not be closer than 3 feet | solar roof mount, mpu,225/a buss,",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200612280676",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2006-12-28",
+      "status_date": "2006-12-28",
+      "estimated_cost": 1500,
+      "revised_cost": 1500,
+      "description": "replace existing front window (center bay only) with same, sash only.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9920927",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1999-10-04",
+      "status_date": "1999-10-29",
+      "estimated_cost": 950,
+      "description": "install 3 replacement windows:rear",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9916527",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1999-08-11",
+      "status_date": "2001-04-05",
+      "estimated_cost": 4000,
+      "description": "termite repair",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9912112",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1999-06-18",
+      "status_date": "1999-09-10",
+      "estimated_cost": 17765,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9810858",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1998-06-12",
+      "status_date": "1998-08-18",
+      "estimated_cost": 950,
+      "description": "install 2 replacement windows l living 1 basement, rear",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9022169",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1990-10-25",
+      "status_date": "1991-03-02",
+      "estimated_cost": 1000,
+      "description": "apply 1/2 plywood shear panels to existing framing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=MONTICELLO&street_type=ST&address_number=420",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6926011&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6926&lot=011",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6926011",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.47032456624015%2037.72204917772133)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-ingleside-terraces",
+      "name": "Page & Turnbull, draft National Register of Historic Places nomination, Ingleside Terraces Historic District (January 2025, revised November 2025), section 7, prepared for the California State Historical Resources Commission",
+      "label": "Draft National Register nomination, Ingleside Terraces Historic District (2025), California Office of Historic Preservation",
+      "query": "https://ohp.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_Ingleside%20Terraces%20Historic%20District_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1925",
+      "kind": "construction",
+      "description": "Tudor Revival house designed and built by G.W. Morris, also its first owner.",
+      "source": "nrhp-draft-ingleside-terraces"
+    }
+  ]
+}

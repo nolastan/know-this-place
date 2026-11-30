@@ -1,0 +1,127 @@
+{
+  "address": "39–43 Brant Alley, San Francisco, CA 94133",
+  "path": "/san-francisco/north-beach/brant-alley/39/",
+  "apn": "0089022E",
+  "block": "0089",
+  "lot": "022E",
+  "eas_baseid": "434499",
+  "coordinates": {
+    "lat": 37.801883,
+    "lng": -122.410602
+  },
+  "address_range": "39–43",
+  "street_numbers_on_parcel": [
+    "39",
+    "41",
+    "43"
+  ],
+  "parcel": {
+    "year_built": 1900,
+    "units": 3,
+    "stories": 3,
+    "rooms": 9,
+    "bathrooms": 3,
+    "lot_area_sqft": 875,
+    "building_area_sqft": 1650,
+    "lot_depth_ft": 35,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RM-1",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "North Beach",
+    "analysis_neighborhood": "North Beach",
+    "property_location_raw": "0043 0039 BRANT               AL0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 512465,
+    "assessed_improvement_value": 369990,
+    "last_sale_date": "2010-10-29"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1900",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202006168816",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-06-16",
+      "status_date": "2020-09-18",
+      "estimated_cost": 40000,
+      "revised_cost": 48000,
+      "description": "all 3 units, remove and replace dry wall, tile, and cabinets in kitchen. like for like.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201511193081",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2015-11-19",
+      "status_date": "2015-11-19",
+      "estimated_cost": 1000,
+      "revised_cost": 4000,
+      "description": "work is only @ 39-41 brant alley: remove (e) lathe and plaster in 2 bedrooms, one kitchen and one bath. replace with new gyp. board due to plaster separating from lathe. repairin kind. no remodel of kitchen and bath.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201011225493",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2010-11-22",
+      "status_date": "2011-02-17",
+      "estimated_cost": 15000,
+      "revised_cost": 18000,
+      "description": "one kitchen and one bathroom remodeling work, all works at 3rd flr: no other work",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=BRANT&street_type=ALY&address_number=39",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0089022E&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0089&lot=022E",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0089022E",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-north-beach",
+      "name": "Draft National Register of Historic Places nomination, North Beach Historic District (2025), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission",
+      "label": "Draft National Register nomination, North Beach Historic District (2025), California Office of Historic Preservation",
+      "query": "https://ohp.parks.ca.gov/pages/1067/files/CA_San%20Francisco_North%20Beach%20Historic%20District_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1914",
+      "kind": "construction",
+      "description": "Designed by the architect Paul F. DeMartini and built by Paul DeMartini.",
+      "source": "nrhp-draft-north-beach"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "address": "400 Urbano Drive, San Francisco, CA 94127",
+  "path": "/san-francisco/ingleside-terraces/urbano-drive/400/",
+  "apn": "6916001",
+  "block": "6916",
+  "lot": "001",
+  "eas_baseid": "408464",
+  "coordinates": {
+    "lat": 37.724702,
+    "lng": -122.470388
+  },
+  "parcel": {
+    "year_built": 1917,
+    "units": 1,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 4,
+    "lot_area_sqft": 6747,
+    "building_area_sqft": 4039,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "Ingleside Terrace",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0400 URBANO              DR0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 390462,
+    "assessed_improvement_value": 322131
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "1917",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Ingleside Terrace Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1910–1930",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "200505233096",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2005-05-23",
+      "status_date": "2005-08-16",
+      "estimated_cost": 8000,
+      "revised_cost": 8000,
+      "description": "horizontal addition- remove & replace existing rotted deck & stairs on north side of house; construc",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200504049006",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2005-04-04",
+      "status_date": "2005-08-16",
+      "estimated_cost": 15000,
+      "revised_cost": 15000,
+      "description": "ext dryrot and stucco patch northwest corner of house. remove aluminum windowsand patio doors at",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200501123135",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2005-01-12",
+      "status_date": "2005-08-16",
+      "estimated_cost": 50000,
+      "revised_cost": 50000,
+      "description": "kitchen remodel, remove exist cabinets, finishes, plaster, fixtures. replace with new. hallway",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9814738",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1998-07-31",
+      "status_date": "2000-07-05",
+      "estimated_cost": 7500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9502990",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1995-03-01",
+      "status_date": "1995-04-05",
+      "estimated_cost": 800,
+      "description": "remove stucco w/c has pulled away from wood siding",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9017910",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1990-09-07",
+      "status_date": "1990-12-05",
+      "estimated_cost": 5000,
+      "description": "add plywood shear wall & anchor bolts @ basement",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8701176",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1987-01-28",
+      "status_date": "1987-07-24",
+      "estimated_cost": 12000,
+      "description": "repair termite damage",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=URBANO&street_type=DR&address_number=400",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6916001&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6916&lot=001",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6916001",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.47038827528085%2037.72470176834291)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-ingleside-terraces",
+      "name": "Page & Turnbull, draft National Register of Historic Places nomination, Ingleside Terraces Historic District (January 2025, revised November 2025), section 7, prepared for the California State Historical Resources Commission",
+      "label": "Draft National Register nomination, Ingleside Terraces Historic District (2025), California Office of Historic Preservation",
+      "query": "https://ohp.parks.ca.gov/pages/1067/files/CA_San%20Francisco%20County_Ingleside%20Terraces%20Historic%20District_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1917",
+      "kind": "construction",
+      "description": "Classical Revival house designed by the architect Joseph A. Leonard and built by the Urban Realty Improvement Company (URICO), which also owned it.",
+      "source": "nrhp-draft-ingleside-terraces"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "address": "6 Scotland Street, San Francisco, CA 94133",
+  "path": "/san-francisco/north-beach/scotland-street/6/",
+  "apn": "0090023",
+  "block": "0090",
+  "lot": "023",
+  "eas_baseid": "277056",
+  "coordinates": {
+    "lat": 37.801456,
+    "lng": -122.412258
+  },
+  "parcel": {
+    "year_built": 1907,
+    "units": 2,
+    "stories": 2,
+    "rooms": 9,
+    "bathrooms": 2,
+    "lot_area_sqft": 1437.5,
+    "building_area_sqft": 2192,
+    "lot_depth_ft": 25,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RM-2",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "North Beach",
+    "analysis_neighborhood": "Chinatown",
+    "property_location_raw": "0000 0006 SCOTLAND            ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 319321,
+    "assessed_improvement_value": 479005,
+    "last_sale_date": "1998-06-04"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1907",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SCOTLAND&street_type=ST&address_number=6",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0090023&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0090&lot=023",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0090023",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-north-beach",
+      "name": "Draft National Register of Historic Places nomination, North Beach Historic District (2025), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission",
+      "label": "Draft National Register nomination, North Beach Historic District (2025), California Office of Historic Preservation",
+      "query": "https://ohp.parks.ca.gov/pages/1067/files/CA_San%20Francisco_North%20Beach%20Historic%20District_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1907",
+      "kind": "construction",
+      "description": "Designed by the architect Henry Pizzigoni and built by Maggio.",
+      "source": "nrhp-draft-north-beach"
+    }
+  ]
+}

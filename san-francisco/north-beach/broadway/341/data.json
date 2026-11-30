@@ -1,0 +1,145 @@
+{
+  "address": "341 Broadway, San Francisco, CA 94133",
+  "path": "/san-francisco/north-beach/broadway/341/",
+  "apn": "0164029",
+  "block": "0164",
+  "lot": "029",
+  "eas_baseid": "448974",
+  "coordinates": {
+    "lat": 37.798162,
+    "lng": -122.402817
+  },
+  "parcel": {
+    "year_built": 1985,
+    "units": 1,
+    "stories": 2,
+    "rooms": 2,
+    "bathrooms": 4,
+    "bedrooms": 5,
+    "lot_area_sqft": 1150,
+    "building_area_sqft": 2200,
+    "lot_depth_ft": 57.5,
+    "use": "Commercial Office",
+    "property_class": "Office",
+    "construction_type_code": "C",
+    "zoning": "C2",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "Financial District North",
+    "analysis_neighborhood": "North Beach",
+    "property_location_raw": "0000 0341 BROADWAY              0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 558860,
+    "assessed_improvement_value": 590795,
+    "last_sale_date": "1998-02-17"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District, Historic Survey Result",
+    "yearbuilt": "1985",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Jackson Square Historic District Extension",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Eligible (not listed)",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1865–1920",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202111182707",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2021-11-18",
+      "status_date": "2021-12-23",
+      "estimated_cost": 21430,
+      "revised_cost": 21430,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8312369",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1983-12-05",
+      "status_date": "1984-08-27",
+      "estimated_cost": 1000,
+      "description": "underpin foundation of 341 broadway.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8310912",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1983-10-27",
+      "status_date": "1984-07-05",
+      "estimated_cost": 7200,
+      "description": "install sprinkler system for 1st fl. & new 2nd floor",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8301426",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1983-02-18",
+      "status_date": "1984-07-31",
+      "estimated_cost": 180000,
+      "description": "addition of 2nd story",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=BROADWAY&street_type=&address_number=341",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0164029&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0164&lot=029",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0164029",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.40281688230222%2037.79816159508759)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-north-beach",
+      "name": "Draft National Register of Historic Places nomination, North Beach Historic District (2025), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission",
+      "label": "Draft National Register nomination, North Beach Historic District (2025), California Office of Historic Preservation",
+      "query": "https://ohp.parks.ca.gov/pages/1067/files/CA_San%20Francisco_North%20Beach%20Historic%20District_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1920",
+      "kind": "construction",
+      "description": "Designed by the architect Paul F. DeMartini and built by Martinelli.",
+      "source": "nrhp-draft-north-beach"
+    }
+  ]
+}

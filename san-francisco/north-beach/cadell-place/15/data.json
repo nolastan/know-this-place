@@ -1,0 +1,133 @@
+{
+  "address": "15 Cadell Place, San Francisco, CA 94133",
+  "path": "/san-francisco/north-beach/cadell-place/15/",
+  "apn": "0103037",
+  "block": "0103",
+  "lot": "037",
+  "eas_baseid": "277483",
+  "coordinates": {
+    "lat": 37.801084,
+    "lng": -122.408169
+  },
+  "parcel": {
+    "year_built": 1911,
+    "units": 2,
+    "stories": 2,
+    "rooms": 9,
+    "bathrooms": 2,
+    "lot_area_sqft": 1044,
+    "building_area_sqft": 1646,
+    "lot_depth_ft": 36,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RM-2",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "Telegraph Hill",
+    "analysis_neighborhood": "North Beach",
+    "property_location_raw": "0000 0015 CADELL              PL0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 20717,
+    "assessed_improvement_value": 52825
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "1911",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Upper Grant Avenue Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1906–1925",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "201108162546",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2011-08-16",
+      "status_date": "2012-05-14",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "removal and replacement of kitchen cabinets @ lower unit",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9016635",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1990-08-21",
+      "status_date": "1991-09-23",
+      "estimated_cost": 1,
+      "description": "clear complaint #8500680 violation cp-20c",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9006402",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1990-04-04",
+      "status_date": "1990-08-22",
+      "estimated_cost": 5000,
+      "description": "remove and replace dry rotted sill plate & cap foundation",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=CADELL&street_type=PL&address_number=15",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0103037&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0103&lot=037",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0103037",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.40816869145365%2037.801084376431035)%27)",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "id": "nrhp-draft-north-beach",
+      "name": "Draft National Register of Historic Places nomination, North Beach Historic District (2025), section 7, posted by the California Office of Historic Preservation for the State Historical Resources Commission",
+      "label": "Draft National Register nomination, North Beach Historic District (2025), California Office of Historic Preservation",
+      "query": "https://ohp.parks.ca.gov/pages/1067/files/CA_San%20Francisco_North%20Beach%20Historic%20District_DRAFT.pdf",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1911",
+      "kind": "construction",
+      "description": "Designed by the architect Charles Fantoni and built by P. Prasso.",
+      "source": "nrhp-draft-north-beach"
+    }
+  ]
+}
