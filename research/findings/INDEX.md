@@ -392,7 +392,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-neighborhood-newspapers/telegraph-hill-bulletin-1956-1975.json` | 24 | 43 KB | 1958–1975 | 21 | 21 | `north-beach`, `chinatown` |
 | `sf-neighborhood-newspapers/tenant-times-1979-1996.json` | 17 | 25 KB | 1978–1995 | 15 | 15 | `tenderloin`, `mission`, `nob-hill` +3 |
 | `sf-neighborhood-newspapers/tenderloin-times-1977-1994.json` | 163 | 253 KB | 1906–1993 | 147 | 144 | `tenderloin`, `south-of-market`, `nob-hill` +5 |
-| `sf-news-letter/business-news-1906-1927.json` | 35 | 57 KB | 1906–1927 | 12 | 12 | `financial-district`, `tenderloin`, `south-of-market` +3 |
+| `sf-news-letter/business-news-1906-1927.json` | 35 | 58 KB | 1906–1927 | 12 | 12 | `financial-district`, `tenderloin`, `south-of-market` +3 |
 | `sf-planning-commission-minutes/minutes-1968-1969.json` | 372 | 692 KB | 1968–1969 | 176 | 168 | `chinatown`, `bayview-hunters-point`, `pacific-heights` +26 |
 | `sf-planning-commission-minutes/minutes-1970.json` | 455 | 847 KB | 1854–1970 | 270 | 240 | `mission`, `pacific-heights`, `outer-richmond` +30 |
 | `sf-planning-commission-minutes/minutes-1971.json` | 323 | 587 KB | 1876–1971 | 171 | 144 | `castro`, `pacific-heights`, `bayview-hunters-point` +27 |
