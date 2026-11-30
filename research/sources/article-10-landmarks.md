@@ -267,10 +267,9 @@ Plan landmark program, all finally passed by the Board on 1 September 2026
 M-Files vault (`citypln-m-extnl.sfgov.org/external/link.ashx?...`) and serve
 the ordinance, not the fact sheet; the facts are its Section 3(b) summary,
 a paragraph per landmark. Traps: **LM343 (11 Piedmont Street) links to LM342's
-ordinance**, so it is not read; DataSF gives LM338 as 99 Divisadero while the
+ordinance**; its own (169-26) is at `media.api.sf.gov/documents/o0169-26.pdf`; DataSF gives LM338 as 99 Divisadero while the
 ordinance says 99 Castro (parcel 2610001 is 99 Divisadero in EAS, where
 Divisadero becomes Castro), and LM352 as 787 Buena Vista West where the
-ordinance says 737. 51 findings, 48 published on 21 pages, 3 of them seeded
-(LM339 1200 Dolores, LM341 181 Buena Vista East, LM355 394 Fair Oaks), 3
-declined as repeats. Source ids `article-10-lm<n>`. **Next:** LM343's own
-ordinance (169-26), and LM359 onward.
+ordinance says 737. 53 findings, 50 published on 22 pages, 4 of them seeded
+(LM339 1200 Dolores, LM341 181 Buena Vista East, LM343 11 Piedmont, LM355 394 Fair Oaks; two held Victorian Alliance facts taken up with them), 3
+declined as repeats. Source ids `article-10-lm<n>`. **Next:** LM359 onward.
