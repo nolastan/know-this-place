@@ -6138,3 +6138,18 @@ extracted and must not be. Nothing else on the form is a private individual.
   "JL"; a mark before BUILDER means architect, after it builder. Names need
   OCR repair against known firms (Heiman for "Helman", Hornlein, Tilden,
   Righetti). Parser and facts in `/mnt/project-files/south-end-1989/`.)
+
+- **Verified:** 2026-11-30 (`central-waterfront-survey-2001`: the SFPL copy
+  of the Central Waterfront Cultural Resources Survey on the Internet Archive,
+  `centralwaterfron00sanf`, is the one with the building forms the Planning
+  PDF lacks (see "The Central Waterfront statement" above): 79 DPR 523
+  forms, split on the "Page 1 of N Resource name" header. 46 facts from 47
+  forms; 15 published on 11 pages, 30 held for pages (most of Dogpatch's
+  industrial lots have none), 1 unplaced (3240 Third: EAS and the form's
+  block 9900 lot 84 disagree). **Remaining:** the 30 Pier 68/70 Bethlehem
+  Steel forms (16-45) and forms 0-2 (Twigg boatworks, Pier 66, Bluepeter),
+  all on Port land with no page; take them up if Pier 70 (4046001) gets a
+  page. Learned: a form's header block/lot can belong to a neighbouring form,
+  so place by the narrative address and use the block/lot only where the
+  address is gone; owner blocks were stripped at the split. Scripts in
+  `/mnt/project-files/central-waterfront-2001/`.)
