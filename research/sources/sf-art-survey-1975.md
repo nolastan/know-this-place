@@ -7,7 +7,7 @@
 >
 > - **Kind:** catalogue of public and private art works (Internet Archive OCR, SFPL) · **Tier:** secondary · **Status:** open
 > - **Search-invisibility:** high — 250 KB of OCR in one item, `surveyofartworki1975snip`.
-> - **Coverage:** the works in or on buildings (sections 100-123, 301-403, 701-810) placed; the church section (501-550) and the park monuments (200-254) not yet done.
+> - **Coverage:** the works in or on buildings (sections 100-123, 301-403, 701-810) and the church section (501-550) placed; the park monuments (200-254) not done (most are in Golden Gate Park and the squares, which have place pages, not address pages).
 > - **Local corpus:** `research/corpora/sf-art-survey-1975/`
 
 - **What:** the Art Commission's survey, first issued in 1953 and reissued
@@ -30,7 +30,9 @@
   - The acquisition line often names donors and heirs: where it does, only
     the year is kept ("Dated 1973").
   - The church section has a different layout (church name, then works A,
-    B, C) and needs its own parser.
+    B, C): `churches.py` splits it, one finding per lettered work, and drops
+    sentences that name donors or give the artist's biography. OCR runs
+    two entries together in places ("5 36." for Grace Cathedral).
   - Works move: Valencia Gardens' sculptures are framed as site history.
 - **Citation label:** "Art Commission, A Survey of Art Work in the City and
   County of San Francisco (1975), no. 312" with the item URL.
@@ -38,4 +40,5 @@
 - **Verified:** 2026-11-30 (207 building entries drafted: 118 published on
   77 pages, 61 declined as already on the page, 28 unplaced or held: Beach
   Chalet, Embarcadero Center 1, Alcoa Building plaza, KRON-TV, Ghirardelli
-  Square and others with no page).
+  Square and others with no page). Churches: 87 works in 46 churches → 71
+  published on 34 pages, 6 already on the page, 10 unplaced or held.
