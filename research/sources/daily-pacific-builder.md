@@ -67,7 +67,10 @@
   `scan.py`, `col.py`, `parse.py`, `conv.py`, `dplace.py`, `dpick.py`,
   `dpub.py`, `dtakeup.py` (this source's own held rows, once the parcel has
   a page), with `seedprep.py` and `refile.py` from
-  `building-industrial-news/`.
+  `building-industrial-news/`. **Those scripts are not in the repository, so a session
+  without the shared files cannot run them.** A cloud run of 1 December 2026
+  rebuilt the paragraph pipeline on `corner.py` and committed it as
+  [`tools/dpb/`](../tools/dpb/README.md), reader brief included.
 - **People:** architects, engineers, builders and firms are published.
   **Owners who are private individuals are never published and never
   recorded**: the transcript marks them only as private. Where the page says
@@ -266,6 +269,15 @@
   5143–5151, the five-storey brick hotel at Geary and Van Ness with
   Cunningham & Politeo, and 5257–5260, the Academy of Sciences and M.
   Fisher buildings on Market.)
+- **Verified:** 2026-12-01 (25 September – 5 November 1908, by a second,
+  independent reading. A scheduled run read 25 September – 31 October from
+  the page images, without knowing the batches above were being read at the
+  same time, and published none of it. Its 660 contracts were compared with
+  the merged batches. Where both readings placed a contract (73 times) they
+  put it on the same parcel. 54 were placed only by the second reading and
+  84 only by the first. The printed cost differs on 41: of the 423 in
+  25 September – 15 October, 38 differ, so roughly one reading in ten
+  disagrees on a figure.)
 - **Coverage, 16 October – 5 November 1908** (`dailypacificbui91908fwdo`,
   issues of 16 October – 6 November, leaves 162–231, contracts 5322–5677):
   read the same way. From leaf 182 the contract columns sit further right;

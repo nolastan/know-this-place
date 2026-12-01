@@ -3699,3 +3699,35 @@ procedure is in [RUNBOOK.md](RUNBOOK.md).
   both sources in `resolution.method`. The same goes for a municipal "Car Barn"
   or a "Pumping Station #1": the page's own earlier record is the second
   witness.
+
+- **"Claimed: nothing" in a dossier on `main` does not mean nobody is
+  reading.** A scheduled run picked the *Daily Pacific Builder*'s next batch
+  while another session was reading the same leaves on its own branch. The
+  two merged PRs and the run's PR all covered 25 September – 15 October 1908,
+  and its rebuilt batch from 16 October was overtaken the same way an hour later
+(PR 838), so it published nothing and kept only the pipeline and this check. *Before reading,
+  list the open PRs and the branches pushed in the last day that touch the
+  source's dossier or findings directory, and `git fetch origin main` again
+  before publishing.* The double reading was useful once: compared over 423
+  contracts, the two placed every common contract on the same parcel but
+  read a different cost on 38; over 16 October – 5 November, 237 compared,
+none on different parcels either. ([sources/daily-pacific-builder.md](sources/daily-pacific-builder.md))
+- **A source's pipeline kept outside the repository is lost to the next
+  session.** The Daily Pacific Builder dossier named eight scripts "in the
+  project's shared files". A cloud session had none of them and had to
+  rebuild the paragraph pipeline before it could place a row. *Commit a
+  source's placement and publish scripts under `research/tools/` (see
+  `tools/dpb/`), and keep only the hand decisions out of them.*
+- **`corner.py --retest` can measure from a misplaced node.** At Haight and
+  Cole it put the lot of 1667 Haight at 10–60 ft from the corner. The record
+  said 120 ft, and EAS puts the parcel third from the corner, behind
+  1685–1699 and 1677–1681. *Before retracting a DISAGREES, list the EAS
+  numbers on the block face in order from the cross street. The order
+  survives a bad node.*
+- **`seed-list` skips a directory with a stale `index.html` left by another
+  branch.** Rebuilding a batch on a fresh checkout of `main`, the run's first
+  seed reported "left 7 existing", because the gitignored HTML from the
+  abandoned branch was still on disk. *Before seeding on a branch you
+  switched to, delete the page directories whose only file is a generated
+  `index.html`. Not every directory without a `data.json`: a place's
+  `assets/` folder has none and holds a tracked photo.*
