@@ -687,6 +687,33 @@
   existed: the Van Ness Avenue Plan DEIR counts 47 significant buildings but
   does not print the list, which is in the Heritage survey it cites.
 
+- **Planning's own document list, 2017-2026.** sfplanning.org lists the
+  department's current environmental review documents at
+  `https://sfplanning.org/environmental-review-documents?items_per_page=50&page=N`
+  (pages 0-9, 495 projects, almost all published 2017-2026, 2,360 linked
+  documents). None of it is in the SFPL scans this dossier was built on.
+  `/mnt/project-files/erd-2012/crawl.py` lists every row into `rows.jsonl`;
+  `fetch.py OUTDIR` downloads the documents whose titles match
+  `histor|HRE|cultural` (33; env `PAT` widens it) and runs `pdftotext`.
+  Links are of two kinds: `external/link.ashx?Action=Download...` serves the
+  PDF directly; `SharedLinks.aspx?accesskey=K` is an HTML shell, and the PDF is
+  `https://citypln-m-extnl.sfgov.org/REST/sharedlinks/%7ba4a7dacd-b0dc-4322-bd29-f6f07103c6e0%7d/K/content`.
+  Three access keys (Portsmouth Square, 469 Stevenson, 770 Woolsey) answer
+  "link is either expired or invalid". The richest documents are the
+  consultants' historic resource evaluations bound in as appendices, and the
+  survey DPR forms: they print the APN, transcribe the original permit, and
+  name the architect and builder. Use a construction year only when it rests
+  on a permit, a newspaper or a dated map, not when the form takes it from the
+  Property Information Map or the assessor.
+
+- **Verified:** 2026-12-01 (Planning's 2017-2026 document list crawled; the
+  Hub Plan Draft EIR's Appendix C read whole: ICF's 2018-2019 DPR forms for
+  27 buildings, 22 facts published on 20 pages, batch
+  `planning-site-2017-2026.json`. Remaining: the other 29 historic-resource
+  documents fetched to `research/corpora/sf-environmental-review/erd-2012/`,
+  then the initial studies and mitigated negative declarations of the same
+  list, whose cultural-resources sections summarize each site's evaluation.)
+
 - **Verified:** 2026-11-13 (retired-address pass over the 461 unresolved
   rows whose number EAS no longer holds or splits across parcels: 169
   resolved, 18 by the resolver and 151 by hand; 91 published on 51 pages, 7
