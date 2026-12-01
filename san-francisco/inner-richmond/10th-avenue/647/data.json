@@ -1,0 +1,108 @@
+{
+  "address": "647–649 10th Avenue, San Francisco, CA 94118",
+  "path": "/san-francisco/inner-richmond/10th-avenue/647/",
+  "apn": "1634003",
+  "block": "1634",
+  "lot": "003",
+  "eas_baseid": "490759",
+  "coordinates": {
+    "lat": 37.77611,
+    "lng": -122.468554
+  },
+  "address_range": "647–649",
+  "street_numbers_on_parcel": [
+    "647",
+    "649"
+  ],
+  "parcel": {
+    "year_built": 1911,
+    "units": 2,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 2,
+    "bedrooms": 3,
+    "lot_area_sqft": 3055.2,
+    "building_area_sqft": 1650,
+    "basement_area_sqft": 550,
+    "lot_depth_ft": 20,
+    "use": "Multi-Family Residential",
+    "property_class": "Dwellings - Apt 4 units or less",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Inner Richmond",
+    "analysis_neighborhood": "Inner Richmond",
+    "property_location_raw": "0649 0647 10TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 174122,
+    "assessed_improvement_value": 200254
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "Historic Survey Result and 45 years or older",
+    "yearbuilt": "1911",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202411144993",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-11-14",
+      "status_date": "2025-05-05",
+      "estimated_cost": 15000,
+      "revised_cost": 15000,
+      "description": "rehab bathroom in kind. includes, flooring, toilet, lights, fan, sink, sheetrock, valves. tub to stay. everything to say in the same place. no wall alterations.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=10TH&street_type=AVE&address_number=647",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1634003&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1634&lot=003",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1634003",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1908-05-28-n92",
+      "name": "Daily Pacific Builder, 28 May 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui51908fwdo/page/n92/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1908-05-27",
+      "kind": "building contract",
+      "description": "A building contract was reported for a one-storey frame warehouse, at $500. F. F. Erdman was named as contractor.",
+      "source": "daily-pacific-builder-1908-05-28-n92"
+    }
+  ],
+  "building": {
+    "builder": "F. F. Erdman"
+  }
+}

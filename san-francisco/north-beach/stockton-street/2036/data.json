@@ -1,0 +1,106 @@
+{
+  "address": "2036–2038 Stockton Street, San Francisco, CA 94133",
+  "path": "/san-francisco/north-beach/stockton-street/2036/",
+  "apn": "0054031",
+  "block": "0054",
+  "lot": "031",
+  "eas_baseid": "276267",
+  "coordinates": {
+    "lat": 37.804802,
+    "lng": -122.409809
+  },
+  "address_range": "2036–2038",
+  "street_numbers_on_parcel": [
+    "2036",
+    "2038"
+  ],
+  "parcel": {
+    "year_built": 1907,
+    "units": 2,
+    "stories": 2,
+    "rooms": 11,
+    "bathrooms": 2,
+    "bedrooms": 7,
+    "lot_area_sqft": 1840.63,
+    "building_area_sqft": 3048,
+    "lot_depth_ft": 77.5,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RM-1",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "Telegraph Hill",
+    "analysis_neighborhood": "North Beach",
+    "property_location_raw": "2038 2036 STOCKTON            ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 86553,
+    "assessed_improvement_value": 151868
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1907",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "8506363",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1985-06-19",
+      "status_date": "1987-02-04",
+      "estimated_cost": 40000,
+      "description": "800 sq , new addition on rear of the house",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=STOCKTON&street_type=ST&address_number=2036",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0054031&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0054&lot=031",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0054031",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1908-06-08-n132",
+      "name": "Daily Pacific Builder, 8 June 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui51908fwdo/page/n132/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1908-06-05",
+      "kind": "building contract",
+      "description": "A building contract was reported for a two-storey frame building with a basement, at $3,630. P. De Martini was named as architect.",
+      "source": "daily-pacific-builder-1908-06-08-n132"
+    }
+  ],
+  "building": {
+    "architect": "P. De Martini"
+  }
+}

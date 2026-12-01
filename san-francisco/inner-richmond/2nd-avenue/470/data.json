@@ -1,0 +1,139 @@
+{
+  "address": "470–472 2nd Avenue, San Francisco, CA 94118",
+  "path": "/san-francisco/inner-richmond/2nd-avenue/470/",
+  "apn": "1543028",
+  "block": "1543",
+  "lot": "028",
+  "eas_baseid": "454933",
+  "coordinates": {
+    "lat": 37.779857,
+    "lng": -122.459572
+  },
+  "address_range": "470–472",
+  "street_numbers_on_parcel": [
+    "470",
+    "472"
+  ],
+  "parcel": {
+    "year_built": 1910,
+    "units": 2,
+    "stories": 2,
+    "rooms": 11,
+    "bathrooms": 2,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 2470,
+    "lot_depth_ft": 20,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Inner Richmond",
+    "analysis_neighborhood": "Inner Richmond",
+    "property_location_raw": "0472 0470 02ND                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 669207,
+    "assessed_improvement_value": 446134,
+    "last_sale_date": "2001-09-21"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "Historic Survey Result and 45 years or older",
+    "yearbuilt": "1910",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201102049660",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2011-02-04",
+      "status_date": "2011-02-04",
+      "estimated_cost": 18000,
+      "revised_cost": 51740,
+      "description": "remodel 4 bathrooms more or less 140 sq.ft., sheet rock 2 bedrooms (remove old plaster) more or less 1,300 sq.ft.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201003228634",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2010-03-22",
+      "status_date": "2010-03-22",
+      "estimated_cost": 1100,
+      "revised_cost": 1100,
+      "description": "repair stucco around garage door, 41.61 ft(2), remove old stucco and install flashing and stucco",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200206108569",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2002-06-10",
+      "status_date": "2002-12-13",
+      "estimated_cost": 2000,
+      "revised_cost": 2000,
+      "description": "repair back stairs (outside)",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9308011",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1993-05-13",
+      "status_date": "1993-11-13",
+      "estimated_cost": 7980,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=02ND&street_type=AVE&address_number=470",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1543028&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1543&lot=028",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1543028",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1908-05-27-n88",
+      "name": "Daily Pacific Builder, 27 May 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui51908fwdo/page/n88/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1908-05-26",
+      "kind": "building contract",
+      "description": "A building contract was reported for a two-storey frame building of flats, at $4,375. Bautmann & Co. was named as contractor.",
+      "source": "daily-pacific-builder-1908-05-27-n88"
+    }
+  ],
+  "building": {
+    "builder": "Bautmann & Co."
+  }
+}

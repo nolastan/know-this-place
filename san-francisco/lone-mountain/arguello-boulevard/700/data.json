@@ -1,0 +1,112 @@
+{
+  "address": "700 Arguello Boulevard, San Francisco, CA 94118",
+  "path": "/san-francisco/lone-mountain/arguello-boulevard/700/",
+  "apn": "1142031",
+  "block": "1142",
+  "lot": "031",
+  "eas_baseid": "274800",
+  "coordinates": {
+    "lat": 37.777038,
+    "lng": -122.458379
+  },
+  "also_addressed": [
+    "3181 TURK BLVD"
+  ],
+  "parcel": {
+    "year_built": 1908,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "lot_area_sqft": 2516,
+    "building_area_sqft": 2950,
+    "use": "Multi-Family Residential",
+    "property_class": "Flat & Store 4 units or less",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Lone Mountain",
+    "analysis_neighborhood": "Lone Mountain/USF",
+    "property_location_raw": "0000 3181 TURK                BL0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 44791,
+    "assessed_improvement_value": 40403
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1908",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "9603326",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1996-02-29",
+      "status_date": "1996-05-20",
+      "estimated_cost": 2500,
+      "description": "remodel (e) laundromat remove (e) concrete slab replace d/rt",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9415707",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1994-09-27",
+      "status_date": "1995-08-30",
+      "estimated_cost": 4870,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=ARGUELLO&street_type=BLVD&address_number=700",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1142031&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1142&lot=031",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1142031",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1908-05-07-n23",
+      "name": "Daily Pacific Builder, 7 May 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui51908fwdo/page/n23/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1908-05-04",
+      "kind": "building contract",
+      "description": "A building contract was reported for a two-storey frame building with a store and a flat, at $3,300. D. Mortensen was named as contractor.",
+      "source": "daily-pacific-builder-1908-05-07-n23"
+    }
+  ],
+  "building": {
+    "builder": "D. Mortensen"
+  }
+}

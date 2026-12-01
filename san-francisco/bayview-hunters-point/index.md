@@ -59,6 +59,7 @@ San Francisco's south-eastern quarter, settled from the 1860s as the industrial 
 - [Mendell Street](mendell-street/) — 3 buildings, built 1908–1941.
 - [Middle Point Road](middle-point-road/) — 3 buildings, built 1930–1940.
 - [Napoleon Street](napoleon-street/) — 2 buildings, built 1927–1947.
+- [Neptune Street](neptune-street/) — 1 building, built 1908.
 - [Newcomb Avenue](newcomb-avenue/) — 15 buildings, built 1890–1946.
 - [Newhall Street](newhall-street/) — 5 buildings, built 1885–1924.
 - [Oakdale Avenue](oakdale-avenue/) — 27 buildings, built 1890–1954.

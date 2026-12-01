@@ -1,0 +1,182 @@
+{
+  "address": "40–42 Norton Street, San Francisco, CA 94112",
+  "path": "/san-francisco/outer-mission/norton-street/40/",
+  "apn": "3148012",
+  "block": "3148",
+  "lot": "012",
+  "eas_baseid": "355306",
+  "coordinates": {
+    "lat": 37.725158,
+    "lng": -122.435563
+  },
+  "address_range": "40–42",
+  "street_numbers_on_parcel": [
+    "40",
+    "42"
+  ],
+  "parcel": {
+    "year_built": 1907,
+    "units": 3,
+    "stories": 2,
+    "rooms": 13,
+    "bathrooms": 3,
+    "lot_area_sqft": 2500,
+    "building_area_sqft": 3135,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Mission Terrace",
+    "analysis_neighborhood": "Outer Mission",
+    "property_location_raw": "0042 0040 NORTON              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 166113,
+    "assessed_improvement_value": 141195,
+    "last_sale_date": "1988-06-16"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1907",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201710131262",
+      "type": "otc alterations permit",
+      "status": "filed",
+      "filed": "2017-10-13",
+      "status_date": "2017-10-13",
+      "estimated_cost": 1000,
+      "revised_cost": 0,
+      "description": "in response to nov#201799541 to legalize and permitting the rear yard storage structure.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201709148314",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-09-14",
+      "status_date": "2017-10-18",
+      "estimated_cost": 1000,
+      "revised_cost": 1000,
+      "description": "replace (3) pieces of decking, paint deck & stairs, complaint #201799541, item #2 only.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200105018052",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2001-05-01",
+      "status_date": "2001-05-16",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "add 12\"x12\" bar sink in family room on 3/fl., non structure change",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200104267797",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2001-04-26",
+      "status_date": "2001-05-16",
+      "estimated_cost": 3000,
+      "revised_cost": 3000,
+      "description": "non structure change only add one wet bar on 3rd floor",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200008026796",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2000-08-02",
+      "status_date": "2001-05-15",
+      "estimated_cost": 1000,
+      "revised_cost": 1000,
+      "description": "replace exist stairway at rear for second exit.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200003204862",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2000-03-20",
+      "status_date": "2001-05-14",
+      "estimated_cost": 30000,
+      "revised_cost": 30000,
+      "description": "interior remodel of kitchen area bathrms as shown on plans revise app #9924443",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200003204858",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2000-03-20",
+      "status_date": "2001-05-16",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "revise as built roof per original pre fire condition revise ap #9924443",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9924443",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1999-11-16",
+      "status_date": "2001-05-16",
+      "estimated_cost": 60000,
+      "description": "rebuild fire damage roof",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=NORTON&street_type=ST&address_number=40",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3148012&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3148&lot=012",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3148012",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1908-06-06-n128",
+      "name": "Daily Pacific Builder, 6 June 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui51908fwdo/page/n128/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1908-06-04",
+      "kind": "building contract",
+      "description": "A building contract was reported for a two-storey frame building, at $2,200. Delucchi Bros. was named as contractor.",
+      "source": "daily-pacific-builder-1908-06-06-n128"
+    }
+  ],
+  "building": {
+    "builder": "Delucchi Bros."
+  }
+}

@@ -36,6 +36,7 @@ A district on the rise between the Richmond and the Panhandle, around the Univer
 - [Turk Boulevard](turk-boulevard/) — 1 building.
 - [Vega Street](vega-street/) — 1 building.
 - [Willard Street](willard-street/) — 1 building, built 1926.
+- [Wood Street](wood-street/) — 1 building, built 1908.
 
 ## Historic districts here
 

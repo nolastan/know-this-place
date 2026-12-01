@@ -149,3 +149,21 @@
   `dailypacificbui91908fwdo`) are unread.
 - **Verified:** 2026-12-01 (1908 January-April volume: the transcript was
   finished on 28 November and published on 1 December from it unchanged.)
+- **Coverage, May to early June 1908** (`dailypacificbui51908fwdo`, issues of
+  1 May – 8 June 1908, contracts 2057–2859): the same front-page table, read
+  from the page images into `t08b.txt` (789 rows; private owners never
+  written; the May 6 issue is not on the film). The table reprints the
+  previous issues' rows, so each contract was read once, from the clearest
+  issue; on several leaves the columns print half a row or a row out of
+  line with the number column, and those rows were paired by counting from
+  contracts already read (noted in the transcript). Placed, graded and
+  published as January–April: 94 facts on 88 pages, 42 of them seeded, 40
+  held; 11 dropped as already on the page from another source; 119 rows
+  whose work was not put into a sentence (36 of them bare trade-code
+  numbers). Unread: 8 June – 31 August 1908 in this volume, and the
+  September–December volume (`dailypacificbui91908fwdo`).
+- **Verified:** 2026-12-01 (May–June 1908: read 789 rows, resolved 94,
+  published 94 on 88 pages; row pairing on the shifted leaves checked
+  against contracts whose owner, architect and trade agree, e.g. 2609
+  Jesuit Fathers' library, 2786–2787 Moffatt Estate Co., 2848 Crocker
+  Estate Co. with L. P. Hobart.)
