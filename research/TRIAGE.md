@@ -159,7 +159,7 @@ Working out the batch unit is the precondition for this one, not the mining.
 San Francisco titles, and the one that matters is ***Daily Alta California*,
 1849–1891**, which covers the entire period before `loc-newspapers` begins in
 1890. Also there: the Elevator (1865–1898) and Pacific Appeal (1862–1880), both
-Black press; Organized Labor (1900–1988); Labor Clarion (1906–1947); Vestkusten
+Black press; Organized Labor (1900–1988; on the Internet Archive too, see `organized-labor`); Labor Clarion (1906–1947, also on the Internet Archive as `csfst_*`); Vestkusten
 (1887–2007); Italia (1897–1919). **The search endpoint returns a Cloudflare
 managed challenge to automated requests.** Under "Corpora on disk" in
 [AGENTS.md](AGENTS.md) that makes it a `needs-human` matter, not something to
@@ -244,6 +244,12 @@ the creator field. None is worth a run, for the reasons given:
   way. The quadrant corners did not place either. Not a target unless a
   pre-1909 house-number translation becomes available; then re-run
   `/mnt/project-files/cabn/extract.py`.
+- **Merchants' Association Review** (1896-1912, SFPL scans), passed over
+  2026-12-01. Its building notes locate work by corner, and repeat the
+  Call's and Building and Industrial News's contract lists already mined.
+- **SFPL real property reports** (city department property valuations),
+  passed over 2026-12-01: department-by-department valuations of city
+  holdings, with no dates built, architects or building news.
 - **Survey of the fire houses of San Francisco**, H. C. Vensano, 1951
   (`surveyoffirehous1951vens`). It is an engineering survey that dates each
   of the 56 houses then standing, but it names no architects. Its table

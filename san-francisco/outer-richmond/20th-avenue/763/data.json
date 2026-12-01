@@ -1,0 +1,115 @@
+{
+  "address": "763–765 20th Avenue, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/20th-avenue/763/",
+  "apn": "1663013",
+  "block": "1663",
+  "lot": "013",
+  "eas_baseid": "312754",
+  "coordinates": {
+    "lat": 37.773497,
+    "lng": -122.479212
+  },
+  "address_range": "763–765",
+  "street_numbers_on_parcel": [
+    "763",
+    "765"
+  ],
+  "parcel": {
+    "year_built": 1941,
+    "units": 1,
+    "stories": 2,
+    "rooms": 12,
+    "bathrooms": 3,
+    "bedrooms": 5,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 3176,
+    "basement_area_sqft": 526,
+    "lot_depth_ft": 20,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Central Richmond",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0765 0763 20TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 227854,
+    "assessed_improvement_value": 176878
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1941",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200604219576",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2006-04-21",
+      "status_date": "2006-12-13",
+      "estimated_cost": 25000,
+      "revised_cost": 25000,
+      "description": "ground floor improvement-adding one bedroom, one family room & one full bathroom.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9501341",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1995-02-01",
+      "status_date": "1995-09-28",
+      "estimated_cost": 600,
+      "description": "replace 2 aluminum windows in existing frames",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=20TH&street_type=AVE&address_number=763",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1663013&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1663&lot=013",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1663013",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "organized-labor-1941-05-17",
+      "name": "Organized Labor, 17 May 1941",
+      "label": "Organized Labor, weekly of the San Francisco Building and Construction Trades Council: its list of San Francisco County building contracts (Labor Archives and Research Center, San Francisco State University; Internet Archive)",
+      "query": "https://archive.org/details/csfst_009441",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1941-05",
+      "kind": "construction",
+      "description": "A building contract was listed for a two-storey and basement frame building of flats, at $7,000. Bilbert L. Plov was named as contractor.",
+      "source": "organized-labor-1941-05-17"
+    }
+  ]
+}

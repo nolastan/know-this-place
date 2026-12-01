@@ -48,6 +48,7 @@ The city's Sunset/Parkside analysis neighborhood — the avenues laid out across
 - [Judah Street](judah-street/) — 12 buildings, built 1920–2008.
 - [Kirkham Street](kirkham-street/) — 2 buildings, built 1933–1947; 1 in the Picturesque Period Revival Tracts Historic District.
 - [La Playa](la-playa/) — 1 building, built 1926.
+- [Lagunitas Drive](lagunitas-drive/) — 1 building, built 1939.
 - [Lakeshore Drive](lakeshore-drive/) — 1 building, built 1955.
 - [Lawton Street](lawton-street/) — 2 buildings, built 1932; 2 in the Picturesque Period Revival Tracts Historic District.
 - [Lincoln Way](lincoln-way/) — 1 building, built 1951.

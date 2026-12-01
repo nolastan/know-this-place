@@ -1,0 +1,96 @@
+{
+  "address": "3350 Lawton Street, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/lawton-street/3350/",
+  "apn": "1885010A",
+  "block": "1885",
+  "lot": "010A",
+  "eas_baseid": "322077",
+  "coordinates": {
+    "lat": 37.757278,
+    "lng": -122.49899
+  },
+  "parcel": {
+    "year_built": 1941,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 2,
+    "lot_area_sqft": 11038,
+    "building_area_sqft": 7210,
+    "use": "Commercial Misc",
+    "property_class": "Churches,Convents,Rectories",
+    "construction_type_code": "C",
+    "zoning": "RH-1",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Outer Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "0000 3350 LAWTON              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 66280,
+    "assessed_improvement_value": 559104
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1941",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201406309977",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-06-30",
+      "status_date": "2015-06-16",
+      "estimated_cost": 35000,
+      "revised_cost": 35000,
+      "description": "adding a new unisex bathroom ada accessible on ground floor.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=LAWTON&street_type=ST&address_number=3350",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1885010A&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1885&lot=010A",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1885010A",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "organized-labor-1940-06-15",
+      "name": "Organized Labor, 15 June 1940",
+      "label": "Organized Labor, weekly of the San Francisco Building and Construction Trades Council: its list of San Francisco County building contracts (Labor Archives and Research Center, San Francisco State University; Internet Archive)",
+      "query": "https://archive.org/details/csfst_009393",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1940-06",
+      "kind": "construction",
+      "description": "A building contract was listed for a two-storey Class C school, at $5,000. Roman Catholic Archbishop was named as owner.",
+      "source": "organized-labor-1940-06-15"
+    }
+  ]
+}

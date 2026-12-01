@@ -1,0 +1,107 @@
+{
+  "address": "3433 Divisadero Street, San Francisco, CA 94123",
+  "path": "/san-francisco/marina/divisadero-street/3433/",
+  "apn": "0927005",
+  "block": "0927",
+  "lot": "005",
+  "eas_baseid": "290557",
+  "coordinates": {
+    "lat": 37.801329,
+    "lng": -122.443473
+  },
+  "parcel": {
+    "year_built": 1940,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 4,
+    "lot_area_sqft": 2966,
+    "building_area_sqft": 3850,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-3",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Marina",
+    "analysis_neighborhood": "Marina",
+    "property_location_raw": "3435 3433 DIVISADERO          ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 870251,
+    "assessed_improvement_value": 696196
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1940",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202010136386",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2020-10-13",
+      "status_date": "2020-10-13",
+      "estimated_cost": 25700,
+      "revised_cost": 25700,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9412023",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1994-07-28",
+      "status_date": "1995-01-28",
+      "estimated_cost": 5300,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=DIVISADERO&street_type=ST&address_number=3433",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0927005&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0927&lot=005",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0927005",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "organized-labor-1940-03-02",
+      "name": "Organized Labor, 2 March 1940",
+      "label": "Organized Labor, weekly of the San Francisco Building and Construction Trades Council: its list of San Francisco County building contracts (Labor Archives and Research Center, San Francisco State University; Internet Archive)",
+      "query": "https://archive.org/details/csfst_009378",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1940-03",
+      "kind": "construction",
+      "description": "A building contract was listed for a two-storey frame building of flats, one of 2 listed together.",
+      "source": "organized-labor-1940-03-02"
+    }
+  ]
+}

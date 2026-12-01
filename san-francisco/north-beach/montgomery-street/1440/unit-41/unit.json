@@ -1,0 +1,68 @@
+{
+  "address": "1440 Montgomery Street, San Francisco, CA 94133",
+  "path": "/san-francisco/north-beach/montgomery-street/1440/unit-41/",
+  "unit": "41",
+  "apn": "0085045",
+  "block": "0085",
+  "lot": "045",
+  "parcel": {
+    "building_area_sqft": 2400,
+    "rooms": 8,
+    "bathrooms": 4
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 3413486,
+    "assessed_improvement_value": 2966693,
+    "last_sale_date": "2018-03-08"
+  },
+  "permits": [
+    {
+      "number": "202107285265",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2021-07-28",
+      "status_date": "2021-08-04",
+      "estimated_cost": 4000,
+      "revised_cost": 4000,
+      "description": "revision to 201905160833, install structural beam. revise struc framing over kitchen/bathroom.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202002285746",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-02-28",
+      "status_date": "2020-03-26",
+      "estimated_cost": 20000,
+      "revised_cost": 20000,
+      "description": "removal of 2 terra cotta chimney tiles and replace with 2 listed metal class a chimney systems. these are rrepairs not reconstructions. all work is interior. no roof work seen from street",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201905160833",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-05-16",
+      "status_date": "2021-08-04",
+      "estimated_cost": 450000,
+      "revised_cost": 450000,
+      "description": "one unit - interior remodel - kitchen cabinetry & finishes, master bath and closet remodel, new bath fixtures and finishes, new flooring throughout, ele & hvac upgrades as needed",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0085045&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0085&unit=41",
+      "retrieved": "2026-12-01"
+    }
+  ]
+}

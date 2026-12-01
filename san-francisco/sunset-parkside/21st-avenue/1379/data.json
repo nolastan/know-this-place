@@ -1,0 +1,113 @@
+{
+  "address": "1379–1381 21st Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/21st-avenue/1379/",
+  "apn": "1776009P",
+  "block": "1776",
+  "lot": "009P",
+  "eas_baseid": "491996",
+  "coordinates": {
+    "lat": 37.762006,
+    "lng": -122.479492
+  },
+  "address_range": "1379–1381",
+  "street_numbers_on_parcel": [
+    "1379",
+    "1381"
+  ],
+  "parcel": {
+    "year_built": 1940,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "lot_area_sqft": 3458,
+    "building_area_sqft": 3000,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-3",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Central Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "1381 1379 21ST                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 382807,
+    "assessed_improvement_value": 406736,
+    "last_sale_date": "1988-01-06"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1940",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201709016777",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-09-01",
+      "status_date": "2017-11-22",
+      "estimated_cost": 11000,
+      "revised_cost": 11000,
+      "description": "re-roofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8802308",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1988-02-24",
+      "status_date": "1988-06-13",
+      "estimated_cost": 3650,
+      "description": "install aluminum windows",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=21ST&street_type=AVE&address_number=1379",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1776009P&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1776&lot=009P",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1776009P",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "organized-labor-1940-03-23",
+      "name": "Organized Labor, 23 March 1940",
+      "label": "Organized Labor, weekly of the San Francisco Building and Construction Trades Council: its list of San Francisco County building contracts (Labor Archives and Research Center, San Francisco State University; Internet Archive)",
+      "query": "https://archive.org/details/csfst_009381",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1940-03",
+      "kind": "construction",
+      "description": "A building contract was listed for a two-storey and basement frame building of flats.",
+      "source": "organized-labor-1940-03-23"
+    }
+  ]
+}

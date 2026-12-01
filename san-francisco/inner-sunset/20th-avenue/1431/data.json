@@ -1,0 +1,114 @@
+{
+  "address": "1431–1433 20th Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/inner-sunset/20th-avenue/1431/",
+  "apn": "1833004A",
+  "block": "1833",
+  "lot": "004A",
+  "eas_baseid": "475966",
+  "coordinates": {
+    "lat": 37.761015,
+    "lng": -122.478349
+  },
+  "address_range": "1431–1433",
+  "street_numbers_on_parcel": [
+    "1431",
+    "1433"
+  ],
+  "parcel": {
+    "year_built": 1940,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "bedrooms": 4,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 2674,
+    "lot_depth_ft": 20,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Central Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "1433 1431 20TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 207170,
+    "assessed_improvement_value": 305603
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1940",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200809192174",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2008-09-19",
+      "status_date": "2008-12-17",
+      "estimated_cost": 5400,
+      "revised_cost": 5400,
+      "description": "comply w/nov#200869391. legalize all 18 windows. 10 @ front to be wood. installed without permit. location of windows: front top floor only. rear: all windows.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8407329",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1984-07-09",
+      "status_date": "1985-01-24",
+      "estimated_cost": 26000,
+      "description": "addition at rear",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=20TH&street_type=AVE&address_number=1431",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1833004A&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1833&lot=004A",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1833004A",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "organized-labor-1940-09-14",
+      "name": "Organized Labor, 14 September 1940",
+      "label": "Organized Labor, weekly of the San Francisco Building and Construction Trades Council: its list of San Francisco County building contracts (Labor Archives and Research Center, San Francisco State University; Internet Archive)",
+      "query": "https://archive.org/details/csfst_009406",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1940-09",
+      "kind": "construction",
+      "description": "A building contract was listed for a two-storey and basement frame building of flats, one of 2 listed together, at $6,000.",
+      "source": "organized-labor-1940-09-14"
+    }
+  ]
+}
