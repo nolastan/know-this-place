@@ -6,7 +6,7 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 8 December 1908: 298 facts on 281 pages (81 seeded), 102 held. Unread: 9–30 December 1908, 1910, and 1911–1912. See the `Verified:` lines.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 30 December 1908 (the end of the reel): 345 facts on 322 pages (87 seeded), 110 held. Unread: 1910, and 1911–1912. See the `Verified:` lines.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
 > - **Claimed:** nothing at present; the 1908–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
@@ -338,3 +338,18 @@
   index, e.g. 6096–6098, the Y.M.C.A. at Golden Gate and Leavenworth with
   McDougall Bros., and 6192, a four-storey Class C building on Ellis with
   Alfred I. Coffey, $19,232.)
+- **Coverage, 9–30 December 1908** (`dailypacificbui91908fwdo`, issues of
+  10–30 December, leaves 342–402, contracts 6201–6514): read the same
+  way. The reel ends with the issue of 30 December (leaf 406 is the test
+  chart); no paper was issued on Saturday 26 December. Corrections in
+  later issues were applied (6323's superintendent and cost, 6404's
+  contractors, Connon & Hughes). Rows with no usable location were left
+  out (e.g. 6206, 6228–6229, 6233, 6240, 6323, 6386–6388, 6395–6396,
+  6497, 6504, the Palace Hotel mill work). 314 rows, 47 facts on 41
+  pages, 6 of them seeded, 8 held. One of this source's own held 1946
+  permits (2026 California) was taken up with a page this batch seeded.
+- **Verified:** 2026-12-01 (9–30 December 1908: read 314 rows, resolved 47,
+  published on 41 pages; rows checked against each issue's index, e.g.
+  6505–6512, the Haas Realty Co. hotel on Powell south of O'Farrell with
+  Herman Barth, and 6410–6418, the San Francisco Gas & Electric Co.
+  office building on Sutter with Fredk. H. Meyer.)

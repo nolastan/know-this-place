@@ -1,0 +1,125 @@
+{
+  "address": "2026 California Street, San Francisco, CA 94109",
+  "path": "/san-francisco/pacific-heights/california-street/2026/",
+  "apn": "0639008",
+  "block": "0639",
+  "lot": "008",
+  "eas_baseid": "286775",
+  "coordinates": {
+    "lat": 37.789896,
+    "lng": -122.428436
+  },
+  "parcel": {
+    "year_built": 1900,
+    "units": 1,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 3,
+    "lot_area_sqft": 4552,
+    "building_area_sqft": 3316,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Pacific Heights",
+    "analysis_neighborhood": "Pacific Heights",
+    "property_location_raw": "0000 2026 CALIFORNIA          ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 87304,
+    "assessed_improvement_value": 98398
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1900",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "9516297",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1995-10-03",
+      "status_date": "1997-09-22",
+      "estimated_cost": 6870,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8607682",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1986-07-01",
+      "status_date": "1986-10-03",
+      "estimated_cost": 1250,
+      "description": "remove concrete planter box at front of house",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 3,
+    "range": "1986–2008",
+    "shown_on_page": 2,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=CALIFORNIA&street_type=ST&address_number=2026",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0639008&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0639&lot=008",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0639008",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1908-12-15-n358",
+      "name": "Daily Pacific Builder, 15 December 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui91908fwdo/page/n358/mode/1up",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1946-05-08-n131",
+      "name": "Daily Pacific Builder, 8 May 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui41946fwdo/page/n131/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1908-12-14",
+      "kind": "alteration",
+      "description": "A building contract was recorded for repairs to a dwelling, at $410. E. G. Bolles was named as architect.",
+      "source": "daily-pacific-builder-1908-12-15-n358"
+    },
+    {
+      "date": "1946-05-08",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a dwelling, estimated at $1,000. Chas. O. Jones was named as contractor.",
+      "source": "daily-pacific-builder-1946-05-08-n131"
+    }
+  ]
+}
