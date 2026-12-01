@@ -67,7 +67,10 @@
   `scan.py`, `col.py`, `parse.py`, `conv.py`, `dplace.py`, `dpick.py`,
   `dpub.py`, `dtakeup.py` (this source's own held rows, once the parcel has
   a page), with `seedprep.py` and `refile.py` from
-  `building-industrial-news/`.
+  `building-industrial-news/`. **Those scripts are not in the repository, so a session
+  without the shared files cannot run them.** A cloud run of 1 December 2026
+  rebuilt the paragraph pipeline on `corner.py` and committed it as
+  [`tools/dpb/`](../tools/dpb/README.md), reader brief included.
 - **People:** architects, engineers, builders and firms are published.
   **Owners who are private individuals are never published and never
   recorded**: the transcript marks them only as private. Where the page says
@@ -288,3 +291,13 @@
   the Stanford trustees with Bliss & Faville, 5546–5547, the Palace Hotel
   roof and skylights, and 5634–5637, the San Francisco National Bank's
   reconstruction at California and Leidesdorff with D. H. Burnham & Co.)
+- **Verified:** 2026-12-01 (25 September – 5 November 1908, by a second,
+  independent reading. A scheduled run read 25 September – 31 October from
+  the page images, without knowing the batches above were being read at the
+  same time, and published none of it. Its 660 contracts were compared with
+  the merged batches. Where both readings placed a contract (73 times) they
+  put it on the same parcel. 54 were placed only by the second reading and
+  84 only by the first. The printed cost differs on 41: of the 423 in
+  25 September – 15 October, 38 differ, so roughly one reading in ten
+  disagrees on a figure.)
+
