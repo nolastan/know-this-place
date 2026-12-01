@@ -1,0 +1,119 @@
+{
+  "address": "1360 Eddy Street, San Francisco, CA 94115",
+  "path": "/san-francisco/western-addition/eddy-street/1360/",
+  "apn": "0733011",
+  "block": "0733",
+  "lot": "011",
+  "eas_baseid": "288042",
+  "coordinates": {
+    "lat": 37.782001,
+    "lng": -122.43009
+  },
+  "parcel": {
+    "year_built": 1921,
+    "units": 1,
+    "stories": 1,
+    "rooms": 1,
+    "bathrooms": 1,
+    "lot_area_sqft": 7187,
+    "use": "Commercial Misc",
+    "property_class": "Garages (Commercial)",
+    "construction_type_code": "C",
+    "zoning": "RM-3",
+    "supervisor_district": 5,
+    "assessor_neighborhood": "Western Addition",
+    "analysis_neighborhood": "Western Addition",
+    "property_location_raw": "0000 1360 EDDY                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 88223,
+    "assessed_improvement_value": 67431
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "Historic Survey Result and 45 years or older",
+    "yearbuilt": "1921",
+    "survey_name": "F.W. LEIS' GARAGE",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "9619207",
+      "type": "demolitions",
+      "status": "expired",
+      "filed": "1996-10-07",
+      "status_date": "1997-12-23",
+      "description": "demolish a vacant garage",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9317278",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1993-10-09",
+      "status_date": "1994-08-16",
+      "estimated_cost": 5000,
+      "revised_cost": 7000,
+      "description": "parapet reinforcement per city requirements",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=EDDY&street_type=ST&address_number=1360",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0733011&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0733&lot=011",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0733011",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sfra-property-summaries-5051-p131",
+      "name": "San Francisco Redevelopment Agency, Western Addition property summaries, blocks 701-749 (SFH 371), block 733 lot 11, 1360 Eddy St.. San Francisco Redevelopment Agency Records (SFH 371), San Francisco History Center, San Francisco Public Library.",
+      "label": "Redevelopment Agency Records (SFH 371), San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/SFH371-5051/page/n130/mode/1up",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-supervisors-journal-1929-07-01",
+      "name": "Journal of Proceedings, Board of Supervisors of the City and County of San Francisco, July 1, 1929",
+      "label": "Board of Supervisors Journal of Proceedings, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/journalofproceed24sanfrich",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1962",
+      "kind": "property survey",
+      "description": "The interior was in fair condition. Assessed at $4,175 for the land and $7,700 for the improvements.",
+      "source": "sfra-property-summaries-5051-p131"
+    },
+    {
+      "date": "1929-07-01",
+      "kind": "occupancy",
+      "description": "A public garage was operating here by this date, when the Board of Supervisors transferred its permit to a new operator.",
+      "source": "sf-supervisors-journal-1929-07-01"
+    }
+  ]
+}

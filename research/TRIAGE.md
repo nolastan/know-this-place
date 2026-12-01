@@ -254,6 +254,14 @@ the creator field. None is worth a run, for the reasons given:
   `csfst_*`, 2,133 issues), sampled 2026-12-01, one issue every five years:
   labour news and union notices, no building news. Its sibling *Organized
   Labor* carries the contract lists (`organized-labor`).
+- **West-coast architecture magazines in the `usmodernist` uploads**,
+  screened 2026-12-01: *California Arts & Architecture* (`usmodernist-AA-*`,
+  267 items, 1929-67), *Architecture California* (`usmodernist-aiaca-*`, 113),
+  *AIA San Francisco* (5) and *The Architect's Newspaper*, California edition
+  (`usmodernist-AN-CA-*`, 87, 2007-16). Their San Francisco street numbers are
+  advertisers' and event venues' addresses (the AIA at 130 Sutter, suppliers
+  on Army Street); buildings are captioned by architect and owner with no
+  number. Corpus in `research/corpora/usmodernist-west/`.
 - **Survey of the fire houses of San Francisco**, H. C. Vensano, 1951
   (`surveyoffirehous1951vens`). It is an engineering survey that dates each
   of the 56 houses then standing, but it names no architects. Its table
