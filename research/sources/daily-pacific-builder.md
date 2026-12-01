@@ -6,7 +6,7 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 30 December 1908 (the end of the reel): 345 facts on 322 pages (87 seeded), 110 held. Read from 3 to 22 June 1910 (the start of the 1910 reel): 49 facts on 46 pages (14 seeded), 16 held. Unread: 23 June – 30 September 1910, and 1911–1912. See the `Verified:` lines.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 30 December 1908 (the end of the reel): 345 facts on 322 pages (87 seeded), 110 held. Read from 3 to 22 June 1910 (the start of the 1910 reel): 49 facts on 46 pages (14 seeded), 16 held; from 23 June to 3 August 1910: 86 facts on 83 pages (19 seeded), 48 held. Unread: 4 August – 30 September 1910, and 1911–1912. See the `Verified:` lines.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
 > - **Claimed:** nothing at present; the 1908–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
@@ -373,3 +373,22 @@
   2355, the Golden Gate Avenue and Larkin hotel by W. D. Shea built by
   J. D. & J. S. Hannah for $78,877, and 2403, the Bush and Leavenworth
   Class C building by William Helbing.)
+- **Coverage, 23 June – 3 August 1910** (`dailypacificbuil1910fwdo`,
+  issues of 23 June to 4 August, contracts 2417–2950, leaves 77–217,
+  every fourth odd leaf): same layout. Several issues correct an
+  earlier entry (2612 is Devisadero and Sutter, not Bush; 2639 is a
+  brick building; 2939 is three storeys and basement); the corrections
+  were applied. The 27 July issue prints 2851 twice. Sub-trade
+  contracts, signs and marquees are not rows; 2737, 2941 and 2853 were
+  left out for a doubtful location. 465 rows, 86 facts on 83 pages, 19
+  of them seeded, 48 held; three held facts (a 1945 Daily Pacific
+  Builder permit at 4931 17th Street, a 1914 laundry permit at 311
+  Fourth Avenue, and the Bay Guardian's 1981 CISPES office at 3410
+  19th Street) were taken up with the pages this batch seeded.
+- **Verified:** 2026-12-01 (23 June – 3 August 1910: read 465 rows,
+  resolved 86, published on 83 pages; rows checked against each issue's
+  index, e.g. 2623, the Golden Gate Avenue and Polk brick building by
+  Theo. W. Lenzen for $43,505, published at 500 Golden Gate Avenue. The
+  largest row, 2917, the Hearst Building at Market and Kearny by Kirby,
+  Petit & Green (concrete and fireproofing, Clinton Fireproofing Co.,
+  $85,650), has no page and stays unplaced.)
