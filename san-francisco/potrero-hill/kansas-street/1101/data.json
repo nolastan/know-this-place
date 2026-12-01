@@ -1,0 +1,117 @@
+{
+  "address": "1101 Kansas Street, San Francisco, CA 94107",
+  "path": "/san-francisco/potrero-hill/kansas-street/1101/",
+  "apn": "4158048",
+  "block": "4158",
+  "lot": "048",
+  "eas_baseid": "369721",
+  "coordinates": {
+    "lat": 37.755762,
+    "lng": -122.402365
+  },
+  "parcel": {
+    "year_built": 1908,
+    "units": 1,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 1,
+    "lot_area_sqft": 3297,
+    "building_area_sqft": 2100,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 10,
+    "assessor_neighborhood": "Potrero Hill",
+    "analysis_neighborhood": "Potrero Hill",
+    "property_location_raw": "0000 1101 KANSAS              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 186948,
+    "assessed_improvement_value": 8481
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "Historic Survey Result and 45 years or older",
+    "yearbuilt": "1908",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201704184265",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2017-04-18",
+      "status_date": "2017-04-18",
+      "estimated_cost": 10800,
+      "revised_cost": 10800,
+      "description": "water damaged siding will be replaced. left side 2nd and 3rd floors. north side elevation. visible to street.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9406696",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1994-04-29",
+      "status_date": "1995-02-15",
+      "estimated_cost": 48000,
+      "description": "repair front stairs new roof new 100 amp elec service",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 3,
+    "range": "1994–2017",
+    "shown_on_page": 2,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=KANSAS&street_type=ST&address_number=1101",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=4158048&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=4158&lot=048",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=4158048",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1908-12-10-n342",
+      "name": "Daily Pacific Builder, 10 December 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui91908fwdo/page/n342/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1908-12-09",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a five-room cottage, at $1,965. A. Wolford was named as architect and Adolph Petry as contractor.",
+      "source": "daily-pacific-builder-1908-12-10-n342"
+    }
+  ],
+  "building": {
+    "architect": "A. Wolford",
+    "builder": "Adolph Petry"
+  }
+}
