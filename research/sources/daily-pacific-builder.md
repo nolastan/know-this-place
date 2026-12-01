@@ -6,7 +6,7 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 27 November 1908: 275 facts on 259 pages (75 seeded), 88 held. Unread: 28 November – 30 December 1908, 1910, and 1911–1912. See the `Verified:` lines.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 8 December 1908: 298 facts on 281 pages (81 seeded), 102 held. Unread: 9–30 December 1908, 1910, and 1911–1912. See the `Verified:` lines.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
 > - **Claimed:** nothing at present; the 1908–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
@@ -321,3 +321,20 @@
   5947, the Columbia Theatre on Geary with Bliss & Faville and the Ransom
   Concrete Co., $193,524, and 6001–6008, the seven-storey building at
   California and Kearny with Salfield & Kohlberg.)
+- **Coverage, 28 November – 8 December 1908** (`dailypacificbui91908fwdo`,
+  issues of 28 November to 9 December, leaves 306–338, contracts
+  6026–6200): read the same way. Leaves 306 and 310 are faint film, read
+  from autocontrast crops; most of 6026–6050 is illegible and left out.
+  From 1 December each contract gives its filing date and payment
+  schedule. The issue of 8 December numbers from 6142 again; the rows are
+  keyed by leaf and line. 6091 is filed again as 6138 and counted once.
+  Rows with no usable location were left out (e.g. 6063, 6065, 6067,
+  6099–6100, 6169–6170). 144 rows, 23 facts on 22 pages, 6 of them
+  seeded, 14 held. One held Building and Industrial News permit (1290
+  Noe, 1911) was taken up with a page this batch seeded; read against the
+  image its cost is $400, not the $1,000 of the OCR.
+- **Verified:** 2026-12-01 (28 November – 8 December 1908: read 144 rows,
+  resolved 23, published on 22 pages; rows checked against each issue's
+  index, e.g. 6096–6098, the Y.M.C.A. at Golden Gate and Leavenworth with
+  McDougall Bros., and 6192, a four-storey Class C building on Ellis with
+  Alfred I. Coffey, $19,232.)
