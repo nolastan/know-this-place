@@ -151,3 +151,8 @@
   Commissioners' reports). Parser and scripts:
   `/mnt/project-files/sfpl-sweep/re_parse.py`, `re_schools.py`,
   `city_property.py`, `city_property_fire.py`.)
+- **Checked 2026-12-01:** FY1914-15 to 1916-17 (`munisanfrancisco64`-`66sanfrich`)
+  have no City Architect building list: the Bureau of Architecture appears
+  only as salary and budget lines, and the one narrative credit (John Reid
+  Jr.'s Noe Valley Branch Library, 1916) is already on its page. Nothing
+  further to take from those volumes.
