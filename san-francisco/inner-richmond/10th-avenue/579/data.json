@@ -1,0 +1,150 @@
+{
+  "address": "579 10th Avenue, San Francisco, CA 94118",
+  "path": "/san-francisco/inner-richmond/10th-avenue/579/",
+  "apn": "1553015",
+  "block": "1553",
+  "lot": "015",
+  "eas_baseid": "307976",
+  "coordinates": {
+    "lat": 37.777456,
+    "lng": -122.46865
+  },
+  "parcel": {
+    "year_built": 1910,
+    "units": 1,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 4,
+    "bedrooms": 4,
+    "lot_area_sqft": 3999.6,
+    "building_area_sqft": 3355,
+    "lot_depth_ft": 20,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Inner Richmond",
+    "analysis_neighborhood": "Inner Richmond",
+    "property_location_raw": "0000 0579 10TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 2380000,
+    "assessed_improvement_value": 1020000,
+    "last_sale_date": "2021-12-10"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "1910",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Richmond Heights Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1910–1911",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "201106077618",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2011-06-07",
+      "status_date": "2011-06-07",
+      "estimated_cost": 6500,
+      "revised_cost": 6500,
+      "description": "replace approx 400 sq.ft. of cedar side wall shingles, misc rot repairs, no framing, no changes to existing structure or finishes, repairs only, no change to windows, wall, door",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201105095617",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2011-05-09",
+      "status_date": "2011-05-09",
+      "estimated_cost": 8400,
+      "revised_cost": 8400,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200209116232",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2002-09-11",
+      "status_date": "2004-04-27",
+      "estimated_cost": 9800,
+      "revised_cost": 9800,
+      "description": "at extg rear yard deck install pre engineered patio enclosure/non habitable space",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9016630",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1990-08-20",
+      "status_date": "1990-12-04",
+      "estimated_cost": 850,
+      "description": "plywood basement wall,sheetrock .",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=10TH&street_type=AVE&address_number=579",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1553015&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1553&lot=015",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1553015",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46865033310658%2037.7774555139981)%27)",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1910-08-02-n209",
+      "name": "Daily Pacific Builder, 2 August 1910",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1910fwdo/page/n209/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1910-08-01",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a two-storey frame dwelling, at $5,000. Jos. A. Leonard was named as architect. The Urban Realty Improvement Co. was listed as owner.",
+      "source": "daily-pacific-builder-1910-08-02-n209"
+    }
+  ],
+  "building": {
+    "architect": "Jos. A. Leonard"
+  }
+}

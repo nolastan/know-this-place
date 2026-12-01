@@ -1,0 +1,100 @@
+{
+  "address": "969 Carolina Street, San Francisco, CA 94107",
+  "path": "/san-francisco/potrero-hill/carolina-street/969/",
+  "apn": "4161050",
+  "block": "4161",
+  "lot": "050",
+  "eas_baseid": "369909",
+  "coordinates": {
+    "lat": 37.75638,
+    "lng": -122.399512
+  },
+  "parcel": {
+    "year_built": 1907,
+    "units": 1,
+    "stories": 1,
+    "rooms": 5,
+    "bathrooms": 1,
+    "lot_area_sqft": 2500,
+    "building_area_sqft": 1350,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 10,
+    "assessor_neighborhood": "Potrero Hill",
+    "analysis_neighborhood": "Potrero Hill",
+    "property_location_raw": "0000 0969 CAROLINA            ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 260576,
+    "assessed_improvement_value": 120510,
+    "last_sale_date": "1996-11-08"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1907",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "9817734",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1998-09-04",
+      "status_date": "1999-10-13",
+      "estimated_cost": 4200,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=CAROLINA&street_type=ST&address_number=969",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=4161050&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=4161&lot=050",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=4161050",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1910-06-28-n93",
+      "name": "Daily Pacific Builder, 28 June 1910",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1910fwdo/page/n93/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1910-06-27",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a one-storey frame church, at $500. N. Podsehoeff was named as contractor. Baptist Church Congregation was listed as owner.",
+      "source": "daily-pacific-builder-1910-06-28-n93"
+    }
+  ],
+  "building": {
+    "builder": "N. Podsehoeff"
+  }
+}
