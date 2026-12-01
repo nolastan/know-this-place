@@ -6,7 +6,7 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 5 November 1908: 218 facts on 203 pages (63 seeded), 65 held. Unread: 6 November – 30 December 1908, 1910, and 1911–1912. See the `Verified:` lines.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 20 November 1908: 248 facts on 232 pages (68 seeded), 82 held. Unread: 21 November – 30 December 1908, 1910, and 1911–1912. See the `Verified:` lines.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
 > - **Claimed:** nothing at present; the 1908–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
@@ -291,6 +291,23 @@
   the Stanford trustees with Bliss & Faville, 5546–5547, the Palace Hotel
   roof and skylights, and 5634–5637, the San Francisco National Bank's
   reconstruction at California and Leidesdorff with D. H. Burnham & Co.)
+- **Coverage, 6–20 November 1908** (`dailypacificbui91908fwdo`, issues of
+  7–21 November, leaves 234–282, contracts 5678–5909): read the same way;
+  the contract page is now every fourth leaf. Rows with no usable location
+  were left out (no distance given, a whole block, the Rose Building with no
+  corner, or too faint on the film: e.g. 5680, 5689–5690, 5741, 5743–5744,
+  5766, 5826, 5838, 5842–5843, 5858, 5867–5869, 5882, 5887–5888, 5891,
+  5893, 5896, 5907–5909). Contract 5816 was reprinted on 17 November as a
+  separate painting contract on Leavenworth, not part of the Mocker Estate
+  contract on Market, and is kept as corrected; 5818 (Twenty-eighth near
+  Sanchez) was cancelled on 20 November and left out. 207 rows, 30 facts on
+  29 pages, 5 of them seeded, 17 held. One of this source's own held 1947
+  permits (531–533 Balboa) was taken up with a page this batch seeded.
+- **Verified:** 2026-12-01 (6–20 November 1908: read 207 rows, resolved 30,
+  published on 29 pages; rows checked against each issue's index, e.g.
+  5773–5783, the Techau Tavern trades at Powell and Eddy for the Hopkins
+  Investment Co., and 5894, the Elks building on Powell with Alex A.
+  Cantin and the Webster-Mace Construction Co., $92,811.)
 - **Verified:** 2026-12-01 (25 September – 5 November 1908, by a second,
   independent reading. A scheduled run read 25 September – 31 October from
   the page images, without knowing the batches above were being read at the
@@ -300,4 +317,3 @@
   84 only by the first. The printed cost differs on 41: of the 423 in
   25 September – 15 October, 38 differ, so roughly one reading in ten
   disagrees on a figure.)
-
