@@ -6,7 +6,7 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Unread: the three 1908 volumes, 1910, and 1911–1912. See the `Verified:` line.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 16 July 1908 (two volumes): 415 facts on 384 pages (148 seeded), 175 held. Unread: 16 July – 31 August 1908, the September–December 1908 volume, 1910, and 1911–1912. See the `Verified:` lines.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
 > - **Claimed:** nothing at present; the 1908–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
@@ -167,3 +167,20 @@
   against contracts whose owner, architect and trade agree, e.g. 2609
   Jesuit Fathers' library, 2786–2787 Moffatt Estate Co., 2848 Crocker
   Estate Co. with L. P. Hobart.)
+- **Coverage, June to mid-July 1908** (`dailypacificbui51908fwdo`, issues of
+  9 June – 16 July 1908, contracts 2860–3509): the same table, read into
+  `t08b.txt` from the clearest issue of each reprinted run (641 rows). From
+  about 20 June every other leaf reprints the previous issue's table
+  unchanged; those leaves were used only to settle misprinted or blurred
+  rows and costs. Placed, graded and published as before: 81 facts on 77
+  pages, 26 of them seeded, 19 held; 25 dropped as already on the page from
+  another source; 113 rows whose work was not put into a sentence. One
+  Building and Engineering News fact held for 1144 Vallejo Street was read
+  against its page image and taken up. Unread: 16 July – 31 August 1908 in
+  this volume, and the September–December volume.
+- **Verified:** 2026-12-01 (June–July 1908: read 641 rows, resolved 81,
+  published 81 on 77 pages; pairing on shifted leaves checked at rows whose
+  owner, architect and trade agree, e.g. 3165–3167 and 3418 Hibernia with
+  Albert Pissis, 3243–3245 and 3298–3300 the California Academy of
+  Sciences with L. P. Hobart, 3351 the Palace Hotel with Trowbridge &
+  Livingston, 3472 the Royal Insurance building with Howells & Stokes.)

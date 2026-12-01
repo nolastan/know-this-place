@@ -23,6 +23,7 @@ The neighborhood at the east end of Golden Gate Park, at the centre of San Franc
 - [Divisadero Street](divisadero-street/) — 1 building, built 1885.
 - [Downey Street](downey-street/) — 1 building, built 1914.
 - [Fell Street](fell-street/) — 1 building, built 1987.
+- [Frederick Street](frederick-street/) — 1 building, built 1908.
 - [Grattan Street](grattan-street/) — 1 building, built 1909.
 - [Haight Street](haight-street/) — Flats over a store of 1900, inside the Counterculture Historic District.
 - [Lyon Street](lyon-street/) — Two buildings facing the Panhandle, both named for Janis Joplin by the same guide.
