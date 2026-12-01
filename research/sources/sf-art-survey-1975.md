@@ -63,3 +63,18 @@
   entrance, Candlestick Park). Private donors are not named. Script:
   `/mnt/project-files/sf-art-survey-1975/parks.py`. All four sections are
   now done.
+- **Verified:** 2026-12-01, batch `art-survey-1953`: the survey's first
+  edition (1953, `surveyofartworki1953sanf`, cited as `sf-art-survey-1953`),
+  250 entries in the same five sections. Each checked against the 1975
+  edition's placements and its page; almost everything still standing in
+  1975 is already on its page. 11 published on 9 pages: the works the 1975
+  edition never put on a page (Mothers House mosaics and Noah frescoes at
+  the zoo, Zakheim's Alemany Health Center frescoes, the Washington High
+  School reliefs) and private-building works gone by 1975 (Fairmont Circus
+  Lounge, Clinton's Cafeteria, the Chamber of Commerce and Teachers
+  Association murals, the Merchants Exchange ship paintings, the Haley Fiske
+  bust). Works in buildings with no page (St. Francis and Drake hotels,
+  Gump's, Eagleson's, the Santa Fe ticket office, Borden, Mt. Zion, the
+  Marine Cooks hall, the Curb Exchange) left out. Script:
+  `/mnt/project-files/sfpl-sweep/art_survey_1953.py`. The church section
+  (400s) matches the 1975 church section and was not re-placed.
