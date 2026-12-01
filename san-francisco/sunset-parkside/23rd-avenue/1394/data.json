@@ -1,0 +1,115 @@
+{
+  "address": "1394–1396 23rd Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/23rd-avenue/1394/",
+  "apn": "1777018A",
+  "block": "1777",
+  "lot": "018A",
+  "eas_baseid": "317100",
+  "coordinates": {
+    "lat": 37.761667,
+    "lng": -122.481003
+  },
+  "address_range": "1394–1396",
+  "street_numbers_on_parcel": [
+    "1394",
+    "1396"
+  ],
+  "parcel": {
+    "year_built": 1946,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "lot_area_sqft": 2374,
+    "building_area_sqft": 2400,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-3",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Central Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "1396 1394 23RD                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 57499,
+    "assessed_improvement_value": 70204
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1946",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200211222148",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2002-11-22",
+      "status_date": "2002-12-27",
+      "estimated_cost": 20000,
+      "revised_cost": 20000,
+      "description": "dryrot repair per report #1898 #11a only. no structural alteration.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9803518",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1998-03-03",
+      "status_date": "1998-07-03",
+      "estimated_cost": 3950,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=23RD&street_type=AVE&address_number=1394",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1777018A&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1777&lot=018A",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1777018A",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-03-15-n241",
+      "name": "Daily Pacific Builder, 15 March 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1946fwdo/page/n241/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-03-15",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of flats, one of two in the same application, estimated at $10,000 each. Henry Doelger Builder, Inc. was named as contractor.",
+      "source": "daily-pacific-builder-1946-03-15-n241"
+    }
+  ],
+  "building": {
+    "builder": "Henry Doelger Builder, Inc."
+  }
+}

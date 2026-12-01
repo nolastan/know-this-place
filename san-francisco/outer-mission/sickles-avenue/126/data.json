@@ -1,0 +1,129 @@
+{
+  "address": "126–128 Sickles Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/outer-mission/sickles-avenue/126/",
+  "apn": "7142020",
+  "block": "7142",
+  "lot": "020",
+  "eas_baseid": "417137",
+  "coordinates": {
+    "lat": 37.709635,
+    "lng": -122.453384
+  },
+  "address_range": "126–128",
+  "street_numbers_on_parcel": [
+    "126",
+    "128"
+  ],
+  "parcel": {
+    "year_built": 1947,
+    "units": 2,
+    "stories": 2,
+    "rooms": 15,
+    "bathrooms": 6,
+    "lot_area_sqft": 2622,
+    "building_area_sqft": 4223,
+    "basement_area_sqft": 750,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Outer Mission",
+    "analysis_neighborhood": "Outer Mission",
+    "property_location_raw": "0128 0126 SICKLES             AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 379714,
+    "assessed_improvement_value": 658590,
+    "last_sale_date": "2000-08-17"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1947",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200404262293",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2004-04-26",
+      "status_date": "2004-09-10",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "change to use 1 1/8\" plywood in place of parapet correct scale and dimensions",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200404010158",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2004-04-01",
+      "status_date": "2004-09-10",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "rev.appl#200208204473 to create 1 hr.roof in lieu of parapet",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200208204473",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2002-08-20",
+      "status_date": "2004-09-10",
+      "estimated_cost": 175000,
+      "revised_cost": 200000,
+      "description": "3 story rear addition",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SICKLES&street_type=AVE&address_number=126",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=7142020&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=7142&lot=020",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=7142020",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1947-05-12-n397",
+      "name": "Daily Pacific Builder, 12 May 1947",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1947fwdo/page/n397/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1947-05-12",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of flats, estimated at $11,000. Boyd C. Lindsay was named as builder.",
+      "source": "daily-pacific-builder-1947-05-12-n397"
+    }
+  ],
+  "building": {
+    "builder": "Boyd C. Lindsay"
+  }
+}

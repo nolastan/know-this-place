@@ -1,0 +1,110 @@
+{
+  "address": "533 Randolph Street, San Francisco, CA 94132",
+  "path": "/san-francisco/oceanview-merced-ingleside/randolph-street/533/",
+  "apn": "7120043",
+  "block": "7120",
+  "lot": "043",
+  "eas_baseid": "416650",
+  "coordinates": {
+    "lat": 37.71405,
+    "lng": -122.467671
+  },
+  "parcel": {
+    "year_built": 1947,
+    "units": 1,
+    "stories": 1,
+    "rooms": 4,
+    "bathrooms": 1,
+    "lot_area_sqft": 1973,
+    "building_area_sqft": 950,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Ingleside Heights",
+    "analysis_neighborhood": "Oceanview/Merced/Ingleside",
+    "property_location_raw": "0000 0533 RANDOLPH            ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 439324,
+    "assessed_improvement_value": 292880,
+    "last_sale_date": "2003-11-07"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1947",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "9016348",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1990-08-16",
+      "status_date": "1990-12-31",
+      "estimated_cost": 6455,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=RANDOLPH&street_type=ST&address_number=533",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=7120043&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=7120&lot=043",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=7120043",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1947-06-06-n503",
+      "name": "Daily Pacific Builder, 6 June 1947",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1947fwdo/page/n503/mode/1up",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-12-12-n611",
+      "name": "Daily Pacific Builder, 12 December 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n611/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1947-06-06",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling, estimated at $6,000.",
+      "source": "daily-pacific-builder-1947-06-06-n503"
+    },
+    {
+      "date": "1945-12-12",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling, one of six in the same application, estimated at $5,700 each. M. J. King, Inc. was named as contractor.",
+      "source": "daily-pacific-builder-1945-12-12-n611"
+    }
+  ]
+}

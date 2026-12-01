@@ -39,6 +39,7 @@ that neighborhood.
 - [Reed Street](reed-street/) — 1 building, built 1937.
 - [Russian Hill Place](russian-hill-place/) — 1 building, built 1916; 1 in the Russian Hill-Vallejo Street Crest Historic District.
 - [Sacramento Street](sacramento-street/) — 1 building.
+- [Salmon Street](salmon-street/) — 1 building, built 1907.
 - [Stockton Street](stockton-street/) — 4 buildings, built 1915–1928.
 - [Sutter Street](sutter-street/) — 1 building.
 - [Taylor Street](taylor-street/) — 1 building, built 1929.

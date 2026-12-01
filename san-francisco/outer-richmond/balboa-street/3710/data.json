@@ -1,0 +1,108 @@
+{
+  "address": "3710 Balboa Street, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/balboa-street/3710/",
+  "apn": "1581007H",
+  "block": "1581",
+  "lot": "007H",
+  "eas_baseid": "309214",
+  "coordinates": {
+    "lat": 37.775869,
+    "lng": -122.498712
+  },
+  "parcel": {
+    "year_built": 1946,
+    "stories": 1,
+    "rooms": 1,
+    "lot_area_sqft": 2374,
+    "building_area_sqft": 2100,
+    "use": "Commercial Retail",
+    "property_class": "Commercial Stores",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Outer Richmond",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0000 3710 BALBOA              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 69838,
+    "assessed_improvement_value": 58806
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1946",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201206041756",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2012-06-04",
+      "status_date": "2012-06-04",
+      "estimated_cost": 8000,
+      "revised_cost": 8000,
+      "description": "dry rot, replace external plywood & 2 doors. replace stucco, visible from the street, front of building. approx 500 sq ft area",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9716030",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1997-08-20",
+      "status_date": "1998-02-20",
+      "estimated_cost": 7375,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=BALBOA&street_type=ST&address_number=3710",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1581007H&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1581&lot=007H",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1581007H",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-12-28-n663",
+      "name": "Daily Pacific Builder, 28 December 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n663/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-12-28",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame store, estimated at $7,000. Carlsen & Franz were named as contractors.",
+      "source": "daily-pacific-builder-1945-12-28-n663"
+    }
+  ],
+  "building": {
+    "builder": "Carlsen & Franz"
+  }
+}

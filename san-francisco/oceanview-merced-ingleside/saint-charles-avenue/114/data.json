@@ -1,0 +1,122 @@
+{
+  "address": "114 Saint Charles Avenue, San Francisco, CA 94132",
+  "path": "/san-francisco/oceanview-merced-ingleside/saint-charles-avenue/114/",
+  "apn": "7129001C",
+  "block": "7129",
+  "lot": "001C",
+  "eas_baseid": "416785",
+  "coordinates": {
+    "lat": 37.711877,
+    "lng": -122.469517
+  },
+  "parcel": {
+    "year_built": 1945,
+    "units": 1,
+    "stories": 1,
+    "rooms": 4,
+    "bathrooms": 1,
+    "lot_area_sqft": 1886,
+    "building_area_sqft": 1100,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "Ingleside Heights",
+    "analysis_neighborhood": "Oceanview/Merced/Ingleside",
+    "property_location_raw": "0000 0114 SAINT CHARLES       AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 14751,
+    "assessed_improvement_value": 38320
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1945",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202504104142",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-04-10",
+      "status_date": "2025-10-08",
+      "estimated_cost": 60000,
+      "revised_cost": 60000,
+      "description": "interior remodel in 1st floor: add a bedroom and a bathroom.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202408057984",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-08-05",
+      "status_date": "2025-04-28",
+      "estimated_cost": 40000,
+      "revised_cost": 60000,
+      "description": "interior remodel on 2nd fl; remodel kitchen and refurbish bathroom",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9013894",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1990-07-16",
+      "status_date": "1991-02-28",
+      "estimated_cost": 11583,
+      "description": "vinyl siding",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SAINT%20CHARLES&street_type=AVE&address_number=114",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=7129001C&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=7129&lot=001C",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=7129001C",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-08-31-n307",
+      "name": "Daily Pacific Builder, 31 August 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n307/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-08-31",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling, one of four in the same application, estimated at $4,950 each. Norman Moler was named as architect and A. R. Elkington as builder.",
+      "source": "daily-pacific-builder-1945-08-31-n307"
+    }
+  ],
+  "building": {
+    "architect": "Norman Moler",
+    "builder": "A. R. Elkington"
+  }
+}

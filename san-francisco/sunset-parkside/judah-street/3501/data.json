@@ -1,0 +1,127 @@
+{
+  "address": "3501–3503 Judah Street, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/judah-street/3501/",
+  "apn": "1813001",
+  "block": "1813",
+  "lot": "001",
+  "eas_baseid": "318758",
+  "coordinates": {
+    "lat": 37.760555,
+    "lng": -122.499707
+  },
+  "address_range": "3501–3503",
+  "street_numbers_on_parcel": [
+    "3501",
+    "3503"
+  ],
+  "parcel": {
+    "year_built": 1947,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "lot_area_sqft": 1437,
+    "building_area_sqft": 2400,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Outer Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "3503 3501 JUDAH               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 113307,
+    "assessed_improvement_value": 94981
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1947",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202202047346",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2022-02-04",
+      "status_date": "2022-02-04",
+      "estimated_cost": 12000,
+      "revised_cost": 12000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200610134976",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2006-10-13",
+      "status_date": "2006-10-13",
+      "estimated_cost": 6300,
+      "revised_cost": 6300,
+      "description": "windows replacing (like for like): 14 windows retrofit style for style (new vinyl windows with double pane glass).",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200602084112",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2006-02-08",
+      "status_date": "2007-12-19",
+      "estimated_cost": 8000,
+      "revised_cost": 8000,
+      "description": "see attached report #06132 item #1,#2, #3 only. #3- less 50% permitted without drawing & city planning approval.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=JUDAH&street_type=ST&address_number=3501",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1813001&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1813&lot=001",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1813001",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1947-04-16-n343",
+      "name": "Daily Pacific Builder, 16 April 1947",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1947fwdo/page/n343/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1947-04-16",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of flats, one of four in the same application, estimated at $11,000 each. The Pacific Coast Construction Co. was named as contractor. The Atlas Realty Co. was listed as owner.",
+      "source": "daily-pacific-builder-1947-04-16-n343"
+    }
+  ],
+  "building": {
+    "builder": "Pacific Coast Construction Co."
+  }
+}

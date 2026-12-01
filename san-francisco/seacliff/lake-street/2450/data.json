@@ -1,0 +1,156 @@
+{
+  "address": "2450 Lake Street, San Francisco, CA 94121",
+  "path": "/san-francisco/seacliff/lake-street/2450/",
+  "apn": "1333022",
+  "block": "1333",
+  "lot": "022",
+  "eas_baseid": "300516",
+  "coordinates": {
+    "lat": 37.785918,
+    "lng": -122.486058
+  },
+  "parcel": {
+    "year_built": 1907,
+    "units": 6,
+    "stories": 3,
+    "rooms": 27,
+    "bathrooms": 6,
+    "lot_area_sqft": 2439,
+    "building_area_sqft": 4788,
+    "use": "Multi-Family Residential",
+    "property_class": "Apartment 5 to 14 Units",
+    "construction_type_code": "D",
+    "zoning": "RM-1",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Lake Street",
+    "analysis_neighborhood": "Seacliff",
+    "property_location_raw": "0000 2450 LAKE                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 426531,
+    "assessed_improvement_value": 426531,
+    "last_sale_date": "2004-03-03"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1907",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202408239353",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-08-23",
+      "status_date": "2025-03-11",
+      "estimated_cost": 25000,
+      "revised_cost": 51300,
+      "description": "remove and replace existing stucco on front and side of the building. two side only. approx 2700 sq ft.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201904057210",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-04-05",
+      "status_date": "2019-07-15",
+      "estimated_cost": 1800,
+      "revised_cost": 1800,
+      "description": "revision to permit issued under #201707242791. replace (e) masonry block foundation with reinforced concrete, as shown on drawing.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201707242791",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-07-24",
+      "status_date": "2019-07-15",
+      "estimated_cost": 18000,
+      "revised_cost": 18000,
+      "description": "soft story retrofit per sfebc chapter 4d per engineering creteria 2016 cebc appendix a-4.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201310048499",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2013-10-04",
+      "status_date": "2013-10-04",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "repair/replace old wooden rear stairs for apt building, same for same. lee than 50% repairs",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201210303084",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2012-10-30",
+      "status_date": "2012-11-01",
+      "estimated_cost": 1000,
+      "revised_cost": 1000,
+      "description": "replace the door, 2 glass & trim @ front,max u factor .40",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200309033734",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2003-09-03",
+      "status_date": "2003-11-18",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "replace all 25 windows with vinylwndws in the same style as original",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=LAKE&street_type=ST&address_number=2450",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1333022&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1333&lot=022",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1333022",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1907-02-05-n122",
+      "name": "Daily Pacific Builder, 5 February 1907",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1907fwdo/page/n122/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1907-02-04",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a four-storey building of flats, at $7,300. Clark & Sterneman were named as contractors.",
+      "source": "daily-pacific-builder-1907-02-05-n122"
+    }
+  ],
+  "building": {
+    "builder": "Clark & Sterneman"
+  }
+}

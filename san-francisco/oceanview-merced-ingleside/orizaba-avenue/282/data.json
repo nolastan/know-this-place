@@ -1,0 +1,136 @@
+{
+  "address": "282 Orizaba Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/oceanview-merced-ingleside/orizaba-avenue/282/",
+  "apn": "7106035D",
+  "block": "7106",
+  "lot": "035D",
+  "eas_baseid": "415990",
+  "coordinates": {
+    "lat": 37.713846,
+    "lng": -122.462254
+  },
+  "parcel": {
+    "year_built": 1946,
+    "units": 1,
+    "stories": 1,
+    "rooms": 5,
+    "bathrooms": 1,
+    "bedrooms": 2,
+    "lot_area_sqft": 2228,
+    "building_area_sqft": 1175,
+    "lot_depth_ft": 89.12,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Oceanview",
+    "analysis_neighborhood": "Oceanview/Merced/Ingleside",
+    "property_location_raw": "0000 0282 ORIZABA             AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 333901,
+    "assessed_improvement_value": 333901,
+    "last_sale_date": "2010-10-29"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1946",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202505126237",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-05-12",
+      "status_date": "2025-06-23",
+      "estimated_cost": 12000,
+      "revised_cost": 12000,
+      "description": "reroof, no hot work",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202504144318",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-04-14",
+      "status_date": "2025-06-05",
+      "estimated_cost": 1,
+      "revised_cost": 4000,
+      "description": "revision to pa # 202411044334 : remove remaining (e) front stucco & replace in kind approx. 400 sq ft per inspector.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202411044334",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-11-04",
+      "status_date": "2025-06-05",
+      "estimated_cost": 4000,
+      "revised_cost": 4000,
+      "description": "front stucco repair less than 50%.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201006013558",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2010-06-01",
+      "status_date": "2010-07-15",
+      "estimated_cost": 18000,
+      "revised_cost": 18000,
+      "description": "comply w/nov#200903946 & 200793616. legalize (e) 1st. flr.: remove (e) kitchen, relocate wall between (e) garage & kitchen. convert (e) kitchen to a laundry room. replace (e) countertop only @ (e) kitchen, re-tile (e) bathtub wall only @ 2nd. flr. replace 2-(e) windows @ front @ 2nd. flr.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=ORIZABA&street_type=AVE&address_number=282",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=7106035D&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=7106&lot=035D",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=7106035D",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-10-23-n455",
+      "name": "Daily Pacific Builder, 23 October 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n455/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-10-23",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame building, estimated at $4,500. Niles E. Johnson was named as contractor. The Silver Investment Co. was listed as owner.",
+      "source": "daily-pacific-builder-1945-10-23-n455"
+    }
+  ],
+  "building": {
+    "builder": "Niles E. Johnson"
+  }
+}

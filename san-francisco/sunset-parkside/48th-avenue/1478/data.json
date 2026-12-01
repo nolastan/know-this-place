@@ -1,0 +1,122 @@
+{
+  "address": "1478 48th Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/48th-avenue/1478/",
+  "apn": "1806019",
+  "block": "1806",
+  "lot": "019",
+  "eas_baseid": "318410",
+  "coordinates": {
+    "lat": 37.758898,
+    "lng": -122.507638
+  },
+  "parcel": {
+    "year_built": 1947,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 1,
+    "lot_area_sqft": 2996,
+    "building_area_sqft": 1168,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RM-1",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Outer Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "0000 1478 48TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 812407,
+    "assessed_improvement_value": 348173,
+    "last_sale_date": "2016-12-16"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1947",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202603127440",
+      "type": "additions alterations or repairs",
+      "status": "filed",
+      "filed": "2026-05-11",
+      "status_date": "2026-05-11",
+      "estimated_cost": 180000,
+      "revised_cost": 180000,
+      "description": "1) convert garage storage into a new bedroom with bathroom and office. 2) resize front entry door 3) updated all electrical outlets, switches and wiring in house.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202307242835",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-07-24",
+      "status_date": "2023-11-02",
+      "estimated_cost": 19000,
+      "revised_cost": 19000,
+      "description": "re-roofing: remove and replace roofing material / existing roofing material (in-kind)",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9300376",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1993-01-11",
+      "status_date": "1993-07-06",
+      "estimated_cost": 2100,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=48TH&street_type=AVE&address_number=1478",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1806019&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1806&lot=019",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1806019",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-12-18-n261",
+      "name": "Daily Pacific Builder, 18 December 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui41946fwdo/page/n261/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-12-18",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of flats, one of two in the same application, estimated at $9,995 each. E. W. Perkins & Sons were named as contractors.",
+      "source": "daily-pacific-builder-1946-12-18-n261"
+    }
+  ],
+  "building": {
+    "builder": "E. W. Perkins & Sons"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "address": "265 28th Street, San Francisco, CA 94131",
+  "path": "/san-francisco/noe-valley/28th-street/265/",
+  "apn": "6614033",
+  "block": "6614",
+  "lot": "033",
+  "eas_baseid": "403884",
+  "coordinates": {
+    "lat": 37.744969,
+    "lng": -122.428216
+  },
+  "parcel": {
+    "year_built": 1910,
+    "units": 1,
+    "stories": 2,
+    "rooms": 5,
+    "bathrooms": 1,
+    "bedrooms": 3,
+    "lot_area_sqft": 2922,
+    "building_area_sqft": 1867,
+    "basement_area_sqft": 195,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 8,
+    "assessor_neighborhood": "Noe Valley",
+    "analysis_neighborhood": "Noe Valley",
+    "property_location_raw": "0000 0265 28TH                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1479756,
+    "assessed_improvement_value": 634178,
+    "last_sale_date": "2010-10-22"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1910",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201201273080",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2012-01-27",
+      "status_date": "2012-02-23",
+      "estimated_cost": 6500,
+      "revised_cost": 6500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200906110228",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2009-06-11",
+      "status_date": "2009-07-16",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "renew pa# 2007/10/01/4218 to obtain final inspection. all work has been completed.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200811196970",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2008-11-19",
+      "status_date": "2009-07-16",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "reduce scope of work under appl #200710014218 to delete laundry room addition, delete half bath at ground floor, change rear stairs & deck.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200808088789",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2008-08-08",
+      "status_date": "2009-06-01",
+      "estimated_cost": 1000,
+      "revised_cost": 1000,
+      "description": "shoring permit for pa #200710014218s.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200710014218",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "2007-10-01",
+      "status_date": "2009-07-16",
+      "estimated_cost": 150000,
+      "revised_cost": 190000,
+      "description": "site plan -garage addition will raise the bsmt 7 inches, thus making it a story.building goes from 2 stories to 3 stories. constr & engring under separate appl. redoing rear deck, remodeling room on new 1st floor.interior alteration-2 add'l bathrms,finish off part of 1st level&another on 2nd level.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9204896",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1992-03-27",
+      "status_date": "1992-07-27",
+      "estimated_cost": 1800,
+      "description": "bolt frame to foundation on 2 sides. reinforce cripple walls",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8410439",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1984-09-26",
+      "status_date": "1985-07-26",
+      "estimated_cost": 20000,
+      "description": "remove rear 7' portion of kitchen (converted porch)",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 9,
+    "range": "1984–2012",
+    "shown_on_page": 7,
+    "note": "2 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=28TH&street_type=ST&address_number=265",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6614033&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6614&lot=033",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6614033",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1907-04-26-n395",
+      "name": "Daily Pacific Builder, 26 April 1907",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1907fwdo/page/n395/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1907-04-26",
+      "kind": "construction",
+      "description": "A building notice was listed for a one-storey frame dwelling, at a cost of $1,800. M. J. Welch was named as architect.",
+      "source": "daily-pacific-builder-1907-04-26-n395"
+    }
+  ],
+  "building": {
+    "architect": "M. J. Welch"
+  }
+}

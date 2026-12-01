@@ -15,6 +15,7 @@ The city's Visitacion Valley analysis neighborhood, in the south-eastern corner 
 - [Hahn Street](hahn-street/) — 1 building.
 - [Lathrop Avenue](lathrop-avenue/) — 1 building, built 1943; 1 in the Little Hollywood Historic District.
 - [Leland Avenue](leland-avenue/) — 1 building.
+- [Pueblo Street](pueblo-street/) — 7 buildings, built 1947.
 - [Raymond Avenue](raymond-avenue/) — 1 building, built 1940.
 - [Rutland Street](rutland-street/) — 1 building, built 1940.
 - [Schwerin Street](schwerin-street/) — 1 building, built 1939.
@@ -24,6 +25,7 @@ The city's Visitacion Valley analysis neighborhood, in the south-eastern corner 
 - [Tocoloma Avenue](tocoloma-avenue/) — 1 building, built 1936; 1 in the Little Hollywood Historic District.
 - [Tucker Avenue](tucker-avenue/) — 1 building, built 1927.
 - [Tunnel Avenue](tunnel-avenue/) — 1 building.
+- [Velasco Avenue](velasco-avenue/) — 1 building, built 1947.
 - [Visitacion Avenue](visitacion-avenue/) — 1 building, built 1934.
 
 ## Parks and public spaces

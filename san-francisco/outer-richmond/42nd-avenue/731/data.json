@@ -1,0 +1,154 @@
+{
+  "address": "731 42nd Avenue, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/42nd-avenue/731/",
+  "apn": "1602005",
+  "block": "1602",
+  "lot": "005",
+  "eas_baseid": "310010",
+  "coordinates": {
+    "lat": 37.774829,
+    "lng": -122.502949
+  },
+  "parcel": {
+    "year_built": 1945,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "lot_area_sqft": 2996,
+    "building_area_sqft": 2000,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Outer Richmond",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0733 0731 42ND                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 53220,
+    "assessed_improvement_value": 69180
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1945",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202308245185",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-08-24",
+      "status_date": "2025-07-17",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "to obtain a final inspection for work approved under pa# 2019-0514-0503 all work is complete",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202304286704",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2023-04-28",
+      "status_date": "2023-06-01",
+      "estimated_cost": 7424,
+      "revised_cost": 7424,
+      "description": "remove and replace (1) entry door at rear non street visble, (e) wood (n) steel door same size and location.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202008041029",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-08-04",
+      "status_date": "2020-12-03",
+      "estimated_cost": 5936,
+      "revised_cost": 5936,
+      "description": "replace 3 wood windows with retrofit fibrex windows. not visible from street. rear of house.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201905140503",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2019-05-14",
+      "status_date": "2025-07-17",
+      "estimated_cost": 6000,
+      "revised_cost": 14000,
+      "description": "remodel bathroom, new tiles, toilet, bathtub, sink and vanity.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201311131744",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2013-11-13",
+      "status_date": "2014-01-09",
+      "estimated_cost": 11475,
+      "revised_cost": 11475,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8920857",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1989-11-01",
+      "status_date": "1989-11-13",
+      "estimated_cost": 2700,
+      "description": "replace header,garage/porch doors,threshold of entry door",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=42ND&street_type=AVE&address_number=731",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1602005&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1602&lot=005",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1602005",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-07-27-n203",
+      "name": "Daily Pacific Builder, 27 July 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n203/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-07-27",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of flats, one of three in the same application, estimated at $8,000 each. Federal Homes was named as contractor.",
+      "source": "daily-pacific-builder-1945-07-27-n203"
+    }
+  ],
+  "building": {
+    "builder": "Federal Homes"
+  }
+}

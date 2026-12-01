@@ -1,0 +1,133 @@
+{
+  "address": "1436–1438 20th Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/20th-avenue/1436/",
+  "apn": "1834030",
+  "block": "1834",
+  "lot": "030",
+  "eas_baseid": "449837",
+  "coordinates": {
+    "lat": 37.760904,
+    "lng": -122.477683
+  },
+  "address_range": "1436–1438",
+  "street_numbers_on_parcel": [
+    "1436",
+    "1438"
+  ],
+  "parcel": {
+    "year_built": 1945,
+    "units": 2,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 2,
+    "bedrooms": 4,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 2000,
+    "lot_depth_ft": 20,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Central Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "1438 1436 20TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 489854,
+    "assessed_improvement_value": 502412,
+    "last_sale_date": "2011-07-08"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1945",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "M15056",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2000-11-27",
+      "status_date": "2001-03-27",
+      "revised_cost": 0,
+      "description": "sidwalk repair",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9521515",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1995-12-26",
+      "status_date": "1996-04-26",
+      "estimated_cost": 4580,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8412224",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1984-11-15",
+      "status_date": "1984-12-13",
+      "estimated_cost": 331,
+      "description": "install 1 window in kitchen",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 4,
+    "range": "1984–2017",
+    "shown_on_page": 3,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=20TH&street_type=AVE&address_number=1436",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1834030&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1834&lot=030",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1834030",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-06-20-n87",
+      "name": "Daily Pacific Builder, 20 June 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n87/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-06-20",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of flats, one of five in the same application, estimated at $8,000 each. Federal Homes was named as contractor.",
+      "source": "daily-pacific-builder-1945-06-20-n87"
+    }
+  ],
+  "building": {
+    "builder": "Federal Homes"
+  }
+}

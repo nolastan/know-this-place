@@ -1,0 +1,121 @@
+{
+  "address": "1934 33rd Avenue, San Francisco, CA 94116",
+  "path": "/san-francisco/sunset-parkside/33rd-avenue/1934/",
+  "apn": "2102026",
+  "block": "2102",
+  "lot": "026",
+  "eas_baseid": "329035",
+  "coordinates": {
+    "lat": 37.751036,
+    "lng": -122.490964
+  },
+  "parcel": {
+    "year_built": 1945,
+    "units": 1,
+    "stories": 1,
+    "rooms": 5,
+    "bathrooms": 1,
+    "bedrooms": 2,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 1252,
+    "basement_area_sqft": 252,
+    "lot_depth_ft": 20,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Parkside",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "0000 1934 33RD                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 437101,
+    "assessed_improvement_value": 291399,
+    "last_sale_date": "2012-02-28"
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1945",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201012237288",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2010-12-23",
+      "status_date": "2012-01-03",
+      "estimated_cost": 40000,
+      "revised_cost": 40000,
+      "description": "to comply with nov# 200708057 dated 9/12/07. remove illegal one story rear addition. legalize fam room, full bath, hal;f bath and laundry at ground floor.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9506038",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1995-04-26",
+      "status_date": "1995-06-14",
+      "estimated_cost": 1800,
+      "description": "install 4 replacement windows in kind in livingrm/bedrms",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 3,
+    "range": "1995–2010",
+    "shown_on_page": 2,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=33RD&street_type=AVE&address_number=1934",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2102026&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2102&lot=026",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=2102026",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-08-03-n223",
+      "name": "Daily Pacific Builder, 3 August 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n223/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-08-03",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling, one of three in the same application, estimated at $4,500 each. B. K. Dobkowitz was named as architect and the Superior Building Co. as contractor.",
+      "source": "daily-pacific-builder-1945-08-03-n223"
+    }
+  ],
+  "building": {
+    "architect": "B. K. Dobkowitz",
+    "builder": "Superior Building Co."
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "address": "2392–2396 16th Avenue, San Francisco, CA 94116",
+  "path": "/san-francisco/west-of-twin-peaks/16th-avenue/2392/",
+  "apn": "2344A019D",
+  "block": "2344A",
+  "lot": "019D",
+  "eas_baseid": "334986",
+  "coordinates": {
+    "lat": 37.743397,
+    "lng": -122.47232
+  },
+  "address_range": "2392–2396",
+  "street_numbers_on_parcel": [
+    "2392",
+    "2394",
+    "2396"
+  ],
+  "parcel": {
+    "year_built": 1945,
+    "units": 4,
+    "stories": 2,
+    "rooms": 13,
+    "bathrooms": 4,
+    "lot_area_sqft": 1950,
+    "building_area_sqft": 4085,
+    "lot_depth_ft": 65,
+    "use": "Multi-Family Residential",
+    "property_class": "Flat & Store 4 units or less",
+    "construction_type_code": "D",
+    "zoning": "NC-2",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "Inner Parkside",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "2396 2392 16TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1502398,
+    "assessed_improvement_value": 643883,
+    "last_sale_date": "2018-05-18"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1945",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201105317075",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2011-05-31",
+      "status_date": "2011-05-31",
+      "estimated_cost": 400,
+      "revised_cost": 400,
+      "description": "provide new handrail (12' of iron handrail). add 3' to old handrail. comply with his #201127962 nov dated 5/3/2011. handrail must comply with section 1012 cbc.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200504119715",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2005-04-11",
+      "status_date": "2005-04-20",
+      "estimated_cost": 6900,
+      "revised_cost": 6900,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=16TH&street_type=AVE&address_number=2392",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2344A019D&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2344A&lot=019D",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=2344A019D",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-09-20-n355",
+      "name": "Daily Pacific Builder, 20 September 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n355/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-09-20",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame three-family dwelling, estimated at $11,000. The McKeon Construction Co. was named as contractor.",
+      "source": "daily-pacific-builder-1945-09-20-n355"
+    }
+  ],
+  "building": {
+    "builder": "McKeon Construction Co."
+  }
+}

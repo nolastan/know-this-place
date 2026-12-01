@@ -1,0 +1,134 @@
+{
+  "address": "115–117 Willard Street, San Francisco, CA 94118",
+  "path": "/san-francisco/lone-mountain/willard-street/115/",
+  "apn": "1142001B",
+  "block": "1142",
+  "lot": "001B",
+  "eas_baseid": "479853",
+  "coordinates": {
+    "lat": 37.777058,
+    "lng": -122.45704
+  },
+  "address_range": "115–117",
+  "street_numbers_on_parcel": [
+    "115",
+    "117"
+  ],
+  "parcel": {
+    "year_built": 1946,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "lot_area_sqft": 1799,
+    "building_area_sqft": 2130,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Lone Mountain",
+    "analysis_neighborhood": "Lone Mountain/USF",
+    "property_location_raw": "0117 0115 WILLARD             ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 895059,
+    "assessed_improvement_value": 383593,
+    "last_sale_date": "2012-03-12"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1946",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201207134772",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2012-07-13",
+      "status_date": "2013-05-01",
+      "estimated_cost": 10500,
+      "revised_cost": 10500,
+      "description": "install 4 ultra fiberglass by milgard in the front, install 11 vinyl windows in the rear. windows will meet all building codes, max u factor 0.40.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201205089996",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2012-05-08",
+      "status_date": "2012-08-08",
+      "estimated_cost": 14000,
+      "revised_cost": 14000,
+      "description": "remove and replace stucco at front and rear of building; repair dry rot",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201203236737",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2012-03-23",
+      "status_date": "2012-08-08",
+      "estimated_cost": 70000,
+      "revised_cost": 70000,
+      "description": "replace kitchen cabinets for both units, replace tilesfor shower in both units, dry rot repair at rear of building in kind, replace vanity in both units, no structural.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 5,
+    "range": "2012",
+    "shown_on_page": 3,
+    "note": "2 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=WILLARD&street_type=ST&address_number=115",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1142001B&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1142&lot=001B",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1142001B",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-09-04-n311",
+      "name": "Daily Pacific Builder, 4 September 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n311/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-09-04",
+      "kind": "construction",
+      "description": "A permit was sought for a two-family dwelling, one of twelve in the same application, estimated at $8,800 each. Henry Doelger was named as builder.",
+      "source": "daily-pacific-builder-1945-09-04-n311"
+    }
+  ],
+  "building": {
+    "builder": "Henry Doelger"
+  }
+}

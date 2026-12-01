@@ -1,0 +1,114 @@
+{
+  "address": "1394 29th Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/29th-avenue/1394/",
+  "apn": "1783018",
+  "block": "1783",
+  "lot": "018",
+  "eas_baseid": "454807",
+  "coordinates": {
+    "lat": 37.761377,
+    "lng": -122.48758
+  },
+  "also_addressed": [
+    "2350 JUDAH ST"
+  ],
+  "parcel": {
+    "year_built": 1946,
+    "units": 3,
+    "stories": 2,
+    "rooms": 11,
+    "bathrooms": 3,
+    "lot_area_sqft": 1437,
+    "building_area_sqft": 3425,
+    "use": "Multi-Family Residential",
+    "property_class": "Flat & Store 4 units or less",
+    "construction_type_code": "D",
+    "zoning": "NC-1",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Central Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "0000 2350 JUDAH               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 251944,
+    "assessed_improvement_value": 362801,
+    "last_sale_date": "1995-03-09"
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1946",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201109295746",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2011-09-29",
+      "status_date": "2011-09-29",
+      "estimated_cost": 6500,
+      "revised_cost": 6500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9302990",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1993-02-24",
+      "status_date": "1993-07-09",
+      "estimated_cost": 3200,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=29TH&street_type=AVE&address_number=1394",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1783018&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1783&lot=018",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1783018",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-12-20-n639",
+      "name": "Daily Pacific Builder, 20 December 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n639/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-12-20",
+      "kind": "construction",
+      "description": "A permit was sought for a frame building of two-family flats, one of four in the same application, estimated at $8,900 each. Henry Doelger, Builder, Inc. was named as contractor.",
+      "source": "daily-pacific-builder-1945-12-20-n639"
+    }
+  ],
+  "building": {
+    "builder": "Henry Doelger, Builder, Inc."
+  }
+}

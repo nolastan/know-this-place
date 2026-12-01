@@ -1,0 +1,109 @@
+{
+  "address": "1450 Sunnydale Avenue, San Francisco, CA 94134",
+  "path": "/san-francisco/visitacion-valley/sunnydale-avenue/1450/",
+  "apn": "6297028",
+  "block": "6297",
+  "lot": "028",
+  "eas_baseid": "395362",
+  "coordinates": {
+    "lat": 37.712086,
+    "lng": -122.415705
+  },
+  "parcel": {
+    "year_built": 1947,
+    "stories": 1,
+    "rooms": 1,
+    "bathrooms": 2,
+    "lot_area_sqft": 5687,
+    "building_area_sqft": 5000,
+    "lot_depth_ft": 13.74,
+    "use": "Commercial Retail",
+    "property_class": "Commercial Stores",
+    "construction_type_code": "D",
+    "zoning": "NC-1",
+    "supervisor_district": 10,
+    "assessor_neighborhood": "Visitacion Valley",
+    "analysis_neighborhood": "Visitacion Valley",
+    "property_location_raw": "0000 1450 SUNNYDALE           AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 216427,
+    "assessed_improvement_value": 324654,
+    "last_sale_date": "1990-10-11"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1947",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202206297425",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-06-29",
+      "status_date": "2022-12-16",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "to comply with accessible businss entry program + sidewalk improvement. abe # 202001030601",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201212216736",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2012-12-21",
+      "status_date": "2013-01-22",
+      "estimated_cost": 3000,
+      "revised_cost": 3000,
+      "description": "remove extg storage and stair. install new stair with landing, in kind.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SUNNYDALE&street_type=AVE&address_number=1450",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6297028&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6297&lot=028",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6297028",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1947-06-17-n530",
+      "name": "Daily Pacific Builder, 17 June 1947",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1947fwdo/page/n530/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1947-06-17",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame market, estimated at $22,000.",
+      "source": "daily-pacific-builder-1947-06-17-n530"
+    }
+  ]
+}
