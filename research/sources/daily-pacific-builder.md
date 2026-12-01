@@ -6,7 +6,7 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 to 24 September 1908: 79 facts on 72 pages (25 seeded), 20 held. Unread: 25 September – 30 December 1908, 1910, and 1911–1912. See the `Verified:` lines.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 6 October 1908: 118 facts on 110 pages (38 seeded), 34 held. Unread: 7 October – 30 December 1908, 1910, and 1911–1912. See the `Verified:` lines.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
 > - **Claimed:** nothing at present; the 1908–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
@@ -233,3 +233,22 @@
   Washington with Ross & Burgren, 4740–4745 a seven-storey building on
   Geary with Meyers & Ward, 4761–4766 the Hobart Estate building on Grant Avenue, 4806–4810
   the Pacific Realty building at Post and Kearny with F. H. Meyer.)
+- **Coverage, 25 September – 6 October 1908** (`dailypacificbui91908fwdo`,
+  issues of 25 September – 6 October, leaves 86–126, contracts 4842–5087):
+  read the same way, with full-column crops from fixed boxes on every leaf
+  (`fcols.py`). Leaf 114 repeats the issue of 2 October (leaf 110) and was
+  used only to check it. Two issues misprint the sequence: 30 September
+  prints 4948–4971 as 4848–4871 and 1 October prints 4972–4976 as
+  4872–4876; the rows are recorded with the numbers as printed. "Day's
+  work" is carried in the contractor field (the owner builds), not in the
+  work. Rows with no usable location were left out (4853, 4857, 4874,
+  4879, 4923, 4940, 4994, 5006, 5025, 5030, 5033), as was 5036, the
+  Southern Pacific hospital block bounded by Hayes, Fell, Baker and Lyon,
+  which has no single parcel; 4997 repeats 4850. 231 rows, 39 facts on 38
+  pages, 13 of them seeded, 14 held. A Victorian Alliance fact held for
+  1679 McAllister (built 1889 for Silas M. Collins) was taken up when the
+  1908 contract to alter and add to the flats there gave the parcel a page.
+- **Verified:** 2026-12-01 (25 September – 6 October 1908: read 231 rows,
+  resolved 39, published 39 on 38 pages; rows checked against each issue's
+  index, e.g. 4959–4969 as printed 4859–4869, the Balfour Guthrie building
+  on California with L. B. Dutton, and 5059–5087 of 6 October.)
