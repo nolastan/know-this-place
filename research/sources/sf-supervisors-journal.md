@@ -143,3 +143,11 @@ batch, 2232 Webster's 1967 rezoning, was taken up on a page seeded here.)
 - **2026-11-28, not pursued:** volumes 1–2 (1906–07) sampled: post-fire
   resolutions and permits for temporary buildings, almost none at a lot that
   still holds the same building.
+- **2026-12-01, laundry permits 1926-1931:** "Resolved, That X be and is
+  hereby granted permission ... to maintain and operate a laundry at 570
+  Waller street." 95 grants in vols 21-26 (none from 1932, when the new
+  charter moved permits away from the Board); placed by EAS where the roll
+  year is no later than the grant: 14 published, 14 held
+  (`laundry-permits-1926-1931.json`; `early/laundries.py`, `early/pubjl.py`).
+  Permittees are left out; a laundry's own name is kept. Continues the
+  Municipal Record's 1908-1925 laundry permits.
