@@ -23,6 +23,7 @@ Merced Heights, the ridge between them, was mostly built after World War II.
 - [Chester Avenue](chester-avenue/) — 1 building, built 1927.
 - [Crystal Street](crystal-street/) — 1 building, built 1944.
 - [De Montfort Avenue](de-montfort-avenue/) — 1 building, built 1939.
+- [Edgar Avenue](edgar-avenue/) — 1 building, built 1906.
 - [Ellington Avenue](ellington-avenue/) — 1 building, built 1917.
 - [Farallones Street](farallones-street/) — 1 building, built 1948.
 - [Faxon Avenue](faxon-avenue/) — 1 building, built 1930.

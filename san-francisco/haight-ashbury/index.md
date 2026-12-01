@@ -32,6 +32,7 @@ The neighborhood at the east end of Golden Gate Park, at the centre of San Franc
 - [Page Street](page-street/) — 1 building, built 1900; 1 in the Buena Vista North Historic District.
 - [Parnassus Avenue](parnassus-avenue/) — 1 building, built 1925; 1 in the Cole Valley Historic District.
 - [Piedmont Street](piedmont-street/) — 1 building, built 1909.
+- [Pierce Street](pierce-street/) — 1 building, built 1900; 1 in the Duboce Park Historic District.
 - [Potomac Street](potomac-street/) — 1 building, built 1900; 1 in the Duboce Park Historic District.
 - [Rivoli Street](rivoli-street/) — 1 building, built 1911; 1 in the Cole Valley Historic District.
 - [Scott Street](scott-street/) — 1 building, built 1900.
