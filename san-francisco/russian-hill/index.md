@@ -33,6 +33,7 @@ A steep district above North Beach and the waterfront, known for its cable-car g
 - [Mason Street](mason-street/) — 2 buildings, built 1908–1911.
 - [Mccormick Street](mccormick-street/) — 1 building, built 1907.
 - [Montclair Terrace](montclair-terrace/) — 1 building, built 1938.
+- [Moore Place](moore-place/) — 1 building, built 1908.
 - [North Point Street](north-point-street/) — 1 building, built 1978.
 - [Pacific Avenue](pacific-avenue/) — 5 buildings, built 1914–2014.
 - [Polk Street](polk-street/) — 1 building, built 1924.

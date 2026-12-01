@@ -6,7 +6,7 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 20 November 1908: 248 facts on 232 pages (68 seeded), 82 held. Unread: 21 November – 30 December 1908, 1910, and 1911–1912. See the `Verified:` lines.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 27 November 1908: 275 facts on 259 pages (75 seeded), 88 held. Unread: 28 November – 30 December 1908, 1910, and 1911–1912. See the `Verified:` lines.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
 > - **Claimed:** nothing at present; the 1908–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
@@ -305,3 +305,19 @@
   5773–5783, the Techau Tavern trades at Powell and Eddy for the Hopkins
   Investment Co., and 5894, the Elks building on Powell with Alex A.
   Cantin and the Webster-Mace Construction Co., $92,811.)
+- **Coverage, 21–27 November 1908** (`dailypacificbui91908fwdo`, issues of
+  23–28 November, leaves 286–302, contracts 5910–6025, with 5893 as
+  corrected on 23 November): read the same way. Rows with no usable
+  location were left out (e.g. 5938, 5944, 5970–5971, 5999, 6009–6011,
+  6015). The issue of 26 November lists 6001–6010 by owner and contractor
+  only, with "full particulars tomorrow"; they are read from the issue of
+  28 November, whose film is faint (6001's cost is left blank). 108 rows,
+  27 facts on 27 pages, 7 of them seeded, 6 held. One held Building and
+  Engineering News permit (755 Webster, 1915) was taken up with a page
+  this batch seeded; another (25 Sixth, 1914) was placed on 25 Sixth
+  Avenue but reads as Sixth Street, so it was not taken up.
+- **Verified:** 2026-12-01 (21–27 November 1908: read 108 rows, resolved 27,
+  published on 27 pages; rows checked against each issue's index, e.g.
+  5947, the Columbia Theatre on Geary with Bliss & Faville and the Ransom
+  Concrete Co., $193,524, and 6001–6008, the seven-storey building at
+  California and Kearny with Salfield & Kohlberg.)
