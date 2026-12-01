@@ -1,0 +1,143 @@
+{
+  "address": "1630 Beach Street, San Francisco, CA 94123",
+  "path": "/san-francisco/marina/beach-street/1630/",
+  "apn": "0436D011",
+  "block": "0436D",
+  "lot": "011",
+  "eas_baseid": "282218",
+  "coordinates": {
+    "lat": 37.804959,
+    "lng": -122.436015
+  },
+  "parcel": {
+    "year_built": 1938,
+    "units": 2,
+    "stories": 2,
+    "rooms": 9,
+    "bathrooms": 3,
+    "lot_area_sqft": 3575,
+    "building_area_sqft": 2720,
+    "lot_depth_ft": 37.5,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Marina",
+    "analysis_neighborhood": "Marina",
+    "property_location_raw": "1632 1630 BEACH               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1199650,
+    "assessed_improvement_value": 574796
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "1938",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Marina Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1930–1940",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "201205180800",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2012-05-18",
+      "status_date": "2012-05-18",
+      "estimated_cost": 2500,
+      "revised_cost": 2500,
+      "description": "repair floor, wall to porch on roof in kind repair less then 50%",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9820134",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1998-10-05",
+      "status_date": "1998-12-02",
+      "estimated_cost": 17375,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9618039",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1996-09-23",
+      "status_date": "1997-09-22",
+      "estimated_cost": 5000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9003454",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1990-02-21",
+      "status_date": "1991-03-24",
+      "estimated_cost": 33500,
+      "description": "demo and replace damaged sections of foundation",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=BEACH&street_type=ST&address_number=1630",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0436D011&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0436D&lot=011",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0436D011",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.43601541871874%2037.8049591418097)%27)",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "organized-labor-1938-09-10",
+      "name": "Organized Labor, 10 September 1938",
+      "label": "Organized Labor, weekly of the San Francisco Building and Construction Trades Council: its list of San Francisco County building contracts (Labor Archives and Research Center, San Francisco State University; Internet Archive)",
+      "query": "https://archive.org/details/csfst_009301",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1938-09",
+      "kind": "construction",
+      "description": "A building contract was listed for a two-storey frame building of flats, at $10,000.",
+      "source": "organized-labor-1938-09-10"
+    }
+  ]
+}

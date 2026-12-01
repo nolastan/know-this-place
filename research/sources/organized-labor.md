@@ -54,3 +54,11 @@
   a list; 4,237 entries extracted, 3,663 parsed; 604 numbered, 373 resolved;
   3,344 offset and 687 corner placements measured. Published 297 facts on 288
   pages, 72 of them seeded (flats, apartments, stores); 1,496 houses held.)
+- **Verified:** 2026-12-01 (second pass, January 1932 to December 1938, the
+  years of `pacific-constructor`, whose corner and offset entries were mostly
+  left unplaced: 352 issues, 8,004 entries, 6,855 parsed. Published 413 facts
+  on 395 pages, 45 seeded; 1,138 houses held. A contract already on the page
+  from Pacific Constructor or B&EN, or held by them for the parcel, same kind
+  within a year, is skipped (66). Files: `contracts-1932-1938.json`, run with
+  `OL_YEARS=1932-1938`. parse.py's offset-list pattern is now atomic: a long
+  run of offsets ending in "feet" hung the old one.)
