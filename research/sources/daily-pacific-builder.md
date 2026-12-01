@@ -6,7 +6,7 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 to 24 September 1908: 79 facts on 72 pages (25 seeded), 20 held. Unread: 25 September – 30 December 1908, 1910, and 1911–1912. See the `Verified:` lines.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 to 24 September 1908: 79 facts on 72 pages (25 seeded), 20 held; from 25 September to 31 October 1908: 78 facts on 52 pages (13 seeded), 39 held. Unread: 2 November – 30 December 1908 (leaves 218–402), 1910, and 1911–1912. See the `Verified:` lines.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
 > - **Claimed:** nothing at present; the 1908–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
@@ -67,7 +67,10 @@
   `scan.py`, `col.py`, `parse.py`, `conv.py`, `dplace.py`, `dpick.py`,
   `dpub.py`, `dtakeup.py` (this source's own held rows, once the parcel has
   a page), with `seedprep.py` and `refile.py` from
-  `building-industrial-news/`.
+  `building-industrial-news/`. **Those scripts never reached the repository, and a session without
+  the shared files cannot run them.** The autumn-1908 run rebuilt the
+  paragraph pipeline on `corner.py` and committed it as
+  [`tools/dpb/`](../tools/dpb/README.md), reader brief included: start there.
 - **People:** architects, engineers, builders and firms are published.
   **Owners who are private individuals are never published and never
   recorded**: the transcript marks them only as private. Where the page says
@@ -233,3 +236,45 @@
   Washington with Ross & Burgren, 4740–4745 a seven-storey building on
   Geary with Meyers & Ward, 4761–4766 the Hobart Estate building on Grant Avenue, 4806–4810
   the Pacific Realty building at Post and Kearny with F. H. Meyer.)
+- **Coverage, 25 September – 31 October 1908** (`dailypacificbui91908fwdo`,
+  contract leaves 86–214, one every four leaves; 31 issues, contracts
+  4842–5580): read from the page images by six parallel readers working
+  from one brief (`tools/dpb/BRIEF.md`), each checking its paragraphs
+  against the issue's index of owner, contractor and amount. 738 rows plus
+  nine printed corrections (corrections to rows of this batch were merged in;
+  one, of 4798, corrects a September row and was not applied). Leaf 114 is a
+  second filming of leaf 110. Leaf 111 carries Alameda County contracts
+  (numbered from 2605) and was not read. 5475 is not printed. From October
+  most issues open with short entries (work, cost, "Day's work", no filing
+  date). These are published as "building work was reported" rather than as
+  a recorded contract. Placed with `corner.py`: 126 on a parcel. Of those,
+  78 published on 52 pages (13 seeded), 39 held for a page, 18 declined
+  (16 already on the page from the *Call*'s contract column of a day or two
+  later, from the North Beach and Liberty Hill nominations, or from a DPR
+  form; 2 on lots whose page records a different 1907–08 building).
+  Fourteen more added only an architect credit to a page that already dated
+  the contract from the *Call*. 603 unresolved: 302 with no single parcel
+  fitting lot line, side and roll year; 101 whose location a reader could
+  not read with confidence; 85 on a street EAS lacks or two streets that no
+  longer cross; 52 with no offset, a block only or a lot by courses; 35
+  printed numbers (the 1909 renumbering guard). Held facts on the seeded
+  parcels were taken up: this batch's own two sub-contracts at 1512 Jackson
+  were published, and two *Building and Engineering News* permits (1225 Pine,
+  1921; 1524 Polk, 1925) were judged minor and kept back. Unread: 2 November –
+  30 December 1908 (leaves 218–402), 1910 and 1911–1912.
+- **Verified:** 2026-12-01 (25 September – 31 October 1908: read 738 rows,
+  resolved 96, published 78 on 52 pages. Checked against the *Call*: of the
+  placed contracts the *Call* also printed with a cost, 12 agree to the
+  dollar and 6 differ: by $6–20 three times (2550 Sacramento, 1504 Jackson,
+  833 Ashbury) and by more at 1221 Potrero ($11,000 against $11,500), 146 8th
+  Avenue ($4,080 against $4,986) and 859 Clayton ($7,620 against $7,820), so
+  one paper or the other misprinted those. In every one of these the
+  *Call*'s contract, placed by an earlier run, had landed on the same parcel. `corner.py --retest`: 95 of 96
+  placements agree. The one DISAGREES (1667 Haight, "S 120 E Cole") was
+  re-read against EAS, which puts the parcel third from the Cole corner,
+  behind 1685–1699 and 1677–1681. The re-test's 10–60 ft measurement starts
+  at a node, and that node is misplaced there. Learned: the *Call* of the
+  next day or two reprints most of this list, so run `--overlap` before
+  publishing and expect half the placed contracts to be repeats; what this
+  source adds is the architect and the sub-contracts.)
+

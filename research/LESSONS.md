@@ -3699,3 +3699,26 @@ procedure is in [RUNBOOK.md](RUNBOOK.md).
   both sources in `resolution.method`. The same goes for a municipal "Car Barn"
   or a "Pumping Station #1": the page's own earlier record is the second
   witness.
+
+- **A source's pipeline kept outside the repository is lost to the next
+  session.** The Daily Pacific Builder dossier named eight scripts "in the
+  project's shared files". A cloud session had none of them and rebuilt the
+  paragraph pipeline before it could place a row. *Commit a source's
+  placement and publish scripts under `research/tools/` (the autumn-1908 run
+  put them in `tools/dpb/`), and keep only hand decisions out of them.*
+  ([sources/daily-pacific-builder.md](sources/daily-pacific-builder.md))
+- **Image readers check themselves against the page's own index.** Six
+  readers transcribed 738 contract paragraphs from 1908 page images in about
+  fourteen minutes. Each checked its paragraphs against the issue's index of
+  number, contractor and amount, which caught misprinted item numbers, a
+  leaf filmed twice and a number the paper skipped. Readers flagged doubtful
+  digits rather than guessing them. That marked 101 locations uncertain, and
+  every one of them stayed unresolved. *Give image readers the printed index
+  as their completeness check, and treat their `uncertain` list as binding.*
+- **`corner.py --retest` can measure from a misplaced node.** At Haight and
+  Cole it measured the lot of 1667 Haight at 10–60 ft from the corner. The
+  record said 120 ft, and EAS puts the parcel third from the corner, behind
+  1685–1699 and 1677–1681. *Before retracting a DISAGREES, list the EAS
+  numbers on the block face in order from the cross street. The order
+  survives a bad node.*
+
