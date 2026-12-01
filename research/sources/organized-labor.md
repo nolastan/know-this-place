@@ -62,3 +62,17 @@
   within a year, is skipped (66). Files: `contracts-1932-1938.json`, run with
   `OL_YEARS=1932-1938`. parse.py's offset-list pattern is now atomic: a long
   run of offsets ending in "feet" hung the old one.)
+- **Verified:** 2026-12-01 (third pass, the post-war lists. The contract
+  list stops in autumn 1941; from May 1945 to September 1948 the paper runs
+  "Building Permits" and "Contracts Awarded" lists for the whole Bay Area,
+  in a new form: "Name, address, S. F. Builder for remodel of offices at
+  270 5th St., S. F. Cost $12,000." 182 issues read with `pw.py` (split on
+  "Cost", San Francisco numbered sites only): 310 entries, 178 on one
+  parcel, 31 published on 29 pages (`permits-1945-1948.json`, `pubpw.py`).
+  Daily Pacific Builder covers 23 May 1945 to 18 July 1947 from the city's
+  own list, so a fact it already has on the page, or holds for the parcel,
+  within a year, is skipped (45). Most new houses are printed at a corner
+  with no quadrant ("at Ortega and 30th Ave.") and cannot be placed. A
+  person named as owner and builder is never named; the builder at the head
+  of a "Builder for" or "Contract for" entry is. 1942 to April 1945 has no
+  list.)
