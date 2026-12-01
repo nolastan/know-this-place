@@ -1,0 +1,113 @@
+{
+  "address": "2482 Fulton Street, San Francisco, CA 94118",
+  "path": "/san-francisco/lone-mountain/fulton-street/2482/",
+  "apn": "1168024",
+  "block": "1168",
+  "lot": "024",
+  "eas_baseid": "296222",
+  "coordinates": {
+    "lat": 37.774581,
+    "lng": -122.457926
+  },
+  "parcel": {
+    "year_built": 1907,
+    "units": 1,
+    "stories": 2,
+    "rooms": 9,
+    "bathrooms": 2,
+    "lot_area_sqft": 2495,
+    "building_area_sqft": 2928,
+    "basement_area_sqft": 668,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RM-1",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Lone Mountain",
+    "analysis_neighborhood": "Lone Mountain/USF",
+    "property_location_raw": "0000 2482 FULTON              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 762545,
+    "assessed_improvement_value": 584421,
+    "last_sale_date": "2005-10-05"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1907",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200606023111",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2006-06-02",
+      "status_date": "2006-09-13",
+      "estimated_cost": 30000,
+      "revised_cost": 30000,
+      "description": "convert (e) rec room to bedroom & den. add bath, repair (e) windows & door trim. if greater than $30,000 remodel, additinal permit may be required.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9024376",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1990-11-28",
+      "status_date": "1991-03-21",
+      "estimated_cost": 3400,
+      "description": "reroofing.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=FULTON&street_type=ST&address_number=2482",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1168024&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1168&lot=024",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1168024",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1908-05-07-n23",
+      "name": "Daily Pacific Builder, 7 May 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui51908fwdo/page/n23/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1908-05-05",
+      "kind": "building contract",
+      "description": "A building contract was reported for a two-storey frame residence, at $3,475. J. J. Foley was named as architect and Lemser & Cadigan as contractors.",
+      "source": "daily-pacific-builder-1908-05-07-n23"
+    }
+  ],
+  "building": {
+    "architect": "J. J. Foley",
+    "builder": "Lemser & Cadigan"
+  }
+}
