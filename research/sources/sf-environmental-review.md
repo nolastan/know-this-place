@@ -709,10 +709,21 @@
 - **Verified:** 2026-12-01 (Planning's 2017-2026 document list crawled; the
   Hub Plan Draft EIR's Appendix C read whole: ICF's 2018-2019 DPR forms for
   27 buildings, 22 facts published on 20 pages, batch
-  `planning-site-2017-2026.json`. Remaining: the other 29 historic-resource
-  documents fetched to `research/corpora/sf-environmental-review/erd-2012/`,
-  then the initial studies and mitigated negative declarations of the same
-  list, whose cultural-resources sections summarize each site's evaluation.)
+  `planning-site-2017-2026.json`. Then, the same day, the other 29
+  historic-resource documents screened (`cands.py` for address-and-year
+  sentences, then each subject property by hand): most subjects were already
+  on their pages from Article 10, the NRHP nominations or the DPR forms.
+  New: Kostura's 2017 evaluation of 425 and 439-445 Washington (S. H. Woodruff,
+  1906-07; 1967 fronts), Fire Station 13's 1974 permit (Portman and Griffith)
+  and its 1976 Marie-Rose sculpture, 1123 Sutter (August Nordin's 1926 mortuary
+  for Halsted & Co., page seeded) and 1122 Sutter, Bethel AME's 1969
+  fellowship hall, and Embarcadero Plaza's 1974 renaming: 12 facts on 7 pages.
+  Not paged and worth a seed later: the Potrero Power Station (1201 Illinois,
+  Station A 1901-02; warehouses at 401 and 435 23rd Street, 1923 and 1929) and
+  the Stonestown Twin theatre (501 Buckingham Way, 7295/022, George K. Raad,
+  1970). Remaining: the initial studies and mitigated negative declarations of
+  the same list, whose cultural-resources sections summarize each site's
+  evaluation.)
 
 - **Verified:** 2026-11-13 (retired-address pass over the 461 unresolved
   rows whose number EAS no longer holds or splits across parcels: 169
