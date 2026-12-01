@@ -6,7 +6,7 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 15 October 1908: 154 facts on 144 pages (46 seeded), 45 held. Unread: 16 October – 30 December 1908, 1910, and 1911–1912. See the `Verified:` lines.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 15 October 1908: 154 facts on 144 pages (46 seeded), 45 held; from 16 to 31 October 1908: 29 facts on 17 pages (7 seeded), 10 held. Unread: 2 November – 30 December 1908 (leaves 218–402), 1910, and 1911–1912. See the `Verified:` lines.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
 > - **Claimed:** nothing at present; the 1908–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
@@ -67,7 +67,10 @@
   `scan.py`, `col.py`, `parse.py`, `conv.py`, `dplace.py`, `dpick.py`,
   `dpub.py`, `dtakeup.py` (this source's own held rows, once the parcel has
   a page), with `seedprep.py` and `refile.py` from
-  `building-industrial-news/`.
+  `building-industrial-news/`. **Those scripts are not in the repository, so a session
+  without the shared files cannot run them.** A cloud run of 1 December 2026
+  rebuilt the paragraph pipeline on `corner.py` and committed it as
+  [`tools/dpb/`](../tools/dpb/README.md), reader brief included.
 - **People:** architects, engineers, builders and firms are published.
   **Owners who are private individuals are never published and never
   recorded**: the transcript marks them only as private. Where the page says
@@ -266,3 +269,27 @@
   5143–5151, the five-storey brick hotel at Geary and Van Ness with
   Cunningham & Politeo, and 5257–5260, the Academy of Sciences and M.
   Fisher buildings on Market.)
+- **Coverage, 16–31 October 1908** (`dailypacificbui91908fwdo`, contract
+  leaves 158–214, issues of 15 October (from 5322) to 31 October, contracts
+  5322–5580): read from the page images by parallel readers working from
+  `tools/dpb/BRIEF.md`, each checking its paragraphs against the issue's
+  index. 258 rows; 5475 is not printed. Placed with `corner.py` through
+  `tools/dpb/`: 29 facts published on 17 pages (7 seeded), 10 held for a
+  page, 6 declined as repeats of the *Call*'s contract column of a day or two
+  later, two more added only an architect credit. 213 unresolved: 99 with no
+  single parcel fitting lot line, side and roll year; 27 whose location a
+  reader could not read with confidence; 36 on a street EAS lacks or two
+  streets that no longer cross; 26 with no offset, a block only or a lot by
+  courses; 14 printed numbers. Two *Building and Engineering News* permits
+  held on parcels this batch seeded (1225 Pine, 1921; 1524 Polk, 1925) were
+  judged minor and kept back.
+- **Verified:** 2026-12-01 (16–31 October 1908: read 258 rows, resolved 35,
+  published 29 on 17 pages. This run also read 25 September – 15 October
+  without knowing the batches above were being read at the same time. Its
+  transcript was compared with theirs over 423 contracts. Where both placed
+  a contract (48 times) they put it on the same parcel; 35 were placed only by
+  this reading and 45 only by the other. The printed cost differs on 38, so
+  one reading in ten disagrees on a figure: a cost is the field least worth
+  trusting from one pass. That duplicate reading was not published and is
+  not a findings file.)
+
