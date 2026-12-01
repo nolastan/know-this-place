@@ -207,6 +207,20 @@ the creator field. None is worth a run, for the reasons given:
   (`annualreportofd<year>sanf_0`). The Bureau of Architecture section gives
   bond totals and job counts. It does not list each building with its
   architect, the way the City Architect reports of 1907-17 did.
+- **SFPL collection sweep, 2026-11-30.** All 14,664 items in
+  `collection:sanfranciscopubliclibrary` scraped and filtered against every
+  identifier already cited; 500 title-matched candidates screened. Taken up:
+  the Levi's Plaza EIR history appendix (`levisplazareport2319olms`) and *Real
+  Estate Owned by the City* (1909, `realestateownedb00sanf`), plus the art
+  survey's park monuments. Passed over: the SFPL "Architect and engineer"
+  items (duplicates of the `usmodernist` run already read); *The Architect*
+  1915-19 and *Pacific Coast Architect* 1911-15 (plate journals, same yield
+  as the 2026-11-29 sweep of their siblings); *SF Hotels and Reconstruction*
+  (1907 Southern Pacific booklet, promotional); *Behind the Seawall* (1981,
+  artifact archaeology); the Fort Mason FM-201 historic structure report
+  (federal land, no page); the EIRs already in `sf-environmental-review`;
+  citizen, travel, housing-inventory and health surveys. Candidate list in
+  `research/corpora/sfpl-sweep/candidates.tsv`.
 - **Survey of the fire houses of San Francisco**, H. C. Vensano, 1951
   (`surveyoffirehous1951vens`). It is an engineering survey that dates each
   of the 56 houses then standing, but it names no architects. Its table
