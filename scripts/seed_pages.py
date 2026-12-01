@@ -1779,6 +1779,12 @@ def facade_media(rec: dict, label: str, cls: str = "media", indent: str = "",
         if photo.get("width") and photo.get("height") \
                 and int(photo["height"]) > int(photo["width"]):
             cls += " media-portrait"
+            # Its width over height, so site.css can narrow a taller-than-3:4
+            # portrait further and every portrait stands the same height.
+            ar = f'{int(photo["width"]) / int(photo["height"]):.4f}'.rstrip("0")
+            shape = f' style="--ar:{ar}"'
+        else:
+            shape = ""
         if carousel:
             cls += " media-carousel"
             inner = ('  <div class="media-track">\n'
@@ -1793,12 +1799,13 @@ def facade_media(rec: dict, label: str, cls: str = "media", indent: str = "",
         else:
             inner = f'  {img}' + (f'\n  {credit}' if credit else "")
     else:
+        shape = ""
         inner = ("  <div class=\"media-empty\" data-nosnippet>\n"
                  "    <span class=\"ic ic-pin\"></span>\n"
                  f"    <span>{lat:.4f}, {'−' if lng < 0 else ''}{abs(lng):.4f}</span>"
                  + (f"\n    <small>{esc(note)}</small>" if note else "")
                  + "\n  </div>")
-    block = (f'<ktp-streetview location="{lat},{lng}" label="{esca(label)}">\n'
+    block = (f'<ktp-streetview location="{lat},{lng}" label="{esca(label)}"{shape}>\n'
              f'  <figure class="{cls}">\n'
              f'{indent_block(inner, "  ")}\n'
              f'  </figure>\n'
