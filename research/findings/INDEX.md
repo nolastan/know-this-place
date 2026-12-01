@@ -212,12 +212,12 @@ sit in — the three it touched most, and how many in all.
 | `historic-structure-reports/ferry-building-guidelines-1978.json` | 8 | 11 KB | 1903–1961 | 8 | 8 | `south-beach` |
 | `hittell-1878/full-text.json` | 14 | 23 KB | 1837–1878 | 3 | 2 | `financial-district` |
 | `journal-of-electricity/building-news-1917-1924.json` | 9 | 14 KB | 1919–1924 | 5 | 5 | `south-of-market`, `east-cut` |
-| `legacy-business-registry/registry-2015-2026.json` | 1,052 | 1.6 MB | 1851–2025 | 701 | 589 | `mission`, `south-of-market`, `castro` +33 |
+| `legacy-business-registry/registry-2015-2026.json` | 1,052 | 1.6 MB | 1851–2025 | 703 | 591 | `mission`, `south-of-market`, `castro` +33 |
 | `loc-newspapers/sn85066387-1895-1905-building-news.json` | 13 | 22 KB | 1895–1905 | 4 | 4 | `western-addition`, `noe-valley`, `pacific-heights` +1 |
 | `loc-newspapers/sn85066387-1895-building-contracts.json` | 18 | 29 KB | 1895 | 2 | 2 | `pacific-heights`, `castro` |
 | `loc-newspapers/sn85066387-1896-building-contracts.json` | 2 | 6 KB | 1896 | 2 | 2 | `marina`, `mission` |
 | `loc-newspapers/sn85066387-1897-building-contracts.json` | 20 | 35 KB | 1897 | 1 | 1 | `castro` |
-| `loc-newspapers/sn85066387-1898-building-contracts.json` | 207 | 360 KB | 1898 | 13 | 12 | `pacific-heights`, `mission`, `castro` +2 |
+| `loc-newspapers/sn85066387-1898-building-contracts.json` | 207 | 361 KB | 1898 | 14 | 13 | `pacific-heights`, `mission`, `castro` +3 |
 | `loc-newspapers/sn85066387-1899-building-contracts.json` | 241 | 414 KB | 1899 | 9 | 7 | `castro`, `golden-gate-park`, `pacific-heights` +4 |
 | `loc-newspapers/sn85066387-1900-building-contracts.json` | 173 | 297 KB | 1900 | 10 | 10 | `mission`, `outer-richmond`, `presidio-heights` +6 |
 | `loc-newspapers/sn85066387-1901-building-contracts.json` | 215 | 371 KB | 1901 | 14 | 14 | `pacific-heights`, `castro`, `marina` +5 |
@@ -295,7 +295,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-bay-guardian/sf-bay-guardian-1988-1994.json` | 35 | 55 KB | 1970–1994 | 28 | 28 | `mission`, `hayes-valley`, `tenderloin` +6 |
 | `sf-bay-guardian/sf-bay-guardian-1998-2006.json` | 39 | 62 KB | 1971–2006 | 23 | 23 | `mission`, `south-of-market`, `tenderloin` +7 |
 | `sf-bay-guardian/sf-bay-guardian-2008-2010.json` | 15 | 25 KB | 1937–2010 | 9 | 9 | `south-of-market`, `tenderloin`, `nob-hill` +4 |
-| `sf-bay-guardian/sf-bay-guardian-2011-2014.json` | 21 | 33 KB | 2010–2014 | 13 | 13 | `south-of-market`, `mission`, `tenderloin` +2 |
+| `sf-bay-guardian/sf-bay-guardian-2011-2014.json` | 21 | 34 KB | 2010–2014 | 15 | 15 | `south-of-market`, `mission`, `bayview-hunters-point` +4 |
 | `sf-board-of-permit-appeals-minutes/appeals-1974.json` | 355 | 713 KB | 1974 | 289 | 135 | `castro`, `mission`, `north-beach` +31 |
 | `sf-board-of-permit-appeals-minutes/appeals-1975.json` | 487 | 988 KB | 1975 | 407 | 181 | `castro`, `pacific-heights`, `marina` +30 |
 | `sf-board-of-permit-appeals-minutes/appeals-1976.json` | 407 | 857 KB | 1976 | 290 | 134 | `inner-sunset`, `russian-hill`, `north-beach` +30 |
@@ -402,7 +402,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-library-commission-minutes/branch-libraries-1954-1974.json` | 27 | 39 KB | 1954–1973 | 23 | 23 | `japantown`, `sunset-parkside`, `west-of-twin-peaks` +5 |
 | `sf-library-commission-minutes/branch-libraries-1975-1997.json` | 22 | 31 KB | 1976–1997 | 22 | 22 | `bernal-heights`, `chinatown`, `haight-ashbury` +7 |
 | `sf-library-commission-minutes/branch-libraries-2002-2010.json` | 14 | 20 KB | 2002–2010 | 14 | 14 | `inner-richmond`, `outer-mission`, `west-of-twin-peaks` +10 |
-| `sf-municipal-record/permits-1908-1925.json` | 363 | 511 KB | 1910–1926 | 49 | 49 | `tenderloin`, `nob-hill`, `mission` +16 |
+| `sf-municipal-record/permits-1908-1925.json` | 363 | 511 KB | 1910–1926 | 50 | 50 | `tenderloin`, `mission`, `nob-hill` +16 |
 | `sf-municipal-record/public-buildings-1909-1924.json` | 26 | 40 KB | 1909–1924 | 26 | 26 | `mission`, `russian-hill`, `potrero-hill` +11 |
 | `sf-municipal-record/public-buildings-1929-1937.json` | 10 | 18 KB | 1914–1932 | 10 | 10 | `tenderloin`, `portola`, `marina` +3 |
 | `sf-municipal-reports/bond-accounts-1913-1914.json` | 6 | 10 KB | 1914 | 6 | 6 | `mission`, `inner-sunset`, `noe-valley` +2 |
@@ -550,7 +550,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-supervisors-journal/board-actions-1946-1966.json` | 93 | 169 KB | 1946–1966 | 64 | 61 | `mission`, `south-of-market`, `tenderloin` +23 |
 | `sf-supervisors-journal/board-actions-1967-1997.json` | 160 | 303 KB | 1967–1997 | 76 | 71 | `mission`, `pacific-heights`, `haight-ashbury` +24 |
 | `sf-supervisors-journal/board-measures-1926-1945.json` | 46 | 76 KB | 1926–1945 | 24 | 23 | `tenderloin`, `financial-district`, `south-of-market` +9 |
-| `sf-supervisors-journal/board-permits-1926-1931.json` | 315 | 457 KB | 1926–1931 | 75 | 75 | `tenderloin`, `mission`, `south-of-market` +17 |
+| `sf-supervisors-journal/board-permits-1926-1931.json` | 315 | 457 KB | 1926–1931 | 76 | 76 | `tenderloin`, `mission`, `south-of-market` +17 |
 | `sf-theatre-research/little-theatres-1940.json` | 2 | 4 KB | 1925–1937 | 2 | 2 | `nob-hill` |
 | `sf-theatre-research/theatre-buildings-1940.json` | 1 | 2 KB | 1856 | 1 | 1 | `financial-district` |
 | `sffd-reports/board-reports-1869-1901.json` | 71 | 116 KB | 1869–1901 | 19 | 14 | `mission`, `pacific-heights`, `castro` +5 |
@@ -561,7 +561,7 @@ sit in — the three it touched most, and how many in all.
 | `sfra-minutes/sfra-minutes-1988-94.json` | 33 | 46 KB | 1989–1994 | 33 | 33 | `tenderloin`, `south-of-market`, `mission` +9 |
 | `sfra-minutes/sfra-minutes-1995-2000.json` | 17 | 24 KB | 1995–2000 | 17 | 17 | `south-of-market`, `pacific-heights`, `mission` +5 |
 | `sfra-minutes/sfra-minutes-2001-11.json` | 19 | 27 KB | 2001–2011 | 19 | 19 | `south-of-market`, `western-addition`, `tenderloin` +6 |
-| `sfra-property-summaries/acquisition-appraisals-1962-1964-held.json` | 115 | 211 KB | 1962–1964 | 4 | 4 | `pacific-heights`, `western-addition` |
+| `sfra-property-summaries/acquisition-appraisals-1962-1964-held.json` | 115 | 212 KB | 1962–1964 | 5 | 5 | `pacific-heights`, `western-addition` |
 | `sfra-property-summaries/acquisition-appraisals-1962-1964.json` | 91 | 182 KB | 1962–1964 | 88 | 88 | `western-addition`, `pacific-heights`, `japantown` +2 |
 | `sfra-property-summaries/comparable-sales-1966-1970-held.json` | 100 | 186 KB | 1965–1970 | 7 | 7 | `hayes-valley`, `western-addition`, `pacific-heights` +1 |
 | `sfra-property-summaries/comparable-sales-1966-1970.json` | 53 | 108 KB | 1965–1970 | 47 | 46 | `hayes-valley`, `haight-ashbury`, `pacific-heights` +3 |
@@ -579,7 +579,7 @@ sit in — the three it touched most, and how many in all.
 | `town-talk/building-news-1906-1917.json` | 12 | 21 KB | 1906–1917 | 2 | 2 | `nob-hill`, `south-beach` |
 | `underwriters-fire-patrol/fires-1907-1910.json` | 4 | 6 KB | 1907–1910 | 4 | 4 | `north-beach`, `south-of-market`, `mission` |
 | `victorian-alliance/house-tours-1975-2018.json` | 188 | 358 KB | 1850–2009 | 113 | 113 | `mission`, `hayes-valley`, `castro` +14 |
-| `victorian-alliance/house-tours-more.json` | 101 | 217 KB | 1870–2002 | 57 | 53 | `mission`, `castro`, `pacific-heights` +4 |
+| `victorian-alliance/house-tours-more.json` | 101 | 217 KB | 1870–2002 | 59 | 55 | `mission`, `castro`, `pacific-heights` +4 |
 | `war-memorial-trustees/performing-arts-center-1947-2012.json` | 18 | 27 KB | 1947–2010 | 18 | 18 | `tenderloin`, `hayes-valley` |
 
 ## Manifests
@@ -894,6 +894,7 @@ are listed so their size is visible before anyone opens one.
 | `seed-1932-1938.json` | 45 | 16 KB | `marina`, `inner-sunset`, `sunset-parkside` +9 |
 | `seed-1939-1941.json` | 72 | 26 KB | `sunset-parkside`, `inner-sunset`, `outer-richmond` +13 |
 | `seed-held-cross.json` | 33 | 12 KB | `pacific-heights`, `western-addition`, `hayes-valley` +9 |
+| `seed-held-cross2.json` | 5 | 2 KB | `pacific-heights`, `hayes-valley`, `western-addition` +2 |
 | `semaphore-1976-1999.json` | 9 | 3 KB | `north-beach` |
 | `semaphore-2000-2026.json` | 27 | 10 KB | `north-beach`, `russian-hill` |
 | `sexual-identity-subcultures.json` | 0 | 1 KB | — |

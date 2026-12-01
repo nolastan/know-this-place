@@ -1,0 +1,88 @@
+{
+  "address": "555 Fulton Street, San Francisco, CA 94102",
+  "path": "/san-francisco/hayes-valley/fulton-street/555/unit-c140/",
+  "unit": "C140",
+  "apn": "0794063",
+  "block": "0794",
+  "lot": "063",
+  "parcel": {
+    "building_area_sqft": 26438
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 7140000,
+    "assessed_improvement_value": 3264000,
+    "last_sale_date": "2023-09-29"
+  },
+  "permits": [
+    {
+      "number": "202607315923",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2026-07-31",
+      "status_date": "2026-08-24",
+      "estimated_cost": 250000,
+      "revised_cost": 350000,
+      "description": "meps for permit 2025122928895 for suite b",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202512292895",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2025-12-29",
+      "status_date": "2026-06-30",
+      "estimated_cost": 20000,
+      "revised_cost": 950000,
+      "description": "suite b- ground floor. copmmerical ti of (n) pottery and wood working studio. new ada lift, restrooms and handraill. no exterior work or structural and mep deferred.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202509225822",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2025-09-22",
+      "status_date": "2026-03-25",
+      "estimated_cost": 480000,
+      "revised_cost": 480000,
+      "description": "prop h: ti into a coffee cafe w/ front seating area. demo portions of concrete slab to provide under-slab plumbing. new work consist interior walls to build commercial kitchen, storage area, & accessible customer restroom. (n) ceiling soffit service counter area & drop ceiling @ rear kitchen/storage",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202401234497",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2024-01-23",
+      "status_date": "2024-04-10",
+      "estimated_cost": 150000,
+      "revised_cost": 150000,
+      "description": "break existing systems into 3 retail and 1 residential/common systems on level p1.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202103227037",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2021-03-22",
+      "status_date": "2021-05-24",
+      "estimated_cost": 63270,
+      "revised_cost": 63270,
+      "description": "as-builts - pathways updated/horizontal paths by leaf/helix div26 contractor. installer updated: coax, b1 & b2 antennas and paths by leaf/helix div 26 & 3m fire wrapping & 2-hr enclosure by fsc. coverage updated 2-hr dragon skin coax & antennas added to p2 & p4.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0794063&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0794&unit=C140",
+      "retrieved": "2026-12-01"
+    }
+  ]
+}

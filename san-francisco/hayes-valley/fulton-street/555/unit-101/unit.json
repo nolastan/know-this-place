@@ -1,0 +1,146 @@
+{
+  "address": "555 Fulton Street, San Francisco, CA 94102",
+  "path": "/san-francisco/hayes-valley/fulton-street/555/unit-101/",
+  "unit": "101",
+  "apn": "0794059",
+  "block": "0794",
+  "lot": "059",
+  "parcel": {
+    "building_area_sqft": 2094,
+    "rooms": 5,
+    "bedrooms": 3,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 925956,
+    "assessed_improvement_value": 925956,
+    "last_sale_date": "2023-05-31"
+  },
+  "permits": [
+    {
+      "number": "202607315887",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2026-07-31",
+      "status_date": "2026-07-31",
+      "estimated_cost": 30000,
+      "revised_cost": 94417,
+      "description": "remodel in kind of 1 kitchen & 2 bathrooms, like for like no structural changes.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202507241500",
+      "type": "additions alterations or repairs",
+      "status": "filed",
+      "filed": "2025-08-13",
+      "status_date": "2025-08-13",
+      "estimated_cost": 12000,
+      "revised_cost": 12000,
+      "description": "addition of 4 safety gates at the exterior of the property for an emergency safety precaution.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202405021227",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2024-05-02",
+      "status_date": "2024-05-08",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "as builts for parts and smart project modifying (e) fire alarm",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202401234429",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2024-01-23",
+      "status_date": "2024-04-11",
+      "estimated_cost": 68470,
+      "revised_cost": 121115,
+      "description": "modification to existing fire sprinkler system for an existing retail space. new tenant space to be retail grocery store. ref pa #2022-0111-5765",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202401164043",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2024-01-16",
+      "status_date": "2024-02-02",
+      "estimated_cost": 18000,
+      "revised_cost": 30000,
+      "description": "revision to 202201115765. add refrigeration and froen cases to sales fl.expanded prep room to accomodate new equip.add produce walkin bix at back of house.new register layour (a202)modified drop ceiling height on sales fl in front of dairy box. larger mezzanine footprint above bathrooms w condensing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202312192753",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2023-12-19",
+      "status_date": "2024-01-12",
+      "estimated_cost": 600,
+      "revised_cost": 600,
+      "description": "modify e fire alarm system, trader joes store 225. add 1 remote power supply, 22 smoke detectors, 5 duct detecotrs, 4 monitor modules, 1 control module, 26 relay modules, 5 strobes ceiling 15 horn strobes ceiling - ref pa#: 202201115765",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202312011774",
+      "type": "sign - erect",
+      "status": "issued",
+      "filed": "2023-12-01",
+      "status_date": "2024-01-08",
+      "estimated_cost": 18000,
+      "revised_cost": 18000,
+      "description": "install 3 sets of individual channel letters with indirect illumination (2x) \"trader joe's\" (1x) \"trader joe's parking\"",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202204202596",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2022-04-20",
+      "status_date": "2022-04-20",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "to obtain final inspection for work approved under bpa#201305036062. all work is complete",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202201115765",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2022-01-11",
+      "status_date": "2023-12-11",
+      "estimated_cost": 1000000,
+      "revised_cost": 1000000,
+      "description": "project consists of the t.i. of an extg ground level building. the new tenant will occupy 14,000 sf of leasable space. tenant is a retail store that sells prepackaged food items. new slab, partitions, suspended ceiling, new restrooms, and new store fixtures.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202108045759",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2021-08-04",
+      "status_date": "2021-08-30",
+      "estimated_cost": 1609240,
+      "revised_cost": 1609240,
+      "description": "as builts for parts and smart project modifying (e) fire alarm",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0794059&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0794&unit=101",
+      "retrieved": "2026-12-01"
+    }
+  ]
+}

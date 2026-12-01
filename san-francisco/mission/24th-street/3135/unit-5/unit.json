@@ -1,0 +1,35 @@
+{
+  "address": "3135 24th Street, San Francisco, CA 94110",
+  "path": "/san-francisco/mission/24th-street/3135/unit-5/",
+  "unit": "5",
+  "apn": "6520058",
+  "block": "6520",
+  "lot": "058",
+  "parcel": {
+    "building_area_sqft": 2016,
+    "rooms": 7,
+    "bedrooms": 3,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1394426,
+    "assessed_improvement_value": 929617,
+    "last_sale_date": "2022-04-04"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6520058&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6520&unit=5",
+      "retrieved": "2026-12-01"
+    }
+  ]
+}
