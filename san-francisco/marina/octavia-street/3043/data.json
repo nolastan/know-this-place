@@ -1,0 +1,111 @@
+{
+  "address": "3043–3045 Octavia Street, San Francisco, CA 94123",
+  "path": "/san-francisco/marina/octavia-street/3043/",
+  "apn": "0506001",
+  "block": "0506",
+  "lot": "001",
+  "eas_baseid": "470153",
+  "coordinates": {
+    "lat": 37.800429,
+    "lng": -122.429595
+  },
+  "address_range": "3043–3045",
+  "street_numbers_on_parcel": [
+    "3043",
+    "3045"
+  ],
+  "also_addressed": [
+    "1701 LOMBARD ST"
+  ],
+  "parcel": {
+    "year_built": 1906,
+    "units": 3,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 3,
+    "lot_area_sqft": 2148.44,
+    "building_area_sqft": 2700,
+    "lot_depth_ft": 68.75,
+    "use": "Multi-Family Residential",
+    "property_class": "Flat & Store 4 units or less",
+    "construction_type_code": "D",
+    "zoning": "NC-3",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Cow Hollow",
+    "analysis_neighborhood": "Marina",
+    "property_location_raw": "3045 3043 OCTAVIA             ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 332239,
+    "assessed_improvement_value": 382079,
+    "last_sale_date": "1995-07-28"
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1906",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201201122156",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2012-01-12",
+      "status_date": "2012-04-12",
+      "estimated_cost": 2500,
+      "revised_cost": 4500,
+      "description": "reroofing.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=OCTAVIA&street_type=ST&address_number=3043",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0506001&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0506&lot=001",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0506001",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1908-10-22-n182",
+      "name": "Daily Pacific Builder, 22 October 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui91908fwdo/page/n182/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1908-10-21",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a one-storey frame building, at $1,600. C. F. Martin was named as architect and McKeown & Madgwick as contractors.",
+      "source": "daily-pacific-builder-1908-10-22-n182"
+    }
+  ],
+  "building": {
+    "architect": "C. F. Martin",
+    "builder": "McKeown & Madgwick"
+  }
+}
