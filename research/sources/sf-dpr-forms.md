@@ -63,3 +63,11 @@
   building within three years of the form, 23 declined as already on the
   page, 4 held, 1 unresolved. Not used: 523A forms; the 56 of them whose
   narrative names an architect are a possible small follow-up.)
+- **Verified:** 2026-12-01 (follow-up `parcel-forms-ocr-2026-12`: 37 523B
+  forms whose B9 OCR'd as "139a" or "89a" were invisible to `parse.py`; most
+  are the Dogpatch National Register district forms, already credited on
+  their pages. With the 523A narratives that name an architect or builder:
+  6 published on 6 pages (Pissis at 1100 Market, Headman's Marquita Studios
+  at 1115 Market, Alfred Olson's mirrored pair at 3059/3063 25th, Jacks &
+  Irvine at 665 Harrison, the Cuneos at 28 Elgin Park). `pub_ocr.py`, env
+  `DPR_PR2`. When re-parsing, match `[B1I8l]?39a|89a` as well as `B9a`.)
