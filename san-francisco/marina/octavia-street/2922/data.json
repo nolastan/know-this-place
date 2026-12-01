@@ -1,0 +1,136 @@
+{
+  "address": "2922–2926 Octavia Street, San Francisco, CA 94123",
+  "path": "/san-francisco/marina/octavia-street/2922/",
+  "apn": "0520017",
+  "block": "0520",
+  "lot": "017",
+  "eas_baseid": "428879",
+  "coordinates": {
+    "lat": 37.79925,
+    "lng": -122.428903
+  },
+  "address_range": "2922–2926",
+  "street_numbers_on_parcel": [
+    "2922",
+    "2924",
+    "2926"
+  ],
+  "parcel": {
+    "year_built": 1910,
+    "units": 3,
+    "stories": 3,
+    "rooms": 15,
+    "bathrooms": 4,
+    "bedrooms": 9,
+    "lot_area_sqft": 2430,
+    "building_area_sqft": 4782,
+    "lot_depth_ft": 90,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-3",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Cow Hollow",
+    "analysis_neighborhood": "Marina",
+    "property_location_raw": "2926 2922 OCTAVIA             ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 534363,
+    "assessed_improvement_value": 457552
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1910",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201905201087",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-05-20",
+      "status_date": "2020-01-24",
+      "estimated_cost": 40000,
+      "revised_cost": 40000,
+      "description": "voluntary soft story seismic retrofit of base level & new steel girder in garage",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201812188670",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-12-18",
+      "status_date": "2019-11-12",
+      "estimated_cost": 50000,
+      "revised_cost": 53978,
+      "description": "remodel kitchen, 1 full bath, 2 1/2 bathroms in one unit repalce window in lightwell & rear of bldg with new window no walls to be moved or removed kitchen about 10x10'2 & bathorom 8x8 1/2 bathrs 6x8 & 3x5",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201801310002",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-01-31",
+      "status_date": "2020-01-24",
+      "estimated_cost": 6000,
+      "revised_cost": 10000,
+      "description": "install 3/4\"diameter bolts into exisitng fooundation to a depth of 8\" into comcrete with simpson set 22 epoxy, at 32\" on center. install hdu4 hold downs at rear of building. install 1/2\" plywood with 10d nails. 4\" o.c. and 2\" o.c. at rear of building.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 7,
+    "range": "2001–2019",
+    "shown_on_page": 3,
+    "note": "4 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=OCTAVIA&street_type=ST&address_number=2922",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0520017&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0520&lot=017",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0520017",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1910-06-16-n52",
+      "name": "Daily Pacific Builder, 16 June 1910",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1910fwdo/page/n52/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1910-06-15",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a three-storey frame building of flats, at $6,400. E. Quagelli was named as contractor.",
+      "source": "daily-pacific-builder-1910-06-16-n52"
+    }
+  ],
+  "building": {
+    "builder": "E. Quagelli"
+  }
+}
