@@ -721,9 +721,17 @@
   Not paged and worth a seed later: the Potrero Power Station (1201 Illinois,
   Station A 1901-02; warehouses at 401 and 435 23rd Street, 1923 and 1929) and
   the Stonestown Twin theatre (501 Buckingham Way, 7295/022, George K. Raad,
-  1970). Remaining: the initial studies and mitigated negative declarations of
-  the same list, whose cultural-resources sections summarize each site's
-  evaluation.)
+  1970). Then the initial studies, negative declarations and certificates
+  of determination (282 fetched to `erd-2012-is/`, PDFs deleted after
+  `pdftotext`; `is_cands.py` maps each title to its page): almost all of
+  their dates are the assessor's, restated, and add nothing. Published: the
+  Fillmore West at 10 South Van Ness, the Grubstake's lunch wagon at 1525
+  Pine, 768 Harrison's occupants, the O'Day garage at 67 Belcher; and from
+  the appendices, the Western Sugar Refinery warehouses (401-435 23rd
+  Street, seeded) and the Stonestown Twin (on 495 Buckingham Way, parcel
+  7295035, which the 2022 HRE gives for 501): 8 facts on 6 pages. The Power
+  Station itself is not paged: its 2018 parcels (4175/006, /017) were retired
+  in the 2022 re-parcelization. This list is done.)
 
 - **Verified:** 2026-11-13 (retired-address pass over the 461 unresolved
   rows whose number EAS no longer holds or splits across parcels: 169
