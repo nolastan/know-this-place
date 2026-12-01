@@ -6,7 +6,7 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 209 held. Unread: the September–December 1908 volume, 1910, and 1911–1912. See the `Verified:` lines.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held. Unread: the September–December 1908 volume, 1910, and 1911–1912. See the `Verified:` lines.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
 > - **Claimed:** nothing at present; the 1908–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
@@ -193,7 +193,7 @@
   faintly and were read from enhanced crops, with costs and names left out
   where they could not be read with confidence. Two rows whose work is not
   printed were left out. Placed, graded and published as before: 131 facts
-  on 118 pages, 41 of them seeded, 34 held; 14 dropped as already on the
+  on 118 pages, 41 of them seeded, 36 held as already on the
   page from another source. Two Building and Engineering News facts held for
   1474 Washington and 650 Broderick were read against their page images and
   taken up (the 1928 contractor, at the owner's address, was cut). Unread:
