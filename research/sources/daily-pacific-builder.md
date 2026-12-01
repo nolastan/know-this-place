@@ -6,7 +6,7 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 30 December 1908 (the end of the reel): 345 facts on 322 pages (87 seeded), 110 held. Unread: 1910, and 1911–1912. See the `Verified:` lines.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 30 December 1908 (the end of the reel): 345 facts on 322 pages (87 seeded), 110 held. Read from 3 to 22 June 1910 (the start of the 1910 reel): 49 facts on 46 pages (14 seeded), 16 held. Unread: 23 June – 30 September 1910, and 1911–1912. See the `Verified:` lines.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
 > - **Claimed:** nothing at present; the 1908–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
@@ -353,3 +353,23 @@
   6505–6512, the Haas Realty Co. hotel on Powell south of O'Farrell with
   Herman Barth, and 6410–6418, the San Francisco Gas & Electric Co.
   office building on Sutter with Fredk. H. Meyer.)
+- **Coverage, 3–22 June 1910** (`dailypacificbuil1910fwdo`, issues of
+  3–22 June, contracts 2263–2416): the 1910 reel runs from 3 June to
+  30 September. Each issue is a two-page spread; the San Francisco
+  "Building Contracts" sit on the left page of the second leaf (8, 12,
+  16 … 52), and from the 17 June issue on the following odd leaf (57,
+  61, 65, 69, 73) after the Oakland edition's pages shifted the
+  cadence. Long issues run onto the facing page. The leaf-48 issue
+  (15 June) prints its numbers as 2304–2321, repeating earlier ones;
+  they are kept as printed (keys use leaf and line). Corrections in
+  later issues were applied (2356's contractor, John Fay; 2376's cost;
+  2398's architect, C. O. Clausen). Sub-trade contracts on a building
+  already listed (plumbing, elevator, heating, brick work) are not
+  separate rows. 239 rows, 49 facts on 46 pages, 14 of them seeded,
+  16 held; two held B&EN and B&IN permits (369 Frederick, 33 Fifth
+  Avenue) were taken up with the pages this batch seeded.
+- **Verified:** 2026-12-01 (3–22 June 1910: read 239 rows, resolved 49,
+  published on 46 pages; rows checked against each issue's index, e.g.
+  2355, the Golden Gate Avenue and Larkin hotel by W. D. Shea built by
+  J. D. & J. S. Hannah for $78,877, and 2403, the Bush and Leavenworth
+  Class C building by William Helbing.)
