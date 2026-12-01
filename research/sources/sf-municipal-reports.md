@@ -141,8 +141,13 @@
   Denman, Madison, Fremont, Winfield Scott, Spring Valley, Edison, Horace
   Mann) were not placed, their old lots now subdivided. The Glen Park entry
   repeats University Mound's 1908 building word for word and was left out.
-  Sellers' and donors' names are not carried. **Open:** the fire department
-  lots (pp. 125-143, about 70 engine and truck houses with build dates, costs
-  and 1906 losses) and the parks, squares and other property. Parser and
-  script: `/mnt/project-files/sfpl-sweep/re_parse.py`, `re_schools.py`,
-  `city_property.py`.)
+  Sellers' and donors' names are not carried. Verified 2026-12-01: the fire
+  department lots (pp. 125-143), 41 entries, mostly a building type and cost
+  with no date; 6 facts on 6 firehouse pages (Engine 31 Green St, 35 Bluxome,
+  7 16th St, 33 Broad, 30 Waller, 22 Tenth Ave), each matched by block face,
+  corner distance and engine company. Lots whose firehouse has moved (Bush
+  St, Engine 2) or whose page lacks one were not placed. **Open:** the parks,
+  squares and other property (parks are mostly covered by the Park
+  Commissioners' reports). Parser and scripts:
+  `/mnt/project-files/sfpl-sweep/re_parse.py`, `re_schools.py`,
+  `city_property.py`, `city_property_fire.py`.)
