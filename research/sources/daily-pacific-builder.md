@@ -6,7 +6,7 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held. Unread: the September–December 1908 volume, 1910, and 1911–1912. See the `Verified:` lines.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 to 24 September 1908: 79 facts on 72 pages (25 seeded), 20 held. Unread: 25 September – 30 December 1908, 1910, and 1911–1912. See the `Verified:` lines.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
 > - **Claimed:** nothing at present; the 1908–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
@@ -196,9 +196,7 @@
   on 118 pages, 41 of them seeded, 36 held; 14 dropped as already on the
   page from another source. Two Building and Engineering News facts held for
   1474 Washington and 650 Broderick were read against their page images and
-  taken up (the 1928 contractor, at the owner's address, was cut). Unread:
-  the September–December volume (`dailypacificbui91908fwdo`), 1910 and
-  1911–1912.
+  taken up (the 1928 contractor, at the owner's address, was cut).
 - **Verified:** 2026-12-01 (July–August 1908: read 819 rows, resolved 131,
   published 131 on 118 pages; pairing on shifted leaves checked at rows
   whose owner, architect and trade agree, e.g. 3793–3807 the Emporium with
@@ -206,3 +204,32 @@
   Meyers & Ward, 4091–4103 the two churches of the Roman Catholic
   Archbishop with Welsh & Carey, 4301 H. Geilfuss & Son on Main Street as
   3865.)
+- **Coverage, 1–24 September 1908** (`dailypacificbui91908fwdo`, 1 September
+  – 30 December 1908, 409 leaves, film burnt at the edges; issues of 1–24
+  September, contracts 4419–4841): this volume drops the front-page summary
+  table. Each issue prints an index (number, owner, contractor, amount) and
+  then the contracts as numbered paragraphs under "Building Contracts" on
+  the second page of the issue (leaves 8, 12, 16 … then 66, 70, 74 …), in
+  the 1907 layout: location, work, owner, architect, contractor, filing and
+  contract dates, payments, total cost. Small jobs are given only a cost and
+  "Day's work". 413 rows read into `t08s.txt` in the 1907 transcript form
+  and run through the 1907 pipeline (`place07.py`, `pick07.py`,
+  `dpub07.py`). The hOCR locates the paragraph columns on the clearer
+  leaves (`hcols.py`); faint leaves from 66 on were cut by hand from fixed
+  boxes and contrast-stretched (`fcols.py`). Rows printed without a usable
+  location (4648, 4660–4662, 4815) were left out, and corrections printed
+  in later issues (4495, 4681, 4773, 4786, 4790) were taken into the rows
+  they correct. 79 facts on 72 pages, 25 of them seeded, 20 held. Three
+  facts held from other sources on parcels this batch seeded were read
+  against their page images and taken up: Building and Industrial News,
+  71 Edgar Avenue, 1911 (the cost is $500; the OCR's $9,300 was a misread),
+  Building and Engineering News, 522 21st Avenue, 1931, and this source's
+  own contract of 13 August 1908 at 615 12th Avenue. A Call contract of
+  1899 held for the parcel of 1772 Union was not taken up. Unread: 25
+  September – 30 December 1908 in this volume, 1910 and 1911–1912.
+- **Verified:** 2026-12-01 (1–24 September 1908: read 413 rows, resolved
+  79, published 79 on 72 pages; rows checked against each issue's index of
+  owner, contractor and amount, e.g. 4519–4523 a brick residence on
+  Washington with Ross & Burgren, 4740–4745 a seven-storey building on
+  Geary with Meyers & Ward, 4761–4766 the Hobart Estate building on Grant Avenue, 4806–4810
+  the Pacific Realty building at Post and Kearny with F. H. Meyer.)
