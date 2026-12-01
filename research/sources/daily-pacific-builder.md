@@ -193,7 +193,7 @@
   faintly and were read from enhanced crops, with costs and names left out
   where they could not be read with confidence. Two rows whose work is not
   printed were left out. Placed, graded and published as before: 131 facts
-  on 118 pages, 41 of them seeded, 36 held as already on the
+  on 118 pages, 41 of them seeded, 36 held; 14 dropped as already on the
   page from another source. Two Building and Engineering News facts held for
   1474 Washington and 650 Broderick were read against their page images and
   taken up (the 1928 contractor, at the owner's address, was cut). Unread:
