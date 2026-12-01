@@ -1,0 +1,58 @@
+{
+  "address": "555 Fulton Street, San Francisco, CA 94102",
+  "path": "/san-francisco/hayes-valley/fulton-street/555/unit-504/",
+  "unit": "504",
+  "apn": "0794172",
+  "block": "0794",
+  "lot": "172",
+  "parcel": {
+    "building_area_sqft": 1129,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 889758,
+    "assessed_improvement_value": 593170,
+    "last_sale_date": "2021-05-25"
+  },
+  "permits": [
+    {
+      "number": "202412036080",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-12-03",
+      "status_date": "2025-04-08",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "to obtain final inspection for work approved under pa# 2020-1114-8912. all work is complete.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202011148912",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2020-11-14",
+      "status_date": "2020-12-10",
+      "estimated_cost": 100,
+      "revised_cost": 100,
+      "description": "one unit: revison of bpa#201305036062 - remove ensuite bathroom door",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0794172&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0794&unit=504",
+      "retrieved": "2026-12-01"
+    }
+  ]
+}

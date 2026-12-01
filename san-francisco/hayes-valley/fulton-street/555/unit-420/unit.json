@@ -1,0 +1,47 @@
+{
+  "address": "555 Fulton Street, San Francisco, CA 94102",
+  "path": "/san-francisco/hayes-valley/fulton-street/555/unit-420/",
+  "unit": "420",
+  "apn": "0794153",
+  "block": "0794",
+  "lot": "153",
+  "parcel": {
+    "building_area_sqft": 1014,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 830223,
+    "assessed_improvement_value": 830223,
+    "last_sale_date": "2020-07-01"
+  },
+  "permits": [
+    {
+      "number": "202209283316",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2022-09-28",
+      "status_date": "2022-10-31",
+      "estimated_cost": 24250,
+      "revised_cost": 24250,
+      "description": "4th flr #420 - bolting proprietary rails to existing concrete structural ceiling to allow installation of bumblebee compact ceiling cluster. ref 201305036062. fire alarm/sprinkler under sep permits if required.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0794153&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0794&unit=420",
+      "retrieved": "2026-12-01"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "address": "555 Fulton Street, San Francisco, CA 94102",
+  "path": "/san-francisco/hayes-valley/fulton-street/555/unit-518/",
+  "unit": "518",
+  "apn": "0794186",
+  "block": "0794",
+  "lot": "186",
+  "parcel": {
+    "building_area_sqft": 691,
+    "rooms": 2,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 436968,
+    "assessed_improvement_value": 291312,
+    "last_sale_date": "2023-05-31"
+  },
+  "permits": [
+    {
+      "number": "202505055808",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-05-05",
+      "status_date": "2025-05-28",
+      "estimated_cost": 1000,
+      "revised_cost": 1000,
+      "description": "relocate 1 sidewalk and 1 pendent head for remodel unit. ref 202309055925",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202502281289",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-02-28",
+      "status_date": "2025-05-13",
+      "estimated_cost": 9500,
+      "revised_cost": 9500,
+      "description": "one unit: modify (e) fire alarm system per tenant improvement on the 5th fl. one unit relocate (2) existing mini nofifaction appliances ref pa#2023-0905-5925",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202309055925",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-09-05",
+      "status_date": "2025-07-29",
+      "estimated_cost": 90000,
+      "revised_cost": 90000,
+      "description": "5/f one unit: relocate the kitchen, bedroom, and lavatory. install a new supply register for the new bedroom. perform new plumbing work for the new kitchen and new bath lavatory. no exterior work. revision to permits 201305036062 and 202204202596",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0794186&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0794&unit=518",
+      "retrieved": "2026-12-01"
+    }
+  ]
+}
