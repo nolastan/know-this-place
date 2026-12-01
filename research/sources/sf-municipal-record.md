@@ -111,3 +111,14 @@
   cornerstone. Learned: the monthly is mostly essays and advertising; it
   carries one Bureau of Architecture construction report (May 1930), and no
   permit lists, so the garage-permit method does not carry over.)
+- **Verified:** 2026-12-01 (stable and laundry permits. The permit lists
+  carry "Stable —" and "Laundry —" headings beside the garage ones: "Stable —
+  Charles Harley Co., west side Seventh street ... for twenty horses; J. H.
+  Trumpower, 51 Thirteenth street (rear), for two horses." `stables.py`
+  read all 25 volumes: 2,249 entries at numbered sites, 784 under a
+  "granted" or "final passage" heading (the rest were referred, passed to
+  print or denied). Placed by EAS where the roll year is no later than the
+  permit: 89 published on pages and 115 held, one fact per parcel, kind
+  and year (`stables-laundries-1908-1925.json`, `pubst.py`). People who
+  held a permit are never named; firms (French laundries, bakeries,
+  livery stables) are.)
