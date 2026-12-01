@@ -127,3 +127,22 @@
   41; FY1900–01, vol. 51) hold accounts, gas-lamp tables, fire rules and
   complaint lists, with almost nothing at an address; vols 64–66 (FY1914–17)
   have no City Architect report and no bond-contract tables in the OCR.
+- **Verified:** 2026-11-30 (`city-real-estate-1909`: *Real Estate Owned by
+  the City and County of San Francisco and Historical Data Relating to Same*,
+  published by the Board of Supervisors on 1 July 1909 to restore the
+  1898-99 report's property inventory lost in 1906, SFPL copy
+  `realestateownedb00sanf`, cited as `sf-municipal-reports-real-estate-1909`.
+  Every city lot by metes and bounds, with deeds, court cases and, for fire
+  and school lots, each building's build year, cost and fate. Read: the 77
+  school lots (pp. 144-196). 14 facts on 13 school pages, each lot checked
+  against its assessor block's street faces in EAS; most schools still on
+  their 1909 lot already carry the same buildings from the school
+  department's annual reports, and schools that have since moved (Lowell,
+  Denman, Madison, Fremont, Winfield Scott, Spring Valley, Edison, Horace
+  Mann) were not placed, their old lots now subdivided. The Glen Park entry
+  repeats University Mound's 1908 building word for word and was left out.
+  Sellers' and donors' names are not carried. **Open:** the fire department
+  lots (pp. 125-143, about 70 engine and truck houses with build dates, costs
+  and 1906 losses) and the parks, squares and other property. Parser and
+  script: `/mnt/project-files/sfpl-sweep/re_parse.py`, `re_schools.py`,
+  `city_property.py`.)

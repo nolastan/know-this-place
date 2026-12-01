@@ -7,7 +7,7 @@
 >
 > - **Kind:** catalogue of public and private art works (Internet Archive OCR, SFPL) · **Tier:** secondary · **Status:** open
 > - **Search-invisibility:** high — 250 KB of OCR in one item, `surveyofartworki1975snip`.
-> - **Coverage:** the works in or on buildings (sections 100-123, 301-403, 701-810) and the church section (501-550) placed; the park monuments (200-254) not done (most are in Golden Gate Park and the squares, which have place pages, not address pages).
+> - **Coverage:** every section placed: works in or on buildings (100-123, 301-403, 701-810), the churches (501-550) and the park monuments (200-255, on place pages).
 > - **Local corpus:** `research/corpora/sf-art-survey-1975/`
 
 - **What:** the Art Commission's survey, first issued in 1953 and reissued
@@ -50,3 +50,16 @@
   each place's page; 31 entries on 22 pages for works not already there
   (related works at one place grouped). Parser and facts in
   `/mnt/project-files/south-end-1989/civic_*.py`.
+- **Verified:** 2026-11-30, batch `park-monuments-1975`: the park
+  monuments (entries 200-255) placed on place pages by hand. 24 published on
+  13 pages (the Music Concourse, the de Young, the Academy of Sciences, the
+  Temple of Music, the Tea Garden, the Shakespeare Garden, the Hall of
+  Flowers, St. Mary's Square, Portsmouth Square, Lincoln Park, Embarcadero
+  Plaza, Hamilton Rec Center and Pioneer Park); 16 declined, most already on
+  the page from the Landmark 249 report or the 1989 civic art guide, and two
+  (Beethoven, Grant) because the survey's gift dates conflict with the
+  page's; 16 unplaced for want of a page (Main Drive statues, Redwood
+  Memorial Grove, the Panhandle's McKinley, Lindley Meadow, the Ninth Avenue
+  entrance, Candlestick Park). Private donors are not named. Script:
+  `/mnt/project-files/sf-art-survey-1975/parks.py`. All four sections are
+  now done.

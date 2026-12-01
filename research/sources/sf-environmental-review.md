@@ -937,3 +937,17 @@
   `rehabilitationre1992maes`. 2 facts on 95 7th Street: the 1989 closure and
   the 1990 choice of Skidmore, Owings & Merrill for the base-isolation
   repair. The rest is public comment.)
+- **Verified:** 2026-11-30 (`levis-plaza-1978`: Appendix B of the Levi's
+  Plaza EIR, Roger and Nancy Olmsted with Allen Pastron, *Report on
+  Historical and Archaeological Resources*, 23 June 1978, SFPL copy
+  `levisplazareport2319olms`, found in a sweep of the SFPL collection. Read
+  whole. 8 facts on 2 pages: the Gold Rush Pioneer and Union warehouses on
+  "Block A" (1155 Battery: Griffing's rubble warehouse of 1851, whose wall
+  stopped the 1906 fire and survived its 1954 demolition) and Griffing's
+  and Flint's warehouses and the Italian Swiss Colony building's capacity,
+  rail spur and enlargement on "Block B" (1265 Battery). The report's
+  Blocks A-F are Levi Square's own lettering: A is 0107, B is 0084. Cargo
+  West and the Italian Swiss Colony's founding were already on their pages
+  from the Landmark 102 and 104 reports. Block C east of Battery (Cowell's
+  wharf, the Vorpal Galleries, the Sperry-Abbott Building of 1915 by George
+  Wagner) has no page. Script: `/mnt/project-files/sfpl-sweep/levis_plaza.py`.)
