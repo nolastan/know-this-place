@@ -221,6 +221,29 @@ the creator field. None is worth a run, for the reasons given:
   (federal land, no page); the EIRs already in `sf-environmental-review`;
   citizen, travel, housing-inventory and health surveys. Candidate list in
   `research/corpora/sfpl-sweep/candidates.tsv`.
+  Second look, 2026-12-01: taken up the 1953 first edition of the art survey
+  and two WPA *Theatre Research* volumes (12, 15); passed over the Golden Gate
+  Park master plan's historical element (1993, `goldengateparkma1993baba`:
+  a five-page overview and a bibliography), the 1974 Fisherman's Wharf
+  committee report and the 2013 Japantown JCHESS (two and six street
+  addresses in 280 and 260 KB), and the 1917 Public Library dedication
+  booklet (its facts already on 200 Larkin).
+- **Environmental Design Archives project indexes** (UC Berkeley), checked
+  2026-12-01. The indexes inside the EDA finding aids give a project's city,
+  year and type, not a street address, and most entries are named for the
+  client, which rule 3 keeps off a page. Worse, `oac.cdlib.org` answers this
+  container with CloudFront 403/429, even to a browser. Not a target.
+- **California Architect and Building News** (1880-1900, Internet Archive
+  `californiaa1880amer`, `california1882amer` and the `californiaarchit*`
+  reels), screened 2026-12-01. Its San Francisco contract lists locate most
+  work as "near" a corner or at a corner with no quadrant, and only 125
+  entries print a house number. Those numbers are pre-1909 numbers, so
+  `resolve_eas.py` rightly refuses them without a cross-street check, and
+  none of the two that land on a page (2806 Pine, a new house filed
+  December 1889; 1362 Post, alterations, May 1891) could be confirmed that
+  way. The quadrant corners did not place either. Not a target unless a
+  pre-1909 house-number translation becomes available; then re-run
+  `/mnt/project-files/cabn/extract.py`.
 - **Survey of the fire houses of San Francisco**, H. C. Vensano, 1951
   (`surveyoffirehous1951vens`). It is an engineering survey that dates each
   of the 56 houses then standing, but it names no architects. Its table
