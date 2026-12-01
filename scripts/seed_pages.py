@@ -1715,9 +1715,9 @@ def photo_credit_html(photo: dict) -> str:
     author = photo.get("author")
     if author:
         bits += " by " + a(photo.get("author_url"), tidy_credit(author))
-    # Cut to the frame the photo is published in — 4:3 landscape, or 3:4
-    # portrait from the Know This Photo app. CC BY 4.0 asks that a change be
-    # said; the older versions are owed it too.
+    # Photos are published in their own shape; one is cut only to keep a
+    # person out of it. CC BY 4.0 asks that a change be said; the older
+    # versions are owed it too.
     if photo.get("cropped"):
         bits += ", cropped"
     lic = photo.get("license") or ""
@@ -1751,8 +1751,8 @@ def facade_media(rec: dict, label: str, cls: str = "media", indent: str = "",
     photo.
 
     A photo is framed in its own shape: the `<img>` carries its `width` and
-    `height`, and site.css sizes the frame from them, so an older 4:3 photo
-    and a 3:4 portrait from the app each show whole. A portrait figure gets
+    `height`, and site.css sizes the frame from them, so a photo of any shape
+    shows whole. A portrait figure gets
     `media-portrait`, which caps its width so the frame stays about as tall as
     a landscape one rather than doubling the hero.
 
