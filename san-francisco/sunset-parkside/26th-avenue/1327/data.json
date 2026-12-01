@@ -1,0 +1,153 @@
+{
+  "address": "1327–1329 26th Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/26th-avenue/1327/",
+  "apn": "1781004",
+  "block": "1781",
+  "lot": "004",
+  "eas_baseid": "317258",
+  "coordinates": {
+    "lat": 37.762662,
+    "lng": -122.484917
+  },
+  "address_range": "1327–1329",
+  "street_numbers_on_parcel": [
+    "1327",
+    "1329"
+  ],
+  "parcel": {
+    "year_built": 1939,
+    "units": 2,
+    "stories": 3,
+    "rooms": 13,
+    "bathrooms": 3,
+    "bedrooms": 6,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 3200,
+    "basement_area_sqft": 550,
+    "lot_depth_ft": 20,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Central Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "1329 1327 26TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 689646,
+    "assessed_improvement_value": 371718,
+    "last_sale_date": "2010-10-21"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1939",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201412093378",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-12-09",
+      "status_date": "2019-10-29",
+      "estimated_cost": 40000,
+      "revised_cost": 70000,
+      "description": "add 2 bedrooms, one bath, and entertainment room on 1st floor.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200305134420",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2003-05-13",
+      "status_date": "2003-05-13",
+      "estimated_cost": 4500,
+      "revised_cost": 4500,
+      "description": "report 4803,item3 repair balcony less than 50%. repair in kind.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200007245968",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2000-07-24",
+      "status_date": "2001-01-24",
+      "estimated_cost": 5140,
+      "revised_cost": 5140,
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9515548",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1995-09-21",
+      "status_date": "1996-03-28",
+      "estimated_cost": 3400,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9514835",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1995-09-12",
+      "status_date": "1996-03-28",
+      "estimated_cost": 3500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 7,
+    "range": "1995–2020",
+    "shown_on_page": 5,
+    "note": "2 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=26TH&street_type=AVE&address_number=1327",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1781004&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1781&lot=004",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1781004",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "organized-labor-1939-03-18",
+      "name": "Organized Labor, 18 March 1939",
+      "label": "Organized Labor, weekly of the San Francisco Building and Construction Trades Council: its list of San Francisco County building contracts (Labor Archives and Research Center, San Francisco State University; Internet Archive)",
+      "query": "https://archive.org/details/csfst_009328",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1939-03",
+      "kind": "construction",
+      "description": "A building contract was listed for a two-storey and basement frame building of flats, one of 4 listed together, at $6,000 each.",
+      "source": "organized-labor-1939-03-18"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "address": "1 Lagunitas Drive, San Francisco, CA 94132",
+  "path": "/san-francisco/sunset-parkside/lagunitas-drive/1/",
+  "apn": "7221001",
+  "block": "7221",
+  "lot": "001",
+  "eas_baseid": "418362",
+  "coordinates": {
+    "lat": 37.734432,
+    "lng": -122.473502
+  },
+  "parcel": {
+    "year_built": 1939,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 2,
+    "bedrooms": 3,
+    "lot_area_sqft": 4366,
+    "building_area_sqft": 2166,
+    "basement_area_sqft": 420,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "Lakeside",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0001 LAGUNITAS           DR0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 360731,
+    "assessed_improvement_value": 391395,
+    "last_sale_date": "1991-05-31"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1939",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202308255257",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-08-25",
+      "status_date": "2023-11-06",
+      "estimated_cost": 13209,
+      "revised_cost": 13209,
+      "description": "replace 2 entry doors, 1 street facing & 1 non street facing. (e) wood with glass to (n) steel clad. no change is size or location. max u-factor 0.30 or better.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202208160607",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-08-16",
+      "status_date": "2022-08-24",
+      "estimated_cost": 12000,
+      "revised_cost": 12000,
+      "description": "reroofing. remove existing shingles; install new shingles.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201801239215",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2018-01-23",
+      "status_date": "2018-01-23",
+      "estimated_cost": 4009,
+      "revised_cost": 4009,
+      "description": "replace 212lf of 5in gutters. no structural changes.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200708291219",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2007-08-29",
+      "status_date": "2007-08-29",
+      "estimated_cost": 9800,
+      "revised_cost": 9800,
+      "description": "replace 5 windows, size for size. wood to wood composite. visibel from street. u-valve 0.39.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200501183343",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2005-01-18",
+      "status_date": "2009-11-04",
+      "estimated_cost": 12500,
+      "revised_cost": 12500,
+      "description": "replace kitchen cabinets & flooring.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200404120983",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2004-04-12",
+      "status_date": "2004-10-29",
+      "estimated_cost": 7700,
+      "revised_cost": 7700,
+      "description": "replace 5 windows size for size/wood to paintable wood composite",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9109561",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1991-05-31",
+      "status_date": "1991-06-26",
+      "estimated_cost": 5500,
+      "description": "remove dry rot and restucco total approx 10'x35' at front",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=LAGUNITAS&street_type=DR&address_number=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=7221001&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=7221&lot=001",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=7221001",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "organized-labor-1939-02-11",
+      "name": "Organized Labor, 11 February 1939",
+      "label": "Organized Labor, weekly of the San Francisco Building and Construction Trades Council: its list of San Francisco County building contracts (Labor Archives and Research Center, San Francisco State University; Internet Archive)",
+      "query": "https://archive.org/details/csfst_009323",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1939-02",
+      "kind": "construction",
+      "description": "A building contract was listed for a one-storey frame store, at $5,500. Stoneson Bros. was named as owner and builder.",
+      "source": "organized-labor-1939-02-11"
+    }
+  ]
+}
