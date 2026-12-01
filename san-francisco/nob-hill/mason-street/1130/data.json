@@ -1,0 +1,117 @@
+{
+  "address": "1130–1134 Mason Street, San Francisco, CA 94108",
+  "path": "/san-francisco/nob-hill/mason-street/1130/",
+  "apn": "0212022",
+  "block": "0212",
+  "lot": "022",
+  "eas_baseid": "279949",
+  "coordinates": {
+    "lat": 37.794031,
+    "lng": -122.411041
+  },
+  "address_range": "1130–1134",
+  "street_numbers_on_parcel": [
+    "1130",
+    "1132",
+    "1134"
+  ],
+  "parcel": {
+    "year_built": 1908,
+    "units": 4,
+    "stories": 3,
+    "rooms": 20,
+    "bathrooms": 3,
+    "lot_area_sqft": 1437,
+    "building_area_sqft": 4744,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RM-3",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "Nob Hill",
+    "analysis_neighborhood": "Nob Hill",
+    "property_location_raw": "1134 1130 MASON               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 78724,
+    "assessed_improvement_value": 126782
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1908",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202508263942",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-08-26",
+      "status_date": "2025-09-17",
+      "estimated_cost": 15900,
+      "revised_cost": 15900,
+      "description": "reroof. hot works",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9114496",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1991-08-13",
+      "status_date": "1991-12-13",
+      "estimated_cost": 1530,
+      "description": "install 9 aluminum windows in existing frames in residence",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=MASON&street_type=ST&address_number=1130",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0212022&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0212&lot=022",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0212022",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1908-04-09-n341",
+      "name": "Daily Pacific Builder, 9 April 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1908fwdo/page/n341/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1908-04-08",
+      "kind": "building contract",
+      "description": "A building contract was reported for a three-storey frame building with a basement, at $5,690. Ross & Burgren were named as architects and H. E. Pynn as contractor.",
+      "source": "daily-pacific-builder-1908-04-09-n341"
+    }
+  ],
+  "building": {
+    "architect": "Ross & Burgren",
+    "builder": "H. E. Pynn"
+  }
+}

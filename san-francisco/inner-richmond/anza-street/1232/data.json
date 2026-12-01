@@ -1,0 +1,152 @@
+{
+  "address": "1232–1234 Anza Street, San Francisco, CA 94118",
+  "path": "/san-francisco/inner-richmond/anza-street/1232/",
+  "apn": "1541022",
+  "block": "1541",
+  "lot": "022",
+  "eas_baseid": "307415",
+  "coordinates": {
+    "lat": 37.779456,
+    "lng": -122.461569
+  },
+  "address_range": "1232–1234",
+  "street_numbers_on_parcel": [
+    "1232",
+    "1234"
+  ],
+  "parcel": {
+    "year_built": 1908,
+    "units": 2,
+    "stories": 2,
+    "rooms": 11,
+    "bathrooms": 2,
+    "lot_area_sqft": 2495,
+    "building_area_sqft": 2700,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Inner Richmond",
+    "analysis_neighborhood": "Inner Richmond",
+    "property_location_raw": "1234 1232 ANZA                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 991572,
+    "assessed_improvement_value": 536277,
+    "last_sale_date": "2008-11-13"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "Historic Survey Result and 45 years or older",
+    "yearbuilt": "1908",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200901130141",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2009-01-13",
+      "status_date": "2009-10-08",
+      "estimated_cost": 15000,
+      "revised_cost": 15000,
+      "description": "amended to pa #200811267396 to relocate the existing post & water heater. use steel beam to support the existing floor framing for easy parking of 2 cars.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200811267396",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2008-11-26",
+      "status_date": "2009-10-08",
+      "estimated_cost": 80000,
+      "revised_cost": 80000,
+      "description": "remodel extg kitchen and bathrooms, add one new bathroom in both units. remove non bearing walls and mics. items. replace (1st) storage room walls in basement. (2nd) extg storage room in rear wall to be removed. replace (e) garage door. elect/plumbing on separate permit.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200606123801",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2006-06-12",
+      "status_date": "2006-11-02",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "re[aor damaged window frames and replace in kind wood trim/remove extg metal wndwo and replace with new wndws wood frame (8 wndw total)",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200507208151",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2005-07-20",
+      "status_date": "2005-12-06",
+      "estimated_cost": 8000,
+      "revised_cost": 8000,
+      "description": "replace existing rear yard stair inkind.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9906264",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1999-04-01",
+      "status_date": "1999-10-01",
+      "estimated_cost": 6400,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 7,
+    "range": "1999–2019",
+    "shown_on_page": 5,
+    "note": "2 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=ANZA&street_type=ST&address_number=1232",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1541022&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1541&lot=022",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1541022",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1908-03-10-n237",
+      "name": "Daily Pacific Builder, 10 March 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1908fwdo/page/n237/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1908-03-07",
+      "kind": "building contract",
+      "description": "A building contract was reported for a two-storey frame building of flats, at $4,800.",
+      "source": "daily-pacific-builder-1908-03-10-n237"
+    }
+  ]
+}

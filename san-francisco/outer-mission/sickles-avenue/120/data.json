@@ -1,0 +1,123 @@
+{
+  "address": "120 Sickles Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/outer-mission/sickles-avenue/120/",
+  "apn": "7142019",
+  "block": "7142",
+  "lot": "019",
+  "eas_baseid": "417136",
+  "coordinates": {
+    "lat": 37.709586,
+    "lng": -122.453323
+  },
+  "parcel": {
+    "year_built": 1907,
+    "units": 1,
+    "stories": 1,
+    "rooms": 5,
+    "bathrooms": 1,
+    "lot_area_sqft": 2622,
+    "building_area_sqft": 1070,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Outer Mission",
+    "analysis_neighborhood": "Outer Mission",
+    "property_location_raw": "0000 0120 SICKLES             AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 413753,
+    "assessed_improvement_value": 177318,
+    "last_sale_date": "2012-08-22"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1907",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201707202512",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2017-07-20",
+      "status_date": "2017-07-24",
+      "estimated_cost": 1000,
+      "revised_cost": 1000,
+      "description": "replace room window in back, same size/location, u factor 0.32 max.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201209109287",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2012-09-10",
+      "status_date": "2012-09-10",
+      "estimated_cost": 800,
+      "revised_cost": 800,
+      "description": "repair holes in walls, replace 4 interior door, repair cracks on ceiling.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200401204356",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2004-01-20",
+      "status_date": "2004-03-22",
+      "estimated_cost": 500,
+      "revised_cost": 500,
+      "description": "2 (e) windows on west side to be removed and space to be covered with siding",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SICKLES&street_type=AVE&address_number=120",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=7142019&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=7142&lot=019",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=7142019",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1908-04-03-n321",
+      "name": "Daily Pacific Builder, 3 April 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1908fwdo/page/n321/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1908-04-02",
+      "kind": "building contract",
+      "description": "A building contract was reported for a one-storey frame dwelling, at $2,135. J. V. Campbell was named as architect.",
+      "source": "daily-pacific-builder-1908-04-03-n321"
+    }
+  ],
+  "building": {
+    "architect": "J. V. Campbell"
+  }
+}

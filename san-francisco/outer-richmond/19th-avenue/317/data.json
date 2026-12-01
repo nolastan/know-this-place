@@ -1,0 +1,145 @@
+{
+  "address": "317–321 19th Avenue, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/19th-avenue/317/",
+  "apn": "1451002",
+  "block": "1451",
+  "lot": "002",
+  "eas_baseid": "431620",
+  "coordinates": {
+    "lat": 37.781877,
+    "lng": -122.478742
+  },
+  "address_range": "317–321",
+  "street_numbers_on_parcel": [
+    "317",
+    "319",
+    "321"
+  ],
+  "parcel": {
+    "year_built": 1908,
+    "units": 3,
+    "stories": 3,
+    "rooms": 15,
+    "bathrooms": 3,
+    "bedrooms": 6,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 4350,
+    "lot_depth_ft": 20,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RM-1",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Central Richmond",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0321 0317 19TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 91225,
+    "assessed_improvement_value": 217862
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1908",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201508063591",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-08-06",
+      "status_date": "2016-12-09",
+      "estimated_cost": 12000,
+      "revised_cost": 12000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200801283336",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2008-01-28",
+      "status_date": "2008-04-07",
+      "estimated_cost": 20000,
+      "revised_cost": 24000,
+      "description": "alteration of ex. one unit on the 2nd floor to add 1 full bath in the ex. kitchen area, remodel ex. bathroom and replace ex. kitchen carbinets & counter (no plumbing work).",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "M40990",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2006-09-06",
+      "status_date": "2006-09-06",
+      "revised_cost": 0,
+      "description": "streetspace",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 4,
+    "range": "2006–2015",
+    "shown_on_page": 3,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=19TH&street_type=AVE&address_number=317",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1451002&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1451&lot=002",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1451002",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1908-03-04-n221",
+      "name": "Daily Pacific Builder, 4 March 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1908fwdo/page/n221/mode/1up",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "building-engineering-news-1930-01-04-n19",
+      "name": "Building and Engineering News, 4 January 1930",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer3030cont/page/n19/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1908-03-02",
+      "kind": "building contract",
+      "description": "A building contract was reported for a two-storey frame building of flats, at $3,500.",
+      "source": "daily-pacific-builder-1908-03-04-n221"
+    },
+    {
+      "date": "1930-01-04",
+      "kind": "alteration",
+      "description": "A permit was sought for the repair of fire damage, estimated at $1,185.",
+      "source": "building-engineering-news-1930-01-04-n19"
+    }
+  ]
+}

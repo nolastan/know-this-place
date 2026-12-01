@@ -136,3 +136,16 @@
   is the builder, so a firm that is owner and builder is published as the
   builder only; from February 1946 the granted list a few days later is a
   free second reading of a doubtful application.)
+- **Coverage, January to April 1908** (`dailypacificbuil1908fwdo`, 7 January –
+  28 April 1908, 63 issues): the front-page table "San Francisco County.
+  Summary of building contracts entered into", read from the page images
+  into `t08.txt` (2,060 rows; private owners never written). Placed with
+  the Building and Industrial News engine (`conv08.py`, `place08.py`),
+  graded by `pick08.py`, published by `dpub08.py`: 240 facts on 219 pages,
+  80 of them seeded, 116 held; 72 dropped as already on the page from
+  another source. Held facts of other sources on the seeded parcels taken
+  up (5, plus 1 Building and Engineering News record read against its
+  image). The two later 1908 volumes (`dailypacificbui51908fwdo`,
+  `dailypacificbui91908fwdo`) are unread.
+- **Verified:** 2026-12-01 (1908 January-April volume: the transcript was
+  finished on 28 November and published on 1 December from it unchanged.)

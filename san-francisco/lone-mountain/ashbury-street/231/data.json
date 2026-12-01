@@ -1,0 +1,145 @@
+{
+  "address": "231–235 Ashbury Street, San Francisco, CA 94117",
+  "path": "/san-francisco/lone-mountain/ashbury-street/231/",
+  "apn": "1210006",
+  "block": "1210",
+  "lot": "006",
+  "eas_baseid": "297312",
+  "coordinates": {
+    "lat": 37.773232,
+    "lng": -122.447894
+  },
+  "address_range": "231–235",
+  "street_numbers_on_parcel": [
+    "231",
+    "233",
+    "235"
+  ],
+  "parcel": {
+    "year_built": 1907,
+    "units": 3,
+    "stories": 3,
+    "rooms": 18,
+    "bathrooms": 3,
+    "lot_area_sqft": 2656.25,
+    "building_area_sqft": 4905,
+    "lot_depth_ft": 6.25,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 5,
+    "assessor_neighborhood": "North Panhandle",
+    "analysis_neighborhood": "Lone Mountain/USF",
+    "property_location_raw": "0235 0231 ASHBURY             ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 41554,
+    "assessed_improvement_value": 45478
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "1907",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Panhandle Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1870–1915",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "200310248467",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2003-10-24",
+      "status_date": "2003-11-12",
+      "estimated_cost": 12650,
+      "revised_cost": 12650,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8700177",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "1987-01-07",
+      "status_date": "1987-07-13",
+      "estimated_cost": 800,
+      "description": "placement of 5/8\" sheetrock on ceiling of basement",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8513802",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "1985-12-05",
+      "status_date": "1986-04-21",
+      "estimated_cost": 7000,
+      "description": "insulation of forced air heating system into three units",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 4,
+    "range": "1985–2008",
+    "shown_on_page": 3,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=ASHBURY&street_type=ST&address_number=231",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1210006&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1210&lot=006",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1210006",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.44789401439485%2037.77323152853382)%27)",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1908-02-19-n172",
+      "name": "Daily Pacific Builder, 19 February 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1908fwdo/page/n172/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1908-02-17",
+      "kind": "building contract",
+      "description": "A building contract was reported for a three-storey frame building of flats, at $9,000.",
+      "source": "daily-pacific-builder-1908-02-19-n172"
+    }
+  ]
+}

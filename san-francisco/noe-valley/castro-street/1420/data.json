@@ -1,0 +1,107 @@
+{
+  "address": "1420 Castro Street, San Francisco, CA 94114",
+  "path": "/san-francisco/noe-valley/castro-street/1420/",
+  "apn": "6539002A",
+  "block": "6539",
+  "lot": "002A",
+  "eas_baseid": "401709",
+  "coordinates": {
+    "lat": 37.750119,
+    "lng": -122.434251
+  },
+  "parcel": {
+    "year_built": 1908,
+    "units": 2,
+    "stories": 1,
+    "rooms": 2,
+    "lot_area_sqft": 2400,
+    "lot_depth_ft": 80,
+    "use": "Commercial Retail",
+    "property_class": "Commercial Stores",
+    "construction_type_code": "D",
+    "zoning": "24NOE",
+    "supervisor_district": 8,
+    "assessor_neighborhood": "Noe Valley",
+    "analysis_neighborhood": "Noe Valley",
+    "property_location_raw": "0000 1420 CASTRO              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 254953,
+    "assessed_improvement_value": 194731
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1908",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "8312440",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1983-12-05",
+      "status_date": "1984-01-30",
+      "estimated_cost": 800,
+      "description": "remove of 1 interior column",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8309515",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1983-09-22",
+      "status_date": "1984-06-13",
+      "estimated_cost": 5000,
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=CASTRO&street_type=ST&address_number=1420",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6539002A&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6539&lot=002A",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6539002A",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1908-03-31-n309",
+      "name": "Daily Pacific Builder, 31 March 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1908fwdo/page/n309/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1908-03-30",
+      "kind": "building contract",
+      "description": "A building contract was reported for a one-storey frame store, at $1,900. Ed. Mooney was named as contractor.",
+      "source": "daily-pacific-builder-1908-03-31-n309"
+    }
+  ],
+  "building": {
+    "builder": "Ed. Mooney"
+  }
+}
