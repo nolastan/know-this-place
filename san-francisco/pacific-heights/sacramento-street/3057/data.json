@@ -1,0 +1,132 @@
+{
+  "address": "3057–3061 Sacramento Street, San Francisco, CA 94115",
+  "path": "/san-francisco/pacific-heights/sacramento-street/3057/",
+  "apn": "1024025",
+  "block": "1024",
+  "lot": "025",
+  "eas_baseid": "293131",
+  "coordinates": {
+    "lat": 37.788381,
+    "lng": -122.443252
+  },
+  "address_range": "3057–3061",
+  "street_numbers_on_parcel": [
+    "3057",
+    "3061"
+  ],
+  "parcel": {
+    "year_built": 1900,
+    "units": 10,
+    "stories": 2,
+    "rooms": 28,
+    "bathrooms": 10,
+    "lot_area_sqft": 3645,
+    "building_area_sqft": 5929,
+    "use": "Multi-Family Residential",
+    "property_class": "Apartment 5 to 14 Units",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Pacific Heights",
+    "analysis_neighborhood": "Pacific Heights",
+    "property_location_raw": "3063 3061 SACRAMENTO          ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 71126,
+    "assessed_improvement_value": 198667
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "Historic Survey Result and 45 years or older",
+    "yearbuilt": "1900",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202307283248",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-07-28",
+      "status_date": "2024-12-20",
+      "estimated_cost": 31200,
+      "revised_cost": 31200,
+      "description": "front & rear bldg: upgrade (e) fire alarm system to comply w/ sffc sec 1103.7.6.1",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202306160317",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-06-16",
+      "status_date": "2023-06-30",
+      "estimated_cost": 24000,
+      "revised_cost": 70000,
+      "description": "one unit: one kitchen & one bathroom upgrades, new cabinets, plumbing and eletrical fixtures, convert (e) closet to laundry, replace 8 (e) non street view windows in kind, no floor plan changes",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 3,
+    "range": "2009–2023",
+    "shown_on_page": 2,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SACRAMENTO&street_type=ST&address_number=3057",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1024025&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1024&lot=025",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1024025",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "loc-newspapers-1902-01-10",
+      "name": "The San Francisco Call, 10 January 1902, p. 10",
+      "label": "The San Francisco Call, 18 February 1902, p. 8",
+      "query": "https://chroniclingamerica.loc.gov/lccn/sn85066387/1902-01-10/ed-1/seq-10/",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "legacy-business-registry-lbr-2021-22-033",
+      "name": "San Francisco Office of Small Business, Legacy Business Registry application and staff report, Bloomers (LBR-2021-22-033)",
+      "label": "Legacy Business Registry application, San Francisco Office of Small Business",
+      "query": "https://sf.gov/sites/default/files/2023-01/Item%202a.%20LBR-2021-22-033%20Bloomers.pdf",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1902-01-10",
+      "kind": "building contract",
+      "description": "C. Selore contracted to build a two-story frame building, to plans by E. Depierre and P. Righetti.",
+      "source": "loc-newspapers-1902-01-10"
+    },
+    {
+      "date": "1977",
+      "kind": "occupancy",
+      "description": "Bloomers, a florist, was here from 1977 to 1981, its first San Francisco address.",
+      "source": "legacy-business-registry-lbr-2021-22-033"
+    }
+  ]
+}

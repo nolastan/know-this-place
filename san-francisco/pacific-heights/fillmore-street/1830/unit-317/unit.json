@@ -1,0 +1,58 @@
+{
+  "address": "1830 Fillmore Street, San Francisco, CA 94115",
+  "path": "/san-francisco/pacific-heights/fillmore-street/1830/unit-317/",
+  "unit": "317",
+  "apn": "0677113",
+  "block": "0677",
+  "lot": "113",
+  "parcel": {
+    "building_area_sqft": 1255,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 885046,
+    "assessed_improvement_value": 590031,
+    "last_sale_date": "2021-10-25"
+  },
+  "permits": [
+    {
+      "number": "202206277147",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-06-27",
+      "status_date": "2023-01-04",
+      "estimated_cost": 8000,
+      "revised_cost": 8000,
+      "description": "remove (e) deck coating, remove & replace subtrate, remove & replace exterior door, remove siding to add new deck to wall flashing and door pan, add new deck coating to match (e) add new sidng at removed location match (e) like for like",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201108011482",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2011-08-01",
+      "status_date": "2011-08-01",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "one unit: bathroom partial remodel - remove tiles, shower doors and vanity for (2) bathrooms; no lighting, no electrical changes",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0677113&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0677&unit=317",
+      "retrieved": "2026-12-01"
+    }
+  ]
+}

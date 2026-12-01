@@ -1,0 +1,57 @@
+{
+  "address": "1830 Fillmore Street, San Francisco, CA 94115",
+  "path": "/san-francisco/pacific-heights/fillmore-street/1830/unit-217/",
+  "unit": "217",
+  "apn": "0677096",
+  "block": "0677",
+  "lot": "096",
+  "parcel": {
+    "building_area_sqft": 831,
+    "rooms": 4,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 162476,
+    "assessed_improvement_value": 152318
+  },
+  "permits": [
+    {
+      "number": "202303284496",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2023-03-28",
+      "status_date": "2023-03-28",
+      "estimated_cost": 6850,
+      "revised_cost": 6850,
+      "description": "replace (5) sliding windows in same like/kind sliding with dark bronze. alum color impervia pella dual paned windows. (3) slidng windows street facing in kind. no change in opening size.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202201186145",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-01-18",
+      "status_date": "2022-06-01",
+      "estimated_cost": 30000,
+      "revised_cost": 30000,
+      "description": "one unit: complete one bathroom remodel like for like",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0677096&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0677&unit=217",
+      "retrieved": "2026-12-01"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "address": "2000 Gough Street, San Francisco, CA 94109",
+  "path": "/san-francisco/pacific-heights/gough-street/2000/",
+  "apn": "0617008",
+  "block": "0617",
+  "lot": "008",
+  "eas_baseid": "286355",
+  "coordinates": {
+    "lat": 37.791963,
+    "lng": -122.425694
+  },
+  "parcel": {
+    "year_built": 1900,
+    "units": 1,
+    "stories": 3,
+    "rooms": 10,
+    "bathrooms": 4,
+    "lot_area_sqft": 6285,
+    "building_area_sqft": 4415,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Pacific Heights",
+    "analysis_neighborhood": "Pacific Heights",
+    "property_location_raw": "0000 2000 GOUGH               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1410945,
+    "assessed_improvement_value": 1489335,
+    "last_sale_date": "1999-01-29"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1900",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200009089977",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2000-09-08",
+      "status_date": "2000-12-21",
+      "estimated_cost": 20000,
+      "revised_cost": 20000,
+      "description": "cosmetic upgrade at first floor, new wine racks, misc, moulding mew ceramic tile no structural",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9918984",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "2000-02-03",
+      "status_date": "2000-08-07",
+      "estimated_cost": 8500,
+      "revised_cost": 8500,
+      "description": "remove extg deck & replace with new deck",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9927170",
+      "type": "otc alterations permit",
+      "status": "cancelled",
+      "filed": "1999-12-29",
+      "status_date": "2026-10-27",
+      "estimated_cost": 1500,
+      "description": "remove deck, refer to pa 9918984",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9919293",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1999-09-14",
+      "status_date": "1999-10-25",
+      "estimated_cost": 1500,
+      "description": "remove cabinets & appliances in basement & revert to storage",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9915308",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1999-07-27",
+      "status_date": "2000-01-27",
+      "estimated_cost": 10500,
+      "description": "remove & replace deck & fence, bolster roof framing @ garage",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9908304",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1999-04-29",
+      "status_date": "1999-09-30",
+      "estimated_cost": 25000,
+      "description": "amend 9903647 - cover window in kitchen w/ cabinets etc",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9906243",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1999-04-01",
+      "status_date": "1999-10-01",
+      "estimated_cost": 8500,
+      "description": "install steel posts and beams in kitchen",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9903647",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1999-02-25",
+      "status_date": "1999-09-30",
+      "estimated_cost": 182500,
+      "description": "renovate kchn/replace cbnts/cntr/refinish floors",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8208664",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1982-10-20",
+      "status_date": "1983-06-06",
+      "estimated_cost": 200,
+      "description": "bldg use: dwg",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=GOUGH&street_type=ST&address_number=2000",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0617008&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0617&lot=008",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0617008",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "victorian-alliance-2006-pacific-heights",
+      "name": "Victorian Alliance of San Francisco, Pacific Heights house tour (2006)",
+      "label": "Victorian Alliance, Pacific Heights house tour (2006) (Internet Archive)",
+      "query": "https://archive.org/details/grandedamevictor00unse",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "loc-newspapers-1898-12-21",
+      "name": "The San Francisco Call, 21 December 1898, p. 10",
+      "label": "The San Francisco Call, 4 January 1898, p. 11",
+      "query": "https://chroniclingamerica.loc.gov/lccn/sn85066387/1898-12-21/ed-1/seq-10/",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1885",
+      "kind": "construction",
+      "description": "A Stick-Eastlake and Queen Anne house that the wholesale grocer Michael P. Jones commissioned from the architect William F. Smith in July 1885 as a wedding present for his son Webster Jones and his bride Beulah, who lived here until they separated in 1898. By December 1898 it was sold to Ludwig Schwabacher, manager of the Crown Paper Company, whose son James inherited it.",
+      "source": "victorian-alliance-2006-pacific-heights"
+    },
+    {
+      "date": "1898-12-21",
+      "kind": "alteration",
+      "description": "Val Franz contracted for alterations and additions to a two-story and rough-basement frame building, to plans by R. H. White, at $1,495.",
+      "source": "loc-newspapers-1898-12-21"
+    }
+  ]
+}
