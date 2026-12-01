@@ -1,0 +1,125 @@
+{
+  "address": "2725–2727 San Bruno Avenue, San Francisco, CA 94134",
+  "path": "/san-francisco/portola/san-bruno-avenue/2725/",
+  "apn": "5450028",
+  "block": "5450",
+  "lot": "028",
+  "eas_baseid": "436867",
+  "coordinates": {
+    "lat": 37.727327,
+    "lng": -122.40319
+  },
+  "address_range": "2725–2727",
+  "street_numbers_on_parcel": [
+    "2725",
+    "2727"
+  ],
+  "parcel": {
+    "year_built": 1939,
+    "units": 3,
+    "stories": 1,
+    "rooms": 9,
+    "bathrooms": 3,
+    "lot_area_sqft": 2125,
+    "building_area_sqft": 2445,
+    "lot_depth_ft": 85,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "NC-2",
+    "supervisor_district": 9,
+    "assessor_neighborhood": "Portola",
+    "analysis_neighborhood": "Portola",
+    "property_location_raw": "2727 2725 SAN BRUNO           AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 64010,
+    "assessed_improvement_value": 206403
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1939",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200803207594",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2008-03-20",
+      "status_date": "2008-08-05",
+      "estimated_cost": 12000,
+      "revised_cost": 28000,
+      "description": "add new bathroom on the ground floor and convert ex. office to new bedroom. change ex. rear window to sliding door and replace ex. 2 foot high deck on the ground floor in kind.remodel kitchen and bathroom",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8200771",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "1982-02-02",
+      "status_date": "1982-06-29",
+      "estimated_cost": 10000,
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SAN%20BRUNO&street_type=AVE&address_number=2725",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=5450028&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=5450&lot=028",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=5450028",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-02-05-n109",
+      "name": "Daily Pacific Builder, 5 February 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1946fwdo/page/n109/mode/1up",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-09-05-n315",
+      "name": "Daily Pacific Builder, 5 September 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n315/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-02-05",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to flats and apartment, estimated at $1,000.",
+      "source": "daily-pacific-builder-1946-02-05-n109"
+    },
+    {
+      "date": "1945-09-05",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to apartments, estimated at $1,000.",
+      "source": "daily-pacific-builder-1945-09-05-n315"
+    }
+  ]
+}

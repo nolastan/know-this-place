@@ -1,0 +1,145 @@
+{
+  "address": "4049 3rd Street, San Francisco, CA 94124",
+  "path": "/san-francisco/bayview-hunters-point/3rd-street/4049/",
+  "apn": "5253003",
+  "block": "5253",
+  "lot": "003",
+  "eas_baseid": "374568",
+  "coordinates": {
+    "lat": 37.740402,
+    "lng": -122.388348
+  },
+  "parcel": {
+    "year_built": 1947,
+    "units": 1,
+    "stories": 1,
+    "rooms": 7,
+    "bathrooms": 3,
+    "lot_area_sqft": 12583,
+    "building_area_sqft": 12583,
+    "use": "Industrial",
+    "property_class": "Industrial",
+    "construction_type_code": "D",
+    "zoning": "M1",
+    "supervisor_district": 10,
+    "assessor_neighborhood": "Hunters Point",
+    "analysis_neighborhood": "Bayview Hunters Point",
+    "property_location_raw": "0000 4049 03RD                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1674732,
+    "assessed_improvement_value": 1116485,
+    "last_sale_date": "2007-09-18"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1947",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201405024748",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-05-02",
+      "status_date": "2014-06-11",
+      "estimated_cost": 3000,
+      "revised_cost": 3000,
+      "description": "installation of dry chemical fire system for paint booth. sffd paint spray permit required. compliance with ordinance #155-13 not required.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201404163373",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-04-16",
+      "status_date": "2014-06-11",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "install an 8'-0\" x 10'-0\" spray booth. and ada restroom upgrades. fire suppression system under separate permit.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201003188523",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2010-03-18",
+      "status_date": "2011-09-13",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "install paint spray booth in (e) auto body repair garage.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201002035811",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2010-02-03",
+      "status_date": "2011-09-13",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "furnish & install 1 kidde industrial fire system in the paint spray booth on the ground floor",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200911161335",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2009-11-16",
+      "status_date": "2011-09-13",
+      "estimated_cost": 20000,
+      "revised_cost": 20000,
+      "description": "establish a (n) auto body repair shop in (e) tenant space. spray booth included w/ build-in fire suppresion system.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=03RD&street_type=ST&address_number=4049",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=5253003&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=5253&lot=003",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=5253003",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-11-26-n555",
+      "name": "Daily Pacific Builder, 26 November 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n555/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-11-26",
+      "kind": "construction",
+      "description": "A permit was sought for a Class A storage building, estimated at $24,000. The Empire Construction Co. was named as contractor.",
+      "source": "daily-pacific-builder-1945-11-26-n555"
+    }
+  ],
+  "building": {
+    "builder": "Empire Construction Co."
+  }
+}

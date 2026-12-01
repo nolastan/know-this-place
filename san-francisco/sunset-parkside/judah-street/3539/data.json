@@ -1,0 +1,110 @@
+{
+  "address": "3539 Judah Street, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/judah-street/3539/",
+  "apn": "1813045",
+  "block": "1813",
+  "lot": "045",
+  "eas_baseid": "318808",
+  "coordinates": {
+    "lat": 37.760431,
+    "lng": -122.500187
+  },
+  "parcel": {
+    "year_built": 1946,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "lot_area_sqft": 2495,
+    "building_area_sqft": 2424,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Outer Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "3541 3539 JUDAH               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 42475,
+    "assessed_improvement_value": 69516
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1946",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201806071233",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-06-07",
+      "status_date": "2018-09-14",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9116526",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1991-09-06",
+      "status_date": "1991-10-28",
+      "estimated_cost": 4500,
+      "description": "replace four wooden to aluminum windows.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=JUDAH&street_type=ST&address_number=3539",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1813045&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1813&lot=045",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1813045",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-03-05-n201",
+      "name": "Daily Pacific Builder, 5 March 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1946fwdo/page/n201/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-03-05",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of flats, one of thirteen in the same application, estimated at $10,000 each. Henry Doelger Builder, Inc. was named as contractor.",
+      "source": "daily-pacific-builder-1946-03-05-n201"
+    }
+  ],
+  "building": {
+    "builder": "Henry Doelger Builder, Inc."
+  }
+}

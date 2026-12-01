@@ -1,0 +1,105 @@
+{
+  "address": "1439–1441 19th Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/19th-avenue/1439/",
+  "apn": "1834001D",
+  "block": "1834",
+  "lot": "001D",
+  "eas_baseid": "468274",
+  "coordinates": {
+    "lat": 37.760921,
+    "lng": -122.477289
+  },
+  "address_range": "1439–1441",
+  "street_numbers_on_parcel": [
+    "1439",
+    "1441"
+  ],
+  "parcel": {
+    "year_built": 1945,
+    "units": 2,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 2,
+    "lot_area_sqft": 2726,
+    "building_area_sqft": 2000,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Central Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "1441 1439 19TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 253796,
+    "assessed_improvement_value": 214743
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1945",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200601232750",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2006-01-23",
+      "status_date": "2006-01-23",
+      "estimated_cost": 3900,
+      "revised_cost": 3900,
+      "description": "reroofing.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=19TH&street_type=AVE&address_number=1439",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1834001D&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1834&lot=001D",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1834001D",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-06-20-n87",
+      "name": "Daily Pacific Builder, 20 June 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n87/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-06-20",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of flats, one of five in the same application, estimated at $8,000 each. Federal Homes was named as contractor.",
+      "source": "daily-pacific-builder-1945-06-20-n87"
+    }
+  ],
+  "building": {
+    "builder": "Federal Homes"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "address": "3676 22nd Street, San Francisco, CA 94114",
+  "path": "/san-francisco/noe-valley/22nd-street/3676/",
+  "apn": "3620019",
+  "block": "3620",
+  "lot": "019",
+  "eas_baseid": "363084",
+  "coordinates": {
+    "lat": 37.755027,
+    "lng": -122.429618
+  },
+  "parcel": {
+    "year_built": 1900,
+    "units": 2,
+    "stories": 3,
+    "rooms": 10,
+    "bathrooms": 5,
+    "bedrooms": 4,
+    "lot_area_sqft": 2953,
+    "building_area_sqft": 2616,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 8,
+    "assessor_neighborhood": "Eureka Valley/Dolores Heights",
+    "analysis_neighborhood": "Noe Valley",
+    "property_location_raw": "0000 3676 22ND                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 896467,
+    "assessed_improvement_value": 1064610,
+    "last_sale_date": "2012-11-16"
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Resource Evaluation Response",
+    "yearbuilt": "1900",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201707202530",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2017-07-20",
+      "status_date": "2022-09-09",
+      "estimated_cost": 360000,
+      "revised_cost": 360000,
+      "description": "horizontal addition. remodel (e) 2-unit bldg. 3676-a: add bathroom, relocate kitchen, bedroom & living room. 3676: (n) foyer on 1st fl. additional square footage on 2nd fl. reconfigure kitchen/dining, study & bath. relocate stair to 3rd fl. on 3rd fl: additional bedroom & bath.(n) deck & sq footage",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200811176639",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2008-11-17",
+      "status_date": "2008-12-29",
+      "estimated_cost": 12880,
+      "revised_cost": 12880,
+      "description": "reroofing.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 3,
+    "range": "2008–2019",
+    "shown_on_page": 2,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=22ND&street_type=ST&address_number=3676",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3620019&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3620&lot=019",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3620019",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-12-31-n277",
+      "name": "Daily Pacific Builder, 31 December 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui41946fwdo/page/n277/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-12-31",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to apartments, estimated at $6,000.",
+      "source": "daily-pacific-builder-1946-12-31-n277"
+    }
+  ]
+}

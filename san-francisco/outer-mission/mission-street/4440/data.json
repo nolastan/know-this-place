@@ -1,0 +1,183 @@
+{
+  "address": "4440–4442 Mission Street, San Francisco, CA 94112",
+  "path": "/san-francisco/outer-mission/mission-street/4440/",
+  "apn": "6796001",
+  "block": "6796",
+  "lot": "001",
+  "eas_baseid": "407835",
+  "coordinates": {
+    "lat": 37.726629,
+    "lng": -122.433695
+  },
+  "address_range": "4440–4442",
+  "street_numbers_on_parcel": [
+    "4440",
+    "4442"
+  ],
+  "parcel": {
+    "year_built": 1913,
+    "units": 1,
+    "stories": 2,
+    "rooms": 11,
+    "bathrooms": 2,
+    "lot_area_sqft": 2500,
+    "building_area_sqft": 4000,
+    "use": "Multi-Family Residential",
+    "property_class": "Flat & Store 4 units or less",
+    "construction_type_code": "D",
+    "zoning": "NC-3",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Mission Terrace",
+    "analysis_neighborhood": "Outer Mission",
+    "property_location_raw": "4442 4440 MISSION             ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 614786,
+    "assessed_improvement_value": 384235,
+    "last_sale_date": "1999-10-25"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1913",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202206025468",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-06-02",
+      "status_date": "2024-04-25",
+      "estimated_cost": 50000,
+      "revised_cost": 50000,
+      "description": "repair and replace stairs at rear of building in kind, due to collapse. stairs are at exterior of building. minor exterior lighting for dismantled and installed for repairs. repair/replace in kind.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201710201790",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-10-20",
+      "status_date": "2017-12-11",
+      "estimated_cost": 9500,
+      "revised_cost": 9500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200007155243",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2000-07-15",
+      "status_date": "2001-04-24",
+      "estimated_cost": 1700,
+      "revised_cost": 1700,
+      "description": "repair stucco at rear wall, 300 sq. feet approximately",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9617350",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1996-09-13",
+      "status_date": "1996-10-03",
+      "estimated_cost": 11425,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9515995S",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "1995-09-28",
+      "status_date": "1997-01-06",
+      "estimated_cost": 100000,
+      "description": "vertical addition to existing building",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9514731S",
+      "type": "additions alterations or repairs",
+      "status": "withdrawn",
+      "filed": "1995-09-11",
+      "status_date": "1995-10-25",
+      "estimated_cost": 200000,
+      "description": "add new 3rd floor,4 rms,3 bths,1 kitch,2 patios,rr dck,strs",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9207162",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1992-05-01",
+      "status_date": "1992-05-13",
+      "estimated_cost": 900,
+      "description": "remove approx. 100 feet stucco on front cracked.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8310739",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1983-10-24",
+      "status_date": "1984-02-16",
+      "estimated_cost": 1000,
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8310692",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1983-10-21",
+      "status_date": "1984-02-16",
+      "estimated_cost": 1900,
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=MISSION&street_type=ST&address_number=4440",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6796001&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6796&lot=001",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6796001",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-03-19-n249",
+      "name": "Daily Pacific Builder, 19 March 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1946fwdo/page/n249/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-03-19",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a store, estimated at $13,000. The Swinerton & Walberg Co. was named as contractor. The Shell Drug Co. was listed as owner.",
+      "source": "daily-pacific-builder-1946-03-19-n249"
+    }
+  ]
+}

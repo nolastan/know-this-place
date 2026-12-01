@@ -1,0 +1,148 @@
+{
+  "address": "73 Commonwealth Avenue, San Francisco, CA 94118",
+  "path": "/san-francisco/presidio-heights/commonwealth-avenue/73/",
+  "apn": "1038016",
+  "block": "1038",
+  "lot": "016",
+  "eas_baseid": "293433",
+  "coordinates": {
+    "lat": 37.784556,
+    "lng": -122.456099
+  },
+  "parcel": {
+    "year_built": 1907,
+    "units": 1,
+    "stories": 2,
+    "rooms": 7,
+    "bathrooms": 4,
+    "bedrooms": 3,
+    "lot_area_sqft": 6000,
+    "building_area_sqft": 2582,
+    "lot_depth_ft": 20,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Jordan Park/Laurel Heights",
+    "analysis_neighborhood": "Presidio Heights",
+    "property_location_raw": "0000 0073 COMMONWEALTH        AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1125959,
+    "assessed_improvement_value": 526215,
+    "last_sale_date": "1988-11-01"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "1907",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Jordan Park Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1900–1920",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "200003023293",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2000-03-02",
+      "status_date": "2002-01-15",
+      "estimated_cost": 45000,
+      "revised_cost": 45000,
+      "description": "horizontal addition",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9220441",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1992-11-23",
+      "status_date": "1993-02-02",
+      "estimated_cost": 5000,
+      "description": "repl plmg fixtrs bath-new tile-new elec @ bdrms-ptch & pnt",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9018334",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1990-09-12",
+      "status_date": "1991-08-23",
+      "estimated_cost": 50000,
+      "description": "add bathroom, remodel kitchen & new exterior stairs",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8908111",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1989-05-12",
+      "status_date": "1989-09-29",
+      "estimated_cost": 2360,
+      "description": "increase foundation heights, install light concrete footings",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=COMMONWEALTH&street_type=AVE&address_number=73",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1038016&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1038&lot=016",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1038016",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.45609921545702%2037.78455602400075)%27)",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1907-03-06-n218",
+      "name": "Daily Pacific Builder, 6 March 1907",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1907fwdo/page/n218/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1907-03-06",
+      "kind": "construction",
+      "description": "A building notice was listed for a two-storey frame residence, at a cost of $6,000. J. Leonard was named as architect. The San Francisco & Suburban Home Building Society was listed as owner.",
+      "source": "daily-pacific-builder-1907-03-06-n218"
+    }
+  ],
+  "building": {
+    "architect": "J. Leonard"
+  }
+}

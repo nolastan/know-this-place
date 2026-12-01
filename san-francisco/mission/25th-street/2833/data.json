@@ -1,0 +1,143 @@
+{
+  "address": "2833 25th Street, San Francisco, CA 94110",
+  "path": "/san-francisco/mission/25th-street/2833/",
+  "apn": "4276018",
+  "block": "4276",
+  "lot": "018",
+  "eas_baseid": "371033",
+  "coordinates": {
+    "lat": 37.75111,
+    "lng": -122.406842
+  },
+  "parcel": {
+    "year_built": 1907,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "lot_area_sqft": 4695,
+    "use": "Industrial",
+    "property_class": "Industrial",
+    "construction_type_code": "D",
+    "zoning": "NC-2",
+    "supervisor_district": 9,
+    "assessor_neighborhood": "Inner Mission",
+    "analysis_neighborhood": "Mission",
+    "property_location_raw": "0000 2833 25TH                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 48040,
+    "assessed_improvement_value": 48040
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1907",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202006229002",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2020-06-22",
+      "status_date": "2020-06-25",
+      "estimated_cost": 24000,
+      "revised_cost": 24000,
+      "description": "reroof (over garage only)",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201901100085",
+      "type": "otc alterations permit",
+      "status": "cancelled",
+      "filed": "2019-01-10",
+      "status_date": "2026-01-09",
+      "estimated_cost": 8000,
+      "revised_cost": 0,
+      "description": "replace exterior siding, replace o.h. garage door, replace (2) 3ft.0 inches x 6ft 8 inch exterior doors, replace (e) windows in-kind",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201712146538",
+      "type": "new construction wood frame",
+      "status": "withdrawn",
+      "filed": "2017-12-14",
+      "status_date": "2019-01-10",
+      "estimated_cost": 280000,
+      "description": "to erect a 2-story warehouse & retail, no basement.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201710171505",
+      "type": "demolitions",
+      "status": "withdrawn",
+      "filed": "2017-10-17",
+      "status_date": "2019-01-10",
+      "estimated_cost": 10000,
+      "description": "demolish 2-story warehouse & retail building",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201507151571",
+      "type": "additions alterations or repairs",
+      "status": "withdrawn",
+      "filed": "2015-07-15",
+      "status_date": "2017-11-21",
+      "estimated_cost": 459000,
+      "description": "reconstruction ground floor warehouse and 2nd floor commercial.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 6,
+    "range": "2008–2020",
+    "shown_on_page": 5,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=25TH&street_type=ST&address_number=2833",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=4276018&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=4276&lot=018",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=4276018",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-12-19-n635",
+      "name": "Daily Pacific Builder, 19 December 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n635/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-12-19",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a dog food manufacturing plant, estimated at $1,200. G. A. Berger was named as architect.",
+      "source": "daily-pacific-builder-1945-12-19-n635"
+    }
+  ]
+}

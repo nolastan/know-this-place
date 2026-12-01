@@ -46,9 +46,11 @@ and the upper reaches of Grant Avenue, which was formerly Dupont Street.
 - [North Point Street](north-point-street/) — 1 building, built 1958.
 - [Nottingham Place](nottingham-place/) — 4 buildings, built 1907–1912; 4 in the Jackson Square Historic District Extension.
 - [Osgood Place](osgood-place/) — 3 buildings, built 1900–1912; 3 in the Jackson Square Historic District Extension.
+- [Pacific Avenue](pacific-avenue/) — 1 building, built 1906; 1 in the Jackson Square Historic District.
 - [Pfeiffer Street](pfeiffer-street/) — 1 building, built 1956.
 - [Pollard Place](pollard-place/) — 1 building, built 1910.
 - [Powell Street](powell-street/) — 1 building, built 1906.
+- [Prescott Court](prescott-court/) — 1 building, built 1907; 1 in the Southeast Telegraph Hill Historic District.
 - [Romolo Place](romolo-place/) — 1 building, built 1912.
 - [Ross Alley](ross-alley/) — 1 building, built 1906; 1 in the Chinatown Historic District.
 - [Sansome Street](sansome-street/) — 2 buildings, built 1922–1983; 2 in the Jackson Square Historic District Extension.

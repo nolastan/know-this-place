@@ -1,0 +1,113 @@
+{
+  "address": "1247 41st Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/41st-avenue/1247/",
+  "apn": "1709007B",
+  "block": "1709",
+  "lot": "007B",
+  "eas_baseid": "314483",
+  "coordinates": {
+    "lat": 37.763474,
+    "lng": -122.501095
+  },
+  "parcel": {
+    "year_built": 1947,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "lot_area_sqft": 3048,
+    "building_area_sqft": 2400,
+    "lot_depth_ft": 20,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Outer Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "1249 1247 41ST                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 725369,
+    "assessed_improvement_value": 310867,
+    "last_sale_date": "2011-08-26"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1947",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202204152352",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2022-04-15",
+      "status_date": "2022-04-15",
+      "estimated_cost": 1,
+      "revised_cost": 2898,
+      "description": "revision to permit 202204011436: revised contract $38,146 (+2,898 of original $35,248.00); revised window count: (15); (11) non-street facing side (n) vinyl (previously 12); (4) street facing side (n) aluminum clad over wood; retrofit - in kind - u factor , 0.030",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202204011436",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-04-01",
+      "status_date": "2023-01-19",
+      "estimated_cost": 35248,
+      "revised_cost": 35248,
+      "description": "replace 4 street facing windows with alum-clad over wood. retrofit in-kind. 12 windows replaced with vinyl not street facing. u-factor 0.30 or better.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=41ST&street_type=AVE&address_number=1247",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1709007B&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1709&lot=007B",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1709007B",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1947-01-31-n69",
+      "name": "Daily Pacific Builder, 31 January 1947",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1947fwdo/page/n69/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1947-01-31",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of flats, one of three in the same application, estimated at $9,000 each. The MacArthur Building Co. was named as contractor.",
+      "source": "daily-pacific-builder-1947-01-31-n69"
+    }
+  ],
+  "building": {
+    "builder": "MacArthur Building Co."
+  }
+}

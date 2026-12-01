@@ -1,0 +1,145 @@
+{
+  "address": "1871 40th Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/40th-avenue/1871/",
+  "apn": "2077018",
+  "block": "2077",
+  "lot": "018",
+  "eas_baseid": "327954",
+  "coordinates": {
+    "lat": 37.751923,
+    "lng": -122.499209
+  },
+  "parcel": {
+    "year_built": 1946,
+    "units": 1,
+    "stories": 1,
+    "rooms": 5,
+    "bathrooms": 1,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 1150,
+    "lot_depth_ft": 20,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Outer Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "0000 1871 40TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 214743,
+    "assessed_improvement_value": 160071
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1946",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202504295467",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-04-29",
+      "status_date": "2025-05-14",
+      "estimated_cost": 8000,
+      "revised_cost": 8000,
+      "description": "re-roofing with hot work.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200910138816",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2009-10-13",
+      "status_date": "2009-10-29",
+      "estimated_cost": 1600,
+      "revised_cost": 1600,
+      "description": "in the front wall change the stucco(size is 2\"x5\") another one is 3\"x5\"",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9013163",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1990-07-05",
+      "status_date": "1990-08-06",
+      "estimated_cost": 2800,
+      "description": "reroof",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8703528",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1987-03-18",
+      "status_date": "1987-06-01",
+      "estimated_cost": 5300,
+      "description": "make family room in basement w/ half bath.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=40TH&street_type=AVE&address_number=1871",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2077018&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2077&lot=018",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=2077018",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-04-30-n106",
+      "name": "Daily Pacific Builder, 30 April 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui41946fwdo/page/n106/mode/1up",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-05-13-n148",
+      "name": "Daily Pacific Builder, 13 May 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui41946fwdo/page/n148/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-04-30",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling, one of four in the same application, estimated at $5,750 each. C. T. Lindsay, Inc. was named as contractor.",
+      "source": "daily-pacific-builder-1946-04-30-n106"
+    },
+    {
+      "date": "1946-05-13",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling, one of three in the same application, estimated at $4,000 each. The MacArthur Building Co. was named as contractor.",
+      "source": "daily-pacific-builder-1946-05-13-n148"
+    }
+  ],
+  "building": {
+    "builder": "C. T. Lindsay, Inc."
+  }
+}

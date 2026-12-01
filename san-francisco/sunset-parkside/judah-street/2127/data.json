@@ -1,0 +1,115 @@
+{
+  "address": "2127–2129 Judah Street, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/judah-street/2127/",
+  "apn": "1827039",
+  "block": "1827",
+  "lot": "039",
+  "eas_baseid": "449255",
+  "coordinates": {
+    "lat": 37.7611,
+    "lng": -122.485014
+  },
+  "address_range": "2127–2129",
+  "street_numbers_on_parcel": [
+    "2127",
+    "2129"
+  ],
+  "parcel": {
+    "year_built": 1946,
+    "units": 2,
+    "stories": 2,
+    "rooms": 12,
+    "bathrooms": 3,
+    "lot_area_sqft": 2500,
+    "building_area_sqft": 2734,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-3",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Central Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "2129 2127 JUDAH               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 468318,
+    "assessed_improvement_value": 551794,
+    "last_sale_date": "1998-08-19"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1946",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "9915424",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1999-07-28",
+      "status_date": "1999-10-05",
+      "estimated_cost": 9000,
+      "description": "add new bedrm,fam rm & bathrm on grnd flr",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8312200",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1983-12-01",
+      "status_date": "1984-02-15",
+      "estimated_cost": 890,
+      "description": "installation of 2 aluminum window",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=JUDAH&street_type=ST&address_number=2127",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1827039&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1827&lot=039",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1827039",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-03-05-n201",
+      "name": "Daily Pacific Builder, 5 March 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1946fwdo/page/n201/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-03-05",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of flats, one of thirteen in the same application, estimated at $10,000 each. Henry Doelger Builder, Inc. was named as contractor.",
+      "source": "daily-pacific-builder-1946-03-05-n201"
+    }
+  ],
+  "building": {
+    "builder": "Henry Doelger Builder, Inc."
+  }
+}

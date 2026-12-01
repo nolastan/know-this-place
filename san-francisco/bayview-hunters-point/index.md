@@ -8,6 +8,7 @@ San Francisco's south-eastern quarter, settled from the 1860s as the industrial 
 - [Amador Street](amador-street/) — 1 building, built 1941.
 - [Arelious Walker Drive](arelious-walker-drive/) — 1 building, built 2017.
 - [Armstrong Avenue](armstrong-avenue/) — 1 building, built 1925.
+- [Augusta Street](augusta-street/) — 1 building, built 1947.
 - [Bay Shore Boulevard](bay-shore-boulevard/) — 1 building, built 1927.
 - [Bishop Street](bishop-street/) — 1 building, built 1922.
 - [Boutwell Street](boutwell-street/) — 1 building, built 1924.
@@ -26,6 +27,7 @@ San Francisco's south-eastern quarter, settled from the 1860s as the industrial 
 - [Egbert Avenue](egbert-avenue/) — 2 buildings, built 1900–1910.
 - [Elmira Street](elmira-street/) — 1 building, built 1950.
 - [Evans Avenue](evans-avenue/) — 1 building, built 1978.
+- [Fairfax Avenue](fairfax-avenue/) — 1 building, built 1900.
 - [Fitzgerald Avenue](fitzgerald-avenue/) — 1 building, built 1962.
 - [Gilman Avenue](gilman-avenue/) — 1 building, built 1925.
 - [Goettingen Street](goettingen-street/) — 1 building, built 1907.
@@ -70,6 +72,7 @@ San Francisco's south-eastern quarter, settled from the 1860s as the industrial 
 - [Rankin Street](rankin-street/) — 1 building, built 1962.
 - [Revere Avenue](revere-avenue/) — 1 building, built 1900.
 - [Rickard Street](rickard-street/) — 1 building.
+- [Salinas Avenue](salinas-avenue/) — 4 buildings, built 1945–1946.
 - [San Bruno Avenue](san-bruno-avenue/) — 1 building, built 1906.
 - [Scotia Avenue](scotia-avenue/) — 1 building, built 1945.
 - [Selby Street](selby-street/) — 1 building, built 1951.
@@ -86,6 +89,7 @@ San Francisco's south-eastern quarter, settled from the 1860s as the industrial 
 - [Waterville Street](waterville-street/) — 1 building, built 1939.
 - [Wheat Street](wheat-street/) — 1 building, built 1927.
 - [Whitney Young Circle](whitney-young-circle/) — 1 building.
+- [Williams Avenue](williams-avenue/) — 1 building, built 1946.
 - [Yosemite Avenue](yosemite-avenue/) — 1 building, built 1915.
 
 ## Parks and public spaces

@@ -1,0 +1,125 @@
+{
+  "address": "1670 31st Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/31st-avenue/1670/",
+  "apn": "1913026",
+  "block": "1913",
+  "lot": "026",
+  "eas_baseid": "323450",
+  "coordinates": {
+    "lat": 37.756112,
+    "lng": -122.489169
+  },
+  "parcel": {
+    "year_built": 1945,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 3,
+    "bedrooms": 4,
+    "lot_area_sqft": 2996,
+    "building_area_sqft": 1722,
+    "basement_area_sqft": 352,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Central Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "0000 1670 31ST                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1110000,
+    "assessed_improvement_value": 740000,
+    "last_sale_date": "2021-08-17"
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1945",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202112285093",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2021-12-28",
+      "status_date": "2022-10-24",
+      "estimated_cost": 50000,
+      "revised_cost": 61696,
+      "description": "remodel (e) bathroom/closet into 2 bathrooms, (e) kitchen, provide egress hall and storage at (e) ground level. remove interior stair.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201601157222",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2016-01-15",
+      "status_date": "2016-01-15",
+      "estimated_cost": 13500,
+      "revised_cost": 13500,
+      "description": "re-roofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9012126",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1990-06-20",
+      "status_date": "1990-08-13",
+      "estimated_cost": 6220,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=31ST&street_type=AVE&address_number=1670",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1913026&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1913&lot=026",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1913026",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-05-23-n6",
+      "name": "Daily Pacific Builder, 23 May 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n6/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-05-23",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling, estimated at $6,100. V. Buckley was named as architect and Andrew Pillon as contractor.",
+      "source": "daily-pacific-builder-1945-05-23-n6"
+    }
+  ],
+  "building": {
+    "architect": "V. Buckley",
+    "builder": "Andrew Pillon"
+  }
+}

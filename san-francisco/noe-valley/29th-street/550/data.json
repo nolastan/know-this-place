@@ -1,0 +1,108 @@
+{
+  "address": "550 29th Street, San Francisco, CA 94131",
+  "path": "/san-francisco/noe-valley/29th-street/550/",
+  "apn": "6621015",
+  "block": "6621",
+  "lot": "015",
+  "eas_baseid": "404143",
+  "coordinates": {
+    "lat": 37.743604,
+    "lng": -122.432275
+  },
+  "parcel": {
+    "year_built": 1947,
+    "units": 2,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 2,
+    "lot_area_sqft": 2848,
+    "building_area_sqft": 2050,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 8,
+    "assessor_neighborhood": "Noe Valley",
+    "analysis_neighborhood": "Noe Valley",
+    "property_location_raw": "0552 0550 29TH                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 656740,
+    "assessed_improvement_value": 564798
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1947",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202402226356",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-02-22",
+      "status_date": "2024-03-04",
+      "estimated_cost": 7000,
+      "revised_cost": 7000,
+      "description": "repair to back stair under 50%. repair in kind.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201905302031",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2019-05-30",
+      "status_date": "2019-05-30",
+      "estimated_cost": 9500,
+      "revised_cost": 9500,
+      "description": "reroofing. tear off roofing, install app-t base sheets, install composition shingles. min 1/4 to 12 slope",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=29TH&street_type=ST&address_number=550",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6621015&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6621&lot=015",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6621015",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1947-05-09-n390",
+      "name": "Daily Pacific Builder, 9 May 1947",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1947fwdo/page/n390/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1947-05-09",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of flats, estimated at $11,000.",
+      "source": "daily-pacific-builder-1947-05-09-n390"
+    }
+  ]
+}

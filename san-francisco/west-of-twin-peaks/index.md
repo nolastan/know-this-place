@@ -17,6 +17,7 @@ The city's West of Twin Peaks analysis neighborhood, the residence parks and tra
 - [Allston Way](allston-way/) — 1 building, built 1916.
 - [Aptos Avenue](aptos-avenue/) — 3 buildings, built 1927; 3 in the Balboa Terrace Historic District.
 - [Bella Vista Way](bella-vista-way/) — 2 buildings, built 1941–1959.
+- [Bosworth Street](bosworth-street/) — 1 building, built 1946.
 - [Brentwood Avenue](brentwood-avenue/) — 1 building, built 1938.
 - [Burlwood Drive](burlwood-drive/) — 1 building, built 1979.
 - [Casitas Avenue](casitas-avenue/) — 1 building, built 1953.
@@ -31,6 +32,7 @@ The city's West of Twin Peaks analysis neighborhood, the residence parks and tra
 - [Dalewood Way](dalewood-way/) — 1 building, built 1967.
 - [Darien Way](darien-way/) — 1 building; 1 in the Balboa Terrace Historic District.
 - [Del Vale Avenue](del-vale-avenue/) — 1 building, built 1946.
+- [Detroit Street](detroit-street/) — 1 building, built 1946.
 - [Dewey Boulevard](dewey-boulevard/) — 1 building, built 1921; 1 in the Forest Hill Historic District.
 - [Dorantes Avenue](dorantes-avenue/) — 2 buildings, built 1927–1987; 2 in the Forest Hill Historic District.
 - [Eastwood Drive](eastwood-drive/) — 1 building, built 1919.

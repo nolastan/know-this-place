@@ -1,0 +1,133 @@
+{
+  "address": "224 Sweeny Street, San Francisco, CA 94134",
+  "path": "/san-francisco/portola/sweeny-street/224/",
+  "apn": "5859006",
+  "block": "5859",
+  "lot": "006",
+  "eas_baseid": "385071",
+  "coordinates": {
+    "lat": 37.732541,
+    "lng": -122.409959
+  },
+  "parcel": {
+    "year_built": 1946,
+    "units": 1,
+    "stories": 1,
+    "rooms": 7,
+    "bathrooms": 2,
+    "bedrooms": 4,
+    "lot_area_sqft": 1873,
+    "building_area_sqft": 1634,
+    "basement_area_sqft": 484,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "WOO",
+    "zoning": "RH-1",
+    "supervisor_district": 9,
+    "assessor_neighborhood": "Portola",
+    "analysis_neighborhood": "Portola",
+    "property_location_raw": "0000 0224 SWEENY              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 771779,
+    "assessed_improvement_value": 330750,
+    "last_sale_date": "2017-01-23"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1946",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200103265190",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2001-03-26",
+      "status_date": "2001-05-22",
+      "estimated_cost": 12000,
+      "revised_cost": 12000,
+      "description": "construct (1) bath room, (1) storage room & (2) bed room at garage floor.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9508341",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1995-06-05",
+      "status_date": "1995-06-07",
+      "estimated_cost": 4600,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8708200",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1987-06-12",
+      "status_date": "1987-09-29",
+      "estimated_cost": 330,
+      "description": "installation of aluminum windows.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8706623",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1987-05-18",
+      "status_date": "1987-06-11",
+      "estimated_cost": 3064,
+      "description": "vinyl siding (alside) to rear of bldg wall",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SWEENY&street_type=ST&address_number=224",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=5859006&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=5859&lot=006",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=5859006",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1946-04-24-n86",
+      "name": "Daily Pacific Builder, 24 April 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui41946fwdo/page/n86/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-04-24",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling, one of four in the same application, estimated at $5,600 each. De Martini & Igaz were named as architects.",
+      "source": "daily-pacific-builder-1946-04-24-n86"
+    }
+  ],
+  "building": {
+    "architect": "De Martini & Igaz"
+  }
+}

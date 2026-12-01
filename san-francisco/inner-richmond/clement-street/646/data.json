@@ -1,0 +1,113 @@
+{
+  "address": "646 Clement Street, San Francisco, CA 94118",
+  "path": "/san-francisco/inner-richmond/clement-street/646/",
+  "apn": "1426025",
+  "block": "1426",
+  "lot": "025",
+  "eas_baseid": "303423",
+  "coordinates": {
+    "lat": 37.783129,
+    "lng": -122.466317
+  },
+  "parcel": {
+    "year_built": 1900,
+    "units": 2,
+    "stories": 2,
+    "rooms": 7,
+    "bathrooms": 2,
+    "lot_area_sqft": 2988,
+    "building_area_sqft": 3328,
+    "use": "Multi-Family Residential",
+    "property_class": "Flat & Store 4 units or less",
+    "construction_type_code": "D",
+    "zoning": "INCLEM",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Inner Richmond",
+    "analysis_neighborhood": "Inner Richmond",
+    "property_location_raw": "0648 0646 CLEMENT             ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 110404,
+    "assessed_improvement_value": 29309
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1900",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201910013232",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-10-01",
+      "status_date": "2020-01-27",
+      "estimated_cost": 3000,
+      "revised_cost": 3000,
+      "description": "accessible business entrace program per oridinace 51-16. barrier removel and to provide power door operator on both sides of (e) entrance.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8801129",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1988-01-29",
+      "status_date": "1988-07-08",
+      "estimated_cost": 30000,
+      "description": "dental office remodeling",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 4,
+    "range": "1988–2019",
+    "shown_on_page": 2,
+    "note": "2 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=CLEMENT&street_type=ST&address_number=646",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1426025&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1426&lot=025",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1426025",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "id": "daily-pacific-builder-1945-09-26-n371",
+      "name": "Daily Pacific Builder, 26 September 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n371/mode/1up",
+      "retrieved": "2026-11-27"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-09-26",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a store, estimated at $5,000.",
+      "source": "daily-pacific-builder-1945-09-26-n371"
+    }
+  ]
+}
