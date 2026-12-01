@@ -181,7 +181,7 @@ sit in — the three it touched most, and how many in all.
 | `daily-pacific-builder/1908-jul-aug.json` | 817 | 1.4 MB | 1908 | 133 | 133 | `mission`, `chinatown`, `financial-district` +21 |
 | `daily-pacific-builder/1908-jun-jul.json` | 641 | 1.1 MB | 1908 | 82 | 82 | `mission`, `russian-hill`, `chinatown` +18 |
 | `daily-pacific-builder/1908-may-jun.json` | 789 | 1.4 MB | 1908 | 94 | 94 | `mission`, `inner-richmond`, `inner-sunset` +17 |
-| `daily-pacific-builder/1908-oct.json` | 218 | 364 KB | 1908 | 36 | 36 | `inner-richmond`, `nob-hill`, `mission` +12 |
+| `daily-pacific-builder/1908-oct.json` | 218 | 363 KB | 1908 | 36 | 36 | `inner-richmond`, `nob-hill`, `mission` +12 |
 | `daily-pacific-builder/1908-sep-oct.json` | 231 | 383 KB | 1908 | 39 | 39 | `mission`, `russian-hill`, `western-addition` +15 |
 | `daily-pacific-builder/1908-sep.json` | 413 | 698 KB | 1908 | 79 | 79 | `inner-richmond`, `mission`, `financial-district` +19 |
 | `daily-pacific-builder/1945-may-dec.json` | 1,871 | 3.3 MB | 1945 | 329 | 329 | `mission`, `sunset-parkside`, `south-of-market` +34 |
