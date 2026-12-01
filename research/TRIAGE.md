@@ -221,6 +221,18 @@ the creator field. None is worth a run, for the reasons given:
   (federal land, no page); the EIRs already in `sf-environmental-review`;
   citizen, travel, housing-inventory and health surveys. Candidate list in
   `research/corpora/sfpl-sweep/candidates.tsv`.
+  Second look, 2026-12-01: taken up the 1953 first edition of the art survey
+  and two WPA *Theatre Research* volumes (12, 15); passed over the Golden Gate
+  Park master plan's historical element (1993, `goldengateparkma1993baba`:
+  a five-page overview and a bibliography), the 1974 Fisherman's Wharf
+  committee report and the 2013 Japantown JCHESS (two and six street
+  addresses in 280 and 260 KB), and the 1917 Public Library dedication
+  booklet (its facts already on 200 Larkin).
+- **Environmental Design Archives project indexes** (UC Berkeley), checked
+  2026-12-01. The indexes inside the EDA finding aids give a project's city,
+  year and type, not a street address, and most entries are named for the
+  client, which rule 3 keeps off a page. Worse, `oac.cdlib.org` answers this
+  container with CloudFront 403/429, even to a browser. Not a target.
 - **Survey of the fire houses of San Francisco**, H. C. Vensano, 1951
   (`surveyoffirehous1951vens`). It is an engineering survey that dates each
   of the 56 houses then standing, but it names no architects. Its table
