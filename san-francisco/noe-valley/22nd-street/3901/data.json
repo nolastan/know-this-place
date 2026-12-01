@@ -1,0 +1,151 @@
+{
+  "address": "3901–3903 22nd Street, San Francisco, CA 94114",
+  "path": "/san-francisco/noe-valley/22nd-street/3901/",
+  "apn": "2771001",
+  "block": "2771",
+  "lot": "001",
+  "eas_baseid": "345938",
+  "coordinates": {
+    "lat": 37.754322,
+    "lng": -122.434571
+  },
+  "address_range": "3901–3903",
+  "street_numbers_on_parcel": [
+    "3901",
+    "3903"
+  ],
+  "parcel": {
+    "year_built": 1908,
+    "units": 4,
+    "stories": 2,
+    "rooms": 16,
+    "bathrooms": 4,
+    "lot_area_sqft": 1603,
+    "building_area_sqft": 3192,
+    "use": "Multi-Family Residential",
+    "property_class": "Apartment 4 units or less",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 8,
+    "assessor_neighborhood": "Noe Valley",
+    "analysis_neighborhood": "Noe Valley",
+    "property_location_raw": "0000 3901 22ND                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 53107,
+    "assessed_improvement_value": 65348
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "Historic Survey Result and 45 years or older",
+    "yearbuilt": "1908",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200610276208",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2006-10-27",
+      "status_date": "2007-03-07",
+      "estimated_cost": 38100,
+      "revised_cost": 38100,
+      "description": "install 40 replacement windows, visible from street.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9025501",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1990-12-13",
+      "status_date": "1991-04-30",
+      "estimated_cost": 1000,
+      "description": "comply w/abatement complaint #247499, case #904-173",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8913493",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "1989-07-27",
+      "status_date": "1990-03-29",
+      "estimated_cost": 1000,
+      "description": "code work- to be determined",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8210431",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1982-12-22",
+      "status_date": "1983-03-04",
+      "estimated_cost": 20000,
+      "description": "to comply with complaint",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8202467",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "1982-03-31",
+      "status_date": "1983-01-17",
+      "estimated_cost": 8000,
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 9,
+    "range": "1982–2019",
+    "shown_on_page": 5,
+    "note": "4 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=22ND&street_type=ST&address_number=3901",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2771001&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2771&lot=001",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=2771001",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1908-08-08-n340",
+      "name": "Daily Pacific Builder, 8 August 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui51908fwdo/page/n340/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1908-08-07",
+      "kind": "building contract",
+      "description": "A building contract was reported for a two-storey frame building of tenements, at $14,785. C. M. Rousseau was named as architect and W. Linden as contractor.",
+      "source": "daily-pacific-builder-1908-08-08-n340"
+    }
+  ],
+  "building": {
+    "architect": "C. M. Rousseau",
+    "builder": "W. Linden"
+  }
+}

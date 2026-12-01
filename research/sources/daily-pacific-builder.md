@@ -6,7 +6,7 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 16 July 1908 (two volumes): 415 facts on 384 pages (148 seeded), 175 held. Unread: 16 July – 31 August 1908, the September–December 1908 volume, 1910, and 1911–1912. See the `Verified:` lines.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held. Unread: the September–December 1908 volume, 1910, and 1911–1912. See the `Verified:` lines.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
 > - **Claimed:** nothing at present; the 1908–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
@@ -184,3 +184,25 @@
   Albert Pissis, 3243–3245 and 3298–3300 the California Academy of
   Sciences with L. P. Hobart, 3351 the Palace Hotel with Trowbridge &
   Livingston, 3472 the Royal Insurance building with Howells & Stokes.)
+- **Coverage, mid-July to late August 1908** (`dailypacificbui51908fwdo`,
+  issues of 17 July – 27 August 1908, contracts 3510–4332, the end of this
+  volume's film; leaf 409 is torn and leaf 413 is blank): 819 rows read the
+  same way. From leaf 369 the front pages fall one leaf later. The 13 August
+  contracts (4071–4107) are printed only in the table of 19 August, and
+  4284–4292 only in that of 27 August; rows 4138–4160 are printed very
+  faintly and were read from enhanced crops, with costs and names left out
+  where they could not be read with confidence. Two rows whose work is not
+  printed were left out. Placed, graded and published as before: 131 facts
+  on 118 pages, 41 of them seeded, 36 held; 14 dropped as already on the
+  page from another source. Two Building and Engineering News facts held for
+  1474 Washington and 650 Broderick were read against their page images and
+  taken up (the 1928 contractor, at the owner's address, was cut). Unread:
+  the September–December volume (`dailypacificbui91908fwdo`), 1910 and
+  1911–1912.
+- **Verified:** 2026-12-01 (July–August 1908: read 819 rows, resolved 131,
+  published 131 on 118 pages; pairing on shifted leaves checked at rows
+  whose owner, architect and trade agree, e.g. 3793–3807 the Emporium with
+  Lansburgh & Joseph, 3856–3864 the Western Methodist Book Concern with
+  Meyers & Ward, 4091–4103 the two churches of the Roman Catholic
+  Archbishop with Welsh & Carey, 4301 H. Geilfuss & Son on Main Street as
+  3865.)
