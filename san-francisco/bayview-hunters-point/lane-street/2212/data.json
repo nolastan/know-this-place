@@ -1,0 +1,150 @@
+{
+  "address": "2212 Lane Street, San Francisco, CA 94124",
+  "path": "/san-francisco/bayview-hunters-point/lane-street/2212/",
+  "apn": "5414030",
+  "block": "5414",
+  "lot": "030",
+  "eas_baseid": "378299",
+  "coordinates": {
+    "lat": 37.728409,
+    "lng": -122.393442
+  },
+  "parcel": {
+    "year_built": 1934,
+    "stories": 1,
+    "bathrooms": 2,
+    "lot_area_sqft": 5000,
+    "building_area_sqft": 1800,
+    "lot_frontage_ft": 50,
+    "use": "Commercial Misc",
+    "property_class": "Churches,Convents,Rectories",
+    "construction_type_code": "NA",
+    "zoning": "M1",
+    "supervisor_district": 10,
+    "assessor_neighborhood": "Bayview",
+    "analysis_neighborhood": "Bayview Hunters Point",
+    "property_location_raw": "2214 2212 LANE                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 772651,
+    "assessed_improvement_value": 308727,
+    "last_sale_date": "2009-05-13"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1934",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202601284737",
+      "type": "otc alterations permit",
+      "status": "filed",
+      "filed": "2026-01-28",
+      "status_date": "2026-01-28",
+      "revised_cost": 0,
+      "description": "renewal",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201802060508",
+      "type": "new construction wood frame",
+      "status": "expired",
+      "filed": "2018-02-06",
+      "status_date": "2026-02-12",
+      "estimated_cost": 7000,
+      "revised_cost": 51000,
+      "description": "(rear building) to erect 1 story, no basement, type v-a, storage building. ** maher: n/a **",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201302119962",
+      "type": "sign - erect",
+      "status": "complete",
+      "filed": "2013-02-11",
+      "status_date": "2013-06-24",
+      "estimated_cost": 4000,
+      "revised_cost": 4000,
+      "description": "installation of 1 wall mount sign on bldg face.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201205089988",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2012-05-08",
+      "status_date": "2012-09-20",
+      "estimated_cost": 1,
+      "revised_cost": 5000,
+      "description": "revision to app#200908064273 per final inspection. windows on floor plan a2.1 extg elevations a3.2",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200908064273",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2009-08-06",
+      "status_date": "2012-09-20",
+      "estimated_cost": 50000,
+      "revised_cost": 120000,
+      "description": "interior remodel: addition of h/c compliant w.c, two offices, kitchen remodel; changing use from commercial retail to assembly (church); exterior remodel: new windows to match existing, new storefront.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9101059",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1991-01-23",
+      "status_date": "1991-01-25",
+      "estimated_cost": 2500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=LANE&street_type=ST&address_number=2212",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=5414030&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=5414&lot=030",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=5414030",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "organized-labor-1933-07-22",
+      "name": "Organized Labor, 22 July 1933",
+      "label": "Organized Labor, weekly of the San Francisco Building and Construction Trades Council: its list of San Francisco County building contracts (Labor Archives and Research Center, San Francisco State University; Internet Archive)",
+      "query": "https://archive.org/details/csfst_009033",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1933-07",
+      "kind": "construction",
+      "description": "A building contract was listed for a one-storey frame building of stores, at $1,500. D. Delucchi & Son was named as contractor.",
+      "source": "organized-labor-1933-07-22"
+    }
+  ]
+}

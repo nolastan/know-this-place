@@ -1,0 +1,129 @@
+{
+  "address": "1825–1827 Chestnut Street, San Francisco, CA 94123",
+  "path": "/san-francisco/marina/chestnut-street/1825/",
+  "apn": "0493001E",
+  "block": "0493",
+  "lot": "001E",
+  "eas_baseid": "469858",
+  "coordinates": {
+    "lat": 37.800923,
+    "lng": -122.433357
+  },
+  "address_range": "1825–1827",
+  "street_numbers_on_parcel": [
+    "1825",
+    "1827"
+  ],
+  "parcel": {
+    "year_built": 1937,
+    "units": 3,
+    "stories": 2,
+    "rooms": 14,
+    "bathrooms": 3,
+    "lot_area_sqft": 2996,
+    "building_area_sqft": 4175,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-3",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Marina",
+    "analysis_neighborhood": "Marina",
+    "property_location_raw": "1827 1825 CHESTNUT            ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 453585,
+    "assessed_improvement_value": 901814
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1937",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201401025479",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-01-02",
+      "status_date": "2014-02-03",
+      "estimated_cost": 13990,
+      "revised_cost": 13990,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200510145587",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2005-10-14",
+      "status_date": "2005-12-14",
+      "estimated_cost": 6000,
+      "revised_cost": 6000,
+      "description": "remove existing side stairs way. rebuild in-kind.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9205278",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1992-04-03",
+      "status_date": "1992-10-22",
+      "estimated_cost": 6500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 4,
+    "range": "1992–2017",
+    "shown_on_page": 3,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=CHESTNUT&street_type=ST&address_number=1825",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0493001E&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0493&lot=001E",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0493001E",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "organized-labor-1937-11-20",
+      "name": "Organized Labor, 20 November 1937",
+      "label": "Organized Labor, weekly of the San Francisco Building and Construction Trades Council: its list of San Francisco County building contracts (Labor Archives and Research Center, San Francisco State University; Internet Archive)",
+      "query": "https://archive.org/details/csfst_009259",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1937-11",
+      "kind": "construction",
+      "description": "A building contract was listed for a two-storey and basement frame building of flats, at $8,000.",
+      "source": "organized-labor-1937-11-20"
+    }
+  ]
+}

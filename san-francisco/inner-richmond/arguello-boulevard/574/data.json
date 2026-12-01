@@ -1,0 +1,135 @@
+{
+  "address": "574–576 Arguello Boulevard, San Francisco, CA 94118",
+  "path": "/san-francisco/inner-richmond/arguello-boulevard/574/",
+  "apn": "1131012",
+  "block": "1131",
+  "lot": "012",
+  "eas_baseid": "295287",
+  "coordinates": {
+    "lat": 37.779873,
+    "lng": -122.45843
+  },
+  "address_range": "574–576",
+  "street_numbers_on_parcel": [
+    "574",
+    "576"
+  ],
+  "parcel": {
+    "year_built": 1938,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "bedrooms": 4,
+    "lot_area_sqft": 2596,
+    "building_area_sqft": 3240,
+    "basement_area_sqft": 1550,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Lone Mountain",
+    "analysis_neighborhood": "Lone Mountain/USF",
+    "property_location_raw": "0576 0574 ARGUELLO            BL0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1231755,
+    "assessed_improvement_value": 527886,
+    "last_sale_date": "2024-07-11"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1938",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200307300802",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2003-07-30",
+      "status_date": "2003-08-28",
+      "estimated_cost": 1200,
+      "revised_cost": 1200,
+      "description": "correct violation #200342445 as per inspector's specifications.includes replacing damaged post @",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9616423",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1996-09-03",
+      "status_date": "1997-10-20",
+      "estimated_cost": 5500,
+      "description": "install tile in shower, install new cabinet, remodel bathrm",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9616102",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1996-08-28",
+      "status_date": "1997-07-30",
+      "estimated_cost": 5400,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8809439",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1988-07-19",
+      "status_date": "1988-08-16",
+      "estimated_cost": 2240,
+      "description": "install 4 aluminum windows in existing frames",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=ARGUELLO&street_type=BLVD&address_number=574",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1131012&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1131&lot=012",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1131012",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "organized-labor-1938-01-22",
+      "name": "Organized Labor, 22 January 1938",
+      "label": "Organized Labor, weekly of the San Francisco Building and Construction Trades Council: its list of San Francisco County building contracts (Labor Archives and Research Center, San Francisco State University; Internet Archive)",
+      "query": "https://archive.org/details/csfst_009268",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1938-01",
+      "kind": "construction",
+      "description": "A building contract was listed for a two-storey and basement frame building of flats, at $9,000. Heyman Bros. was named as owner.",
+      "source": "organized-labor-1938-01-22"
+    }
+  ]
+}

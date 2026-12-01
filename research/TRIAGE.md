@@ -250,6 +250,10 @@ the creator field. None is worth a run, for the reasons given:
 - **SFPL real property reports** (city department property valuations),
   passed over 2026-12-01: department-by-department valuations of city
   holdings, with no dates built, architects or building news.
+- **Labor Clarion** (1906-1947, SF Labor Council weekly; Internet Archive
+  `csfst_*`, 2,133 issues), sampled 2026-12-01, one issue every five years:
+  labour news and union notices, no building news. Its sibling *Organized
+  Labor* carries the contract lists (`organized-labor`).
 - **Survey of the fire houses of San Francisco**, H. C. Vensano, 1951
   (`surveyoffirehous1951vens`). It is an engineering survey that dates each
   of the 56 houses then standing, but it names no architects. Its table

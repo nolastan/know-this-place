@@ -1,0 +1,119 @@
+{
+  "address": "300 Moraga Street, San Francisco, CA 94122",
+  "path": "/san-francisco/inner-sunset/moraga-street/300/",
+  "apn": "1934016",
+  "block": "1934",
+  "lot": "016",
+  "eas_baseid": "324367",
+  "coordinates": {
+    "lat": 37.756824,
+    "lng": -122.465976
+  },
+  "parcel": {
+    "year_built": 1933,
+    "units": 1,
+    "stories": 1,
+    "rooms": 2,
+    "bathrooms": 1,
+    "lot_area_sqft": 2750,
+    "building_area_sqft": 2015,
+    "use": "Commercial Retail",
+    "property_class": "Commercial Stores",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "Inner Sunset",
+    "analysis_neighborhood": "Inner Sunset",
+    "property_location_raw": "0000 0300 MORAGA              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 779987,
+    "assessed_improvement_value": 519991,
+    "last_sale_date": "2022-04-11"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1933",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202603308518",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2026-03-30",
+      "status_date": "2026-07-10",
+      "estimated_cost": 21500,
+      "revised_cost": 21500,
+      "description": "car hit right side of garage door on building. tear out stucco and re-frame in kind with new framing. 3/4\" shear ply on exterior of framing and stucco to match existing. new drywall and tape to match smooth finish.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200410207296",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2004-10-20",
+      "status_date": "2006-08-04",
+      "estimated_cost": 8400,
+      "revised_cost": 8400,
+      "description": "reroofing.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9416308",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1994-10-06",
+      "status_date": "1995-04-06",
+      "estimated_cost": 5700,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=MORAGA&street_type=ST&address_number=300",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1934016&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1934&lot=016",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1934016",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "organized-labor-1933-04-15",
+      "name": "Organized Labor, 15 April 1933",
+      "label": "Organized Labor, weekly of the San Francisco Building and Construction Trades Council: its list of San Francisco County building contracts (Labor Archives and Research Center, San Francisco State University; Internet Archive)",
+      "query": "https://archive.org/details/csfst_009019",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1933-04",
+      "kind": "construction",
+      "description": "A building contract was listed for a one-storey and basement frame store, at $3,750.",
+      "source": "organized-labor-1933-04-15"
+    }
+  ]
+}
