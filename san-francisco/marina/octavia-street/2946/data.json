@@ -1,0 +1,142 @@
+{
+  "address": "2946–2948 Octavia Street, San Francisco, CA 94123",
+  "path": "/san-francisco/marina/octavia-street/2946/",
+  "apn": "0520022",
+  "block": "0520",
+  "lot": "022",
+  "eas_baseid": "284137",
+  "coordinates": {
+    "lat": 37.799564,
+    "lng": -122.428949
+  },
+  "address_range": "2946–2948",
+  "street_numbers_on_parcel": [
+    "2946",
+    "2948"
+  ],
+  "parcel": {
+    "year_built": 1908,
+    "units": 3,
+    "stories": 2,
+    "rooms": 12,
+    "bathrooms": 4,
+    "lot_area_sqft": 2495,
+    "building_area_sqft": 2842,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-3",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Cow Hollow",
+    "analysis_neighborhood": "Marina",
+    "property_location_raw": "2948 2946 OCTAVIA             ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 714687,
+    "assessed_improvement_value": 647971,
+    "last_sale_date": "2000-01-11"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1908",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200609192741",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2006-09-19",
+      "status_date": "2006-09-20",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "renew app #200508180611/200508099757 for final inspection",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200508180611",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "2005-08-18",
+      "status_date": "2006-09-20",
+      "estimated_cost": 3000,
+      "revised_cost": 3000,
+      "description": "add exterior deck at upper level unit & replace 1window with 1 door at rear elevation.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200508099757",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2005-08-09",
+      "status_date": "2006-09-20",
+      "estimated_cost": 75000,
+      "revised_cost": 75000,
+      "description": "remodel (1) kitchen & (1) bathroom, add 2nd bathroom, remove wall at (e) laundry",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200007245988",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2000-07-24",
+      "status_date": "2001-09-12",
+      "estimated_cost": 20000,
+      "revised_cost": 50000,
+      "description": "install new garage in extg 1st floor storage area",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 7,
+    "range": "2000–2013",
+    "shown_on_page": 4,
+    "note": "3 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=OCTAVIA&street_type=ST&address_number=2946",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0520022&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0520&lot=022",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0520022",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1908-01-14-n48",
+      "name": "Daily Pacific Builder, 14 January 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1908fwdo/page/n48/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1908-01-11",
+      "kind": "building contract",
+      "description": "A building contract was reported for a two-storey frame building of flats, at $3,500.",
+      "source": "daily-pacific-builder-1908-01-14-n48"
+    }
+  ]
+}

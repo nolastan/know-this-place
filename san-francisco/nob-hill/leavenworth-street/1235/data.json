@@ -1,0 +1,127 @@
+{
+  "address": "1235–1237 Leavenworth Street, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/leavenworth-street/1235/",
+  "apn": "0219003A",
+  "block": "0219",
+  "lot": "003A",
+  "eas_baseid": "458393",
+  "coordinates": {
+    "lat": 37.792561,
+    "lng": -122.416307
+  },
+  "address_range": "1235–1237",
+  "street_numbers_on_parcel": [
+    "1235",
+    "1237"
+  ],
+  "parcel": {
+    "year_built": 1907,
+    "units": 2,
+    "stories": 2,
+    "rooms": 9,
+    "bathrooms": 2,
+    "lot_area_sqft": 1646,
+    "building_area_sqft": 1522,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RM-3",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "Nob Hill",
+    "analysis_neighborhood": "Nob Hill",
+    "property_location_raw": "1237 1235 LEAVENWORTH         ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 90958,
+    "assessed_improvement_value": 30885
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1907",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201509096500",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-09-09",
+      "status_date": "2016-01-27",
+      "estimated_cost": 20000,
+      "revised_cost": 20000,
+      "description": "replace kitchen cabinets & countertops; replace bath tiles; replace vanity & medicine cabinets.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201506189270",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-06-18",
+      "status_date": "2015-09-10",
+      "estimated_cost": 25000,
+      "revised_cost": 25000,
+      "description": "replace kitchen countertop & cabinets, replace tiles for bathroom, replace appliance, replace vanity & medicine cabinet",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8302286",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "1983-03-18",
+      "status_date": "1993-05-05",
+      "estimated_cost": 700,
+      "description": "replace door (garage)",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=LEAVENWORTH&street_type=ST&address_number=1235",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0219003A&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0219&lot=003A",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0219003A",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "id": "daily-pacific-builder-1908-04-15-n371",
+      "name": "Daily Pacific Builder, 15 April 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1908fwdo/page/n371/mode/1up",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1908-04-13",
+      "kind": "building contract",
+      "description": "A building contract was reported for a two-storey frame building of four flats with a basement, at $8,915. Kidd & Anderson were named as architects and Hanning & Farrell as contractors.",
+      "source": "daily-pacific-builder-1908-04-15-n371"
+    }
+  ],
+  "building": {
+    "architect": "Kidd & Anderson",
+    "builder": "Hanning & Farrell"
+  }
+}
