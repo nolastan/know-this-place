@@ -6,7 +6,7 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 6 October 1908: 118 facts on 110 pages (38 seeded), 34 held. Unread: 7 October – 30 December 1908, 1910, and 1911–1912. See the `Verified:` lines.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 15 October 1908: 154 facts on 144 pages (46 seeded), 45 held. Unread: 16 October – 30 December 1908, 1910, and 1911–1912. See the `Verified:` lines.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
 > - **Claimed:** nothing at present; the 1908–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
@@ -252,3 +252,17 @@
   resolved 39, published 39 on 38 pages; rows checked against each issue's
   index, e.g. 4959–4969 as printed 4859–4869, the Balfour Guthrie building
   on California with L. B. Dutton, and 5059–5087 of 6 October.)
+- **Coverage, 7–15 October 1908** (`dailypacificbui91908fwdo`, issues of
+  7–15 October, leaves 130–158, contracts 5088–5321): read the same way.
+  Rows with no usable location or work were left out (5099–5100, 5158,
+  5164, 5196, 5215, 5248, 5253, 5273, 5313, 5314); 5163 repeats 5087, and
+  5172, the Cliff House contract of 8 October, is already on its page from
+  the Call. 5261, 5297 and 5321 appear only in the index. 218 rows, 36
+  facts on 34 pages, 8 of them seeded, 11 held. Two of this source's own
+  held contracts were taken up with the pages this batch seeded (Second
+  Avenue and B, 21 August; Duncan near Sanchez, 20 June).
+- **Verified:** 2026-12-01 (7–15 October 1908: read 218 rows, resolved 36,
+  published 36 on 34 pages; rows checked against each issue's index, e.g.
+  5143–5151, the five-storey brick hotel at Geary and Van Ness with
+  Cunningham & Politeo, and 5257–5260, the Academy of Sciences and M.
+  Fisher buildings on Market.)
