@@ -6,7 +6,7 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 15 October 1908: 154 facts on 144 pages (46 seeded), 45 held. Unread: 16 October – 30 December 1908, 1910, and 1911–1912. See the `Verified:` lines.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 5 November 1908: 218 facts on 203 pages (63 seeded), 65 held. Unread: 6 November – 30 December 1908, 1910, and 1911–1912. See the `Verified:` lines.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
 > - **Claimed:** nothing at present; the 1908–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
@@ -266,3 +266,25 @@
   5143–5151, the five-storey brick hotel at Geary and Van Ness with
   Cunningham & Politeo, and 5257–5260, the Academy of Sciences and M.
   Fisher buildings on Market.)
+- **Coverage, 16 October – 5 November 1908** (`dailypacificbui91908fwdo`,
+  issues of 16 October – 6 November, leaves 162–231, contracts 5322–5677):
+  read the same way. From leaf 182 the contract columns sit further right;
+  from leaf 194 each issue's contract page is a wide two-page spread, and
+  the issue of 6 November (leaf 231) carries contracts 5634–5677. Rows with
+  no usable location were left out (no distance or side given, a whole
+  block, or a cross street cut off on the film: e.g. 5461, 5473–5474, 5480,
+  5496, 5510, 5512, 5563, 5581, 5587–5589, 5601, 5604, 5646, 5663, 5670,
+  5672, 5674–5675); 5462 repeats 5139 and 5491 repeats 5453. The issue of 27
+  October reprints contract 4859 (the Balfour Guthrie building on
+  California) as masonry work by the Lindgren Co. at $30,000; it is kept as
+  a row of that issue. 323 rows, 64 facts on 59 pages, 17 of them seeded,
+  20 held. Two held Building and Engineering News permits were taken up
+  with pages this batch seeded (1225 Pine, 1921; 498 Eighth Avenue, 1925).
+  A third, 602 Fourth (1916), was placed on 602 Fourth Avenue in the
+  Richmond but reads as Fourth Street, so it was not taken up.
+- **Verified:** 2026-12-01 (16 October – 5 November 1908: read 323 rows,
+  resolved 64, published on 59 pages; rows checked against each issue's
+  index, e.g. 5540–5543 and 5549–5550, the University Club at Powell and California for
+  the Stanford trustees with Bliss & Faville, 5546–5547, the Palace Hotel
+  roof and skylights, and 5634–5637, the San Francisco National Bank's
+  reconstruction at California and Leidesdorff with D. H. Burnham & Co.)
