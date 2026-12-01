@@ -379,11 +379,15 @@ def jpeg_size(path: Path) -> tuple[int, int] | None:
     return None
 
 
+PHOTO_MAX_SIDE = 1280
+
+
 def check_photo_size(src: Path, photo: dict, path: Path) -> None:
     """The frame takes the photo's shape from `width` and `height` (site.css,
-    `.media img[width][height]`), so they must be the file's own — a 3:4
-    portrait declared 1280×960 would be squashed into a landscape box — and
-    the shape one of the two the site publishes: 4:3, or the app's 3:4."""
+    `.media img[width][height]`), so they must be the file's own — a portrait
+    declared 1280×960 would be squashed into a landscape box. The shape is the
+    photograph's own, uncropped, so any is allowed within sane bounds; the
+    long side is at most 1280px, the largest place a picture shows at 2x."""
     w, h = photo.get("width"), photo.get("height")
     if not (isinstance(w, int) and isinstance(h, int) and w > 0 and h > 0):
         err(src, 'photo needs "width" and "height" in pixels — the frame is drawn from them')
@@ -391,8 +395,10 @@ def check_photo_size(src: Path, photo: dict, path: Path) -> None:
     real = jpeg_size(path)
     if real and real != (w, h):
         err(src, f"photo says {w}×{h} but {photo['file']} is {real[0]}×{real[1]}")
-    if not any(abs(w * b - h * a) <= max(a, b) * max(w, h) / 100 for a, b in ((4, 3), (3, 4))):
-        err(src, f"photo is {w}×{h}: crop it to 4:3 landscape or 3:4 portrait")
+    if max(w, h) > PHOTO_MAX_SIDE:
+        err(src, f"photo is {w}×{h}: scale it so the long side is at most {PHOTO_MAX_SIDE}px")
+    if not 1 / 2 <= w / h <= 3:
+        err(src, f"photo is {w}×{h}: a shape beyond 1:2 or 3:1 is a strip, not a picture of the building")
 
 
 def check_place_dir(page_dir: Path, on_disk: str) -> None:

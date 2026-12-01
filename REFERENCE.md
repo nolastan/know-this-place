@@ -297,7 +297,7 @@ neighborhood hubs, because every one of them draws its picture through
 ```json
 "photo": {
   "file": "assets/photo.jpg", "width": 1280, "height": 960,
-  "title": "Quinn House", "author": "Billiamwhatcott", "cropped": true,
+  "title": "Quinn House", "author": "Billiamwhatcott",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Quinn_House.jpg",
@@ -314,18 +314,21 @@ neighborhood hubs, because every one of them draws its picture through
   CC BY photo with no `author`. `title` is left out of public-domain and CC0
   photos, which owe no credit, so their often paragraph-long archival titles
   stay off the page.
-- **One size, committed**: cut to 4:3 and scaled to 1280×960 — the hero's
-  640px-wide 4:3 card at 2x, the largest place the picture shows — never
-  upscaled, re-encoded as a JPEG at quality 72 with its EXIF stripped. A photo
-  from the Know This Photo app is the one exception to the shape: houses are
-  tall, so the app cuts **3:4 portrait at 960×1280** instead (photos sent
-  before that stay 4:3). `width` and `height` are the file's own, because the
+- **Its own shape, one size, committed**: the photograph as its author framed
+  it, uncropped, scaled so the long side is 1280px — the hero's 640px-wide
+  card at 2x, the largest place the picture shows — never upscaled,
+  re-encoded as a JPEG at quality 72 with its EXIF stripped. (Until December
+  2026 every photo was cut to 4:3, the only frame the hero could show; those
+  crops were put back to the originals once portraits displayed whole.) A
+  photo from the Know This Photo app arrives cut 3:4 portrait at 960×1280,
+  the iPhone's own frame. `width` and `height` are the file's own, because the
   frame is drawn from them: every place the photo shows, it shows in its own
   shape, uncropped, with a portrait frame narrowed so it stands little taller
   than a landscape one (`.media-portrait`). `validate.py` reads the JPEG and
-  fails a size that disagrees, or a shape that is neither 4:3 nor 3:4.
-  `"cropped": true` says the frame cut the original, and the credit says so,
-  as CC BY 4.0 asks. A larger copy, when one is wanted, comes from
+  fails a size that disagrees, a long side over 1280px, or a strip beyond
+  1:2 or 3:1. Crop only to keep a recognisable person out of the picture;
+  then `"cropped": true` says the frame cut the original, and the credit says
+  so, as CC BY 4.0 asks. A larger copy, when one is wanted, comes from
   `source_url`, not the repo.
 - **Street View stays one swipe away.** In an address or place page's hero
   the photo is the first slide of a small carousel and Street View the last

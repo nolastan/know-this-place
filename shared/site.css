@@ -440,7 +440,10 @@ main > .panel + .panel { margin-top: 1.25rem; }
    empty strip. Without :has, the landscape columns above still hold. */
 @media (min-width: 721px) {
   .hero:has(> ktp-streetview > .media-portrait) {
-    grid-template-columns: minmax(0, calc(min(27rem, 42svh) + 0.6rem)) minmax(0, 1fr);
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  .hero > ktp-streetview:has(> .media-portrait) {
+    width: calc(min(36rem, 56svh) * var(--ar, 0.75) + 0.6rem);
   }
 }
 
@@ -808,12 +811,13 @@ ktp-figure { position: relative; }
    View, which carries neither, keeps the 4:3 frame above. */
 .media img[width][height] { aspect-ratio: auto; }
 /* A portrait frame is capped in width so it doesn't double the height of
-   the hero or a card: the hero's tops out at 27rem wide (36rem tall, against
-   the landscape card's 30rem), and on a phone under half the screen's
-   height. A card in a grid narrows to three quarters of its column, so it
-   stands a third taller than its landscape neighbours, not three quarters. */
-.media.media-portrait { width: 100%; max-width: min(27rem, 42svh); }
-.showcase .media.media-portrait, .place-cards .media.media-portrait { max-width: 75%; margin-inline: auto; }
+   the hero or a card: the hero's stands at most 36rem tall (against the
+   landscape card's 30rem), and on a phone 56% of the screen's height. A card
+   in a grid stands as tall as its column is wide. `--ar` is the photo's width
+   over height (facade_media sets it), so a 3:4 portrait is 27rem wide and a
+   taller one narrower, but each the same height. */
+.media.media-portrait { width: 100%; max-width: calc(min(36rem, 56svh) * var(--ar, 0.75)); }
+.showcase .media.media-portrait, .place-cards .media.media-portrait { max-width: calc(100% * var(--ar, 0.75)); margin-inline: auto; }
 .media figcaption { padding: 0.5rem 0.75rem; font-family: var(--sans); font-size: 0.8rem; color: var(--muted); }
 /* A committed photo's license credit (seed_pages.photo_credit_html): owed, so
    always printed, but small and quiet — the picture is the point. Inside a
