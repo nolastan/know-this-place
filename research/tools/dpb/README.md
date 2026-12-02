@@ -1,15 +1,23 @@
-# Daily Pacific Builder, 1907–1908 contract paragraphs
+# Daily Pacific Builder, 1907–1910 contract paragraphs
 
-A pipeline for the 1907–1908 contract paragraphs, rebuilt on `corner.py` by a
+A pipeline for the 1907–1910 contract paragraphs, rebuilt on `corner.py` by a
 cloud run that had no access to the scripts the dossier names, and kept so a
 session without them starts here. It was checked by reading 25 September – 31
 October 1908 a second time: over 660 contracts it never put one on a different
 parcel from the published batches. Run from the
-repository root; RUN is a scratch directory.
+repository root; RUN is a scratch directory. Set `DPB_YEAR` (default 1908)
+and `DPB_VOL` (the Internet Archive item, default the autumn-1908 reel) for
+`parse.py` and `place.py`: the year sets the roll window (new work YEAR-1 to
+YEAR+3, an alteration standing by YEAR), and from 1910 a printed number is
+taken as today's number where the roll year fits, since the 1909 renumbering
+is behind it. BRIEF.md is written for 1908; for another reel give the reader
+the item id, the year and the contract-number range in the prompt.
 
 1. **Read.** Parallel readers transcribe the page images to JSON lines with
    [BRIEF.md](BRIEF.md) (one working directory and output file each).
-2. `parse.py RUN out-*.jsonl`: merge corrections, fill "on above" sub-contracts
+2. `parse.py RUN out-*.jsonl`: key rows by leaf and printed number (the 1910
+   reel prints the same number twice within a month), merge corrections onto
+   the latest earlier row with that number, fill "on above" sub-contracts
    from the paragraph before, parse each location into a `corner.py --batch`
    line (writes `RUN/rows.json`, `RUN/batch.jsonl`). Street aliases (1909
    letter streets, Dupont, Point Lobos, Devisadero, Army …) are in `RENAME`.

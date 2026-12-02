@@ -3731,3 +3731,19 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   switched to, delete the page directories whose only file is a generated
   `index.html`. Not every directory without a `data.json`: a place's
   `assets/` folder has none and holds a tracked photo.*
+- **A serial number is not a key when the paper's count slips.** The *Daily
+  Pacific Builder* of 8 August 1910 went from contract 2987 back to 2888 and
+  counted on from there, so a hundred numbers were printed twice within a
+  month. One reader "corrected" its run by adding 100 and collided with the
+  next reader's genuine numbers. *Cite the number as printed, key rows by
+  leaf (or issue) and number, and tell parallel readers before they start
+  that numbers are recorded exactly as printed.*
+  ([sources/daily-pacific-builder.md](sources/daily-pacific-builder.md))
+- **A building-contract column has a twin a day later.** The San Francisco
+  Call printed the same recorded contracts the trade daily did, and the
+  `loc-newspapers` passes had already put many of them on pages. `--overlap`
+  catches them by wording only when the builder and cost repeat. *Before
+  publishing a contract list, expect the general press's contract column to
+  have covered it: decline the repeat, keep only what it left out (usually
+  the architect).* (2026-12-02)
+

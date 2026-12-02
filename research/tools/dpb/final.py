@@ -3,13 +3,16 @@
 import json, re, sys
 FP = sys.argv[1]
 d = json.load(open(FP))
-# item -> note, for placements a reader refuses by hand (RUN_DIR/unresolve.json, optional)
+# item (or "leaf:item") -> note, for placements a reader refuses by hand (RUN_DIR/unresolve.json, optional)
 import os
 UNRES = json.load(open(sys.argv[2])) if len(sys.argv) > 2 and os.path.exists(sys.argv[2]) else {}
 TRADE = re.compile(r"^(plumbing|painting|steam|electric|marble|tile|lathing|plaster|brick work|tinning|ornamental|leaded|carpenter|mill|excavat|cement|steel|sewer|heating|grading|elevator|one electric|glass|roofing)", re.I)
 for f in d["findings"]:
     x, r = f["extra"], f["resolution"]
     it = x["item"]
+    leaf = f["citation"]["locator"].split("-n")[1].split(" ")[0]
+    if f"{leaf}:{it}" in UNRES:
+        it = f"{leaf}:{it}"
     if it in UNRES and r["status"] == "resolved":
         f["resolution"] = {"status": "unresolved", "checked_on": r["checked_on"], "note": UNRES[it], "by_hand": True}
         x.pop("_held", None)
