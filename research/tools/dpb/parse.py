@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Parse the 1908 contract transcript's locations into corner.py batch lines.
+"""Parse a contract transcript's locations into corner.py batch lines.
 
-usage: parse.py OUT_DIR transcripts/*.jsonl
+usage: DPB_YEAR=1910 parse.py OUT_DIR transcripts/*.jsonl   (DPB_YEAR defaults to 1908)
 writes OUT_DIR/rows.json (merged rows with parse) and OUT_DIR/batch.jsonl
 """
-import json, re, sys
+import json, os, re, sys
+YEAR = int(os.environ.get("DPB_YEAR", "1908"))
 sys.path.insert(0, "research/tools")
 import resolve_eas as r
 
@@ -73,6 +74,9 @@ def street(raw):
         if ptype not in ("ST", "AVE"):
             ptype = "ST"
         return (base, ptype, ptype, "")
+    if name == "MONTGOMERY" and ptype == "AVE":
+        # Montgomery Avenue became Columbus Avenue in 1909; Montgomery Street is another street
+        return ("COLUMBUS", "AVE", ptype, "Montgomery Avenue is Columbus Avenue today")
     if name in RENAME:
         new = RENAME[name]
         if new != name:
@@ -202,7 +206,7 @@ def main():
     for it, d in sorted(rows.items(), key=lambda kv: int(re.sub(r"\D", "", kv[0]) or 0)):
         if d.get("architect") == "(owner)":
             d["architect"] = None
-        if it in ("5516", "5557"):
+        if YEAR == 1908 and it in ("5516", "5557"):
             d["contractor"] = "(owner)"
         if not d.get("location") and prev and re.search(r"on above|above", (d.get("note") or "") + " " + (d.get("work") or ""), re.I):
             d["location"] = prev
@@ -224,9 +228,10 @@ def main():
                             "a": p["a"][0] + (f" {ta}" if ta else ""),
                             "b": p["b"][0] + (f" {tb}" if tb else "")}
                     if alt:
-                        line["built_by"] = 1908
+                        line["built_by"] = YEAR
                     else:
-                        line["year"] = 1909
+                        # corner.py passes a roll year within two of this: YEAR-1 .. YEAR+3
+                        line["year"] = YEAR + 1
                     if p["mode"] == "corner":
                         line["quad"] = p["quad"]
                     else:

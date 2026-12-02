@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Decide placements from corner.py --json output and write the findings file.
 
-usage: place.py RUN_DIR BATCH_NAME OUT_FINDINGS
+usage: DPB_YEAR=1910 DPB_VOL=dailypacificbuil1910fwdo place.py RUN_DIR BATCH_NAME OUT_FINDINGS
+(defaults: 1908, dailypacificbui91908fwdo)
 reads RUN_DIR/rows.json, RUN_DIR/corner.json, RUN_DIR/numbers.json (optional),
 RUN_DIR/overrides.json (optional: item -> {description, decision...})
 """
@@ -12,8 +13,14 @@ rows = json.load(open(f"{RUN}/rows.json"))
 corner = json.load(open(f"{RUN}/corner.json"))
 numbers = json.load(open(f"{RUN}/numbers.json")) if os.path.exists(f"{RUN}/numbers.json") else {}
 over = json.load(open(f"{RUN}/overrides.json")) if os.path.exists(f"{RUN}/overrides.json") else {}
-TODAY = "2026-12-01"
-VOL = "dailypacificbui91908fwdo"
+import datetime
+TODAY = datetime.date.today().isoformat()
+YEAR = int(os.environ.get("DPB_YEAR", "1908"))
+VOL = os.environ.get("DPB_VOL", "dailypacificbui91908fwdo")
+# Numbers printed after the 1909 renumbering are today's numbers unless the
+# street was renumbered later; before it, a number is only taken for a new
+# building the roll dates to the contract (the lot carries what was built).
+POST_RENUMBERING = YEAR >= 1910
 
 by_item = {}
 for c in corner:
@@ -161,12 +168,20 @@ def decide(it, d):
         n = numbers.get(it)
         if not n or not n.get("apn"):
             return ("unresolved", None, None, None, "The printed street number has no sf-eas-addresses row today.")
-        if d["alteration"]:
-            return ("unresolved", None, None, None, f"The printed number joins parcel {n['apn']} in sf-eas-addresses, but a 1908 number is not today's number until a check says so (1909 renumbering), and an alteration gives no year to test.")
         y = int(n.get("year") or 0)
-        if 1907 <= y <= 1911:
-            return ("place", n["apn"], n, f"The printed number {p['number']} {p['street'][0]} joins parcel {n['apn']} in sf-eas-addresses; the roll dates the building {y}, which fits a new building contracted in 1908, so the number did not move in 1909 or the lot carries the building contracted for.", None)
-        return ("unresolved", None, None, None, f"The printed number joins parcel {n['apn']}, but the roll year ({y or 'none'}) does not fit a new building of 1908 (1909 renumbering).")
+        if POST_RENUMBERING:
+            if d["alteration"]:
+                if 0 < y <= YEAR:
+                    return ("place", n["apn"], n, f"The printed street number, {p['number']} {p['street'][0]}, matches parcel {n['apn']} in sf-eas-addresses (the number was printed after the 1909 renumbering); the roll dates the building {y}, which is before the work. Location, work, names and cost were read from the page image.", None)
+                return ("unresolved", None, None, None, f"The printed number joins parcel {n['apn']}, but the roll year ({y or 'none'}) is not before the work, so the building altered is not shown to be standing.")
+            if YEAR - 1 <= y <= YEAR + 3:
+                return ("place", n["apn"], n, f"The printed street number, {p['number']} {p['street'][0]}, matches parcel {n['apn']} in sf-eas-addresses (the number was printed after the 1909 renumbering); the roll dates the building {y}, which fits a building contracted for in {YEAR}. Location, work, names and cost were read from the page image.", None)
+            return ("unresolved", None, None, None, f"The printed number joins parcel {n['apn']}, but the roll year ({y or 'none'}) does not fit a new building of {YEAR}.")
+        if d["alteration"]:
+            return ("unresolved", None, None, None, f"The printed number joins parcel {n['apn']} in sf-eas-addresses, but a {YEAR} number is not today's number until a check says so (1909 renumbering), and an alteration gives no year to test.")
+        if YEAR - 1 <= y <= YEAR + 3:
+            return ("place", n["apn"], n, f"The printed number {p['number']} {p['street'][0]} joins parcel {n['apn']} in sf-eas-addresses; the roll dates the building {y}, which fits a new building contracted in {YEAR}, so the number did not move in 1909 or the lot carries the building contracted for.", None)
+        return ("unresolved", None, None, None, f"The printed number joins parcel {n['apn']}, but the roll year ({y or 'none'}) does not fit a new building of {YEAR} (1909 renumbering).")
     cands = []
     errs = []
     for c in by_item.get(it, []):
@@ -229,7 +244,7 @@ def method_text(d, x):
     a, b = p["a"][0], p["b"][0]
     yr = x.get("year")
     tail = (f"the roll dates the building {yr}, which fits " +
-            ("an alteration to a building standing in 1908" if d["alteration"] else "a building contracted for in 1908"))
+            (f"an alteration to a building standing in {YEAR}" if d["alteration"] else f"a building contracted for in {YEAR}"))
     notes = "; ".join(n for n in (p["a"][3], p["b"][3]) if n)
     notes = f" ({notes})" if notes else ""
     if p["mode"] == "line":
