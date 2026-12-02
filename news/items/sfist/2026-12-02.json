@@ -1,0 +1,48 @@
+{
+  "source_id": "sfist",
+  "batch": "2026-12-02",
+  "read_on": "2026-12-02",
+  "notes": "Run of 2026-12-02. Two SFist stories queued. The Market Center amenity hub is declined as a relay of the SF Business Times, in favour of the Registry's own account; the SFPD-cruiser crash into the Sycamore names no street address.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 2,
+    "mentions": 1,
+    "remaining": "none"
+  },
+  "findings": [
+    {
+      "id": "2026-12-02-sf-0001",
+      "date": "2026-11-12",
+      "date_precision": "day",
+      "kind": "occupancy",
+      "address_as_written": "555 Market Street",
+      "street_number": "555",
+      "street_name": "MARKET",
+      "street_type": "ST",
+      "description": "A two-floor recreation and amenity space, The Break Room at Market Center, opened 12 November on the first two levels of 555 Market Street, per the SF Business Times.",
+      "extra": {
+        "relays": "San Francisco Business Times"
+      },
+      "citation": {
+        "label": "SFist, “Luxury $20 Million Community and Recreation Hub Opens at 555 Market Street,” 30 November 2026",
+        "url": "https://sfist.com/2026/11/30/luxury-20-million-community-and-recreation-hub-opens-at-555-market-street/"
+      },
+      "raw": {
+        "text": "The Break Room at Market Center officially opened November 12"
+      },
+      "confidence": "high",
+      "publish": {
+        "status": "declined",
+        "note": "Declined: a second account, and a relay (it reports the SF Business Times, a needs-human feed). The Registry's own reporting carries the entry (news/items/the-registry/2026-12-02.json, 2026-12-02-rg-0002)."
+      },
+      "resolution": {
+        "status": "resolved",
+        "apn": "3708174",
+        "path": "/san-francisco/east-cut/market-street/555/",
+        "eas_address": "555 MARKET ST",
+        "method": "EAS exact match on 555 MARKET ST → parcel 3708174; sf-parcels has blklot 3708174 active, 555–555 MARKET; the 2025 roll records it as commercial office, built 1964. EAS files the address under parcel 3708057, which sf-parcels reports retired; the active parcel its coordinates fall in is 3708174.",
+        "checked_on": "2026-12-02"
+      }
+    }
+  ]
+}
