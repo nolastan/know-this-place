@@ -101,12 +101,15 @@ def credit_sentence(d):
     if con in ("(owner)", "Day's work", None) or (con and d.get("contractor_at_owner_address") and not firm(con)):
         con = None
     parts = []
-    if arch and con:
-        parts.append(f"{arch} was named as architect and {the(con)} as contractor.")
+    many = bool(con and re.search(r" and ", con) and not firm(con))
+    if arch and con and arch == con:
+        parts.append(f"{arch} was named as architect and contractor.")
+    elif arch and con:
+        parts.append(f"{arch} was named as architect and {the(con)} as contractor{'s' if many else ''}.")
     elif arch:
         parts.append(f"{arch} was named as architect.")
     elif con:
-        parts.append(f"{cap(the(con))} was named as contractor.")
+        parts.append(f"{cap(the(con))} {'were' if many else 'was'} named as contractor{'s' if many else ''}.")
     own = d.get("owner")
     if own and own != "private":
         parts.append(f"{cap(the(own))} was listed as owner.")
@@ -269,7 +272,7 @@ def main():
     findings = []
     n = 0
     stats = {}
-    for it, d in sorted(rows.items(), key=lambda kv: int(re.sub(r"\D", "", kv[0]) or 0)):
+    for it, d in sorted(rows.items(), key=lambda kv: (int(kv[1]["leaf"]), int(re.sub(r"\D", "", kv[1]["item"]) or 0))):
         n += 1
         o = over.get(it, {})
         status, apn, x, method, note = decide(it, d)
@@ -277,12 +280,15 @@ def main():
             status, note = o["decision"], o.get("note", note)
             if status == "unresolved":
                 apn, x = None, None
-        contracted = bool(d.get("filed"))
+        # From 1910 everything under "Building Contracts" is a recorded contract;
+        # the small ones print no filing date and are dated by the issue.
+        contracted = bool(d.get("filed")) or YEAR >= 1910
         date = d.get("filed") or d["issue_date"]
         desc = o.get("description") or describe(d, contracted)
         cs, arch, con = credit_sentence(d)
         p = d["parse"]
-        raw = f"({it}) {d.get('work') or ''}. {d.get('location') or '[location not read]'}."
+        pit = d["item"]
+        raw = f"({pit}) {d.get('work') or ''}. {d.get('location') or '[location not read]'}."
         if d.get("owner") and d["owner"] != "private":
             raw += f" Owner - {d['owner']}."
         if arch:
@@ -304,12 +310,12 @@ def main():
             "description": desc or "A building contract was recorded: work not put into words.",
             "extra": {"section": "Building Contracts",
                       "record": "recorded contract" if contracted else "reported contract",
-                      "item": it},
+                      "item": pit},
             "citation": {
                 "label": f"Daily Pacific Builder, {human_date(d['issue_date'])}",
                 "url": f"https://archive.org/details/{VOL}/page/n{d['leaf']}/mode/1up",
                 "corpus_path": f"research/corpora/daily-pacific-builder/{VOL}/page/n{d['leaf']}.jpg",
-                "locator": f"{d['issue_date']}-n{d['leaf']} : item ({it}), Building Contracts",
+                "locator": f"{d['issue_date']}-n{d['leaf']} : item ({pit}), Building Contracts",
             },
             "raw": {"text": raw.strip(),
                     "ocr_uncertain": bool(d.get("uncertain")),

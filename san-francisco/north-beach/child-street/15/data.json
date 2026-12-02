@@ -1,0 +1,129 @@
+{
+  "address": "15–17 Child Street, San Francisco, CA 94133",
+  "path": "/san-francisco/north-beach/child-street/15/",
+  "apn": "0078038",
+  "block": "0078",
+  "lot": "038",
+  "eas_baseid": "490467",
+  "coordinates": {
+    "lat": 37.802871,
+    "lng": -122.407587
+  },
+  "address_range": "15–17",
+  "street_numbers_on_parcel": [
+    "15",
+    "17"
+  ],
+  "parcel": {
+    "year_built": 1910,
+    "units": 2,
+    "stories": 2,
+    "rooms": 9,
+    "bathrooms": 2,
+    "lot_area_sqft": 1280,
+    "building_area_sqft": 1936,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-3",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "Telegraph Hill",
+    "analysis_neighborhood": "North Beach",
+    "property_location_raw": "0017 0015 CHILD               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 33233,
+    "assessed_improvement_value": 79672
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1910",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201612024039",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2016-12-02",
+      "status_date": "2016-12-02",
+      "estimated_cost": 8500,
+      "revised_cost": 8500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200703055436",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2007-03-05",
+      "status_date": "2007-09-05",
+      "estimated_cost": 12750,
+      "revised_cost": 12750,
+      "description": "replace existing aluminum double hung windows on front of building with marvin wood double hung tilt pack. replace windows at rear of building with aluninum sliding insulated windows. there are 5 windows in front of bldg. there are a total of 19 windows.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=CHILD&street_type=ST&address_number=15",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0078038&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0078&lot=038",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0078038",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "id": "daily-pacific-builder-1910-09-23-n372",
+      "name": "Daily Pacific Builder, 23 September 1910",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1910fwdo/page/n372/mode/1up",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "id": "daily-pacific-builder-1945-07-25-n195",
+      "name": "Daily Pacific Builder, 25 July 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n195/mode/1up",
+      "retrieved": "2026-12-02"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1910-09-23",
+      "kind": "building contract",
+      "description": "A building contract was recorded for two-storey frame flats, at $2,500. J. A. Porporato was named as architect.",
+      "source": "daily-pacific-builder-1910-09-23-n372"
+    },
+    {
+      "date": "1945-07-25",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a dwelling, estimated at $1,600. A. M. Hardy was named as contractor.",
+      "source": "daily-pacific-builder-1945-07-25-n195"
+    }
+  ],
+  "building": {
+    "architect": "J. A. Porporato"
+  }
+}

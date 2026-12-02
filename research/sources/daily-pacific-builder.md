@@ -6,9 +6,9 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 30 December 1908 (the end of the reel): 345 facts on 322 pages (87 seeded), 110 held. Read from 3 to 22 June 1910 (the start of the 1910 reel): 49 facts on 46 pages (14 seeded), 16 held; from 23 June to 3 August 1910: 86 facts on 83 pages (19 seeded), 48 held. Unread: 4 August – 30 September 1910, and 1911–1912. See the `Verified:` lines.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 30 December 1908 (the end of the reel): 345 facts on 322 pages (87 seeded), 110 held. Read from 3 to 22 June 1910 (the start of the 1910 reel): 49 facts on 46 pages (14 seeded), 16 held; from 23 June to 3 August 1910: 86 facts on 83 pages (19 seeded), 48 held; from 5 August to 30 September 1910 (the end of the reel): 94 facts on 75 pages (19 seeded), 53 held. Unread: 1911–1912 (the 1 September 1910 issue is not on the reel). See the `Verified:` lines.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
-> - **Claimed:** nothing at present; the 1908–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
+> - **Claimed:** nothing at present; the 1911–1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
 > coverage note, and anything the pass learned about getting at the source.
@@ -70,7 +70,7 @@
   `building-industrial-news/`. **Those scripts are not in the repository, so a session
   without the shared files cannot run them.** A cloud run of 1 December 2026
   rebuilt the paragraph pipeline on `corner.py` and committed it as
-  [`tools/dpb/`](../tools/dpb/README.md), reader brief included.
+  [`tools/dpb/`](../tools/dpb/README.md), reader brief included; since 2 December 2026 it takes the reel year (`DPB_YEAR`) and item (`DPB_VOL`), and the 1910 reel runs on it.
 - **People:** architects, engineers, builders and firms are published.
   **Owners who are private individuals are never published and never
   recorded**: the transcript marks them only as private. Where the page says
@@ -404,3 +404,38 @@
   largest row, 2917, the Hearst Building at Market and Kearny by Kirby,
   Petit & Green (concrete and fireproofing, Clinton Fireproofing Co.,
   $85,650), has no page and stays unplaced.)
+- **Coverage, 5 August – 30 September 1910** (`dailypacificbuil1910fwdo`,
+  issues of 5 August to 30 September, leaves 221–398, every fourth leaf
+  but 238, 343 and 394; contracts 2951–3588 as printed): read the same
+  way, by six parallel readers, and placed with [`tools/dpb/`](../tools/dpb/README.md)
+  at `DPB_YEAR=1910`. **The paper's numbering slips on 8 August:** after
+  2987 it prints 2888 and counts on from there, so 2888–2987 are each
+  printed twice within a month (once in July or early August, once 8–17
+  August). Cite the number as printed and key rows by leaf and number;
+  never "correct" the run by adding 100, which collides with the next
+  issues' real numbers. One-off misprints the index contradicts (3020 for
+  3120, 1342 for 3142, 1374 for 3374, 2431 for 3431) are cited by the
+  index's number. Leaf 344 is a second filming of 343. No issue of 16
+  August (election day) or 1 September (not on the reel: contracts
+  3223–3247 unread). Readers write feet and inches with a dash
+  ("157-6"); `parse.py` now reads both forms. Trade contracts filed the
+  same day for one building with no main contract (418 Geary, the St.
+  Francis Realty Co. hotel by W. H. Weeks; 93 Ninth Street, the Dimond
+  Estate Co. hotel by Washington J. Miller; 64 Sixth Street, a lodging
+  house by B. R. Christensen) are written as one entry with the total;
+  sub-trades after a published main contract, and relistings within three
+  weeks, are declined. **The San Francisco Call printed the same
+  contracts a day later** and many are already on pages from
+  `loc-newspapers`: five were declined as repeats and five kept only for
+  the architect the Call left out. 711 rows, 94 facts on 75 pages, 19
+  of them seeded, 53 held; one held 1945 permit of this source (17 Child
+  Street) was taken up with a page this batch seeded. A held 1919
+  Building and Engineering News permit at 1330 Fourth Avenue (a page
+  seeded here) was left held: its OCR agrees with the issue index, but
+  it was not read against the page image.
+- **Verified:** 2026-12-02 (5 August – 30 September 1910: read 711 rows,
+  resolved 111, published 94 on 75 pages; every issue's index checked
+  against its paragraphs, e.g. 2982, the five-storey Class C building on
+  Bush west of Powell by N. W. Sexton with J. S. Ourish Co., $60,000,
+  published at 753 Bush, and 2958, a one-storey nickelodeon on Sacramento
+  east of Presidio Avenue by Geo. M. Cantrell, at 3290 Sacramento.)

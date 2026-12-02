@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Publish resolved, not-held findings onto their pages. usage: publish.py FINDINGS PR [PAGES_OUT]"""
-import json, sys, os, re
+import datetime, json, sys, os, re
 sys.path.insert(0, "research/tools")
 import pagejson
 
@@ -40,7 +40,7 @@ for (path, date), fs in sorted(groups.items()):
         if not any(s.get("id") == sid for s in srcs):
             srcs.append({"id": sid, "name": label(loc[:10]),
                          "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
-                         "query": f["citation"]["url"], "retrieved": "2026-12-01"})
+                         "query": f["citation"]["url"], "retrieved": datetime.date.today().isoformat()})
     if len(fs) == 1:
         desc = fs[0]["description"]
     else:

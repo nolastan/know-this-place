@@ -33,12 +33,12 @@ RENAME = {"DUPONT": "GRANT", "H": "LINCOLN", "I": "IRVING", "J": "JUDAH", "K": "
           "V": "VICENTE", "W": "WAWONA", "A": "ANZA", "B": "BALBOA", "C": "CABRILLO",
           "D": "FULTON", "POINT LOBOS": "GEARY", "CLARA": "ORD", "HAYES": "HAYES",
           "DOUGLAS": "DOUGLASS", "DEVISADERO": "DIVISADERO", "ARMY": "CESAR CHAVEZ",
-          "GRENWICH": "GREENWICH", "PT LOBOS": "GEARY", "PT. LOBOS": "GEARY", "LYONS": "LYON",
+          "GRENWICH": "GREENWICH", "LEGUNA": "LAGUNA", "VARRENNES": "VARENNES", "FAIR OAK": "FAIR OAKS", "PT LOBOS": "GEARY", "PT. LOBOS": "GEARY", "LYONS": "LYON",
           "ELSWORTH": "ELLSWORTH", "COURTLAND": "CORTLAND", "MIRIMAR": "MIRAMAR",
           "CHAPUTAPEC": "CHAPULTEPEC", "UNION SQUARE": "MAIDEN", "UNION SQ": "MAIDEN", "OFARRELL": "OFARRELL", "SAN JOSE": "SAN JOSE",
           "DE HARO": "DE HARO", "SOUTH PARK": "SOUTH PARK", "TWIN PEAKS": "TWIN PEAKS",
           "VAN NESS": "VAN NESS", "GOLDEN GATE": "GOLDEN GATE"}
-TYPE_WORDS = {"ST": "ST", "STREET": "ST", "AV": "AVE", "AVE": "AVE", "AVENUE": "AVE",
+TYPE_WORDS = {"ST": "ST", "STREET": "ST", "STS": "ST", "AVES": "AVE", "AV": "AVE", "AVE": "AVE", "AVENUE": "AVE",
               "BLVD": "BLVD", "BOULEVARD": "BLVD", "PL": "PL", "PLACE": "PL",
               "TER": "TER", "TERRACE": "TER", "WAY": "WAY", "CT": "CT", "COURT": "CT",
               "ALY": "ALY", "ALLEY": "ALY", "RD": "RD", "ROAD": "RD", "LANE": "LN", "LN": "LN",
@@ -48,7 +48,7 @@ SIDES = {"N", "S", "E", "W", "NE", "NW", "SE", "SW"}
 
 def street(raw):
     """Printed street -> (EAS name, EAS type or None, printed type, note) or None."""
-    s = re.sub(r"\((So|rear|Lott)\)", "", raw).strip().strip(".,").replace("'", "").replace("’", "")
+    s = re.sub(r"\([^)]*\)", "", raw).strip().strip(".,").replace("'", "").replace("’", "")
     s = re.sub(r"\s+", " ", s)
     toks = s.upper().split(" ")
     ptype = None
@@ -128,7 +128,18 @@ def parse(loc):
     s = re.sub(r"\s+", " ", loc.strip().rstrip("."))
     s = s.replace('"', "").replace("½", " 1/2").replace("¼", " 1/4").replace("¾", " 3/4").replace("⅛", " 1/8").replace("⅜", " 3/8").replace("⅝", " 5/8").replace("⅞", " 7/8")
     s = re.sub(r"\s+", " ", s)
+    s = re.sub(r"\s+\((?:[A-Z]|So|rear)\)", "", s)          # "Lincoln Way (H)", "Page No. 820 (rear)"
+    s = re.sub(r"(\d|[NSEW])\s*[xX]\s*(?=[NSEW]? ?\d)", r"\1x", s)  # "30 xN 137" -> "30xN 137"
+    s = re.sub(r",? (?:W ?A|O ?L|M ?B|P ?V)\.? ?\d+\s*$", "", s)  # trailing block references
+    # feet and inches printed with a dash ("157-6", "25-1 1/2") -> the dotted form
+    s = re.sub(r"(?<![\d.])(\d+)-(\d{1,2})(?=( \d/\d)?(?:[^\d/]|$))",
+               lambda m: f"{m.group(1)}.{m.group(2)}" if int(m.group(2)) < 12 else m.group(0), s)
     s = s.replace(" x ", "x").replace(" X ", "x")
+    # a range of numbers: "Mission Nos. 1873-83" -> the first number
+    m = re.match(r"^(.+?),? Nos\.? (\d+)(?:[-.&]| and |\s).*$", s, re.I)
+    if m and not re.search(r"\bNos?\..*\bNos?\.", s):
+        st = street(m.group(1))
+        return {"mode": "number", "number": m.group(2), "street": st, "printed_street": m.group(1)} if st else {"mode": None, "why": "street not in EAS: " + m.group(1)}
     # numbered: "Union No. 430", "430 Union", "Union st No 430"
     m = re.match(r"^(.+?),? No\.? (\d+)([A-Z]?)$", s, re.I) or None
     if m:
@@ -177,6 +188,10 @@ def lotdims(t):
 
 def main():
     out = sys.argv[1]
+    # Rows are keyed "leaf:item": the 1910 reel prints the same number twice
+    # within a few weeks (on 8 August 1910 the count slipped back by 100), so
+    # the printed number alone is not a key. Corrections go to the latest
+    # earlier row with the same printed number.
     rows = {}
     corrections = []
     for p in sys.argv[2:]:
@@ -187,15 +202,19 @@ def main():
             d = json.loads(line)
             if d.get("_summary"):
                 continue
+            d["item"] = str(d["item"])
             if d.get("correction"):
                 corrections.append(d)
                 continue
-            if d["item"] in rows:
-                print("dup", d["item"], file=sys.stderr)
-            rows[d["item"]] = d
+            k = f'{d["leaf"]}:{d["item"]}'
+            if k in rows:
+                print("dup", k, file=sys.stderr)
+            rows[k] = d
     for c in corrections:
-        if c["item"] in rows:
-            old = rows[c["item"]]
+        hits = sorted((int(d["leaf"]), k) for k, d in rows.items()
+                      if d["item"] == c["item"] and int(d["leaf"]) <= int(c["leaf"]))
+        if hits:
+            old = rows[hits[-1][1]]
             for k, v in c.items():
                 if v not in (None, [], "") and k not in ("leaf", "issue_date", "correction", "item"):
                     old[k] = v
@@ -203,10 +222,10 @@ def main():
         else:
             print("correction of item outside batch", c["item"], file=sys.stderr)
     prev = None
-    for it, d in sorted(rows.items(), key=lambda kv: int(re.sub(r"\D", "", kv[0]) or 0)):
+    for it, d in sorted(rows.items(), key=rowkey):
         if d.get("architect") == "(owner)":
             d["architect"] = None
-        if YEAR == 1908 and it in ("5516", "5557"):
+        if YEAR == 1908 and d["item"] in ("5516", "5557"):
             d["contractor"] = "(owner)"
         if not d.get("location") and prev and re.search(r"on above|above", (d.get("note") or "") + " " + (d.get("work") or ""), re.I):
             d["location"] = prev
@@ -214,7 +233,7 @@ def main():
         if d.get("location"):
             prev = d["location"]
     batch = []
-    for it, d in sorted(rows.items(), key=lambda kv: int(re.sub(r"\D", "", kv[0]) or 0)):
+    for it, d in sorted(rows.items(), key=rowkey):
         p = parse(d.get("location"))
         d["parse"] = p
         alt = is_alteration(d.get("work") or "")
@@ -256,7 +275,14 @@ def main():
 
 
 ALT = re.compile(r"\b(alter|alteration|alterations|addition|additions|repair|repairs|raise|raising|"
-                 r"remodel|move|moving|reconstruct|rebuild|change|enlarg|convert|underpin|alter\.)", re.I)
+                 r"remodel|move|moving|reconstruct|rebuild|change|enlarg|convert|underpin|alter\.|"
+                 r"add|adding|put in|new front|install)", re.I)
+
+
+def rowkey(kv):
+    """Sort rows by leaf, then printed number."""
+    leaf, _, item = kv[0].partition(":")
+    return (int(leaf or 0), int(re.sub(r"\D", "", item) or 0))
 
 
 def is_alteration(w):

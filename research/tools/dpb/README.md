@@ -15,7 +15,9 @@ the item id, the year and the contract-number range in the prompt.
 
 1. **Read.** Parallel readers transcribe the page images to JSON lines with
    [BRIEF.md](BRIEF.md) (one working directory and output file each).
-2. `parse.py RUN out-*.jsonl`: merge corrections, fill "on above" sub-contracts
+2. `parse.py RUN out-*.jsonl`: key rows by leaf and printed number (the 1910
+   reel prints the same number twice within a month), merge corrections onto
+   the latest earlier row with that number, fill "on above" sub-contracts
    from the paragraph before, parse each location into a `corner.py --batch`
    line (writes `RUN/rows.json`, `RUN/batch.jsonl`). Street aliases (1909
    letter streets, Dupont, Point Lobos, Devisadero, Army …) are in `RENAME`.
