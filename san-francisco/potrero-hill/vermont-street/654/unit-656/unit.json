@@ -1,0 +1,46 @@
+{
+  "address": "656 Vermont Street, San Francisco, CA 94107",
+  "path": "/san-francisco/potrero-hill/vermont-street/654/unit-656/",
+  "apn": "4028032",
+  "block": "4028",
+  "lot": "032",
+  "parcel": {
+    "building_area_sqft": 1249,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1129124,
+    "assessed_improvement_value": 483910,
+    "last_sale_date": "2022-05-13"
+  },
+  "permits": [
+    {
+      "number": "202104219078",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2021-04-21",
+      "status_date": "2022-04-11",
+      "estimated_cost": 20000,
+      "revised_cost": 82000,
+      "description": "minor condo remodel,wall removal to open kithen, living room with use of structural beam, convert office to new full bathroom, kitchen remodel",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=4028032&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=4028&street_number=656",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

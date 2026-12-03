@@ -1,0 +1,143 @@
+{
+  "address": "163 20th Avenue, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/20th-avenue/163/",
+  "apn": "1380011",
+  "block": "1380",
+  "lot": "011",
+  "eas_baseid": "301863",
+  "coordinates": {
+    "lat": 37.784819,
+    "lng": -122.480031
+  },
+  "parcel": {
+    "year_built": 1910,
+    "units": 1,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 1,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 2373,
+    "lot_depth_ft": 20,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Lake Street",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0000 0163 20TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 47791,
+    "assessed_improvement_value": 62584
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1910",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201602119444",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2016-02-11",
+      "status_date": "2016-02-26",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "remove up to 50sf of stucco at front o building. repair leak in-kind. repair /replace typex drywall 100sf of wall at interior & 50sf of cieling. new r19 insulation for ceiling; r13 for walls, trims; no removal of exterior.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200605111318",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2006-05-11",
+      "status_date": "2006-05-11",
+      "estimated_cost": 4500,
+      "revised_cost": 4500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200009079901",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2000-09-07",
+      "status_date": "2000-10-12",
+      "estimated_cost": 1530,
+      "revised_cost": 1530,
+      "description": "new handrail for entry stairs",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9115505",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1991-08-27",
+      "status_date": "1991-12-23",
+      "estimated_cost": 15000,
+      "description": "kitchen alteratiion.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=20TH&street_type=AVE&address_number=163",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1380011&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1380&lot=011",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1380011",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-industrial-news-1914-10-07-n570",
+      "name": "Building and Industrial News, 7 October 1914",
+      "label": "Building and Industrial News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingindustri14214cont/page/n570/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "daily-pacific-builder-1908-04-02-n321",
+      "name": "Daily Pacific Builder, 3 April 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1908fwdo/page/n321/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1914-10-07",
+      "kind": "alteration",
+      "description": "A permit was sought for excavation for a basement and an addition to a dwelling, estimated at $1,000.",
+      "source": "building-industrial-news-1914-10-07-n570"
+    },
+    {
+      "date": "1908-04-02",
+      "kind": "building contract",
+      "description": "A building contract was reported for a one-and-a-half-storey frame dwelling, at $500. H. C. Sherman was named as contractor.",
+      "source": "daily-pacific-builder-1908-04-02-n321"
+    }
+  ]
+}

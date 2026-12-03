@@ -1,0 +1,34 @@
+{
+  "address": "658 Vermont Street, San Francisco, CA 94107",
+  "path": "/san-francisco/potrero-hill/vermont-street/654/unit-658/",
+  "apn": "4028033",
+  "block": "4028",
+  "lot": "033",
+  "parcel": {
+    "building_area_sqft": 433,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "basement_area_sqft": 433
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 245048,
+    "assessed_improvement_value": 245048,
+    "last_sale_date": "2012-07-12"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=4028033&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=4028&street_number=658",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "address": "1237 23rd Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/23rd-avenue/1235/unit-1237/",
+  "apn": "1727075",
+  "block": "1727",
+  "lot": "075",
+  "parcel": {
+    "building_area_sqft": 1276,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 420641,
+    "assessed_improvement_value": 221542
+  },
+  "permits": [
+    {
+      "number": "201905312181",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-05-31",
+      "status_date": "2019-08-05",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "add energy efficiency to back bedroom. replace windows, in kind with milgard vinyl. back of bldg. refinish hardwood flooring. remove lath & plaster walls, insulate room, hang drywall.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201806040893",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-06-04",
+      "status_date": "2018-08-06",
+      "estimated_cost": 37000,
+      "revised_cost": 37000,
+      "description": "kitchen remodel in kind. replace three new windows in kind, same size, same location. not visible from street",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1727075&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1727&street_number=1237",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

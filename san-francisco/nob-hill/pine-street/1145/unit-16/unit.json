@@ -1,0 +1,46 @@
+{
+  "address": "1145 Pine Street, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/pine-street/1145/unit-16/",
+  "unit": "16",
+  "apn": "0276121",
+  "block": "0276",
+  "lot": "121",
+  "parcel": {
+    "building_area_sqft": 390,
+    "rooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 177000,
+    "assessed_improvement_value": 177000,
+    "last_sale_date": "2017-05-23"
+  },
+  "permits": [
+    {
+      "number": "202202228437",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-02-22",
+      "status_date": "2022-10-19",
+      "estimated_cost": 45000,
+      "revised_cost": 45000,
+      "description": "kitchen remodel demo (e) kitchen to (e) walls - demo (e) murphy bed. relocate kitchen to (e) murphy bed location. (e) plumbing run on wall surface to (e) drain, vent, supplies. add new sub panel in (e) kitchen. channel celing to (n) locations service existing pocket door . install (n) cab,",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0276121&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0276&unit=16",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

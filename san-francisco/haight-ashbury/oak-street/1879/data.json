@@ -1,0 +1,184 @@
+{
+  "address": "1879 Oak Street, San Francisco, CA 94117",
+  "path": "/san-francisco/haight-ashbury/oak-street/1879/",
+  "block": "1225",
+  "eas_baseid": "297741",
+  "coordinates": {
+    "lat": 37.771379,
+    "lng": -122.450217
+  },
+  "parcel": {
+    "year_built": 1917,
+    "use": "Single Family Residential",
+    "property_class": "Condominium",
+    "construction_type_code": "NA",
+    "supervisor_district": 5,
+    "assessor_neighborhood": "Haight Ashbury",
+    "analysis_neighborhood": "Haight Ashbury",
+    "units": 4
+  },
+  "condominium": {
+    "lots": [
+      "052",
+      "053",
+      "054",
+      "055"
+    ],
+    "method": "Proposed from the 2025 roll for block 1225: every condominium parcel the roll files under 1879 OAK ST, and the unbroken run of lots beside parcel 1225052 on the same street with the same year built (1917). 4 lots, 052–055."
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "1917",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Panhandle Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1870–1915",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "201403120528",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-03-12",
+      "status_date": "2014-03-27",
+      "estimated_cost": 3000,
+      "revised_cost": 3000,
+      "description": "to comply with physical inspection report #cc - 7365. add bsallistrades at (e) lightwell stairs. to reduce openings to less than 4:",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200411088698",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2004-11-08",
+      "status_date": "2004-11-24",
+      "estimated_cost": 1200,
+      "revised_cost": 1200,
+      "description": "repair dry rot per repoart#43602 item #3a. (<50% of stairs).",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200303149783",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2003-03-14",
+      "status_date": "2003-03-26",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "renew #200207161537 & 200110029740 for final inspection",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200207161537",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2002-07-16",
+      "status_date": "2003-03-26",
+      "estimated_cost": 25000,
+      "revised_cost": 25000,
+      "description": "renew appl#200110029740 to start work",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200110029740",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2001-10-02",
+      "status_date": "2003-03-26",
+      "estimated_cost": 25000,
+      "revised_cost": 25000,
+      "description": "basic kitchen remodel new countertops,cabinets,sink w/ disposal & dishwasher.new electrical service",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9702825",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1997-02-18",
+      "status_date": "1997-03-03",
+      "estimated_cost": 7500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8702317",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1987-02-23",
+      "status_date": "1988-01-29",
+      "estimated_cost": 3000,
+      "description": "underpinning of existing buidling at 1886 oak st",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=OAK&street_type=ST&address_number=1879",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll, every parcel on block 1225)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?block=1225&closed_roll_year=2025",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1225",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1225052",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.450216818451%2037.771379428607005)%27)",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1917-04-25-n512",
+      "name": "Building and Engineering News, 25 April 1917",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer1717cont/page/n512/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1918-01-09-n44",
+      "name": "Building and Engineering News, 9 January 1918",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer1818cont/page/n44/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1917-04-25",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of four flats with a basement, estimated at $5,000. The owner was the Co-Operative Home Bldg. Co.",
+      "source": "building-engineering-news-1917-04-25-n512"
+    },
+    {
+      "date": "1918-01-09",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a two-storey frame dwelling, at $3,041. E. H. Denke was named as architect and F. G. Denke as contractor.",
+      "source": "building-engineering-news-1918-01-09-n44"
+    }
+  ]
+}
