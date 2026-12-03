@@ -1,0 +1,125 @@
+{
+  "address": "1674 23rd Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/23rd-avenue/1674/",
+  "apn": "1921033",
+  "block": "1921",
+  "lot": "033",
+  "eas_baseid": "323810",
+  "coordinates": {
+    "lat": 37.756422,
+    "lng": -122.480594
+  },
+  "parcel": {
+    "year_built": 1930,
+    "units": 1,
+    "stories": 1,
+    "rooms": 11,
+    "bathrooms": 3,
+    "bedrooms": 3,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 2515,
+    "basement_area_sqft": 1075,
+    "lot_depth_ft": 20,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Central Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "0000 1674 23RD                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 339924,
+    "assessed_improvement_value": 212426,
+    "last_sale_date": "1993-08-19"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1930",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202407166575",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-07-16",
+      "status_date": "2024-08-02",
+      "estimated_cost": 16900,
+      "revised_cost": 16900,
+      "description": "reroof",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9317049",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1993-10-07",
+      "status_date": "1994-04-14",
+      "estimated_cost": 22000,
+      "revised_cost": 27750,
+      "description": "bedroom,full bath,study room, family room, & play area",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=23RD&street_type=AVE&address_number=1674",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1921033&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1921&lot=033",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1921033",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1931-01-17-n101",
+      "name": "Building and Engineering News, 17 January 1931",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer3131cont/page/n101/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1931-03-21-n405",
+      "name": "Building and Engineering News, 21 March 1931",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer3131cont/page/n405/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1931-01-17",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $4,000. A. Hallgren was named as owner and builder.",
+      "source": "building-engineering-news-1931-01-17-n101"
+    },
+    {
+      "date": "1931-03-21",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement. A. Hallgren was named as owner and builder.",
+      "source": "building-engineering-news-1931-03-21-n405"
+    }
+  ]
+}

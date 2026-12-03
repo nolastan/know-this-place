@@ -1,0 +1,110 @@
+{
+  "address": "172 Harold Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/oceanview-merced-ingleside/harold-avenue/172/",
+  "apn": "6978050",
+  "block": "6978",
+  "lot": "050",
+  "eas_baseid": "410375",
+  "coordinates": {
+    "lat": 37.721593,
+    "lng": -122.452802
+  },
+  "parcel": {
+    "year_built": 1923,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 1,
+    "lot_area_sqft": 2809,
+    "building_area_sqft": 799,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Ingleside",
+    "analysis_neighborhood": "Oceanview/Merced/Ingleside",
+    "property_location_raw": "0000 0172 HAROLD              AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 56116,
+    "assessed_improvement_value": 50002
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1923",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202305047085",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-05-04",
+      "status_date": "2023-06-06",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "re-roofing: remove and replace roofing material / existing roofing material (in-kind)",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=HAROLD&street_type=AVE&address_number=172",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6978050&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6978&lot=050",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6978050",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1923-12-01-n912",
+      "name": "Building and Engineering News, 1 December 1923",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2193cont/page/n912/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1923-12-22-n1042",
+      "name": "Building and Engineering News, 22 December 1923",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2193cont/page/n1042/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1923-12-01",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, one of five on adjoining lots, estimated at $3,000 each. James Arnott & Son were named as contractors.",
+      "source": "building-engineering-news-1923-12-01-n912"
+    },
+    {
+      "date": "1923-12-22",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a four-room bungalow, at $3,000. James Arnott & Son were named as contractors. The owner was the McCarthy Co.",
+      "source": "building-engineering-news-1923-12-22-n1042"
+    }
+  ]
+}

@@ -15,6 +15,7 @@ Merced Heights, the ridge between them, was mostly built after World War II.
 - [Bepler Street](bepler-street/) — 1 building, built 1986.
 - [Beverly Street](beverly-street/) — 1 building, built 1914.
 - [Bright Street](bright-street/) — 1 building, built 1996.
+- [Brighton Avenue](brighton-avenue/) — 2 buildings, built 1924–1929.
 - [Broad Street](broad-street/) — 4 buildings, built 1896–1946.
 - [Bruce Avenue](bruce-avenue/) — 1 building, built 1927.
 - [Byxbee Street](byxbee-street/) — 3 buildings, built 1928.
@@ -27,6 +28,7 @@ Merced Heights, the ridge between them, was mostly built after World War II.
 - [Ellington Avenue](ellington-avenue/) — 1 building, built 1917.
 - [Farallones Street](farallones-street/) — 1 building, built 1948.
 - [Faxon Avenue](faxon-avenue/) — 1 building, built 1930.
+- [Flournoy Street](flournoy-street/) — 1 building, built 1927.
 - [Garfield Street](garfield-street/) — 1 building, built 1946.
 - [Grafton Avenue](grafton-avenue/) — 1 building, built 1915.
 - [Granada Avenue](granada-avenue/) — 1 building, built 1989.
@@ -42,6 +44,7 @@ Merced Heights, the ridge between them, was mostly built after World War II.
 - [Lobos Street](lobos-street/) — 1 building, built 1906.
 - [Louisburg Street](louisburg-street/) — 1 building, built 1990.
 - [Majestic Avenue](majestic-avenue/) — 1 building.
+- [Margaret Avenue](margaret-avenue/) — 1 building, built 1931.
 - [Minerva Street](minerva-street/) — 1 building, built 1976.
 - [Miramar Avenue](miramar-avenue/) — 2 buildings, built 1905–1917.
 - [Mission Street](mission-street/) — 1 building, built 1924.

@@ -1,0 +1,67 @@
+{
+  "address": "25 Clayton Street, San Francisco, CA 94117",
+  "path": "/san-francisco/lone-mountain/clayton-street/27/unit-25/",
+  "apn": "1189026",
+  "block": "1189",
+  "lot": "026",
+  "parcel": {
+    "building_area_sqft": 1533,
+    "rooms": 6,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 323931,
+    "assessed_improvement_value": 226743,
+    "last_sale_date": "1996-03-14"
+  },
+  "permits": [
+    {
+      "number": "201701278119",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-01-27",
+      "status_date": "2017-02-02",
+      "estimated_cost": 4700,
+      "revised_cost": 4700,
+      "description": "replace (e) rotted window unit at rear of house. replacement window is the same size as the (e) unit and will be a dual-glazed, metal-clad wood unit.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201210152015",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2012-10-15",
+      "status_date": "2012-10-29",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "replace existing windows on front of house, to match existing wood windows. all windows will be insulated with a custom made og wood weath stripping. 5 windows at front, u factor =0.40.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201209109276",
+      "type": "otc alterations permit",
+      "status": "cancelled",
+      "filed": "2012-09-10",
+      "status_date": "2012-11-14",
+      "estimated_cost": 6500,
+      "revised_cost": 6500,
+      "description": "replace 9 windows, visable from street, no structural changes, max u factor 0.40. fiberglass frames.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1189026&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1189&street_number=25",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

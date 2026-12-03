@@ -1,0 +1,132 @@
+{
+  "address": "1708 Sanchez Street, San Francisco, CA 94131",
+  "path": "/san-francisco/castro/sanchez-street/1708/",
+  "apn": "6653001A",
+  "block": "6653",
+  "lot": "001A",
+  "eas_baseid": "404604",
+  "coordinates": {
+    "lat": 37.741754,
+    "lng": -122.428999
+  },
+  "parcel": {
+    "year_built": 1916,
+    "units": 1,
+    "stories": 2,
+    "rooms": 7,
+    "bathrooms": 3,
+    "lot_area_sqft": 1875,
+    "building_area_sqft": 1708,
+    "lot_depth_ft": 75,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 8,
+    "assessor_neighborhood": "Glen Park",
+    "analysis_neighborhood": "Glen Park",
+    "property_location_raw": "0000 1708 SANCHEZ             ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 239252,
+    "assessed_improvement_value": 296668,
+    "last_sale_date": "1988-03-10"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1916",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200705292401",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2007-05-29",
+      "status_date": "2007-06-18",
+      "estimated_cost": 1400,
+      "revised_cost": 1400,
+      "description": "repair dryrot 5'x6' change siding board.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8808309",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1988-06-21",
+      "status_date": "1988-10-21",
+      "estimated_cost": 1200,
+      "description": "repair front stairs/replace trends & risers as necessary",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8512805",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1985-11-12",
+      "status_date": "1986-05-16",
+      "estimated_cost": 10000,
+      "description": "remodel bathroom replace sash in existing windows",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SANCHEZ&street_type=ST&address_number=1708",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6653001A&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6653&lot=001A",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6653001A",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1916-05-31-n777",
+      "name": "Building and Engineering News, 31 May 1916",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer1616cont/page/n777/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1916-08-30-n297",
+      "name": "Building and Engineering News, 30 August 1916",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer16916cont/page/n297/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1916-05-31",
+      "kind": "construction",
+      "description": "A permit was sought for a one-and-a-half-storey frame dwelling with a basement. P. H. Madden was named as contractor.",
+      "source": "building-engineering-news-1916-05-31-n777"
+    },
+    {
+      "date": "1916-08-30",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work except grading for a one-and-a-half-storey frame residence, at $2,600. Edward E. Manseau was named as contractor.",
+      "source": "building-engineering-news-1916-08-30-n297"
+    }
+  ]
+}

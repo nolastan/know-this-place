@@ -1,0 +1,61 @@
+{
+  "address": "1491 Chestnut Street, San Francisco, CA 94123",
+  "path": "/san-francisco/marina/chestnut-street/1485/unit-1491/",
+  "apn": "0497026",
+  "block": "0497",
+  "lot": "026",
+  "parcel": {
+    "building_area_sqft": 875,
+    "rooms": 4,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 433635,
+    "assessed_improvement_value": 433635,
+    "last_sale_date": "2004-04-30"
+  },
+  "permits": [
+    {
+      "number": "200512150390",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2005-12-15",
+      "status_date": "2006-05-30",
+      "estimated_cost": 18000,
+      "revised_cost": 18000,
+      "description": "repair & replace back stair & landing (5' x 10' each) in 3 floors. (in kind)",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9822555",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1998-11-03",
+      "status_date": "1999-03-03",
+      "estimated_cost": 5000,
+      "description": "drywall, cabinets and hardwood floors",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 3,
+    "range": "1998–2018",
+    "shown_on_page": 2,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0497026&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0497&street_number=1491",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

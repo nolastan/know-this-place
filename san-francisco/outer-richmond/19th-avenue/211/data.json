@@ -1,0 +1,154 @@
+{
+  "address": "211 19th Avenue, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/19th-avenue/211/",
+  "apn": "1414001B",
+  "block": "1414",
+  "lot": "001B",
+  "eas_baseid": "302898",
+  "coordinates": {
+    "lat": 37.783886,
+    "lng": -122.478707
+  },
+  "parcel": {
+    "year_built": 1913,
+    "units": 1,
+    "stories": 2,
+    "rooms": 7,
+    "bathrooms": 2,
+    "bedrooms": 4,
+    "lot_area_sqft": 1750,
+    "building_area_sqft": 2000,
+    "basement_area_sqft": 500,
+    "lot_depth_ft": 70,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RM-1",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Central Richmond",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0000 0211 19TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 313534,
+    "assessed_improvement_value": 362133,
+    "last_sale_date": "1998-08-04"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1913",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201612155025",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2016-12-15",
+      "status_date": "2017-01-03",
+      "estimated_cost": 10880,
+      "revised_cost": 10880,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9319786",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1993-11-16",
+      "status_date": "1994-06-09",
+      "estimated_cost": 20000,
+      "description": "horizontal",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9314184",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1993-08-23",
+      "status_date": "1994-09-17",
+      "estimated_cost": 40000,
+      "description": "horizontal",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8703494",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1987-03-17",
+      "status_date": "1987-11-04",
+      "estimated_cost": 250,
+      "description": "cut out all damage at end of top plate and repair, etc.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8701796",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1987-02-10",
+      "status_date": "1987-02-25",
+      "estimated_cost": 800,
+      "description": "repair fungus damage at top plate.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=19TH&street_type=AVE&address_number=211",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1414001B&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1414&lot=001B",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1414001B",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-industrial-news-1913-10-22-n899",
+      "name": "Building and Industrial News, 22 October 1913",
+      "label": "Building and Industrial News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingindustri13213cont/page/n899/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-industrial-news-1914-03-18-n577",
+      "name": "Building and Industrial News, 18 March 1914",
+      "label": "Building and Industrial News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingindustri1414cont/page/n577/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1913-10-22",
+      "kind": "building contract",
+      "description": "A permit was sought for a one-and-a-half-storey frame dwelling.",
+      "source": "building-industrial-news-1913-10-22-n899"
+    },
+    {
+      "date": "1914-03-18",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a one-storey building of five rooms, at $2,500. J. S. Connell was named as contractor. The owner was Western Union Home Builders, Inc.",
+      "source": "building-industrial-news-1914-03-18-n577"
+    }
+  ]
+}

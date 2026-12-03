@@ -1,0 +1,122 @@
+{
+  "address": "22 Lee Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/oceanview-merced-ingleside/lee-avenue/22/",
+  "apn": "7020018",
+  "block": "7020",
+  "lot": "018",
+  "eas_baseid": "412281",
+  "coordinates": {
+    "lat": 37.718685,
+    "lng": -122.453769
+  },
+  "parcel": {
+    "year_built": 1927,
+    "units": 1,
+    "stories": 1,
+    "rooms": 4,
+    "bathrooms": 1,
+    "lot_area_sqft": 2809,
+    "building_area_sqft": 900,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Ingleside",
+    "analysis_neighborhood": "Oceanview/Merced/Ingleside",
+    "property_location_raw": "0000 0022 LEE                 AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 134340,
+    "assessed_improvement_value": 106620,
+    "last_sale_date": "1994-09-21"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1927",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201401216618",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-01-21",
+      "status_date": "2014-02-19",
+      "estimated_cost": 2500,
+      "revised_cost": 2500,
+      "description": "repair minor vehicular damage repair visible from street. stucco frames to be repaired in kind, approx 50 sq feet at side of garage door. to comply with nov# 201445801",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201310159197",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2013-10-15",
+      "status_date": "2013-10-31",
+      "estimated_cost": 3000,
+      "revised_cost": 3000,
+      "description": "voluntary strengthening-all work at garage level, install 1/2\" plywd around perimeter framing w/3\" edge 8d nailing behind plywd 5/8\" bolts @3' o.c w/7\" embedmenet epoxy set. install l90 & l50 from double top plate to joist/block",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=LEE&street_type=AVE&address_number=22",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=7020018&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=7020&lot=018",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=7020018",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1926-12-11-n971",
+      "name": "Building and Engineering News, 11 December 1926",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer226cont/page/n971/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1926-12-11-n973",
+      "name": "Building and Engineering News, 11 December 1926",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer226cont/page/n973/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1926-12-11",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, one of three on adjoining lots, estimated at $3,000 each. James A. Arnott & Son were named as contractors. The owner was the McCarthy Co.",
+      "source": "building-engineering-news-1926-12-11-n971"
+    },
+    {
+      "date": "1926-12-11",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a four-room bungalow, at $3,065. James Arnott & Son were named as contractors. The owner was the McCarthy Co.",
+      "source": "building-engineering-news-1926-12-11-n973"
+    }
+  ]
+}

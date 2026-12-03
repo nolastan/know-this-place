@@ -1,0 +1,151 @@
+{
+  "address": "527 Edinburgh Street, San Francisco, CA 94112",
+  "path": "/san-francisco/mission/edinburgh-street/527/",
+  "apn": "6089028",
+  "block": "6089",
+  "lot": "028",
+  "eas_baseid": "391328",
+  "coordinates": {
+    "lat": 37.720665,
+    "lng": -122.432097
+  },
+  "parcel": {
+    "year_built": 1925,
+    "units": 1,
+    "stories": 1,
+    "rooms": 5,
+    "bathrooms": 1,
+    "lot_area_sqft": 2500,
+    "building_area_sqft": 1125,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Excelsior",
+    "analysis_neighborhood": "Excelsior",
+    "property_location_raw": "0000 0527 EDINBURGH           ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 28377,
+    "assessed_improvement_value": 23297
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1925",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201809140245",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-09-14",
+      "status_date": "2019-05-08",
+      "estimated_cost": 7000,
+      "revised_cost": 7000,
+      "description": "replace two windows at front facade in kind same size same location new material to be aluminum clad wood.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9415994",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1994-09-30",
+      "status_date": "1995-01-31",
+      "estimated_cost": 2200,
+      "description": "repair dry rot for front stairs",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9104483",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1991-03-20",
+      "status_date": "1991-11-17",
+      "estimated_cost": 3500,
+      "revised_cost": 5000,
+      "description": "bathroom remodel move shower & sink from across garage",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8702703",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1987-03-03",
+      "status_date": "1987-07-09",
+      "estimated_cost": 300,
+      "description": "dry rot repair",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8502045",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1985-02-28",
+      "status_date": "1985-06-17",
+      "estimated_cost": 5000,
+      "description": "dryrot repair",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=EDINBURGH&street_type=ST&address_number=527",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6089028&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6089&lot=028",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6089028",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1923-05-12-n673",
+      "name": "Building and Engineering News, 12 May 1923",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer233cont/page/n673/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1925-08-15-n294",
+      "name": "Building and Engineering News, 15 August 1925",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2525cont/page/n294/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1923-05-12",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $2,000. A. Sorbi was named as contractor.",
+      "source": "building-engineering-news-1923-05-12-n673"
+    },
+    {
+      "date": "1925-08-15",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $4,000. Eddie Mooney was named as contractor.",
+      "source": "building-engineering-news-1925-08-15-n294"
+    }
+  ]
+}

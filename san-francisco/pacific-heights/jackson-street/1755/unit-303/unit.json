@@ -1,0 +1,46 @@
+{
+  "address": "1755 Jackson Street, San Francisco, CA 94109",
+  "path": "/san-francisco/pacific-heights/jackson-street/1755/unit-303/",
+  "unit": "303",
+  "apn": "0599020",
+  "block": "0599",
+  "lot": "020",
+  "parcel": {
+    "building_area_sqft": 1985,
+    "rooms": 6,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1116900,
+    "assessed_improvement_value": 744600,
+    "last_sale_date": "2024-05-09"
+  },
+  "permits": [
+    {
+      "number": "200104116605",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2001-04-11",
+      "status_date": "2001-08-13",
+      "estimated_cost": 30000,
+      "revised_cost": 30000,
+      "description": "remodel kitchen with new cabinets,appliances,lighting. replace kitchen window w/ new window/replace,",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0599020&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0599&unit=303",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

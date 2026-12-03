@@ -1,0 +1,134 @@
+{
+  "address": "54 Bruce Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/oceanview-merced-ingleside/bruce-avenue/54/",
+  "apn": "6946014",
+  "block": "6946",
+  "lot": "014",
+  "eas_baseid": "409390",
+  "coordinates": {
+    "lat": 37.722361,
+    "lng": -122.452092
+  },
+  "parcel": {
+    "year_built": 1922,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 2,
+    "lot_area_sqft": 2812.5,
+    "building_area_sqft": 1144,
+    "basement_area_sqft": 216,
+    "lot_depth_ft": 12.5,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Ingleside",
+    "analysis_neighborhood": "Oceanview/Merced/Ingleside",
+    "property_location_raw": "0000 0054 BRUCE               AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 154310,
+    "assessed_improvement_value": 138312
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1922",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202406033573",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-06-03",
+      "status_date": "2025-04-22",
+      "estimated_cost": 500,
+      "revised_cost": 500,
+      "description": "repair 3 steps on external staircase in-kind. repair less than 50% (street facing)",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9404424",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1994-03-23",
+      "status_date": "1994-12-15",
+      "estimated_cost": 10000,
+      "revised_cost": 15000,
+      "description": "horizontal addition.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9016075",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "1990-08-13",
+      "status_date": "1992-01-30",
+      "estimated_cost": 19000,
+      "revised_cost": 25000,
+      "description": "extend sunroom addition in rear yard as per plans. 2 story",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=BRUCE&street_type=AVE&address_number=54",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6946014&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6946&lot=014",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6946014",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1923-01-06-n27",
+      "name": "Building and Engineering News, 6 January 1923",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer233cont/page/n27/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1923-02-24-n260",
+      "name": "Building and Engineering News, 24 February 1923",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer233cont/page/n260/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1923-01-06",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $2,800. James A. Arnott & Son were named as contractors. The owner was the McCarthy Co.",
+      "source": "building-engineering-news-1923-01-06-n27"
+    },
+    {
+      "date": "1923-02-24",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a four-room bungalow and garage, at $3,000. James Arnott & Son were named as contractors, with plans by the contractor. The owner was the McCarthy Co.",
+      "source": "building-engineering-news-1923-02-24-n260"
+    }
+  ]
+}

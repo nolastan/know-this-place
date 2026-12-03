@@ -1,0 +1,139 @@
+{
+  "address": "20 Rolph Street, San Francisco, CA 94112",
+  "path": "/san-francisco/excelsior/rolph-street/20/",
+  "apn": "6463056C",
+  "block": "6463",
+  "lot": "056C",
+  "eas_baseid": "398904",
+  "coordinates": {
+    "lat": 37.715369,
+    "lng": -122.441225
+  },
+  "parcel": {
+    "year_built": 1925,
+    "units": 1,
+    "stories": 1,
+    "rooms": 5,
+    "bathrooms": 1,
+    "bedrooms": 2,
+    "lot_area_sqft": 2544,
+    "building_area_sqft": 1340,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Croker Amazon",
+    "analysis_neighborhood": "Excelsior",
+    "property_location_raw": "0000 0020 ROLPH               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 753986,
+    "assessed_improvement_value": 323132,
+    "last_sale_date": "2022-06-16"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1925",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200404090903",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2004-04-09",
+      "status_date": "2004-06-29",
+      "estimated_cost": 1600,
+      "revised_cost": 1600,
+      "description": "closure of two (2) existing property line windows into 1-hr fire rated const due to future const.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200308222846",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2003-08-22",
+      "status_date": "2004-07-23",
+      "estimated_cost": 60000,
+      "revised_cost": 60000,
+      "description": "shoring and underpinning along prop line due to excavation at adjacent prop under sep permit",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9509280",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1995-06-19",
+      "status_date": "1995-08-22",
+      "estimated_cost": 3970,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 4,
+    "range": "1995–2004",
+    "shown_on_page": 3,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=ROLPH&street_type=ST&address_number=20",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6463056C&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6463&lot=056C",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6463056C",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1925-01-03-n30",
+      "name": "Building and Engineering News, 3 January 1925",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer255cont/page/n30/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1925-01-17-n108",
+      "name": "Building and Engineering News, 17 January 1925",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer255cont/page/n108/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1925-01-03",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $3,700.",
+      "source": "building-engineering-news-1925-01-03-n30"
+    },
+    {
+      "date": "1925-01-17",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, one of two on adjoining lots, estimated at $3,700 each.",
+      "source": "building-engineering-news-1925-01-17-n108"
+    }
+  ]
+}

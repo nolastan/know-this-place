@@ -1,0 +1,187 @@
+{
+  "address": "2116–2118 Greenwich Street, San Francisco, CA 94123",
+  "path": "/san-francisco/marina/greenwich-street/2116/",
+  "apn": "0509004",
+  "block": "0509",
+  "lot": "004",
+  "eas_baseid": "442762",
+  "coordinates": {
+    "lat": 37.799229,
+    "lng": -122.435386
+  },
+  "address_range": "2116–2118",
+  "street_numbers_on_parcel": [
+    "2116",
+    "2118"
+  ],
+  "parcel": {
+    "year_built": 1900,
+    "units": 6,
+    "stories": 2,
+    "rooms": 17,
+    "bathrooms": 7,
+    "lot_area_sqft": 3223,
+    "building_area_sqft": 5785,
+    "use": "Multi-Family Residential",
+    "property_class": "Apartment 5 to 14 Units",
+    "construction_type_code": "D",
+    "zoning": "UNION",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Cow Hollow",
+    "analysis_neighborhood": "Marina",
+    "property_location_raw": "2118 2116 GREENWICH           ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1803887,
+    "assessed_improvement_value": 1202589,
+    "last_sale_date": "2005-11-04"
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1900",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202511189832",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-11-18",
+      "status_date": "2025-11-20",
+      "estimated_cost": 8000,
+      "revised_cost": 8000,
+      "description": "remove (e) wood decking and roofing materials, install modified bitumen (hot works) materials and not putting back the wood deck materials. deck is non street visible.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202312011799",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2023-12-01",
+      "status_date": "2023-12-01",
+      "estimated_cost": 11000,
+      "revised_cost": 11000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202311160950",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-11-16",
+      "status_date": "2023-11-28",
+      "estimated_cost": 35000,
+      "revised_cost": 35000,
+      "description": "remove and replace siding flashing etc. caulk and paint. approx 1600 sqft",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201306119250",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2013-06-11",
+      "status_date": "2014-06-06",
+      "estimated_cost": 25000,
+      "revised_cost": 25000,
+      "description": "attached blue print. fixing fire damage and dryrot on beams and studs. remove burned out plumbing that has not been used since the 1950s. no exterior work, woork supports apartment area above.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201110066235",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2011-10-06",
+      "status_date": "2011-11-18",
+      "estimated_cost": 13405,
+      "revised_cost": 13405,
+      "description": "install ada restroom at existing ground floor commercial. install 2 walls with 1 door, electrical, plumbing for new restroom. no fire inspection required.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200601172229",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2006-01-17",
+      "status_date": "2007-08-06",
+      "estimated_cost": 27985,
+      "revised_cost": 27985,
+      "description": "reroofing.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9717535",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1997-09-09",
+      "status_date": "1997-11-10",
+      "estimated_cost": 11500,
+      "description": "remodel kitchen/replace cabinets, countertop,sink faucet.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 9,
+    "range": "1997–2025",
+    "shown_on_page": 7,
+    "note": "2 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=GREENWICH&street_type=ST&address_number=2116",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0509004&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0509&lot=004",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0509004",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-industrial-news-1913-09-03-n514",
+      "name": "Building and Industrial News, 3 September 1913",
+      "label": "Building and Industrial News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingindustri13213cont/page/n514/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1923-05-12-n671",
+      "name": "Building and Engineering News, 12 May 1923",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer233cont/page/n671/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1913-09-03",
+      "kind": "alteration",
+      "description": "A permit was sought for the raising, alteration and repair of a store, estimated at $1,090. P. Lombardi was named as contractor.",
+      "source": "building-industrial-news-1913-09-03-n514"
+    },
+    {
+      "date": "1923-05-12",
+      "kind": "alteration",
+      "description": "A permit was sought for an addition of three rooms and a bath, estimated at $1,000. W. E. Grant was named as contractor.",
+      "source": "building-engineering-news-1923-05-12-n671"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "address": "2725 Anza Street, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/anza-street/2725/",
+  "apn": "1561043",
+  "block": "1561",
+  "lot": "043",
+  "eas_baseid": "308361",
+  "coordinates": {
+    "lat": 37.778238,
+    "lng": -122.477526
+  },
+  "parcel": {
+    "year_built": 1917,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 1,
+    "bedrooms": 2,
+    "lot_area_sqft": 2500,
+    "building_area_sqft": 1250,
+    "basement_area_sqft": 1,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RM-1",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Central Richmond",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0000 2725 ANZA                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 391919,
+    "assessed_improvement_value": 127540
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1917",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "9908008",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1999-04-26",
+      "status_date": "1999-09-17",
+      "estimated_cost": 12200,
+      "description": "legalize (e) 2 bedrms and bathroom at ground floor",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8503118",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1985-03-28",
+      "status_date": "1985-07-25",
+      "estimated_cost": 7500,
+      "description": "remodel game room in basement",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8312999",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "1983-12-21",
+      "status_date": "1984-11-26",
+      "estimated_cost": 4000,
+      "description": "addition playroom in garage",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8311425",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1983-11-09",
+      "status_date": "1984-05-08",
+      "estimated_cost": 5500,
+      "description": "replace rear deck & fence, remodel bathrm. & new fixture",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 5,
+    "range": "1983–2018",
+    "shown_on_page": 4,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=ANZA&street_type=ST&address_number=2725",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1561043&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1561&lot=043",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1561043",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1917-11-07-n482",
+      "name": "Building and Engineering News, 7 November 1917",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer1727cont/page/n482/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1917-11-14-n499",
+      "name": "Building and Engineering News, 14 November 1917",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer1727cont/page/n499/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1917-11-07",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $2,645. David Leigh was named as contractor.",
+      "source": "building-engineering-news-1917-11-07-n482"
+    },
+    {
+      "date": "1917-11-14",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for two five-room bungalows, at $5,286. David Leigh was named as contractor.",
+      "source": "building-engineering-news-1917-11-14-n499"
+    }
+  ]
+}

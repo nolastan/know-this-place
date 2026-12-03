@@ -1,0 +1,143 @@
+{
+  "address": "1519–1521 Larkin Street, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/larkin-street/1519/",
+  "apn": "0621005",
+  "block": "0621",
+  "lot": "005",
+  "eas_baseid": "467951",
+  "coordinates": {
+    "lat": 37.791991,
+    "lng": -122.419579
+  },
+  "address_range": "1519–1521",
+  "street_numbers_on_parcel": [
+    "1519",
+    "1521"
+  ],
+  "parcel": {
+    "year_built": 1909,
+    "units": 2,
+    "stories": 3,
+    "rooms": 15,
+    "bathrooms": 4,
+    "lot_area_sqft": 2495,
+    "building_area_sqft": 4833,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RM-3",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "Nob Hill",
+    "analysis_neighborhood": "Nob Hill",
+    "property_location_raw": "1521 1519 LARKIN              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 69284,
+    "assessed_improvement_value": 127842
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1909",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202507160896",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2025-07-16",
+      "status_date": "2025-07-16",
+      "estimated_cost": 10000,
+      "revised_cost": 20552,
+      "description": "bathroom remodel like for like",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201801239280",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-01-23",
+      "status_date": "2018-12-10",
+      "estimated_cost": 30000,
+      "revised_cost": 30000,
+      "description": "kitchen remodel",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201406269591",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-06-26",
+      "status_date": "2015-04-01",
+      "estimated_cost": 40000,
+      "revised_cost": 40000,
+      "description": "kitchen & bathroom remodel of lower unit at level above garage level per plan.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 5,
+    "range": "2014–2025",
+    "shown_on_page": 3,
+    "note": "2 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=LARKIN&street_type=ST&address_number=1519",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0621005&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0621&lot=005",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0621005",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "daily-pacific-builder-1946-01-03-n9",
+      "name": "Daily Pacific Builder, 3 January 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1946fwdo/page/n9/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1928-08-11-n214",
+      "name": "Building and Engineering News, 11 August 1928",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer28128cont/page/n214/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-01-03",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to flats, estimated at $4,500. B. F. Partain was named as contractor.",
+      "source": "daily-pacific-builder-1946-01-03-n9"
+    },
+    {
+      "date": "1928-08-11",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to raise a building and install a private garage, estimated at $1,400.",
+      "source": "building-engineering-news-1928-08-11-n214"
+    }
+  ]
+}

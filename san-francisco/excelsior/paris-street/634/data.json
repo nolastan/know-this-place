@@ -1,0 +1,122 @@
+{
+  "address": "634 Paris Street, San Francisco, CA 94112",
+  "path": "/san-francisco/excelsior/paris-street/634/",
+  "apn": "6345009",
+  "block": "6345",
+  "lot": "009",
+  "eas_baseid": "396703",
+  "coordinates": {
+    "lat": 37.718818,
+    "lng": -122.437443
+  },
+  "parcel": {
+    "year_built": 1927,
+    "units": 1,
+    "stories": 1,
+    "rooms": 7,
+    "bathrooms": 2,
+    "bedrooms": 3,
+    "lot_area_sqft": 2500,
+    "building_area_sqft": 2050,
+    "basement_area_sqft": 700,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Excelsior",
+    "analysis_neighborhood": "Excelsior",
+    "property_location_raw": "0000 0634 PARIS               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 82847,
+    "assessed_improvement_value": 139948
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1927",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200511077532",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2005-11-07",
+      "status_date": "2006-04-21",
+      "estimated_cost": 18000,
+      "revised_cost": 18000,
+      "description": "to legalize (e) 1 study room. 1 full bathroom & 2 storage on (e) ground floor to respond complaint nov# 200116675 per plan.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9622325S",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "1996-11-15",
+      "status_date": "1997-09-29",
+      "estimated_cost": 78000,
+      "description": "third floor addition",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=PARIS&street_type=ST&address_number=634",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6345009&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6345&lot=009",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6345009",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1927-09-24-n477",
+      "name": "Building and Engineering News, 24 September 1927",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2127cont/page/n477/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1927-03-12-n398",
+      "name": "Building and Engineering News, 12 March 1927",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer227cont/page/n398/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1927-09-24",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $3,500.",
+      "source": "building-engineering-news-1927-09-24-n477"
+    },
+    {
+      "date": "1927-03-12",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $4,000.",
+      "source": "building-engineering-news-1927-03-12-n398"
+    }
+  ]
+}

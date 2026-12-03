@@ -1,0 +1,125 @@
+{
+  "address": "2338 47th Avenue, San Francisco, CA 94116",
+  "path": "/san-francisco/sunset-parkside/47th-avenue/2338/",
+  "apn": "2375037",
+  "block": "2375",
+  "lot": "037",
+  "eas_baseid": "336338",
+  "coordinates": {
+    "lat": 37.742847,
+    "lng": -122.505442
+  },
+  "parcel": {
+    "year_built": 1931,
+    "units": 1,
+    "stories": 1,
+    "rooms": 8,
+    "bathrooms": 3,
+    "bedrooms": 2,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 2021,
+    "basement_area_sqft": 660,
+    "lot_depth_ft": 20,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Outer Parkside",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "0000 2338 47TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 444638,
+    "assessed_improvement_value": 296425,
+    "last_sale_date": "2011-12-15"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1931",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202001031231",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-01-03",
+      "status_date": "2020-01-22",
+      "estimated_cost": 9500,
+      "revised_cost": 9500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200101099453",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2001-01-09",
+      "status_date": "2001-05-15",
+      "estimated_cost": 18000,
+      "revised_cost": 18000,
+      "description": "add 2 full bath, study rm., office & guest rm. & laundry area in garage per plan",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=47TH&street_type=AVE&address_number=2338",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2375037&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2375&lot=037",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=2375037",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1931-08-22-n263",
+      "name": "Building and Engineering News, 22 August 1931",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer31232cont/page/n263/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1931-08-22-n264",
+      "name": "Building and Engineering News, 22 August 1931",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer31232cont/page/n264/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1931-08-22",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $4,500. W. De Martini was named as contractor.",
+      "source": "building-engineering-news-1931-08-22-n263"
+    },
+    {
+      "date": "1931-08-22",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a four-room bungalow, at $5,400. Wm. De Martini was named as contractor.",
+      "source": "building-engineering-news-1931-08-22-n264"
+    }
+  ]
+}

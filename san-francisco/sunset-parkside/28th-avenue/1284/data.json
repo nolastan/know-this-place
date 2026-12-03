@@ -1,0 +1,143 @@
+{
+  "address": "1284 28th Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/28th-avenue/1284/",
+  "apn": "1723030",
+  "block": "1723",
+  "lot": "030",
+  "eas_baseid": "315136",
+  "coordinates": {
+    "lat": 37.763502,
+    "lng": -122.486519
+  },
+  "parcel": {
+    "year_built": 1918,
+    "units": 1,
+    "stories": 2,
+    "rooms": 7,
+    "bathrooms": 1,
+    "bedrooms": 2,
+    "lot_area_sqft": 2247,
+    "building_area_sqft": 1750,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Central Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "0000 1284 28TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 579071,
+    "assessed_improvement_value": 444446,
+    "last_sale_date": "2000-07-12"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "1918",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Parkway Terrace Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1915–1926",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "201001074323",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2010-01-07",
+      "status_date": "2010-06-16",
+      "estimated_cost": 40000,
+      "revised_cost": 40000,
+      "description": "remodel of (e) kitchen & (e) nook & (n) half bath on first floor (main living level). removal of (e) wood stairs. remodel of (e) bathroom on 2nd. flr. (upper level) and creation of (n) hallway to (e) office area.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9803261",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1998-02-26",
+      "status_date": "1998-06-26",
+      "estimated_cost": 5000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 4,
+    "range": "1998–2016",
+    "shown_on_page": 2,
+    "note": "2 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=28TH&street_type=AVE&address_number=1284",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1723030&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1723&lot=030",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1723030",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.48651884849981%2037.76350225367827)%27)",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1918-02-20-n189",
+      "name": "Building and Engineering News, 20 February 1918",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer1818cont/page/n189/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1920-05-05-n442",
+      "name": "Building and Engineering News, 5 May 1920",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2020cont/page/n442/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1918-02-20",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame dwelling with a basement, estimated at $3,000. The owner was Fernando Nelson & Sons.",
+      "source": "building-engineering-news-1918-02-20-n189"
+    },
+    {
+      "date": "1920-05-05",
+      "kind": "alteration",
+      "description": "A permit was sought for the enlargement of a breakfast room and the addition of a sleeping porch to a dwelling, estimated at $500.",
+      "source": "building-engineering-news-1920-05-05-n442"
+    }
+  ]
+}

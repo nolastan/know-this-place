@@ -1,0 +1,142 @@
+{
+  "address": "2263 15th Street, San Francisco, CA 94114",
+  "path": "/san-francisco/castro/15th-street/2263/",
+  "apn": "3561112",
+  "block": "3561",
+  "lot": "112",
+  "eas_baseid": "479053",
+  "coordinates": {
+    "lat": 37.765535,
+    "lng": -122.434573
+  },
+  "parcel": {
+    "year_built": 1923,
+    "stories": 2,
+    "rooms": 6,
+    "bathrooms": 2,
+    "bedrooms": 2,
+    "lot_area_sqft": 2874,
+    "building_area_sqft": 2017,
+    "basement_area_sqft": 486,
+    "use": "Single Family Residential",
+    "property_class": "Condominium",
+    "construction_type_code": "NA",
+    "zoning": "RH-2",
+    "supervisor_district": 8,
+    "assessor_neighborhood": "Duboce Triangle",
+    "analysis_neighborhood": "Castro/Upper Market",
+    "property_location_raw": "0000 2263 15TH                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 673879,
+    "assessed_improvement_value": 541321,
+    "assessed_fixtures_value": 11
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "1923",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Duboce Triangle Historic District Extension",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "201004301451",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2010-04-30",
+      "status_date": "2010-06-15",
+      "estimated_cost": 15000,
+      "revised_cost": 15000,
+      "description": "in conforming to condo conversion inspection report of dec 12, 2007 (3r-5209, copy attached on sheet a1.1) this pa is to legalized 1st floor bathroom & stairway connections. all work described on the inspection reports to eliminate code violations.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9419919",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1994-12-05",
+      "status_date": "1995-05-12",
+      "estimated_cost": 3800,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 3,
+    "range": "1994–2015",
+    "shown_on_page": 2,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=15TH&street_type=ST&address_number=2263",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3561112&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3561&lot=112",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3561112",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.43457254607564%2037.7655347204712)%27)",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1923-09-01-n375",
+      "name": "Building and Engineering News, 1 September 1923",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2193cont/page/n375/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1929-03-23-n422",
+      "name": "Building and Engineering News, 23 March 1929",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2929cont/page/n422/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1923-09-01",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of two flats with a basement, estimated at $6,000. Chas. F. Strothoff was named as architect and Manguson & Peterson as contractors.",
+      "source": "building-engineering-news-1923-09-01-n375"
+    },
+    {
+      "date": "1929-03-23",
+      "kind": "alteration",
+      "description": "A permit was sought for the repair of fire damage, estimated at $4,000. Manguson & Peterson were named as contractors.",
+      "source": "building-engineering-news-1929-03-23-n422"
+    }
+  ]
+}

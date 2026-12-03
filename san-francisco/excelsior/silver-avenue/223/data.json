@@ -1,0 +1,140 @@
+{
+  "address": "223 Silver Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/excelsior/silver-avenue/223/",
+  "apn": "6801020",
+  "block": "6801",
+  "lot": "020",
+  "eas_baseid": "408073",
+  "coordinates": {
+    "lat": 37.729655,
+    "lng": -122.432681
+  },
+  "parcel": {
+    "year_built": 1930,
+    "units": 1,
+    "stories": 1,
+    "rooms": 7,
+    "bathrooms": 1,
+    "bedrooms": 2,
+    "lot_area_sqft": 2550,
+    "building_area_sqft": 1471,
+    "basement_area_sqft": 431,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Mission Terrace",
+    "analysis_neighborhood": "Outer Mission",
+    "property_location_raw": "0000 0223 SILVER              AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 300242,
+    "assessed_improvement_value": 206408,
+    "last_sale_date": "1989-01-24"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1930",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202401153973",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-01-15",
+      "status_date": "2024-03-15",
+      "estimated_cost": 26500,
+      "revised_cost": 26500,
+      "description": "re-roofing: remove and replace roofing material / existing roofing material (in-kind)",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200210028019",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2002-10-02",
+      "status_date": "2002-11-27",
+      "estimated_cost": 10260,
+      "revised_cost": 10260,
+      "description": "window replacement,5 visible from the street. 11 total. size for size. 5 living room, 6 in bedrooms.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8900037",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1989-01-03",
+      "status_date": "1989-02-01",
+      "estimated_cost": 1650,
+      "description": "termite report",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 4,
+    "range": "1989–2024",
+    "shown_on_page": 3,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SILVER&street_type=AVE&address_number=223",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6801020&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6801&lot=020",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6801020",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1928-08-25-n289",
+      "name": "Building and Engineering News, 25 August 1928",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer28128cont/page/n289/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1928-03-17-n368",
+      "name": "Building and Engineering News, 17 March 1928",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2828cont/page/n368/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1928-08-25",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $4,000. Henry Horn was named as contractor. The owner was the Castle Building Co.",
+      "source": "building-engineering-news-1928-08-25-n289"
+    },
+    {
+      "date": "1928-03-17",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement. Henry Horn was named as contractor. The owner was the Castle Building Co.",
+      "source": "building-engineering-news-1928-03-17-n368"
+    }
+  ]
+}

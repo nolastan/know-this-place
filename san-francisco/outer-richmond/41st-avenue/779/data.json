@@ -1,0 +1,140 @@
+{
+  "address": "779 41st Avenue, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/41st-avenue/779/",
+  "apn": "1603017",
+  "block": "1603",
+  "lot": "017",
+  "eas_baseid": "310075",
+  "coordinates": {
+    "lat": 37.774056,
+    "lng": -122.501819
+  },
+  "parcel": {
+    "year_built": 1925,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 2,
+    "lot_area_sqft": 2996,
+    "building_area_sqft": 1325,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Outer Richmond",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0000 0779 41ST                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 44303,
+    "assessed_improvement_value": 36454
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1925",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200909257661",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2009-09-25",
+      "status_date": "2009-11-19",
+      "estimated_cost": 5900,
+      "revised_cost": 5900,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9318964",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1993-10-27",
+      "status_date": "1993-11-19",
+      "estimated_cost": 2400,
+      "description": "rear wall & returns-install vinyl siding",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9113703",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1991-08-02",
+      "status_date": "1992-03-16",
+      "estimated_cost": 3200,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8611099",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1986-09-10",
+      "status_date": "1987-09-25",
+      "estimated_cost": 30000,
+      "description": "horizontal ext., convert rooms @ 1st fl into dwelling unit",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=41ST&street_type=AVE&address_number=779",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1603017&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1603&lot=017",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1603017",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1925-03-07-n387",
+      "name": "Building and Engineering News, 7 March 1925",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer255cont/page/n387/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1925-05-30-n983",
+      "name": "Building and Engineering News, 30 May 1925",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer255cont/page/n983/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1925-03-07",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $4,000.",
+      "source": "building-engineering-news-1925-03-07-n387"
+    },
+    {
+      "date": "1925-05-30",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a one-storey frame dwelling with a basement, at $6,000.",
+      "source": "building-engineering-news-1925-05-30-n983"
+    }
+  ]
+}
