@@ -111,3 +111,19 @@
   now 75 on 67 pages. Its `raw.text` keeps only the report's own fields: an
   owner only when it is a firm, and each field cut where the next report's
   text runs in.
+
+**Quadrant corners, all of them (2026-12-03).** Every report whose location
+is a quadrant corner and that no earlier batch had placed (334, of 347
+parsed; ordinal names spelt out, 39 OCR-broken street names repaired by
+nearest match and run again) through `corner.py --batch --json`, with `year`
+for new work and `built_by` for alterations: a report is kept where exactly
+one parcel lies on the stated quadrant by centroid and both centrelines,
+within 80 ft of the crossing and 25 ft nearer than the next. Twelve passed:
+8 on pages (alterations at 201 Pine by C. O. Clausen, at 603 Jackson by
+Fabre and Hildebrand, Goodyear's at 1517 Mission, Chanslor & Lyons's at 726
+Polk, among them) and 4 held (`projects-1932-1939-corners`). Two more fell
+on pages where the same contract was already published from *Organized
+Labor* (1551 Larkin, 735 Montgomery) and were left out. Costs are given only
+where two reports agree. The rest of the corner reports are corners with no
+quadrant, which do not place. Scripts `mkbatch.py`, `corners.py` in
+`/mnt/project-files/pacific-constructor/`.
