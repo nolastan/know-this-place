@@ -1,0 +1,100 @@
+{
+  "address": "361 Faxon Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/oceanview-merced-ingleside/faxon-avenue/361/",
+  "apn": "6986007",
+  "block": "6986",
+  "lot": "007",
+  "eas_baseid": "410756",
+  "coordinates": {
+    "lat": 37.721097,
+    "lng": -122.460538
+  },
+  "parcel": {
+    "year_built": 1923,
+    "units": 1,
+    "stories": 1,
+    "rooms": 5,
+    "bathrooms": 1,
+    "lot_area_sqft": 2825,
+    "building_area_sqft": 875,
+    "lot_depth_ft": 13,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Ingleside",
+    "analysis_neighborhood": "Oceanview/Merced/Ingleside",
+    "property_location_raw": "0000 0361 FAXON               AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 216692,
+    "assessed_improvement_value": 123942,
+    "last_sale_date": "1992-12-11"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1923",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=FAXON&street_type=AVE&address_number=361",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6986007&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6986&lot=007",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6986007",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "legacy-business-registry-lbr-2020-21-016",
+      "name": "San Francisco Office of Small Business, Legacy Business Registry application and staff report, Surfaces by David Bonk (LBR-2020-21-016)",
+      "label": "Legacy Business Registry application, San Francisco Office of Small Business",
+      "query": "https://www.sf.gov/sites/default/files/2024-08/item_2e._lbr-2020-21-016_surfaces.pdf",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1923-07-28-n157",
+      "name": "Building and Engineering News, 28 July 1923",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2193cont/page/n157/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1988",
+      "kind": "occupancy",
+      "description": "Surfaces by David Bonk was here from 1988 to 1992, its first San Francisco address.",
+      "source": "legacy-business-registry-lbr-2020-21-016"
+    },
+    {
+      "date": "1923-07-28",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey and basement frame dwelling, estimated at $2,800. Jas. Arnott & Son were named as contractors.",
+      "source": "building-engineering-news-1923-07-28-n157"
+    }
+  ]
+}

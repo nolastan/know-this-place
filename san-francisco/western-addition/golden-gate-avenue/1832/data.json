@@ -1,0 +1,121 @@
+{
+  "address": "1832 Golden Gate Avenue, San Francisco, CA 94115",
+  "path": "/san-francisco/western-addition/golden-gate-avenue/1832/",
+  "apn": "1152010",
+  "block": "1152",
+  "lot": "010",
+  "eas_baseid": "295771",
+  "coordinates": {
+    "lat": 37.778657,
+    "lng": -122.44081
+  },
+  "parcel": {
+    "year_built": 1913,
+    "units": 1,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 1,
+    "lot_area_sqft": 2250,
+    "building_area_sqft": 2230,
+    "lot_depth_ft": 90,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RM-1",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "North Panhandle",
+    "analysis_neighborhood": "Western Addition",
+    "property_location_raw": "0000 1832 GOLDEN GATE         AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 119464,
+    "assessed_improvement_value": 201116
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1913",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201409126212",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-09-12",
+      "status_date": "2014-12-03",
+      "estimated_cost": 19290,
+      "revised_cost": 19290,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8710098",
+      "type": "otc alterations permit",
+      "status": "approved",
+      "filed": "1987-07-17",
+      "status_date": "1987-08-18",
+      "estimated_cost": 11000,
+      "description": "repair dry rot ant termite inspection",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=GOLDEN%20GATE&street_type=AVE&address_number=1832",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1152010&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1152&lot=010",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1152010",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "victorian-alliance-1990-north-of-panhandle",
+      "name": "Victorian Alliance of San Francisco, North of the Panhandle house tour (1990)",
+      "label": "Victorian Alliance, North of the Panhandle house tour (1990) (Internet Archive)",
+      "query": "https://archive.org/details/northofpanhandle00unse",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1919-09-24-n288",
+      "name": "Building and Engineering News, 24 September 1919",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengine1921919cont/page/n288/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1880",
+      "kind": "construction",
+      "description": "An early Stick-style house of about 1880, home through most of the 1880s and early 1890s of the architect Peter R. Schmidt, designer of the Haas-Lilienthal House, until he sold it in February 1894 and moved to Calistoga. The next owners, the Schindler brothers, Adam of the furniture makers Fink & Schindler and Andrew, a railway civil engineer, probably added the Queen Anne attic and trim; they were still here in 1933.",
+      "source": "victorian-alliance-1990-north-of-panhandle"
+    },
+    {
+      "date": "1919-09-24",
+      "kind": "alteration",
+      "description": "A permit was sought for altering the house for a basement garage, built by day's work at a cost of $450.",
+      "source": "building-engineering-news-1919-09-24-n288"
+    }
+  ]
+}

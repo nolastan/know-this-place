@@ -1,0 +1,147 @@
+{
+  "address": "1875 Sacramento Street, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/sacramento-street/1875/",
+  "apn": "0642008A",
+  "block": "0642",
+  "lot": "008A",
+  "eas_baseid": "286828",
+  "coordinates": {
+    "lat": 37.790913,
+    "lng": -122.423796
+  },
+  "parcel": {
+    "year_built": 1913,
+    "units": 13,
+    "stories": 3,
+    "rooms": 32,
+    "bathrooms": 13,
+    "lot_area_sqft": 3506,
+    "building_area_sqft": 9728,
+    "use": "Multi-Family Residential",
+    "property_class": "Apartment 5 to 14 Units",
+    "construction_type_code": "C",
+    "zoning": "RM-3",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Pacific Heights",
+    "analysis_neighborhood": "Pacific Heights",
+    "property_location_raw": "0000 1875 SACRAMENTO          ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 170870,
+    "assessed_improvement_value": 602930
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1913",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202404109696",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-04-10",
+      "status_date": "2024-09-10",
+      "estimated_cost": 33560,
+      "revised_cost": 40156,
+      "description": "upgrade (e) fire alarm system to comply with sffc section 1103.7.6.1",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201505045259",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-05-04",
+      "status_date": "2016-05-23",
+      "estimated_cost": 480000,
+      "revised_cost": 80000,
+      "description": "soft story retrofit. other rational design. n/a for the maher ordinance.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9103399",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1991-03-01",
+      "status_date": "1991-03-28",
+      "estimated_cost": 5000,
+      "description": "reroof",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9103161",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1991-02-26",
+      "status_date": "1991-03-28",
+      "estimated_cost": 4000,
+      "description": "anchor bolts 48\", oc. expozy in 6 hd5a holdowns",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 10,
+    "range": "1991–2024",
+    "shown_on_page": 4,
+    "note": "6 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SACRAMENTO&street_type=ST&address_number=1875",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0642008A&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0642&lot=008A",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0642008A",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sfra-property-summaries-1967-08-18",
+      "name": "San Francisco Redevelopment Agency, Western Addition A-2 Market Data Study, Volume IV: 4 plus Units (SFH 371-5023), PDF pages 106-107",
+      "label": "Redevelopment Agency Records (SFH 371), San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/SFH371-5023/page/n105/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "daily-pacific-builder-1945-05-29-n23",
+      "name": "Daily Pacific Builder, 29 May 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n23/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1967-08-18",
+      "kind": "sale",
+      "description": "Sold for $175,000, deed recorded August 18, 1967. The Redevelopment Agency's appraisers, filing it in their Western Addition market data, described a three-story wood-frame building, 32 rooms, 13 apartments, built 1913, 9,728 sq ft.",
+      "source": "sfra-property-summaries-1967-08-18"
+    },
+    {
+      "date": "1945-05-29",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to apartments, estimated at $3,000.",
+      "source": "daily-pacific-builder-1945-05-29-n23"
+    }
+  ]
+}

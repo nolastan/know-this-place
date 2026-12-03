@@ -1,0 +1,128 @@
+{
+  "address": "1932–1938 Ellis Street, San Francisco, CA 94115",
+  "path": "/san-francisco/western-addition/ellis-street/1932/",
+  "apn": "1100013",
+  "block": "1100",
+  "lot": "013",
+  "eas_baseid": "425635",
+  "coordinates": {
+    "lat": 37.781857,
+    "lng": -122.438063
+  },
+  "address_range": "1932–1938",
+  "street_numbers_on_parcel": [
+    "1932",
+    "1934",
+    "1936",
+    "1938"
+  ],
+  "parcel": {
+    "year_built": 1900,
+    "units": 4,
+    "stories": 2,
+    "rooms": 16,
+    "bathrooms": 4,
+    "bedrooms": 8,
+    "lot_area_sqft": 2250,
+    "building_area_sqft": 3360,
+    "lot_depth_ft": 75,
+    "use": "Multi-Family Residential",
+    "property_class": "Apartment 4 units or less",
+    "construction_type_code": "D",
+    "zoning": "RM-1",
+    "supervisor_district": 5,
+    "assessor_neighborhood": "Western Addition",
+    "analysis_neighborhood": "Western Addition",
+    "property_location_raw": "1938 1932 ELLIS               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 155367,
+    "assessed_improvement_value": 290049
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "Historic Survey Result and 45 years or older",
+    "yearbuilt": "1900",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "9708673",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1997-05-13",
+      "status_date": "1997-09-13",
+      "estimated_cost": 300,
+      "description": "hid notice of violation 197705135-repair stairs",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9419515",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1994-11-28",
+      "status_date": "1995-10-23",
+      "estimated_cost": 5800,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=ELLIS&street_type=ST&address_number=1932",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1100013&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1100&lot=013",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1100013",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sfra-property-summaries-5054-p33",
+      "name": "San Francisco Redevelopment Agency, Western Addition property summaries, blocks 1100-1125 (SFH 371), block 1100 lot 13, 1934-38 Ellis. San Francisco Redevelopment Agency Records (SFH 371), San Francisco History Center, San Francisco Public Library.",
+      "label": "Redevelopment Agency Records (SFH 371), San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/SFH371-5054/page/n32/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sfra-property-summaries-5011-p125",
+      "name": "San Francisco Redevelopment Agency, Acquisition Appraisal Report, Area A-2, Western Addition, Volume 11, 1932-38 Ellis Street. San Francisco Redevelopment Agency Records (SFH 371), San Francisco History Center, San Francisco Public Library.",
+      "label": "Redevelopment Agency Records (SFH 371), San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/SFH371-5011/page/n124/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1962",
+      "kind": "property survey",
+      "description": "The building held four apartments. The exterior was in fair condition and the interior poor. Its street front was rated of notable visual merit. Assessed at $1,220 for the land and $2,150 for the improvements.",
+      "source": "sfra-property-summaries-5054-p33"
+    },
+    {
+      "date": "1962",
+      "kind": "appraisal",
+      "description": "In the Redevelopment Agency's 1962 acquisition appraisal for Western Addition A-2, the appraiser Maury Holmes put the market value of the property at $24,500 and rated it in fair condition. He described a two-story building of four four-room flats with a basement garage and storage.",
+      "source": "sfra-property-summaries-5011-p125"
+    }
+  ]
+}

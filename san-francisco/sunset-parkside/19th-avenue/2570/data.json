@@ -1,0 +1,122 @@
+{
+  "address": "2570 19th Avenue, San Francisco, CA 94116",
+  "path": "/san-francisco/sunset-parkside/19th-avenue/2570/",
+  "apn": "2419005Q",
+  "block": "2419",
+  "lot": "005Q",
+  "eas_baseid": "338324",
+  "coordinates": {
+    "lat": 37.739896,
+    "lng": -122.475108
+  },
+  "parcel": {
+    "year_built": 1932,
+    "units": 1,
+    "stories": 1,
+    "rooms": 7,
+    "bathrooms": 1,
+    "lot_area_sqft": 2475,
+    "building_area_sqft": 1996,
+    "basement_area_sqft": 371,
+    "lot_depth_ft": 99,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "Inner Parkside",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 2570 19TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 234032,
+    "assessed_improvement_value": 156015,
+    "last_sale_date": "1993-02-26"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1932",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "9303870",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1993-03-09",
+      "status_date": "1993-09-01",
+      "estimated_cost": 3200,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9303729",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1993-03-08",
+      "status_date": "1993-04-14",
+      "estimated_cost": 11800,
+      "description": "termites repair.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=19TH&street_type=AVE&address_number=2570",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2419005Q&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2419&lot=005Q",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=2419005Q",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "daily-pacific-builder-1946-01-10-n33",
+      "name": "Daily Pacific Builder, 10 January 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1946fwdo/page/n33/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "organized-labor-1932-01",
+      "name": "Organized Labor, 30 January 1932",
+      "label": "Organized Labor, weekly of the San Francisco Building and Construction Trades Council: its list of San Francisco County building contracts (Labor Archives and Research Center, San Francisco State University; Internet Archive)",
+      "query": "https://archive.org/details/csfst_008956",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-01-10",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a dwelling, estimated at $3,000. Fred J. Early Jr. Co., Inc. was named as contractor.",
+      "source": "daily-pacific-builder-1946-01-10-n33"
+    },
+    {
+      "date": "1932-01",
+      "kind": "construction",
+      "description": "A building contract was listed for a one-storey and basement dwelling, one of two listed together, at $1,200.",
+      "source": "organized-labor-1932-01"
+    }
+  ]
+}

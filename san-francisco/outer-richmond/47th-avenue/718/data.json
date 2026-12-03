@@ -1,0 +1,187 @@
+{
+  "address": "718 47th Avenue, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/47th-avenue/718/",
+  "apn": "1598040",
+  "block": "1598",
+  "lot": "040",
+  "eas_baseid": "309845",
+  "coordinates": {
+    "lat": 37.77484,
+    "lng": -122.507669
+  },
+  "parcel": {
+    "year_built": 1921,
+    "units": 1,
+    "stories": 2,
+    "rooms": 9,
+    "bathrooms": 3,
+    "bedrooms": 5,
+    "lot_area_sqft": 3600,
+    "building_area_sqft": 2885,
+    "basement_area_sqft": 524,
+    "lot_depth_ft": 20,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Outer Richmond",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0000 0718 47TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1856368,
+    "assessed_improvement_value": 795584,
+    "last_sale_date": "2020-07-15"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1921",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202102104386",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2021-02-10",
+      "status_date": "2021-08-25",
+      "estimated_cost": 9555,
+      "revised_cost": 9555,
+      "description": "replacing 1 in kind non-street facing wood composite,sliding door.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201411030541",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-11-03",
+      "status_date": "2015-02-23",
+      "estimated_cost": 20000,
+      "revised_cost": 40000,
+      "description": "revision to appl #2014.0829.5115 - install all (n) windows in-kind, remove glass block sidelights & small cl. window, skim coat exterior, paint int & ext, (n) h.w. floor, repair dryrot in front & rear, remodel 2-1/2 baths, (n) kitchen cabinets, refinish h.w. flooring.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201408295115",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-08-29",
+      "status_date": "2015-02-23",
+      "estimated_cost": 40000,
+      "revised_cost": 50000,
+      "description": "interior remodel: remove partition walls in kitchen, remove (e) premanufactured sun room at 2nd flr. (n) deck @ 2nd flr",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200204244873",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "2002-04-24",
+      "status_date": "2003-11-19",
+      "estimated_cost": 9800,
+      "revised_cost": 20000,
+      "description": "raised deck install pre engineered enclosure to create new sun room- horiz. addtn",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9505057",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1995-04-07",
+      "status_date": "1995-09-25",
+      "estimated_cost": 3000,
+      "description": "1st flr-new retaining wall.grnd lvl-guest rm, family rm,bath",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9417561",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1994-10-25",
+      "status_date": "1995-03-24",
+      "estimated_cost": 30000,
+      "description": "repair fire damaged",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8403713",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1984-04-09",
+      "status_date": "1984-10-04",
+      "estimated_cost": 4000,
+      "description": "construct deck",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8401908",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1984-02-22",
+      "status_date": "1984-10-04",
+      "estimated_cost": 3000,
+      "description": "new kitchen cabinets, repair front steps.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=47TH&street_type=AVE&address_number=718",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1598040&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1598&lot=040",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1598040",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-neighborhood-newspapers-richmondreview68unse-n4",
+      "name": "Richmond ReView, May 1994",
+      "label": "San Francisco neighborhood newspapers collection (Internet Archive)",
+      "query": "https://archive.org/details/richmondreview68unse/page/n4/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1921-12-31-n845",
+      "name": "Building and Engineering News, 31 December 1921",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2921cont/page/n845/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1994-04-09",
+      "kind": "fire",
+      "description": "A three-alarm fire on April 9, 1994 burned the three-story building here and damaged the two buildings beside it; nobody was hurt.",
+      "source": "sf-neighborhood-newspapers-richmondreview68unse-n4"
+    },
+    {
+      "date": "1921-12-31",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey and basement frame residence, built by day's work, estimated at $6,000.",
+      "source": "building-engineering-news-1921-12-31-n845"
+    }
+  ]
+}

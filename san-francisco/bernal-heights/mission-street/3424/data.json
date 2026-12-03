@@ -1,0 +1,127 @@
+{
+  "address": "3424–3426 Mission Street, San Francisco, CA 94110",
+  "path": "/san-francisco/bernal-heights/mission-street/3424/",
+  "apn": "6660006",
+  "block": "6660",
+  "lot": "006",
+  "eas_baseid": "492687",
+  "coordinates": {
+    "lat": 37.741882,
+    "lng": -122.422602
+  },
+  "address_range": "3424–3426",
+  "street_numbers_on_parcel": [
+    "3424",
+    "3426"
+  ],
+  "parcel": {
+    "year_built": 1900,
+    "units": 2,
+    "stories": 2,
+    "rooms": 5,
+    "bathrooms": 1,
+    "bedrooms": 2,
+    "lot_area_sqft": 2056,
+    "building_area_sqft": 2490,
+    "use": "Multi-Family Residential",
+    "property_class": "Flat & Store",
+    "construction_type_code": "NA",
+    "zoning": "NC-3",
+    "supervisor_district": 9,
+    "assessor_neighborhood": "Bernal Heights",
+    "analysis_neighborhood": "Bernal Heights",
+    "property_location_raw": "3426 3424 MISSION             ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 713643,
+    "assessed_improvement_value": 305847
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1900",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201812037322",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "2018-12-03",
+      "status_date": "2024-07-02",
+      "estimated_cost": 75000,
+      "description": "remodel of (e) residential unit @ 2nd flr of bldg. (n) kitchen, bathroom, (n) lighting, mechanical, electrical and plumbing throughout. addition of (n) floor area @ rear side of unit (not new footprint) over (e) ground floor area.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201812037323",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "2018-12-03",
+      "status_date": "2024-07-02",
+      "estimated_cost": 75000,
+      "description": "minor remodel of (e) retail space. upgrade entry storefront, accessible restrooms. create \"warm-dry\" shell ready for lease.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201811307162",
+      "type": "additions alterations or repairs",
+      "status": "filed",
+      "filed": "2018-11-30",
+      "status_date": "2018-11-30",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=MISSION&street_type=ST&address_number=3424",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6660006&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6660&lot=006",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6660006",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-supervisors-journal-1928-02-06",
+      "name": "Journal of Proceedings, Board of Supervisors of the City and County of San Francisco, February 6, 1928",
+      "label": "Board of Supervisors Journal of Proceedings, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/journalofproceed23sanfrich",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-municipal-record-1914-05-07",
+      "name": "Municipal Record (San Francisco), May 7, 1914",
+      "label": "Municipal Record, weekly of the City and County of San Francisco, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/municipalrecordc19147sanf",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1928-02-06",
+      "kind": "occupancy",
+      "description": "The Board of Supervisors granted a permit to run a laundry here.",
+      "source": "sf-supervisors-journal-1928-02-06"
+    }
+  ]
+}

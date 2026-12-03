@@ -1,0 +1,150 @@
+{
+  "address": "990–996 Jackson Street, San Francisco, CA 94133",
+  "path": "/san-francisco/chinatown/jackson-street/990/",
+  "apn": "0180018",
+  "block": "0180",
+  "lot": "018",
+  "eas_baseid": "279323",
+  "coordinates": {
+    "lat": 37.795516,
+    "lng": -122.411365
+  },
+  "address_range": "990–996",
+  "street_numbers_on_parcel": [
+    "990",
+    "996"
+  ],
+  "also_addressed": [
+    "1300 MASON ST"
+  ],
+  "parcel": {
+    "year_built": 1924,
+    "units": 6,
+    "stories": 3,
+    "rooms": 34,
+    "bathrooms": 6,
+    "lot_area_sqft": 5573.75,
+    "building_area_sqft": 13178,
+    "lot_depth_ft": 22.5,
+    "use": "Multi-Family Residential",
+    "property_class": "Apartment 5 to 14 Units",
+    "construction_type_code": "C",
+    "zoning": "RC-3",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "Nob Hill",
+    "analysis_neighborhood": "Chinatown",
+    "property_location_raw": "0996 0990 JACKSON             ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 924159,
+    "assessed_improvement_value": 142171,
+    "last_sale_date": "2003-07-15"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1924",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "9320891",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1993-11-29",
+      "status_date": "1995-08-23",
+      "estimated_cost": 50000,
+      "revised_cost": 169744,
+      "description": "alt to (e)concrete frame & slab floors/ada compliance",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9111510",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1991-07-01",
+      "status_date": "1991-12-19",
+      "estimated_cost": 14000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9015285",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1990-08-02",
+      "status_date": "1991-01-12",
+      "estimated_cost": 1300,
+      "description": "install one 21/2 gallon range",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8806185",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1988-05-13",
+      "status_date": "1990-04-20",
+      "estimated_cost": 18500,
+      "description": "parapet bracing, wall to roof anchorage work",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=JACKSON&street_type=ST&address_number=990",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0180018&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0180&lot=018",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0180018",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-supervisors-journal-1928-08-13",
+      "name": "Journal of Proceedings, Board of Supervisors of the City and County of San Francisco, August 13, 1928",
+      "label": "Board of Supervisors Journal of Proceedings, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/journalofproceed23sanfrich",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1924-12-13-n1020",
+      "name": "Building and Engineering News, 13 December 1924",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer24219cont/page/n1020/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1928-08-13",
+      "kind": "occupancy",
+      "description": "A public garage was operating here by this date, when the Board of Supervisors transferred its permit to a new operator.",
+      "source": "sf-supervisors-journal-1928-08-13"
+    },
+    {
+      "date": "1924-12-13",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey and basement concrete public garage, estimated at $15,000. The American Concrete Co. was named as contractor.",
+      "source": "building-engineering-news-1924-12-13-n1020"
+    }
+  ]
+}

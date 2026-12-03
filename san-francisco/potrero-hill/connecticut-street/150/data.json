@@ -1,0 +1,134 @@
+{
+  "address": "150 Connecticut Street, San Francisco, CA 94107",
+  "path": "/san-francisco/potrero-hill/connecticut-street/150/",
+  "apn": "3983007A",
+  "block": "3983",
+  "lot": "007A",
+  "eas_baseid": "366927",
+  "coordinates": {
+    "lat": 37.764379,
+    "lng": -122.397981
+  },
+  "parcel": {
+    "year_built": 1933,
+    "units": 1,
+    "stories": 1,
+    "rooms": 9,
+    "bathrooms": 2,
+    "bedrooms": 3,
+    "lot_area_sqft": 2500,
+    "building_area_sqft": 1790,
+    "basement_area_sqft": 415,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-3",
+    "supervisor_district": 10,
+    "assessor_neighborhood": "Potrero Hill",
+    "analysis_neighborhood": "Potrero Hill",
+    "property_location_raw": "0000 0150 CONNECTICUT         ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1008534,
+    "assessed_improvement_value": 672354,
+    "last_sale_date": "2012-11-15"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1933",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200705141232",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2007-05-14",
+      "status_date": "2007-08-29",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "remodel (e) cabinet, plumbing fixture, light fixture flooring finish. install new cabinets plumbing fixture light fixture & floor finish. relocate skylight and replace window. (flat) skylight 3'x4' will be relocated about 4' to new opening, frame & in accordance with sec.2320.12.5 window replaced",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200612290722",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2006-12-29",
+      "status_date": "2007-08-29",
+      "estimated_cost": 40000,
+      "revised_cost": 40000,
+      "description": "finish lower level w new bathroom and bedroom. replace wooden center beam with steel. replace existing exterior door with french door. voluntary strenghtening for seismic",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9112407",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1991-07-15",
+      "status_date": "1992-07-24",
+      "estimated_cost": 6000,
+      "description": "remodel kitchen,replace counters & cabinets",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=CONNECTICUT&street_type=ST&address_number=150",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3983007A&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3983&lot=007A",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3983007A",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "daily-pacific-builder-1947-06-19-n540",
+      "name": "Daily Pacific Builder, 19 June 1947",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1947fwdo/page/n540/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "organized-labor-1933-09",
+      "name": "Organized Labor, 30 September 1933",
+      "label": "Organized Labor, weekly of the San Francisco Building and Construction Trades Council: its list of San Francisco County building contracts (Labor Archives and Research Center, San Francisco State University; Internet Archive)",
+      "query": "https://archive.org/details/csfst_009043",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1947-06-19",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a dwelling, estimated at $1,200.",
+      "source": "daily-pacific-builder-1947-06-19-n540"
+    },
+    {
+      "date": "1933-09",
+      "kind": "construction",
+      "description": "A building contract was listed for a one-storey and basement frame dwelling, at $3,000. R. Lino was named as contractor.",
+      "source": "organized-labor-1933-09"
+    }
+  ]
+}
