@@ -1,0 +1,121 @@
+{
+  "address": "234–236 9th Avenue, San Francisco, CA 94118",
+  "path": "/san-francisco/inner-richmond/9th-avenue/234/",
+  "apn": "1425037",
+  "block": "1425",
+  "lot": "037",
+  "eas_baseid": "303381",
+  "coordinates": {
+    "lat": 37.783977,
+    "lng": -122.467385
+  },
+  "address_range": "234–236",
+  "street_numbers_on_parcel": [
+    "234",
+    "236"
+  ],
+  "parcel": {
+    "year_built": 1911,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "lot_area_sqft": 3297,
+    "building_area_sqft": 3200,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Inner Richmond",
+    "analysis_neighborhood": "Inner Richmond",
+    "property_location_raw": "0236 0234 09TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 55854,
+    "assessed_improvement_value": 78962
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "Historic Survey Result and 45 years or older",
+    "yearbuilt": "1911",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202209283314",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-09-28",
+      "status_date": "2022-11-10",
+      "estimated_cost": 22584,
+      "revised_cost": 22584,
+      "description": "replacing (3) windows, street visible. same size and location replacing gliders to casement, alum to aluminum woodclad. < .30 u-factor",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9710428",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1997-06-09",
+      "status_date": "1998-12-11",
+      "estimated_cost": 7700,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 3,
+    "range": "1997–2022",
+    "shown_on_page": 2,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=09TH&street_type=AVE&address_number=234",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1425037&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1425&lot=037",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1425037",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "daily-pacific-builder-1911-01-30-n98",
+      "name": "Daily Pacific Builder, 30 January 1911",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1911fwdo/page/n98/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1911-01-30",
+      "kind": "building contract",
+      "description": "A building contract was recorded for two-storey frame flats, at $6,000. Jos. A. Leonard was named as architect. The Urban Realty Imp. Co. was listed as owner.",
+      "source": "daily-pacific-builder-1911-01-30-n98"
+    }
+  ],
+  "building": {
+    "architect": "Jos. A. Leonard"
+  }
+}
