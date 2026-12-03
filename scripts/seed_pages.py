@@ -2221,6 +2221,46 @@ def built_sentence(lead: str, builder: str | None, note: str | None) -> str:
     return out
 
 
+# The assessor's roll gives 1900 as the year built where it holds no real
+# date for an old building. Across the 2024 roll (DataSF wv5m-vpq2) 14,654
+# parcels carry 1900, against 162 for 1901 and 18 for 1899 — the year the
+# roll's other round-number heaps (1880, 1885, 1890, 1895) fall short of by
+# a factor of twenty. On the pages here that carry 1900 and also have a
+# construction entry from another source, about two-thirds of those entries
+# date the building earlier, back to the 1850s, and the rest later: City
+# Hall (1912–15), a Julia Morgan cottage built after the fire. So 1900 reads
+# as "an old building the roll doesn't date", which the rail says as "By
+# 1900", and stands down for any source that dates the building itself.
+ROLL_FLOOR_YEAR = 1900
+
+
+def is_roll_floor(year) -> bool:
+    return str(year or "").strip() == str(ROLL_FLOOR_YEAR)
+
+
+def placeholder_superseded(rec: dict) -> bool:
+    """Whether the roll's placeholder 1900 gives way to a source's own date.
+
+    Any source that dates the building — a construction entry, an entry saying
+    it was built or completed, a published completion year, a survey's year
+    built other than the roll's — says more than "by 1900" does, and often
+    contradicts it. The roll's figure then has nothing left to add, and the
+    rail would otherwise print a second, vaguer construction beside the real
+    one.
+    """
+    if not is_roll_floor((rec.get("parcel") or {}).get("year_built")):
+        return False
+    b = rec.get("building") or {}
+    hy = (rec.get("historic_status") or {}).get("yearbuilt")
+    if b.get("completed") or (hy and not is_roll_floor(hy)):
+        return True
+    return any(date_key(e.get("date"))[0] != 9999
+               and e.get("kind") != "alteration"
+               and (e.get("kind") == "construction"
+                    or BUILT_EVENT.search(e.get("description") or ""))
+               for e in history_entries(rec))
+
+
 def built_item(rec: dict, indent: str) -> list:
     """The assessor's year built, as the entry the rest of the timeline hangs off.
 
@@ -2239,7 +2279,7 @@ def built_item(rec: dict, indent: str) -> list:
     made. 162 pages meet the demolition test.
     """
     year = (rec.get("parcel") or {}).get("year_built")
-    if not year:
+    if not year or placeholder_superseded(rec):
         return []
     # A source that says the building was finished, in the year the assessor
     # gives, has already opened the rail — and it says more than "Built." does,
@@ -2290,9 +2330,13 @@ def built_item(rec: dict, indent: str) -> list:
             desc += " " + built_sentence("Built", builder, note)
     else:
         desc = built_sentence("Current structure built" if replaced else "Built", builder, note)
-    return [((int(year), 0, 0),
+    # The roll's 1900 is not a year anyone recorded the building going up (see
+    # `ROLL_FLOOR_YEAR`), so the rail dates it the way it dates any other hedge:
+    # ahead of everything else that year, and in words that say it is a bound.
+    floor = is_roll_floor(year)
+    return [((int(year), -1, -1) if floor else (int(year), 0, 0),
              f'{indent}  <li class="vtl-item">\n'
-             f'{indent}    <div class="vtl-date">{year}</div>\n'
+             f'{indent}    <div class="vtl-date">{f"By {year}" if floor else year}</div>\n'
              f'{indent}    <p class="vtl-desc">{esc(desc)}</p>\n'
              f'{indent}  </li>')]
 
@@ -2325,7 +2369,10 @@ def completed_item(rec: dict, indent: str) -> list:
     """
     b = rec.get("building") or {}
     completed = b.get("completed")
-    if not completed or str(completed) == str((rec.get("parcel") or {}).get("year_built")):
+    roll = (rec.get("parcel") or {}).get("year_built")
+    # A source's 1900 is a date; the roll's is a placeholder, whose entry has
+    # stood down for this one (`placeholder_superseded`).
+    if not completed or (str(completed) == str(roll) and not is_roll_floor(roll)):
         return []
     key = date_key(str(completed))
     # An entry that year recording the construction itself ("Begun in November
@@ -2362,7 +2409,7 @@ def dating_conflicts(rec: dict) -> list:
     hs = rec.get("historic_status") or {}
     out = []
     hy, ry = hs.get("yearbuilt"), p.get("year_built")
-    if hy and ry and str(hy) != str(ry):
+    if hy and ry and str(hy) != str(ry) and not is_roll_floor(ry):
         out.append(f"The assessor dates the building to {ry}; Planning's "
                    f"historic resource survey records {hy}.")
     if "vacant lot" in (p.get("property_class") or "").lower() and ry:
@@ -3703,7 +3750,7 @@ def glance_panel_html(rec: dict, indent: str) -> str:
                            # The row is the fallback for a page with no build
                            # year, whose rail has neither.
                            ("hgi-labor", "Builder",
-                            None if p.get("year_built") else
+                            None if p.get("year_built") and not placeholder_superseded(rec) else
                             with_note(b.get("builder"), b.get("builder_note"))),
                            ("ic-plan", "Developer", b.get("developer")),
                            ("ic-calendar", "First owner", b.get("first_owner")),
@@ -5877,6 +5924,9 @@ def hook_for(rec: dict, with_district: bool = True) -> str:
         return rec["hook"]
     p = rec.get("parcel", {})
     year = p.get("year_built")
+    # "A 1900 house" would state the roll's placeholder as a date.
+    if is_roll_floor(year):
+        year = None
     btype = page_type(rec).lower()
     article = article_for(year, btype).capitalize()
     head = f"{article} {year} {btype}" if year else f"{article} {btype}"
