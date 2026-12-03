@@ -3746,4 +3746,12 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   publishing a contract list, expect the general press's contract column to
   have covered it: decline the repeat, keep only what it left out (usually
   the architect).* (2026-12-02)
+  It has a second twin from 1911: *Building and Industrial News* printed the
+  same recorded contracts and permits within a week or two, and its 1911
+  volume is published. On the Daily Pacific Builder's January–February 1911
+  lists, 24 of 86 resolved contracts were already on the page from one or the
+  other, mostly under different wording. *Before publishing a contract list
+  of a year another trade weekly covers, print each target page's entries
+  within a month of the contract and read them, not only `--overlap`'s
+  scores.* (2026-12-03)
 

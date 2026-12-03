@@ -6,6 +6,7 @@ d = json.load(open(FP))
 # item (or "leaf:item") -> note, for placements a reader refuses by hand (RUN_DIR/unresolve.json, optional)
 import os
 UNRES = json.load(open(sys.argv[2])) if len(sys.argv) > 2 and os.path.exists(sys.argv[2]) else {}
+WHOLE = re.compile(r"^(all work|most of the work|erect|(one|two|three|four|five|six|seven|eight|1 1/2|1½|\d)[- ](and one-half[- ])?stor)", re.I)
 TRADE = re.compile(r"^(plumbing|painting|steam|electric|marble|tile|lathing|plaster|brick work|tinning|ornamental|leaded|carpenter|mill|excavat|cement|steel|sewer|heating|grading|elevator|one electric|glass|roofing)", re.I)
 for f in d["findings"]:
     x, r = f["extra"], f["resolution"]
@@ -31,7 +32,9 @@ for f in d["findings"]:
     sub = bool(TRADE.match(work))
     if f["kind"] == "building contract" and not sub:
         x["_credit"] = True
-        if x.get("contractor"):
+        # Only a contract for the whole building names its builder; a trade
+        # (wrecking, glazing, sheet metal ...) that TRADE misses must not.
+        if x.get("contractor") and WHOLE.match(work):
             x["_builder"] = True
     elif f["kind"] == "building contract" and x.get("architect"):
         x["_credit"] = True
