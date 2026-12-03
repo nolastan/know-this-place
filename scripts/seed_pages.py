@@ -6788,8 +6788,10 @@ def overview_html(area_dir: Path, hub: dict, heading: str, static_map: bool = Tr
             f'  <figure class="hub-photo">\n'
             f'    <img src="{esca(photo["file"])}" width="{photo["width"]}" '
             f'height="{photo["height"]}" alt="{esca(photo.get("alt") or photo["title"])}">\n'
-            f'    <figcaption class="photo-credit">{hub_photo_credit_html(photo)}</figcaption>\n'
-            f'  </figure>')
+            # The site's own photos (`"own": true`, Stan's) carry no credit line.
+            + ("" if photo.get("own") else
+               f'    <figcaption class="photo-credit">{hub_photo_credit_html(photo)}</figcaption>\n')
+            + f'  </figure>')
 
     addresses = [p for p in inside if p[3] is not None]
     places = [p for p in inside if p[3] is None]
