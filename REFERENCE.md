@@ -689,6 +689,12 @@ documents with the numbers swapped.
   neighborhood: those blocks have been re-parcelized so often that EAS's
   `parcel_number` is frequently a retired APN, and `seed`'s address→parcel join
   silently drops those parcels (see DATA-SOURCES.md → sf-parcels).
+- **A stock cooperative has no roll row.** `seed-list` skips any parcel the
+  secured roll lacks, and co-op apartment houses (2500 Steiner, 1300 Clay) are
+  missing from it in every year. Once you have checked that the parcel is active
+  in sf-parcels and has no roll row under any year, add `"no_roll": true` to its
+  manifest entry: the page is written from EAS, permits, historic status and
+  districts, with no assessment and no roll citation.
 - **Review a sample before committing.** Read a handful across the range — a
   parcel with no permits, one with dozens, one spanning several street numbers,
   one in a historic district — and check the numbers against the cited queries.
