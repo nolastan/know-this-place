@@ -2831,7 +2831,7 @@
     "status": "unresolved",
     "checked_on": "2026-11-15",
     "method": "Lot built from the block corner on the DPW centrelines and the sf-parcels shapes; street numbers matched exactly in sf-eas-addresses.",
-    "note": "Placed on parcel 1758033 (number; roll year 1910 fits) but not checked against the page image and not published: a single house with no architect named and no page yet, held until another fact gives this parcel a page (research/AGENTS.md, Facts held for a page)."
+    "note": "Placed on parcel 1758033 and read against the page image once the parcel had a page (/san-francisco/inner-sunset/4th-avenue/1330/), but not published: an unspecified $400 alteration by day's work, too minor for the page."
    }
   },
   {
@@ -12684,13 +12684,12 @@
    "date_precision": "day",
    "kind": "construction",
    "address_as_written": "W VICTORIA 100 N Holloway",
-   "description": "A permit was sought for a one-storey frame dwelling, estimated at $4,000.",
+   "description": "A permit was sought for a one-storey frame dwelling, built by day's work, estimated at $4,000.",
    "extra": {
     "item": "1593",
     "section": "Building Permit Applications",
     "heading": "DWELLING",
-    "cost_usd": 4000,
-    "placed_apn": "6930009"
+    "cost_usd": 4000
    },
    "citation": {
     "label": "Building and Engineering News, 13 August 1919",
@@ -12699,16 +12698,23 @@
     "locator": "1919-08-13-n143 : item (1593), Building Permit Applications, San Francisco County"
    },
    "raw": {
-    "text": "(1593) W VICTORIA 100 N Holloway. One-story frame dwelling.. Architect - None. Day's work. COST. $4000",
+    "text": "(1593) W Victoria 100 N Holloway. One-story frame dwelling. Architect - None. Day's work. COST, $4000",
     "ocr_uncertain": true,
     "note": "Rebuilt from the OCR heading and the architect, contractor and cost fields; the owner, sureties and payment schedule are cut."
    },
-   "confidence": "low",
+   "confidence": "high",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-11-15",
-    "method": "Lot built from the block corner on the DPW centrelines and the sf-parcels shapes; street numbers matched exactly in sf-eas-addresses.",
-    "note": "Placed on parcel 6930009 (line:point:on; roll year 1919 fits) but not checked against the page image and not published: a single house with no architect named and no page yet, held until another fact gives this parcel a page (research/AGENTS.md, Facts held for a page)."
+    "status": "resolved",
+    "apn": "6930009",
+    "path": "/san-francisco/ingleside-terraces/victoria-street/621/",
+    "eas_address": "621 Victoria Street, San Francisco, CA 94127",
+    "method": "Placed on parcel 6930009 when the record was logged (line:point:on; the roll dates the building 1919) and held for a page; taken up on 2026-12-03, once the parcel had a page: location, wording, names and cost read against the page image.",
+    "checked_on": "2026-12-03",
+    "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "852"
    }
   },
   {
