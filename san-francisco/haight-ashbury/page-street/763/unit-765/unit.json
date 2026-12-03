@@ -1,0 +1,33 @@
+{
+  "address": "765 Page Street, San Francisco, CA 94117",
+  "path": "/san-francisco/haight-ashbury/page-street/763/unit-765/",
+  "apn": "0847065",
+  "block": "0847",
+  "lot": "065",
+  "parcel": {
+    "building_area_sqft": 1549,
+    "rooms": 6,
+    "bedrooms": 3,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1706028,
+    "assessed_improvement_value": 731152
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0847065&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0847&street_number=765",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

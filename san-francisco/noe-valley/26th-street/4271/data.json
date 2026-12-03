@@ -1,0 +1,152 @@
+{
+  "address": "4271 26th Street, San Francisco, CA 94131",
+  "path": "/san-francisco/noe-valley/26th-street/4271/",
+  "apn": "6562025",
+  "block": "6562",
+  "lot": "025",
+  "eas_baseid": "402421",
+  "coordinates": {
+    "lat": 37.747763,
+    "lng": -122.435248
+  },
+  "parcel": {
+    "year_built": 1909,
+    "units": 1,
+    "stories": 2,
+    "rooms": 9,
+    "bathrooms": 3,
+    "bedrooms": 4,
+    "lot_area_sqft": 2850,
+    "building_area_sqft": 2525,
+    "basement_area_sqft": 731,
+    "lot_depth_ft": 14,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 8,
+    "assessor_neighborhood": "Noe Valley",
+    "analysis_neighborhood": "Noe Valley",
+    "property_location_raw": "0000 4271 26TH                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1007482,
+    "assessed_improvement_value": 692206,
+    "last_sale_date": "2010-06-02"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1909",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201505277292",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-05-27",
+      "status_date": "2015-08-25",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "revision 201306280785-s1, revise laundry room, mud room to bedroom",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201306280785",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2013-06-28",
+      "status_date": "2015-09-25",
+      "estimated_cost": 75000,
+      "revised_cost": 100500,
+      "description": "lower floor addition including bedroom & bathroom & new interior stair. legalize (e) family room @ 2nd floor (garden room).",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201012096360",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2010-12-09",
+      "status_date": "2011-04-15",
+      "estimated_cost": 30000,
+      "revised_cost": 30000,
+      "description": "strengthen existing framing for seismic improvement. replace garage floor framing in kind for seismic improvment",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9410528",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1994-07-06",
+      "status_date": "1995-02-02",
+      "estimated_cost": 9972,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 6,
+    "range": "1994–2015",
+    "shown_on_page": 4,
+    "note": "2 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=26TH&street_type=ST&address_number=4271",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6562025&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6562&lot=025",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6562025",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "daily-pacific-builder-1908-04-17-n383",
+      "name": "Daily Pacific Builder, 18 April 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1908fwdo/page/n383/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1924-09-20-n515",
+      "name": "Building and Engineering News, 20 September 1924",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer24219cont/page/n515/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1908-04-17",
+      "kind": "building contract",
+      "description": "A building contract was reported for a one-storey frame dwelling. Theodore Sampson was named as contractor.",
+      "source": "daily-pacific-builder-1908-04-17-n383"
+    },
+    {
+      "date": "1924-09-20",
+      "kind": "alteration",
+      "description": "A permit was sought for the raising of a dwelling, with rat-proofing, estimated at $1,000. Carl Frank was named as contractor.",
+      "source": "building-engineering-news-1924-09-20-n515"
+    }
+  ]
+}
