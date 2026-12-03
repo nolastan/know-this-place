@@ -1,0 +1,151 @@
+{
+  "address": "2340–2342 Lombard Street, San Francisco, CA 94123",
+  "path": "/san-francisco/marina/lombard-street/2340/",
+  "apn": "0489013",
+  "block": "0489",
+  "lot": "013",
+  "eas_baseid": "283257",
+  "coordinates": {
+    "lat": 37.799662,
+    "lng": -122.440077
+  },
+  "address_range": "2340–2342",
+  "street_numbers_on_parcel": [
+    "2340",
+    "2342"
+  ],
+  "parcel": {
+    "year_built": 1923,
+    "stories": 2,
+    "rooms": 2,
+    "bathrooms": 2,
+    "lot_area_sqft": 7562.5,
+    "building_area_sqft": 15124,
+    "lot_depth_ft": 37.5,
+    "use": "Commercial Misc",
+    "property_class": "Garages (Commercial)",
+    "construction_type_code": "C",
+    "zoning": "NC-3",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Marina",
+    "analysis_neighborhood": "Marina",
+    "property_location_raw": "0000 2340 LOMBARD             ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1127308,
+    "assessed_improvement_value": 825350
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1923",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201302200510",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2013-02-20",
+      "status_date": "2013-03-26",
+      "estimated_cost": 3500,
+      "revised_cost": 4500,
+      "description": "install dry chem kidde fire system in spray booth- fire alarm connection and spray booth separte permit",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9312225",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1993-07-20",
+      "status_date": "1994-08-17",
+      "estimated_cost": 8000,
+      "description": "anchor reinforced concrete walls to roof framing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9204765",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1992-03-26",
+      "status_date": "1992-10-26",
+      "estimated_cost": 20000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8301981",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "1983-03-11",
+      "status_date": "1983-09-06",
+      "estimated_cost": 1,
+      "description": "cap gas line, remove stove",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 5,
+    "range": "1983–2013",
+    "shown_on_page": 4,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=LOMBARD&street_type=ST&address_number=2340",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0489013&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0489&lot=013",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0489013",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-supervisors-journal-1928-11-19",
+      "name": "Journal of Proceedings, Board of Supervisors of the City and County of San Francisco, November 19, 1928",
+      "label": "Board of Supervisors Journal of Proceedings, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/journalofproceed23sanfrich",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1923-05-05-n632",
+      "name": "Building and Engineering News, 5 May 1923",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer233cont/page/n632/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1928-11-19",
+      "kind": "occupancy",
+      "description": "A public garage was operating here by this date, when the Board of Supervisors transferred its permit to a new operator.",
+      "source": "sf-supervisors-journal-1928-11-19"
+    },
+    {
+      "date": "1923-05-05",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey reinforced concrete public garage, estimated at $16,000. The American Concrete Co. was named as contractor.",
+      "source": "building-engineering-news-1923-05-05-n632"
+    }
+  ]
+}

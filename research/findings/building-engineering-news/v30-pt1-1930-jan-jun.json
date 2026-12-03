@@ -26732,13 +26732,12 @@
    "date_precision": "day",
    "kind": "construction",
    "address_as_written": "S HAYES ST. 106 W Pierce;",
-   "description": "A permit was sought for a two-storey frame dwelling with a basement, estimated at $7,000.",
+   "description": "A permit was sought for a two-storey and basement frame dwelling, estimated at $7,000.",
    "extra": {
     "item": "694",
     "section": "Building Permit Applications",
     "heading": "DWELLING",
-    "cost_usd": 7000,
-    "placed_apn": "0824001H"
+    "cost_usd": 7000
    },
    "citation": {
     "label": "Building and Engineering News, 7 June 1930",
@@ -26747,16 +26746,23 @@
     "locator": "1930-06-07-n762 : item (694), Building Permit Applications, San Francisco County"
    },
    "raw": {
-    "text": "(694) S HAYES ST. 106 W Pierce; 2story and basement frame dwelling.. $7000",
+    "text": "(694) S Hayes St. 106 W Pierce; 2-story and basement frame dwelling. Architect - None. $7000",
     "ocr_uncertain": true,
     "note": "Rebuilt from the OCR heading and the architect, contractor and cost fields; the owner, sureties and payment schedule are cut."
    },
-   "confidence": "low",
+   "confidence": "high",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-11-15",
-    "method": "Lot built from the block corner on the DPW centrelines and the sf-parcels shapes; street numbers matched exactly in sf-eas-addresses.",
-    "note": "Placed on parcel 0824001H (line:point:on; roll year 1930 fits) but not checked against the page image and not published: a single house with no architect named and no page yet, held until another fact gives this parcel a page (research/AGENTS.md, Facts held for a page)."
+    "status": "resolved",
+    "apn": "0824001H",
+    "path": "/san-francisco/hayes-valley/hayes-street/1125/",
+    "eas_address": "1125 Hayes Street, San Francisco, CA 94117",
+    "method": "Placed on parcel 0824001H when the record was logged (line:point:on; the roll dates the building 1930) and held for a page; taken up on 2026-12-03, once the parcel had a page: location, wording, names and cost read against the page image.",
+    "checked_on": "2026-12-03",
+    "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "PENDING"
    }
   },
   {

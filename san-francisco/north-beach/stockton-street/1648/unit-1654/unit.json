@@ -1,0 +1,59 @@
+{
+  "address": "1654 Stockton Street, San Francisco, CA 94133",
+  "path": "/san-francisco/north-beach/stockton-street/1648/unit-1654/",
+  "apn": "0103044",
+  "block": "0103",
+  "lot": "044",
+  "parcel": {
+    "building_area_sqft": 3937
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 774162,
+    "assessed_improvement_value": 874782
+  },
+  "permits": [
+    {
+      "number": "201504234411",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2015-04-23",
+      "status_date": "2015-04-23",
+      "estimated_cost": 40000,
+      "revised_cost": 40000,
+      "description": "one unit - remodel bathroom & kitchen, new drywall, new elec, new paint, comply with cec-150k for lighting. no structural work.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200309084092",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2003-09-08",
+      "status_date": "2003-10-28",
+      "estimated_cost": 15000,
+      "revised_cost": 15000,
+      "description": "replace broken plaster in bath#3 new appliances in kitchen new outlets in kitchen paint apt",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 3,
+    "range": "2003–2015",
+    "shown_on_page": 2,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0103044&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0103&street_number=1654",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

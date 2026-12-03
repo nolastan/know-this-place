@@ -1,0 +1,130 @@
+{
+  "address": "85 Valparaiso Street, San Francisco, CA 94133",
+  "path": "/san-francisco/russian-hill/valparaiso-street/85/",
+  "apn": "0091025",
+  "block": "0091",
+  "lot": "025",
+  "eas_baseid": "277093",
+  "coordinates": {
+    "lat": 37.801145,
+    "lng": -122.413983
+  },
+  "parcel": {
+    "year_built": 1907,
+    "units": 2,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 2,
+    "bedrooms": 4,
+    "lot_area_sqft": 1376,
+    "building_area_sqft": 1564,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RM-1",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "Russian Hill",
+    "analysis_neighborhood": "Russian Hill",
+    "property_location_raw": "0000 0085 VALPARAISO          ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 59328,
+    "assessed_improvement_value": 159560
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1907",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202507211236",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-07-21",
+      "status_date": "2025-08-06",
+      "estimated_cost": 15850,
+      "revised_cost": 15850,
+      "description": "tear off existing roof. install tpo roof. roof not visible from street. no hot work.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201708286151",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-08-28",
+      "status_date": "2018-07-05",
+      "estimated_cost": 120000,
+      "revised_cost": 120000,
+      "description": "remove & remodel in same location both units. remodel (e) 2 bathrooms & 2 kitchens. insulation ceiling wall to (e) damaged window woods & wall in backside of the house. same location. no moving of wall.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9605208",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1996-03-28",
+      "status_date": "1996-08-05",
+      "estimated_cost": 2800,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8918389",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1989-09-26",
+      "status_date": "1989-11-14",
+      "estimated_cost": 3450,
+      "revised_cost": 0,
+      "description": "installation of aluminum windows",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=VALPARAISO&street_type=ST&address_number=85",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0091025&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0091&lot=025",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0091025",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-municipal-record-1914-10-29",
+      "name": "Municipal Record (San Francisco), October 29, 1914",
+      "label": "Municipal Record, weekly of the City and County of San Francisco, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/municipalrecordc19147sanf",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1914-10-29",
+      "kind": "occupancy",
+      "description": "The Board of Supervisors granted a permit for a stable here for eight horses.",
+      "source": "sf-municipal-record-1914-10-29"
+    }
+  ]
+}

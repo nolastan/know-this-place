@@ -1,0 +1,111 @@
+{
+  "address": "1863 48th Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/48th-avenue/1863/",
+  "apn": "2085016",
+  "block": "2085",
+  "lot": "016",
+  "eas_baseid": "328369",
+  "coordinates": {
+    "lat": 37.751685,
+    "lng": -122.507729
+  },
+  "parcel": {
+    "year_built": 1940,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 2,
+    "lot_area_sqft": 2121,
+    "building_area_sqft": 1279,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Outer Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "0000 1863 48TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1051126,
+    "assessed_improvement_value": 450480,
+    "last_sale_date": "2022-04-08"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1940",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202203089530",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-03-08",
+      "status_date": "2022-03-11",
+      "estimated_cost": 7000,
+      "revised_cost": 7000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=48TH&street_type=AVE&address_number=1863",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2085016&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2085&lot=016",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=2085016",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "daily-pacific-builder-1946-03-11-n221",
+      "name": "Daily Pacific Builder, 11 March 1946",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1946fwdo/page/n221/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "organized-labor-1940-03-23",
+      "name": "Organized Labor, 23 March 1940",
+      "label": "Organized Labor, weekly of the San Francisco Building and Construction Trades Council: its list of San Francisco County building contracts (Labor Archives and Research Center, San Francisco State University; Internet Archive)",
+      "query": "https://archive.org/details/csfst_009381",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1946-03-11",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a dwelling, estimated at $1,000.",
+      "source": "daily-pacific-builder-1946-03-11-n221"
+    },
+    {
+      "date": "1940-03",
+      "kind": "construction",
+      "description": "A building contract was listed for a one-storey and basement frame dwelling, at $3,147.",
+      "source": "organized-labor-1940-03-23"
+    }
+  ]
+}

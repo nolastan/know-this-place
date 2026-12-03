@@ -1,0 +1,111 @@
+{
+  "address": "372 Capitol Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/oceanview-merced-ingleside/capitol-avenue/372/",
+  "apn": "7107025",
+  "block": "7107",
+  "lot": "025",
+  "eas_baseid": "416049",
+  "coordinates": {
+    "lat": 37.713667,
+    "lng": -122.458754
+  },
+  "parcel": {
+    "year_built": 1913,
+    "units": 2,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 2,
+    "lot_area_sqft": 2495,
+    "building_area_sqft": 1670,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Oceanview",
+    "analysis_neighborhood": "Oceanview/Merced/Ingleside",
+    "property_location_raw": "0000 0372 CAPITOL             AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 450710,
+    "assessed_improvement_value": 206030,
+    "last_sale_date": "2009-05-19"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1913",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202303304696",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-03-30",
+      "status_date": "2023-05-04",
+      "estimated_cost": 12000,
+      "revised_cost": 12000,
+      "description": "reroofing. flat roof, install 6 ta torch 180#, install 1-base fiberglass 28#",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=CAPITOL&street_type=AVE&address_number=372",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=7107025&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=7107&lot=025",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=7107025",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-municipal-record-1914-12-17",
+      "name": "Municipal Record (San Francisco), December 17, 1914",
+      "label": "Municipal Record, weekly of the City and County of San Francisco, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/municipalrecordc19147sanf",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-industrial-news-1913-04-01-n497",
+      "name": "Building and Industrial News, 1 April 1913",
+      "label": "Building and Industrial News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingindustri1313cont/page/n497/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1914-12-17",
+      "kind": "occupancy",
+      "description": "The Board of Supervisors granted a permit for a stable here for two horses.",
+      "source": "sf-municipal-record-1914-12-17"
+    },
+    {
+      "date": "1913-04-01",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame residence, at a cost of $500. A. J. Crawford was named as contractor.",
+      "source": "building-industrial-news-1913-04-01-n497"
+    }
+  ]
+}

@@ -9,6 +9,7 @@ completed in the island's redevelopment.
 
 - [Avenue Of The Palms](avenue-of-the-palms/) — 1 building.
 - [Macalla Court](macalla-court/) — 1 building.
+- [Treasure Island Road](treasure-island-road/) — 1 building; 1 in the Treasure Island Historic District.
 
 ## Adjacent neighborhoods
 
