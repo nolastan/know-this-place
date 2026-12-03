@@ -122,3 +122,15 @@
   and year (`stables-laundries-1908-1925.json`, `pubst.py`). People who
   held a permit are never named; firms (French laundries, bakeries,
   livery stables) are.)
+
+**Undertaking-parlor permits (2026-12-03).** Every "Undertaking Parlor" or
+"Undertaking Establishment" entry in the 25 volumes: seven sites, all
+1909-1911, the last in April 1911. Four were granted on final passage. Suhr &
+Wieboldt at 1385-1387 Valencia (March 1910) and O'Shaughnessy, Lassell & Co.
+at 553-555 Valencia (March 1910) are published. Gantner Bros. at 422 Guerrero
+(April 1911, on a parcel the roll dates 1911) is held for a page. D. I. Kenny's
+corner at Eddy and Bourbin Place is not placed. Julius S. Godeau's at the
+northwest corner of Van Ness and Hickory (January 1910) falls on 41-77 Van
+Ness, which has no roll year and no page, so it is not placed either. The
+other applications were denied, or were only passed to print. Batch
+`undertakers-1909-1911`.
