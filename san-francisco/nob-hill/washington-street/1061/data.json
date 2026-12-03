@@ -1,0 +1,130 @@
+{
+  "address": "1061–1065 Washington Street, San Francisco, CA 94108",
+  "path": "/san-francisco/nob-hill/washington-street/1061/",
+  "apn": "0212029",
+  "block": "0212",
+  "lot": "029",
+  "eas_baseid": "279958",
+  "coordinates": {
+    "lat": 37.794378,
+    "lng": -122.410782
+  },
+  "address_range": "1061–1065",
+  "street_numbers_on_parcel": [
+    "1061",
+    "1063",
+    "1065"
+  ],
+  "parcel": {
+    "year_built": 1900,
+    "units": 3,
+    "stories": 3,
+    "rooms": 20,
+    "bathrooms": 3,
+    "lot_area_sqft": 2953,
+    "building_area_sqft": 5526,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RM-3",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "Nob Hill",
+    "analysis_neighborhood": "Nob Hill",
+    "property_location_raw": "1065 1061 WASHINGTON          ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1023309,
+    "assessed_improvement_value": 682207
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1900",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201506229517",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-06-22",
+      "status_date": "2015-08-06",
+      "estimated_cost": 500,
+      "revised_cost": 500,
+      "description": "repair window frame, repair shower/tub as necessary. comply with nov 201548772 dated 6/1/2015",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200407279843",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2004-07-27",
+      "status_date": "2004-08-10",
+      "estimated_cost": 12210,
+      "revised_cost": 12210,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8924209",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1989-12-11",
+      "status_date": "1990-02-01",
+      "estimated_cost": 3500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 4,
+    "range": "1989–2015",
+    "shown_on_page": 3,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=WASHINGTON&street_type=ST&address_number=1061",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0212029&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0212&lot=029",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0212029",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "daily-pacific-builder-1911-02-27-n186",
+      "name": "Daily Pacific Builder, 27 February 1911",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1911fwdo/page/n186/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1911-02-24",
+      "kind": "alteration",
+      "description": "A building contract was recorded for finishing a partly built two-storey frame building with a basement, with an added apartment in the basement, at $3,500. J. A. Porporato was named as architect and Edward Lauffer as contractor.",
+      "source": "daily-pacific-builder-1911-02-27-n186"
+    }
+  ]
+}
