@@ -6,7 +6,7 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 30 December 1908 (the end of the reel): 345 facts on 322 pages (87 seeded), 110 held. Read from 3 to 22 June 1910 (the start of the 1910 reel): 49 facts on 46 pages (14 seeded), 16 held; from 23 June to 3 August 1910: 86 facts on 83 pages (19 seeded), 48 held; from 5 August to 30 September 1910 (the end of the reel): 94 facts on 75 pages (19 seeded), 53 held. Read from 4 January to 28 February 1911 (the start of the 1911 reel): 62 facts on 52 pages (11 seeded), 63 held. Unread: 1 March – 30 June 1911 (leaves 193–605 of the 1911 reel) and 1912 (the 1 September 1910 issue is not on the reel). See the `Verified:` lines.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 30 December 1908 (the end of the reel): 345 facts on 322 pages (87 seeded), 110 held. Read from 3 to 22 June 1910 (the start of the 1910 reel): 49 facts on 46 pages (14 seeded), 16 held; from 23 June to 3 August 1910: 86 facts on 83 pages (19 seeded), 48 held; from 5 August to 30 September 1910 (the end of the reel): 94 facts on 75 pages (19 seeded), 53 held. Read from 4 January to 28 February 1911 (the start of the 1911 reel): 62 facts on 53 pages (11 seeded), 63 held. Unread: 1 March – 30 June 1911 (leaves 193–605 of the 1911 reel) and 1912 (the 1 September 1910 issue is not on the reel). See the `Verified:` lines.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
 > - **Claimed:** nothing at present; March–June 1911 and the 1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
@@ -462,13 +462,13 @@
   were declined as repeats — **both the San Francisco Call's contract
   column and *Building and Industrial News* (whose 1911 volume is
   already published) carry most of the larger contracts** — and 7 kept
-  only for an architect credit the page lacked. 62 facts on 52 pages, 11
+  only for an architect credit the page lacked. 62 facts on 53 pages, 11
   of them seeded; 63 held. The H. O. Harrison building trade contracts
   (1200 Van Ness, Macdonald & Applegarth) and the First Presbyterian
   Church contracts (1660 Van Ness, Wm. C. Hays with Frank M. Garden &
   Co.) are one entry each.
 - **Verified:** 2026-12-03 (4 January – 28 February 1911: read 571 rows,
-  resolved 86, published 62 on 52 pages; every issue's index checked
+  resolved 86, published 62 on 53 pages; every issue's index checked
   against its paragraphs by the readers; 376–379, the First Presbyterian
   Church at Sacramento and Van Ness, and 439–441 re-read against the page
   image after publishing and agreed on location, work, names and cost;
