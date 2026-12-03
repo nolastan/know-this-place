@@ -940,7 +940,6 @@ are listed so their size is visible before anyone opens one.
 | `seed-1939-1941.json` | 72 | 26 KB | `sunset-parkside`, `inner-sunset`, `outer-richmond` +13 |
 | `seed-held-cross.json` | 33 | 12 KB | `pacific-heights`, `western-addition`, `hayes-valley` +9 |
 | `seed-held-cross2.json` | 5 | 2 KB | `pacific-heights`, `hayes-valley`, `western-addition` +2 |
-| `seed-held-mine.json` | 154 | 57 KB | `western-addition`, `sunset-parkside`, `pacific-heights` +29 |
 | `semaphore-1976-1999.json` | 9 | 3 KB | `north-beach` |
 | `semaphore-2000-2026.json` | 27 | 10 KB | `north-beach`, `russian-hill` |
 | `sexual-identity-subcultures.json` | 0 | 1 KB | — |
