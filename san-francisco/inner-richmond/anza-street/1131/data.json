@@ -1,0 +1,136 @@
+{
+  "address": "1131–1133 Anza Street, San Francisco, CA 94118",
+  "path": "/san-francisco/inner-richmond/anza-street/1131/",
+  "apn": "1545051",
+  "block": "1545",
+  "lot": "051",
+  "eas_baseid": "465423",
+  "coordinates": {
+    "lat": 37.779016,
+    "lng": -122.460419
+  },
+  "address_range": "1131–1133",
+  "street_numbers_on_parcel": [
+    "1131",
+    "1133"
+  ],
+  "parcel": {
+    "year_built": 1914,
+    "units": 2,
+    "stories": 2,
+    "rooms": 9,
+    "bathrooms": 2,
+    "lot_area_sqft": 2495,
+    "building_area_sqft": 1200,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Inner Richmond",
+    "analysis_neighborhood": "Inner Richmond",
+    "property_location_raw": "1133 1131 ANZA                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 829683,
+    "assessed_improvement_value": 355578,
+    "last_sale_date": "2020-11-24"
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Resource Evaluation Response",
+    "yearbuilt": "1914",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202108257076",
+      "type": "demolitions",
+      "status": "filed",
+      "filed": "2021-08-25",
+      "status_date": "2021-08-25",
+      "estimated_cost": 35000,
+      "description": "demolition of a type 5, 2 story two family dwelling unit, for block lot: 1545/051",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202108257077",
+      "type": "new construction wood frame",
+      "status": "filed",
+      "filed": "2021-08-25",
+      "status_date": "2021-08-25",
+      "estimated_cost": 300000,
+      "description": "erect new 4 story two family dwelling unit, add adu, type 5 construction on block/lot 1545/051.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200212032639",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2002-12-03",
+      "status_date": "2003-04-07",
+      "estimated_cost": 4607,
+      "revised_cost": 4607,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=ANZA&street_type=ST&address_number=1131",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1545051&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1545&lot=051",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1545051",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-industrial-news-1913-05-06-n685",
+      "name": "Building and Industrial News, 6 May 1913",
+      "label": "Building and Industrial News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingindustri1313cont/page/n685/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "daily-pacific-builder-1945-08-29-n295",
+      "name": "Daily Pacific Builder, 29 August 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n295/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1913-05-06",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling, estimated at $400.",
+      "source": "building-industrial-news-1913-05-06-n685"
+    },
+    {
+      "date": "1945-08-29",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a residence, estimated at $1,375. The Cramer Co. was named as contractor.",
+      "source": "daily-pacific-builder-1945-08-29-n295"
+    }
+  ]
+}

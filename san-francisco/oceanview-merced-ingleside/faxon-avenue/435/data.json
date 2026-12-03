@@ -1,0 +1,142 @@
+{
+  "address": "435 Faxon Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/oceanview-merced-ingleside/faxon-avenue/435/",
+  "apn": "6939013",
+  "block": "6939",
+  "lot": "013",
+  "eas_baseid": "409092",
+  "coordinates": {
+    "lat": 37.7225,
+    "lng": -122.460542
+  },
+  "parcel": {
+    "year_built": 1922,
+    "units": 1,
+    "stories": 1,
+    "rooms": 5,
+    "bathrooms": 1,
+    "bedrooms": 3,
+    "lot_area_sqft": 2809,
+    "building_area_sqft": 1044,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Ingleside",
+    "analysis_neighborhood": "Oceanview/Merced/Ingleside",
+    "property_location_raw": "0000 0435 FAXON               AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 17295,
+    "assessed_improvement_value": 47006
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1922",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201202134085",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2012-02-13",
+      "status_date": "2012-02-23",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "to obtain final inspection for work approved under pa#8300514 all work is complete.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201104264825",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2011-04-26",
+      "status_date": "2012-02-10",
+      "estimated_cost": 12000,
+      "revised_cost": 12000,
+      "description": "add (n) deck & stairway at yard from 2nd. level bedroom. add sliding glass door & windows & mandoor lower level rear exterior wall. replace windows-add door at upper rear ext. wall.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9923191",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1999-11-02",
+      "status_date": "2000-03-02",
+      "estimated_cost": 4300,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8300514",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1983-01-18",
+      "status_date": "1984-08-27",
+      "estimated_cost": 9000,
+      "description": "addition in front of building",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=FAXON&street_type=AVE&address_number=435",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6939013&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6939&lot=013",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6939013",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1922-09-23-n425",
+      "name": "Building and Engineering News, 23 September 1922",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2222cont/page/n425/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1923-01-20-n86",
+      "name": "Building and Engineering News, 20 January 1923",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer233cont/page/n86/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1922-09-23",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $2,000.",
+      "source": "building-engineering-news-1922-09-23-n425"
+    },
+    {
+      "date": "1923-01-20",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a one-storey frame bungalow, at $2,550. W. H. Depew was named as contractor.",
+      "source": "building-engineering-news-1923-01-20-n86"
+    }
+  ]
+}

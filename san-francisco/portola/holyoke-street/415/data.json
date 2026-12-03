@@ -1,0 +1,112 @@
+{
+  "address": "415 Holyoke Street, San Francisco, CA 94134",
+  "path": "/san-francisco/portola/holyoke-street/415/",
+  "apn": "6044010",
+  "block": "6044",
+  "lot": "010",
+  "eas_baseid": "390189",
+  "coordinates": {
+    "lat": 37.726165,
+    "lng": -122.408195
+  },
+  "parcel": {
+    "year_built": 1929,
+    "units": 1,
+    "stories": 1,
+    "rooms": 7,
+    "bathrooms": 2,
+    "bedrooms": 3,
+    "lot_area_sqft": 2247,
+    "building_area_sqft": 2125,
+    "basement_area_sqft": 625,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 9,
+    "assessor_neighborhood": "Portola",
+    "analysis_neighborhood": "Portola",
+    "property_location_raw": "0000 0415 HOLYOKE             ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 207625,
+    "assessed_improvement_value": 171079,
+    "last_sale_date": "1995-08-22"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1929",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "9515197",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1995-09-15",
+      "status_date": "1996-04-02",
+      "estimated_cost": 12000,
+      "description": "add rooms behind (e) garage",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=HOLYOKE&street_type=ST&address_number=415",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6044010&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6044&lot=010",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6044010",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1928-04-07-n472",
+      "name": "Building and Engineering News, 7 April 1928",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2828cont/page/n472/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1929-10-26-n585",
+      "name": "Building and Engineering News, 26 October 1929",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer29229cont/page/n585/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1928-04-07",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, one of two on adjoining lots, estimated at $4,000 each.",
+      "source": "building-engineering-news-1928-04-07-n472"
+    },
+    {
+      "date": "1929-10-26",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $4,000.",
+      "source": "building-engineering-news-1929-10-26-n585"
+    }
+  ]
+}

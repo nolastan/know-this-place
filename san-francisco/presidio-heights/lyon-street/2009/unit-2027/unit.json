@@ -1,0 +1,33 @@
+{
+  "address": "2027 Lyon Street, San Francisco, CA 94115",
+  "path": "/san-francisco/presidio-heights/lyon-street/2009/unit-2027/",
+  "apn": "0998045",
+  "block": "0998",
+  "lot": "045",
+  "parcel": {
+    "building_area_sqft": 2324,
+    "rooms": 8,
+    "bedrooms": 3,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 430690,
+    "assessed_improvement_value": 396234
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0998045&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0998&street_number=2027",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

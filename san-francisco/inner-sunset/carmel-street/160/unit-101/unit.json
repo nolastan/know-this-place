@@ -1,0 +1,123 @@
+{
+  "address": "160 Carmel Street, San Francisco, CA 94117",
+  "path": "/san-francisco/inner-sunset/carmel-street/160/unit-101/",
+  "unit": "101",
+  "apn": "1290030",
+  "block": "1290",
+  "lot": "030",
+  "parcel": {
+    "building_area_sqft": 756,
+    "rooms": 3,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 746877,
+    "assessed_improvement_value": 497918,
+    "last_sale_date": "2021-04-28"
+  },
+  "permits": [
+    {
+      "number": "201309055983",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2013-09-05",
+      "status_date": "2013-09-09",
+      "estimated_cost": 16575,
+      "revised_cost": 16575,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200804170010",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2008-04-17",
+      "status_date": "2008-07-21",
+      "estimated_cost": 48000,
+      "revised_cost": 22000,
+      "description": "kitchen remodel, replace cabinets, counter tops and new appliances in one unit",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200704249555",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2007-04-24",
+      "status_date": "2007-05-09",
+      "estimated_cost": 18640,
+      "revised_cost": 18640,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9120830",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "1991-11-05",
+      "status_date": "1992-05-08",
+      "estimated_cost": 5000,
+      "description": "provide wood deck boards directly on (e) roof deck",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9119244",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1991-10-15",
+      "status_date": "1991-11-25",
+      "estimated_cost": 7250,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8904728",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1989-03-24",
+      "status_date": "1989-08-07",
+      "estimated_cost": 10000,
+      "description": "remodel bathrm incl demo plaster lath & tile, insulate wall",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8802403",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1988-02-26",
+      "status_date": "1988-11-03",
+      "estimated_cost": 20000,
+      "description": "repair fire damage, replace rustic siding, stairs",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8308757",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1983-09-02",
+      "status_date": "1984-10-11",
+      "estimated_cost": 1500,
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 9,
+    "range": "1983–2013",
+    "shown_on_page": 8,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1290030&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1290&unit=101",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "address": "397 Sweeny Street, San Francisco, CA 94134",
+  "path": "/san-francisco/portola/sweeny-street/397/",
+  "apn": "5877025",
+  "block": "5877",
+  "lot": "025",
+  "eas_baseid": "385541",
+  "coordinates": {
+    "lat": 37.731263,
+    "lng": -122.412832
+  },
+  "parcel": {
+    "year_built": 1940,
+    "units": 1,
+    "stories": 2,
+    "rooms": 7,
+    "bathrooms": 2,
+    "lot_area_sqft": 3184,
+    "building_area_sqft": 1650,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 9,
+    "assessor_neighborhood": "Portola",
+    "analysis_neighborhood": "Portola",
+    "property_location_raw": "0000 0397 SWEENY              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 28381,
+    "assessed_improvement_value": 39902
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1940",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202108267179",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2021-08-26",
+      "status_date": "2022-03-03",
+      "estimated_cost": 18000,
+      "revised_cost": 18000,
+      "description": "water damage repairs, bathroom area (bathroom) remove/replace drywall/ceiling approximate 180 sq. ft., (shower) replace drywall/ceiling replace shower pan, insulation as needed, dining room replace ceiling drywall approx 110 sq. ft.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SWEENY&street_type=ST&address_number=397",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=5877025&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=5877&lot=025",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=5877025",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "daily-pacific-builder-1945-06-07-n47",
+      "name": "Daily Pacific Builder, 7 June 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n47/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "daily-pacific-builder-1945-06-12-n59",
+      "name": "Daily Pacific Builder, 12 June 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n59/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "daily-pacific-builder-1945-09-13-n335",
+      "name": "Daily Pacific Builder, 13 September 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n335/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-06-07",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a dwelling, estimated at $2,000. Weston McIntosh was named as contractor.",
+      "source": "daily-pacific-builder-1945-06-07-n47"
+    },
+    {
+      "date": "1945-06-12",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a dwelling, estimated at $2,000. W. McIntosh was named as contractor.",
+      "source": "daily-pacific-builder-1945-06-12-n59"
+    },
+    {
+      "date": "1945-09-13",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a dwelling, estimated at $4,000. The Coast Building Co. was named as contractor.",
+      "source": "daily-pacific-builder-1945-09-13-n335"
+    }
+  ]
+}

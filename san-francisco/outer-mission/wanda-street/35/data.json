@@ -1,0 +1,119 @@
+{
+  "address": "35 Wanda Street, San Francisco, CA 94112",
+  "path": "/san-francisco/outer-mission/wanda-street/35/",
+  "apn": "6953052",
+  "block": "6953",
+  "lot": "052",
+  "eas_baseid": "409548",
+  "coordinates": {
+    "lat": 37.722951,
+    "lng": -122.439911
+  },
+  "parcel": {
+    "year_built": 1914,
+    "units": 1,
+    "stories": 2,
+    "rooms": 5,
+    "bathrooms": 1,
+    "lot_area_sqft": 2500,
+    "building_area_sqft": 1215,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Mission Terrace",
+    "analysis_neighborhood": "Outer Mission",
+    "property_location_raw": "0000 0035 WANDA               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 518648,
+    "assessed_improvement_value": 345754,
+    "last_sale_date": "2003-12-05"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1914",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "20000112910",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2000-01-12",
+      "status_date": "2000-03-21",
+      "revised_cost": 500,
+      "description": "correct code violation",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "20000112907",
+      "type": "additions alterations or repairs",
+      "status": "filed",
+      "filed": "2000-01-12",
+      "status_date": "2000-01-12",
+      "description": "corect code violation",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=WANDA&street_type=ST&address_number=35",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6953052&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6953&lot=052",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6953052",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-industrial-news-1913-09-10-n567",
+      "name": "Building and Industrial News, 10 September 1913",
+      "label": "Building and Industrial News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingindustri13213cont/page/n567/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-industrial-news-1914-05-20-n1090",
+      "name": "Building and Industrial News, 20 May 1914",
+      "label": "Building and Industrial News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingindustri1414cont/page/n1090/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1913-09-10",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame residence with a basement, estimated at $1,650.",
+      "source": "building-industrial-news-1913-09-10-n567"
+    },
+    {
+      "date": "1914-05-20",
+      "kind": "construction",
+      "description": "A permit was sought for a one-and-a-half-storey frame dwelling with a basement, estimated at $1,500.",
+      "source": "building-industrial-news-1914-05-20-n1090"
+    }
+  ]
+}

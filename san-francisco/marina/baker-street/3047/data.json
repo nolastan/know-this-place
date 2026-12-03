@@ -1,0 +1,130 @@
+{
+  "address": "3047 Baker Street, San Francisco, CA 94123",
+  "path": "/san-francisco/marina/baker-street/3047/",
+  "apn": "0933003",
+  "block": "0933",
+  "lot": "003",
+  "eas_baseid": "290738",
+  "coordinates": {
+    "lat": 37.799238,
+    "lng": -122.446376
+  },
+  "parcel": {
+    "year_built": 1927,
+    "units": 1,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 3,
+    "lot_area_sqft": 2474,
+    "building_area_sqft": 2120,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-3",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Cow Hollow",
+    "analysis_neighborhood": "Marina",
+    "property_location_raw": "0000 3047 BAKER               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 77135,
+    "assessed_improvement_value": 94470
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1927",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202003106622",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-03-10",
+      "status_date": "2020-06-11",
+      "estimated_cost": 9800,
+      "revised_cost": 9800,
+      "description": "re-roofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9616405",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1996-09-04",
+      "status_date": "1996-10-10",
+      "estimated_cost": 7000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9120154",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1991-10-24",
+      "status_date": "1992-03-11",
+      "estimated_cost": 2289,
+      "description": "install 4 alumn/.windows",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=BAKER&street_type=ST&address_number=3047",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0933003&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0933&lot=003",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0933003",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1927-05-21-n817",
+      "name": "Building and Engineering News, 21 May 1927",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer227cont/page/n817/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1927-05-21-n819",
+      "name": "Building and Engineering News, 21 May 1927",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer227cont/page/n819/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1927-05-21",
+      "kind": "construction",
+      "description": "A permit was sought for a one-and-a-half-storey frame dwelling with a basement, estimated at $4,000. A. A. Wesendunk, Jr. was named as contractor.",
+      "source": "building-engineering-news-1927-05-21-n817"
+    },
+    {
+      "date": "1927-05-21",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a five-room residence, at $6,820. H. H. Wesendunk, Jr. was named as contractor.",
+      "source": "building-engineering-news-1927-05-21-n819"
+    }
+  ]
+}

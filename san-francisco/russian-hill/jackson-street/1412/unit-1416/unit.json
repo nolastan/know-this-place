@@ -1,0 +1,95 @@
+{
+  "address": "1416 Jackson Street, San Francisco, CA 94109",
+  "path": "/san-francisco/russian-hill/jackson-street/1412/unit-1416/",
+  "apn": "0185046",
+  "block": "0185",
+  "lot": "046",
+  "parcel": {
+    "building_area_sqft": 1980,
+    "rooms": 5,
+    "bedrooms": 3,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 896000,
+    "assessed_improvement_value": 896000,
+    "last_sale_date": "2015-08-04"
+  },
+  "permits": [
+    {
+      "number": "202611120632",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2026-11-12",
+      "status_date": "2026-11-12",
+      "estimated_cost": 20000,
+      "revised_cost": 20000,
+      "description": "repair sheetrock from water damage in dinning room, living room, and entry walk way, not visible from street.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201508103753",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2015-08-10",
+      "status_date": "2015-08-10",
+      "estimated_cost": 12300,
+      "revised_cost": 12300,
+      "description": "replace plaster walls/ceiling in powder bath with drywall, add 4 recessed led can lights in entry,k add 4 recessed led can lights in living room, add one surface mount fixture in dining room, paint throughout. no exterior work.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201004120013",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2010-04-12",
+      "status_date": "2010-06-01",
+      "estimated_cost": 11000,
+      "revised_cost": 11000,
+      "description": "convert (e) sunroom to bathroom. install new door from (e) bedroom to (e) deck. door replace (e) window.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200502246095",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2005-02-24",
+      "status_date": "2005-06-21",
+      "estimated_cost": 23000,
+      "revised_cost": 23000,
+      "description": "repair and replace damaged sheetrock at 1418 jackson, reinstall kitchen cabinets in inkd, install",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9306031",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1993-04-13",
+      "status_date": "1993-06-29",
+      "estimated_cost": 480,
+      "description": "remove exist sink/shower/wall/strip lathe & plaster/insulate",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 6,
+    "range": "1993–2026",
+    "shown_on_page": 5,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0185046&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0185&street_number=1416",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

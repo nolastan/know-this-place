@@ -1,0 +1,131 @@
+{
+  "address": "1995 San Jose Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/outer-mission/san-jose-avenue/1995/",
+  "apn": "3212033",
+  "block": "3212",
+  "lot": "033",
+  "eas_baseid": "356769",
+  "coordinates": {
+    "lat": 37.724969,
+    "lng": -122.442693
+  },
+  "parcel": {
+    "year_built": 1915,
+    "units": 1,
+    "stories": 2,
+    "rooms": 7,
+    "bathrooms": 1,
+    "lot_area_sqft": 2269,
+    "building_area_sqft": 1316,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Mission Terrace",
+    "analysis_neighborhood": "Outer Mission",
+    "property_location_raw": "0000 1995 SAN JOSE            AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 31850,
+    "assessed_improvement_value": 21451
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1915",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202210194683",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2022-10-19",
+      "status_date": "2022-10-19",
+      "estimated_cost": 18356,
+      "revised_cost": 18356,
+      "description": "replace 6 street facing window like for like. u = .30 max",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200807307974",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2008-07-30",
+      "status_date": "2008-10-08",
+      "estimated_cost": 900,
+      "revised_cost": 900,
+      "description": "change 1 window same size & location in back of house. patching the walls in family room on 2nd floor (10' x 11') complaint# 200864360.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9505414",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "1995-04-14",
+      "status_date": "1996-10-07",
+      "estimated_cost": 1500,
+      "description": "replace old backyard stair with deck",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SAN%20JOSE&street_type=AVE&address_number=1995",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3212033&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3212&lot=033",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3212033",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1915-08-18-n265",
+      "name": "Building and Engineering News, 18 August 1915",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer15215cont/page/n265/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1921-06-11-n696",
+      "name": "Building and Engineering News, 11 June 1921",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer21119cont/page/n696/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1915-08-18",
+      "kind": "construction",
+      "description": "A permit was sought for a one-and-a-half-storey frame dwelling with a basement, estimated at $1,700. W. H. Grahn was named as contractor.",
+      "source": "building-engineering-news-1915-08-18-n265"
+    },
+    {
+      "date": "1921-06-11",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a dwelling, estimated at $780. Chas. E. Ufer was named as contractor.",
+      "source": "building-engineering-news-1921-06-11-n696"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "address": "27 Sears Street, San Francisco, CA 94112",
+  "path": "/san-francisco/outer-mission/sears-street/27/",
+  "apn": "7142033",
+  "block": "7142",
+  "lot": "033",
+  "eas_baseid": "417147",
+  "coordinates": {
+    "lat": 37.710269,
+    "lng": -122.452764
+  },
+  "parcel": {
+    "year_built": 1928,
+    "units": 1,
+    "stories": 1,
+    "rooms": 5,
+    "bathrooms": 1,
+    "lot_area_sqft": 2495,
+    "building_area_sqft": 1305,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Outer Mission",
+    "analysis_neighborhood": "Outer Mission",
+    "property_location_raw": "0000 0027 SEARS               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 31824,
+    "assessed_improvement_value": 74106
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1928",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202502271270",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-02-27",
+      "status_date": "2025-05-02",
+      "estimated_cost": 17000,
+      "revised_cost": 28190,
+      "description": "bathroom remodel on 2nd floor",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202112235001",
+      "type": "otc alterations permit",
+      "status": "cancelled",
+      "filed": "2021-12-23",
+      "status_date": "2026-01-23",
+      "estimated_cost": 65000,
+      "revised_cost": 65000,
+      "description": "remodel (e) floor space @ 1st fl for new bedrooms and new full bathroom.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201703030643",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-03-03",
+      "status_date": "2017-03-08",
+      "estimated_cost": 15000,
+      "revised_cost": 15000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201010213512",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2010-10-21",
+      "status_date": "2012-09-04",
+      "estimated_cost": 7500,
+      "revised_cost": 15000,
+      "description": "enclose space benaeath e building evelope to enclose e patio to create new storage. no change to floors above. no change to building, bulk, envelope, or height",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200710306787",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2007-10-30",
+      "status_date": "2012-08-29",
+      "estimated_cost": 4500,
+      "revised_cost": 4500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9217052",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1992-10-01",
+      "status_date": "1992-11-06",
+      "estimated_cost": 500,
+      "description": "renewal of permit appl.#9101297",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9216522",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1992-09-23",
+      "status_date": "1992-11-06",
+      "estimated_cost": 1500,
+      "description": "dry rot repair- shower unit",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9101297",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1991-01-29",
+      "status_date": "1991-06-04",
+      "estimated_cost": 1500,
+      "description": "upgrade (e) bathroom & bedroom",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9100226",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1991-01-07",
+      "status_date": "1991-05-17",
+      "estimated_cost": 1500,
+      "description": "foundation bolts 6' ib cebter 8\" 5/8 retro fix.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9023668",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1990-11-14",
+      "status_date": "1991-01-07",
+      "estimated_cost": 5500,
+      "revised_cost": 0,
+      "description": "reroofing.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=SEARS&street_type=ST&address_number=27",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=7142033&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=7142&lot=033",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=7142033",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1927-12-10-n848",
+      "name": "Building and Engineering News, 10 December 1927",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2127cont/page/n848/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1928-02-04-n165",
+      "name": "Building and Engineering News, 4 February 1928",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2828cont/page/n165/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1927-12-10",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, one of three on adjoining lots, estimated at $3,000 each. The owner was Harder Bros.",
+      "source": "building-engineering-news-1927-12-10-n848"
+    },
+    {
+      "date": "1928-02-04",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, one of two on adjoining lots, estimated at $3,800 each.",
+      "source": "building-engineering-news-1928-02-04-n165"
+    }
+  ]
+}

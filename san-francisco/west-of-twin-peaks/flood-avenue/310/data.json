@@ -1,0 +1,113 @@
+{
+  "address": "310 Flood Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/west-of-twin-peaks/flood-avenue/310/",
+  "apn": "3121009",
+  "block": "3121",
+  "lot": "009",
+  "eas_baseid": "354652",
+  "coordinates": {
+    "lat": 37.730086,
+    "lng": -122.446891
+  },
+  "parcel": {
+    "year_built": 1924,
+    "units": 1,
+    "stories": 1,
+    "rooms": 10,
+    "bathrooms": 2,
+    "bedrooms": 3,
+    "lot_area_sqft": 1875,
+    "building_area_sqft": 1475,
+    "basement_area_sqft": 551,
+    "lot_depth_ft": 75,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "Sunnyside",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0310 FLOOD               AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 18448,
+    "assessed_improvement_value": 72869
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1924",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201508184546",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-08-18",
+      "status_date": "2016-01-22",
+      "estimated_cost": 28000,
+      "revised_cost": 35000,
+      "description": "legalize room downstairs - fullbath, bedroom, study room, laundry area per plan.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=FLOOD&street_type=AVE&address_number=310",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3121009&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3121&lot=009",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3121009",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1924-12-20-n1055",
+      "name": "Building and Engineering News, 20 December 1924",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer24219cont/page/n1055/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1924-12-27-n1091",
+      "name": "Building and Engineering News, 27 December 1924",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer24219cont/page/n1091/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1924-12-20",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a four-room bungalow and garage, at $3,000. James Arnott & Son were named as contractors.",
+      "source": "building-engineering-news-1924-12-20-n1055"
+    },
+    {
+      "date": "1924-12-27",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, one of two on adjoining lots, estimated at $3,000 each. Jas. Arnott & Son were named as contractors. The owner was the McCarthy Co.",
+      "source": "building-engineering-news-1924-12-27-n1091"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "address": "1870 Jackson Street, San Francisco, CA 94109",
+  "path": "/san-francisco/pacific-heights/jackson-street/1870/unit-504/",
+  "unit": "504",
+  "apn": "0593085",
+  "block": "0593",
+  "lot": "085",
+  "parcel": {
+    "building_area_sqft": 1958,
+    "rooms": 6,
+    "bedrooms": 3,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1064503,
+    "assessed_improvement_value": 1064503,
+    "last_sale_date": "2012-06-21"
+  },
+  "permits": [
+    {
+      "number": "202009033358",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-09-03",
+      "status_date": "2021-02-02",
+      "estimated_cost": 42000,
+      "revised_cost": 42000,
+      "description": "one unit: remodel 2 bathrooms and plumbing (e) closet for luandry room (no venting).",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201608235720",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2016-08-23",
+      "status_date": "2016-11-16",
+      "estimated_cost": 2600,
+      "revised_cost": 2600,
+      "description": "install 2 marvin wood windows in-kind into (e) frames. no change in size or location. windows do not face the street. if applicable, iwndows will comply with section cbc1026 for egress.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201306129257",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2013-06-12",
+      "status_date": "2013-09-16",
+      "estimated_cost": 8615,
+      "revised_cost": 8615,
+      "description": "install 6 marvin wood clad windows. windows do not face the street.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201208298496",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2012-08-29",
+      "status_date": "2012-12-20",
+      "estimated_cost": 20000,
+      "revised_cost": 20000,
+      "description": "master bathroom - remove and replace as per (e). no structural work.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200305134481",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2003-05-13",
+      "status_date": "2004-03-08",
+      "estimated_cost": 80000,
+      "revised_cost": 80000,
+      "description": "kitchen bath remodel plus partial remodel of two baths, no structural work",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 6,
+    "range": "2003–2020",
+    "shown_on_page": 5,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0593085&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0593&unit=504",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

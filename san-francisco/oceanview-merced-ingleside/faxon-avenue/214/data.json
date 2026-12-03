@@ -1,0 +1,123 @@
+{
+  "address": "214 Faxon Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/oceanview-merced-ingleside/faxon-avenue/214/",
+  "apn": "7014026A",
+  "block": "7014",
+  "lot": "026A",
+  "eas_baseid": "411986",
+  "coordinates": {
+    "lat": 37.718534,
+    "lng": -122.45996
+  },
+  "parcel": {
+    "year_built": 1925,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 2,
+    "bedrooms": 4,
+    "lot_area_sqft": 1875,
+    "building_area_sqft": 1186,
+    "basement_area_sqft": 458,
+    "lot_depth_ft": 75,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Ingleside",
+    "analysis_neighborhood": "Oceanview/Merced/Ingleside",
+    "property_location_raw": "0000 0214 FAXON               AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 736574,
+    "assessed_improvement_value": 315668,
+    "last_sale_date": "2016-06-24"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1925",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "9022413",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1990-11-01",
+      "status_date": "1991-02-20",
+      "estimated_cost": 1300,
+      "description": "horizontal addition",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9000080",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1990-01-03",
+      "status_date": "1991-02-20",
+      "estimated_cost": 18000,
+      "description": "horizontal addition",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=FAXON&street_type=AVE&address_number=214",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=7014026A&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=7014&lot=026A",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=7014026A",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1925-03-14-n428",
+      "name": "Building and Engineering News, 14 March 1925",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer255cont/page/n428/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1925-03-21-n531",
+      "name": "Building and Engineering News, 21 March 1925",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer255cont/page/n531/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1925-03-14",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a one-storey frame bungalow, at $3,000. James Arnott & Son were named as contractors. The owner was the McCarthy Co.",
+      "source": "building-engineering-news-1925-03-14-n428"
+    },
+    {
+      "date": "1925-03-21",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, one of three on adjoining lots.",
+      "source": "building-engineering-news-1925-03-21-n531"
+    }
+  ]
+}

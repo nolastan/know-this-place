@@ -1,0 +1,135 @@
+{
+  "address": "875 North Point Street, San Francisco, CA 94109",
+  "path": "/san-francisco/russian-hill/north-point-street/875/",
+  "apn": "0026019A",
+  "block": "0026",
+  "lot": "019A",
+  "eas_baseid": "275895",
+  "coordinates": {
+    "lat": 37.805289,
+    "lng": -122.421506
+  },
+  "parcel": {
+    "year_built": 1927,
+    "units": 1,
+    "stories": 2,
+    "rooms": 9,
+    "bathrooms": 2,
+    "bedrooms": 3,
+    "lot_area_sqft": 3436,
+    "building_area_sqft": 2691,
+    "basement_area_sqft": 872,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-3",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Russian Hill",
+    "analysis_neighborhood": "Russian Hill",
+    "property_location_raw": "0000 0875 NORTH POINT         ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 2024254,
+    "assessed_improvement_value": 1143451,
+    "last_sale_date": "2021-07-15"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1927",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202108136364",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2021-08-13",
+      "status_date": "2022-01-21",
+      "estimated_cost": 150000,
+      "revised_cost": 150000,
+      "description": "interior addition of 1(n) bedroom, 1 half bath, laundry, wet bar, family rm and entertaiment rm @ 1st/f where (e) storage are. 1 exterior door @ rear 1st/f will be replaced w/ a double hung winidw. lighting, electrical, plumbing, hvac in area of work. (n) gas insert @ 2dn/f fireplace.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202108045748",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2021-08-04",
+      "status_date": "2022-01-21",
+      "estimated_cost": 30000,
+      "revised_cost": 30000,
+      "description": "1 bath remodel in kind with bath tub. lighting h.e. and controlled per cec 150.0(k)",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200701041021",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2007-01-04",
+      "status_date": "2008-02-15",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "shoring & underpining as a result of adjacent new construction appl #200603106437s (889 north point.)",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=NORTH%20POINT&street_type=ST&address_number=875",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0026019A&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0026&lot=019A",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0026019A",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1927-04-23-n648",
+      "name": "Building and Engineering News, 23 April 1927",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer227cont/page/n648/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1927-04-30-n693",
+      "name": "Building and Engineering News, 30 April 1927",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer227cont/page/n693/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1927-04-23",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $3,800. P. Sartorio was named as contractor.",
+      "source": "building-engineering-news-1927-04-23-n648"
+    },
+    {
+      "date": "1927-04-30",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a one-storey frame residence with a basement, at $6,151. Peter Sartorio was named as contractor.",
+      "source": "building-engineering-news-1927-04-30-n693"
+    }
+  ]
+}

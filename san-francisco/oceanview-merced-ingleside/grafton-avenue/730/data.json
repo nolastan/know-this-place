@@ -1,0 +1,119 @@
+{
+  "address": "730 Grafton Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/oceanview-merced-ingleside/grafton-avenue/730/",
+  "apn": "6986020",
+  "block": "6986",
+  "lot": "020",
+  "eas_baseid": "410772",
+  "coordinates": {
+    "lat": 37.720239,
+    "lng": -122.460812
+  },
+  "parcel": {
+    "year_built": 1927,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 1,
+    "lot_area_sqft": 2495,
+    "building_area_sqft": 1225,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Ingleside",
+    "analysis_neighborhood": "Oceanview/Merced/Ingleside",
+    "property_location_raw": "0000 0730 GRAFTON             AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 306252,
+    "assessed_improvement_value": 147805
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1927",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "8413302",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1984-12-19",
+      "status_date": "1985-02-15",
+      "estimated_cost": 643,
+      "description": "installation of 2 windows in kitchen",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8411500",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1984-10-25",
+      "status_date": "1985-01-14",
+      "estimated_cost": 1316,
+      "description": "installation of 4 windows in bedroom",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=GRAFTON&street_type=AVE&address_number=730",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6986020&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6986&lot=020",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6986020",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1927-05-21-n820",
+      "name": "Building and Engineering News, 21 May 1927",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer227cont/page/n820/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1927-05-28-n852",
+      "name": "Building and Engineering News, 28 May 1927",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer227cont/page/n852/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1927-05-21",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a five-room bungalow, at $4,045. James Arnott & Son were named as contractors. The owner was the McCarthy Co.",
+      "source": "building-engineering-news-1927-05-21-n820"
+    },
+    {
+      "date": "1927-05-28",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling, one of three on nearby lots, estimated at $3,000 each. James Arnott & Son were named as contractors. The owner was the McCarthy Co.",
+      "source": "building-engineering-news-1927-05-28-n852"
+    }
+  ]
+}

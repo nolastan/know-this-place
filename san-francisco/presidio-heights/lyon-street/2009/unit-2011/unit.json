@@ -1,0 +1,54 @@
+{
+  "address": "2011 Lyon Street, San Francisco, CA 94115",
+  "path": "/san-francisco/presidio-heights/lyon-street/2009/unit-2011/",
+  "apn": "0998043",
+  "block": "0998",
+  "lot": "043",
+  "parcel": {
+    "building_area_sqft": 2350,
+    "rooms": 7,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 123803,
+    "assessed_improvement_value": 179110,
+    "last_sale_date": "1995-12-07"
+  },
+  "permits": [
+    {
+      "number": "9217757",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1992-10-13",
+      "status_date": "1993-04-12",
+      "estimated_cost": 16000,
+      "description": "remodel kitchen, remove interior (non-structural) wall",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9016162",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1990-08-14",
+      "status_date": "1990-10-12",
+      "estimated_cost": 6000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0998043&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0998&street_number=2011",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

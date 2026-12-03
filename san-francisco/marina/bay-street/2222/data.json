@@ -1,0 +1,192 @@
+{
+  "address": "2222 Bay Street, San Francisco, CA 94123",
+  "path": "/san-francisco/marina/bay-street/2222/",
+  "apn": "0922011",
+  "block": "0922",
+  "lot": "011",
+  "eas_baseid": "290423",
+  "coordinates": {
+    "lat": 37.801989,
+    "lng": -122.443749
+  },
+  "parcel": {
+    "year_built": 1929,
+    "units": 1,
+    "stories": 2,
+    "rooms": 7,
+    "bathrooms": 3,
+    "bedrooms": 3,
+    "lot_area_sqft": 2186,
+    "building_area_sqft": 2409,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RM-3",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Marina",
+    "analysis_neighborhood": "Marina",
+    "property_location_raw": "0000 2222 BAY                 ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 2396606,
+    "assessed_improvement_value": 1037694,
+    "last_sale_date": "2016-07-05"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "Historic Survey Result and 45 years or older",
+    "yearbuilt": "1929",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201702038576",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-02-03",
+      "status_date": "2017-08-04",
+      "estimated_cost": 50000,
+      "revised_cost": 50000,
+      "description": "remove wall at (e) garage. partial remodel (e) kitchen open wall.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201109285710",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2011-09-28",
+      "status_date": "2011-10-13",
+      "estimated_cost": 10450,
+      "revised_cost": 10450,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201006184836",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2010-06-18",
+      "status_date": "2010-07-16",
+      "estimated_cost": 4000,
+      "revised_cost": 4000,
+      "description": "10 windows replacement like to like, size to size, vinyl, double pane, only back of the house, not visible from the street",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200702164375",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2007-02-16",
+      "status_date": "2007-11-20",
+      "estimated_cost": 3000,
+      "revised_cost": 3000,
+      "description": "replace kitchen window with like kind double pane glass. replace hall bath window with like kind double pane glass. add exhaust vent fan to hall bath. add exhaust vent fan to rear bath. combining furnace vent. as per inspector's instructions. pa# 2007/01/03/0861.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200701030861",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2007-01-03",
+      "status_date": "2007-11-20",
+      "estimated_cost": 40000,
+      "revised_cost": 40000,
+      "description": "replace cabinets, counters & appliances in kitchen. replace tile & fixtures in 2 baths. only will change 50% of electrical voltage (or less).",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9107373",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1991-04-29",
+      "status_date": "1991-05-07",
+      "estimated_cost": 500,
+      "description": "for final inspection only re appn #9010927",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9010927",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1990-06-05",
+      "status_date": "1990-11-16",
+      "estimated_cost": 500,
+      "description": "install new anchor bolts where sill was replaced",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8922176",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1989-11-15",
+      "status_date": "1991-04-04",
+      "estimated_cost": 19500,
+      "description": "ewo ( ns )",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 9,
+    "range": "1989–2017",
+    "shown_on_page": 8,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=BAY&street_type=ST&address_number=2222",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0922011&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0922&lot=011",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0922011",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1929-10-12-n517",
+      "name": "Building and Engineering News, 12 October 1929",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer29229cont/page/n517/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1929-12-07-n790",
+      "name": "Building and Engineering News, 7 December 1929",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer29229cont/page/n790/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1929-10-12",
+      "kind": "construction",
+      "description": "A permit was sought for a two-storey frame building of two flats with a basement, estimated at $8,000.",
+      "source": "building-engineering-news-1929-10-12-n517"
+    },
+    {
+      "date": "1929-12-07",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $5,000.",
+      "source": "building-engineering-news-1929-12-07-n790"
+    }
+  ]
+}

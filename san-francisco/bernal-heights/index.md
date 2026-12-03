@@ -52,6 +52,7 @@ A hilly residential district south of the Mission, built up from the late 19th c
 - [Ogden Avenue](ogden-avenue/) — 1 building, built 1900.
 - [Park Street](park-street/) — 1 building, built 1900.
 - [Peralta Avenue](peralta-avenue/) — 1 building, built 1910.
+- [Porter Street](porter-street/) — 1 building, built 1929.
 - [Powhattan Avenue](powhattan-avenue/) — 1 building, built 1965.
 - [Precita Avenue](precita-avenue/) — Four units of 1905 at the foot of the hill, a 1974 Patty Hearst address.
 - [Prentiss Street](prentiss-street/) — 1 building, built 1999.

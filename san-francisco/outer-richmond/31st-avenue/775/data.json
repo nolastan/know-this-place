@@ -1,0 +1,143 @@
+{
+  "address": "775 31st Avenue, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/31st-avenue/775/",
+  "apn": "1613007O",
+  "block": "1613",
+  "lot": "007O",
+  "eas_baseid": "310573",
+  "coordinates": {
+    "lat": 37.774615,
+    "lng": -122.491115
+  },
+  "parcel": {
+    "year_built": 1931,
+    "units": 1,
+    "stories": 1,
+    "rooms": 7,
+    "bathrooms": 1,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 1981,
+    "basement_area_sqft": 336,
+    "lot_depth_ft": 20,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Central Richmond",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0000 0775 31ST                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 525435,
+    "assessed_improvement_value": 150108,
+    "last_sale_date": "1988-10-14"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1931",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202106162552",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2021-06-16",
+      "status_date": "2021-06-22",
+      "estimated_cost": 8000,
+      "revised_cost": 8000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9810609",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1998-06-10",
+      "status_date": "1998-09-03",
+      "estimated_cost": 10000,
+      "description": "add living space at existing basement/remove insd strwy/upr",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9724153",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1997-12-02",
+      "status_date": "1998-01-08",
+      "estimated_cost": 7800,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8815896",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1988-10-17",
+      "status_date": "1989-02-10",
+      "estimated_cost": 4000,
+      "description": "remove stucco on front of house as far as damaged sheating",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=31ST&street_type=AVE&address_number=775",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1613007O&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1613&lot=007O",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1613007O",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1931-12-12-n775",
+      "name": "Building and Engineering News, 12 December 1931",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer31232cont/page/n775/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1931-12-19-n809",
+      "name": "Building and Engineering News, 19 December 1931",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer31232cont/page/n809/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1931-12-12",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $4,000. The permit was in the name of H. Doelger, with plans by the owner.",
+      "source": "building-engineering-news-1931-12-12-n775"
+    },
+    {
+      "date": "1931-12-19",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a six-room bungalow, at $4,500. Henry Doelger was named as contractor.",
+      "source": "building-engineering-news-1931-12-19-n809"
+    }
+  ]
+}

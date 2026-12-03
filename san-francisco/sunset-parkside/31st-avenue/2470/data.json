@@ -1,0 +1,135 @@
+{
+  "address": "2470 31st Avenue, San Francisco, CA 94116",
+  "path": "/san-francisco/sunset-parkside/31st-avenue/2470/",
+  "apn": "2395027",
+  "block": "2395",
+  "lot": "027",
+  "eas_baseid": "337263",
+  "coordinates": {
+    "lat": 37.74119,
+    "lng": -122.488128
+  },
+  "parcel": {
+    "year_built": 1925,
+    "units": 1,
+    "stories": 1,
+    "rooms": 5,
+    "bathrooms": 1,
+    "bedrooms": 2,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 1275,
+    "lot_depth_ft": 20,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Parkside",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "0000 2470 31ST                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 438808,
+    "assessed_improvement_value": 292524,
+    "last_sale_date": "2003-06-20"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1925",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200412151527",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2004-12-15",
+      "status_date": "2010-02-05",
+      "estimated_cost": 9500,
+      "revised_cost": 9500,
+      "description": "water damage resheetrock walls in kitchen & baths repalce kitchen cabs & bathrm fixtures. no structu",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200407239595",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2004-07-23",
+      "status_date": "2004-07-23",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "renew appln #200309185189",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200309185189",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2003-09-18",
+      "status_date": "2003-09-18",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "remove illegal built kitchen, full bath & rooms at g/f",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=31ST&street_type=AVE&address_number=2470",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2395027&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2395&lot=027",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=2395027",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1924-10-25-n728",
+      "name": "Building and Engineering News, 25 October 1924",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer24219cont/page/n728/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1924-11-01-n766",
+      "name": "Building and Engineering News, 1 November 1924",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer24219cont/page/n766/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1924-10-25",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a one-storey frame dwelling with a basement, at $4,065. Meyer Bros. were named as contractors.",
+      "source": "building-engineering-news-1924-10-25-n728"
+    },
+    {
+      "date": "1924-11-01",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $3,000. Meyer Bros. were named as contractors.",
+      "source": "building-engineering-news-1924-11-01-n766"
+    }
+  ]
+}

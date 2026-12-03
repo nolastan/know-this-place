@@ -1,0 +1,159 @@
+{
+  "address": "345 Darien Way, San Francisco, CA 94127",
+  "path": "/san-francisco/west-of-twin-peaks/darien-way/345/",
+  "apn": "3253009A",
+  "block": "3253",
+  "lot": "009A",
+  "eas_baseid": "356840",
+  "coordinates": {
+    "lat": 37.731943,
+    "lng": -122.468126
+  },
+  "parcel": {
+    "year_built": 1925,
+    "units": 1,
+    "stories": 1,
+    "rooms": 5,
+    "bathrooms": 1,
+    "bedrooms": 2,
+    "lot_area_sqft": 3497,
+    "building_area_sqft": 1490,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "Balboa Terrace",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0345 DARIEN              WY0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1262837,
+    "assessed_improvement_value": 541216
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "1925",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Balboa Terrace Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1921–1939",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202308295486",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2023-08-29",
+      "status_date": "2023-09-05",
+      "estimated_cost": 27000,
+      "revised_cost": 27000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9908964",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1999-05-07",
+      "status_date": "1999-05-26",
+      "estimated_cost": 11190,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8907820",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1989-05-08",
+      "status_date": "1989-09-24",
+      "estimated_cost": 1803,
+      "description": "indicates window glass & glazed",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=DARIEN&street_type=WAY&address_number=345",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3253009A&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3253&lot=009A",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3253009A",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46812645512775%2037.73194340107958)%27)",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1925-03-28-n593",
+      "name": "Building and Engineering News, 28 March 1925",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer255cont/page/n593/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1925-04-11-n677",
+      "name": "Building and Engineering News, 11 April 1925",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer255cont/page/n677/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1925-06-13-n1063",
+      "name": "Building and Engineering News, 13 June 1925",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer255cont/page/n1063/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1925-03-28",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, one of four on adjoining lots, estimated at $6,000 each. H. G. Stoner was named as architect and Boxton & Zwieg as contractors.",
+      "source": "building-engineering-news-1925-03-28-n593"
+    },
+    {
+      "date": "1925-04-11",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $5,000. John R. Lindsay was named as contractor.",
+      "source": "building-engineering-news-1925-04-11-n677"
+    },
+    {
+      "date": "1925-06-13",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $7,000. John R. Lindsay was named as contractor.",
+      "source": "building-engineering-news-1925-06-13-n1063"
+    }
+  ]
+}

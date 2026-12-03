@@ -1,0 +1,142 @@
+{
+  "address": "1461 23rd Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/23rd-avenue/1461/",
+  "apn": "1830015",
+  "block": "1830",
+  "lot": "015",
+  "eas_baseid": "319614",
+  "coordinates": {
+    "lat": 37.760353,
+    "lng": -122.481528
+  },
+  "parcel": {
+    "year_built": 1923,
+    "units": 1,
+    "stories": 1,
+    "rooms": 10,
+    "bathrooms": 2,
+    "bedrooms": 4,
+    "lot_area_sqft": 2996,
+    "building_area_sqft": 2144,
+    "basement_area_sqft": 894,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Central Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "0000 1461 23RD                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 36469,
+    "assessed_improvement_value": 275294
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1923",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202008041046",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2020-08-04",
+      "status_date": "2020-10-22",
+      "estimated_cost": 60000,
+      "revised_cost": 110000,
+      "description": "infill space under the (e) sunroom & incorporate into the ground fl space. ground floor renovation including 2 bedroom, one full bath, one storage room & one family room",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9406655",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1994-04-27",
+      "status_date": "1994-08-27",
+      "estimated_cost": 3600,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9308182",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1993-05-17",
+      "status_date": "1993-07-01",
+      "estimated_cost": 2500,
+      "description": "construct beam w/posts,enlarge storage rm,relocate door",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9305661",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1993-04-07",
+      "status_date": "1993-07-01",
+      "estimated_cost": 12500,
+      "description": "kitchen remodeling",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=23RD&street_type=AVE&address_number=1461",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1830015&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1830&lot=015",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1830015",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1924-03-01-n379",
+      "name": "Building and Engineering News, 1 March 1924",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer244cont/page/n379/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1924-04-19-n691",
+      "name": "Building and Engineering News, 19 April 1924",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer244cont/page/n691/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1924-03-01",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $4,000. Meyer Bros. were named as contractors.",
+      "source": "building-engineering-news-1924-03-01-n379"
+    },
+    {
+      "date": "1924-04-19",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a one-storey frame dwelling, at $4,820. Meyer Bros. were named as contractors.",
+      "source": "building-engineering-news-1924-04-19-n691"
+    }
+  ]
+}

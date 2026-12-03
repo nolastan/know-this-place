@@ -1,0 +1,137 @@
+{
+  "address": "3030 Irving Street, San Francisco, CA 94122",
+  "path": "/san-francisco/sunset-parkside/irving-street/3030/",
+  "apn": "1719002R",
+  "block": "1719",
+  "lot": "002R",
+  "eas_baseid": "314970",
+  "coordinates": {
+    "lat": 37.763202,
+    "lng": -122.490586
+  },
+  "parcel": {
+    "year_built": 1923,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 2,
+    "bedrooms": 2,
+    "lot_area_sqft": 2696,
+    "building_area_sqft": 1350,
+    "basement_area_sqft": 650,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Central Sunset",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "0000 3030 IRVING              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 271426,
+    "assessed_improvement_value": 201114,
+    "last_sale_date": "1998-04-30"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "1923",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Parkway Terrace Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1915–1926",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "9905395",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1999-03-22",
+      "status_date": "1999-09-22",
+      "estimated_cost": 9000,
+      "description": "add 1 playrm,1 home office,half bathrm",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9904911",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1999-03-15",
+      "status_date": "1999-09-22",
+      "estimated_cost": 2000,
+      "description": "all sills approx.2'o\" above grade,install window con right",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=IRVING&street_type=ST&address_number=3030",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1719002R&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1719&lot=002R",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1719002R",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.49058632561503%2037.763202390831616)%27)",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1924-08-30-n390",
+      "name": "Building and Engineering News, 30 August 1924",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer24219cont/page/n390/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1924-04-05-n594",
+      "name": "Building and Engineering News, 5 April 1924",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer244cont/page/n594/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1924-08-30",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, one of two on nearby lots, estimated at $3,000 each. The owner was F. Nelson & Sons.",
+      "source": "building-engineering-news-1924-08-30-n390"
+    },
+    {
+      "date": "1924-04-05",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, one of two on adjoining lots, estimated at $3,000 each. Jas. Arnott & Son were named as contractors.",
+      "source": "building-engineering-news-1924-04-05-n594"
+    }
+  ]
+}

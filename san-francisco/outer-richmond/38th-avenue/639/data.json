@@ -1,0 +1,144 @@
+{
+  "address": "639 38th Avenue, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/38th-avenue/639/",
+  "apn": "1581005",
+  "block": "1581",
+  "lot": "005",
+  "eas_baseid": "309201",
+  "coordinates": {
+    "lat": 37.776763,
+    "lng": -122.498795
+  },
+  "parcel": {
+    "year_built": 1924,
+    "units": 1,
+    "stories": 1,
+    "rooms": 7,
+    "bathrooms": 2,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 1800,
+    "basement_area_sqft": 225,
+    "lot_depth_ft": 20,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Outer Richmond",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0000 0639 38TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 72976,
+    "assessed_improvement_value": 90046
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1924",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202103176709",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2021-03-17",
+      "status_date": "2021-03-17",
+      "estimated_cost": 23000,
+      "revised_cost": 23000,
+      "description": "15 windows - 5 street facing - to be \"provia wood clad\" - remaining 10 windows to be anlin - vinyl - not street facing. alll windows, same size, same location. max u factor .30 max shgc .23",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200511158199",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2005-11-15",
+      "status_date": "2005-12-29",
+      "estimated_cost": 6500,
+      "revised_cost": 6500,
+      "description": "replace 1 window & entry door,size for size,alum.to wood composite.not visible from street",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200106121367",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2001-06-12",
+      "status_date": "2001-07-02",
+      "estimated_cost": 11735,
+      "revised_cost": 11735,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8921260",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1989-11-07",
+      "status_date": "1990-05-02",
+      "estimated_cost": 12000,
+      "description": "vinyl siding to front & back",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=38TH&street_type=AVE&address_number=639",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1581005&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1581&lot=005",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1581005",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1924-09-13-n473",
+      "name": "Building and Engineering News, 13 September 1924",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer24219cont/page/n473/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1924-11-15-n849",
+      "name": "Building and Engineering News, 15 November 1924",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer24219cont/page/n849/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1924-09-13",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $4,500.",
+      "source": "building-engineering-news-1924-09-13-n473"
+    },
+    {
+      "date": "1924-11-15",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a one-storey frame bungalow, at $5,750. H. O. Lindeman was named as contractor.",
+      "source": "building-engineering-news-1924-11-15-n849"
+    }
+  ]
+}
