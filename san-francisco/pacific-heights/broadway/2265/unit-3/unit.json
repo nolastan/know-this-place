@@ -1,0 +1,85 @@
+{
+  "address": "2265 Broadway, San Francisco, CA 94115",
+  "path": "/san-francisco/pacific-heights/broadway/2265/unit-3/",
+  "unit": "3",
+  "apn": "0581024",
+  "block": "0581",
+  "lot": "024",
+  "parcel": {
+    "building_area_sqft": 1512,
+    "rooms": 5,
+    "bedrooms": 1,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 853041,
+    "assessed_improvement_value": 568693,
+    "last_sale_date": "2019-11-22"
+  },
+  "permits": [
+    {
+      "number": "202002134460",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-02-13",
+      "status_date": "2021-01-19",
+      "estimated_cost": 120000,
+      "revised_cost": 120000,
+      "description": "remodel 2 bathrooms in-kind",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200405123653",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2004-05-12",
+      "status_date": "2004-07-06",
+      "estimated_cost": 6375,
+      "revised_cost": 6375,
+      "description": "replace 2 windows, 1 double hung unit to be replaced with sliding unit of same size. 1 to be replace",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "M27451",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2004-05-12",
+      "status_date": "2004-05-12",
+      "revised_cost": 0,
+      "description": "streetspace",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200006193006",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2000-06-19",
+      "status_date": "2001-01-23",
+      "estimated_cost": 38500,
+      "revised_cost": 38500,
+      "description": "kitchen remodeling, plumbing fixtures, exterior touch, paint to match bldg scheme",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 5,
+    "range": "2000–2020",
+    "shown_on_page": 4,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0581024&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0581&unit=3",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

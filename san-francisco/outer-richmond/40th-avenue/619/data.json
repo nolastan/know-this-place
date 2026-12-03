@@ -1,0 +1,139 @@
+{
+  "address": "619 40th Avenue, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/40th-avenue/619/",
+  "apn": "1583005",
+  "block": "1583",
+  "lot": "005",
+  "eas_baseid": "309302",
+  "coordinates": {
+    "lat": 37.776997,
+    "lng": -122.500963
+  },
+  "parcel": {
+    "year_built": 1924,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 2,
+    "bedrooms": 3,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 1896,
+    "basement_area_sqft": 180,
+    "lot_depth_ft": 20,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Outer Richmond",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0000 0619 40TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 351418,
+    "assessed_improvement_value": 191327
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1924",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "9815574",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1998-08-10",
+      "status_date": "1999-02-04",
+      "estimated_cost": 8050,
+      "description": "window replacement",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9314121S",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1993-08-20",
+      "status_date": "1994-11-02",
+      "estimated_cost": 50000,
+      "revised_cost": 54700,
+      "description": "horizontal rear addition",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9012640",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1990-06-26",
+      "status_date": "1990-10-26",
+      "estimated_cost": 700,
+      "description": "remove & replace approx. 20sq.ft. dry rot sheating, no frami",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 4,
+    "range": "1990–2010",
+    "shown_on_page": 3,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=40TH&street_type=AVE&address_number=619",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1583005&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1583&lot=005",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1583005",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1924-05-31-n951",
+      "name": "Building and Engineering News, 31 May 1924",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer244cont/page/n951/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1924-06-07-n989",
+      "name": "Building and Engineering News, 7 June 1924",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer244cont/page/n989/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1924-05-31",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a one-storey frame building with a basement, at $4,220.50. Meyer Bros. were named as contractors.",
+      "source": "building-engineering-news-1924-05-31-n951"
+    },
+    {
+      "date": "1924-06-07",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $3,000. Meyer Bros. were named as contractors.",
+      "source": "building-engineering-news-1924-06-07-n989"
+    }
+  ]
+}

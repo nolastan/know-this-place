@@ -1,0 +1,144 @@
+{
+  "address": "2059 47th Avenue, San Francisco, CA 94116",
+  "path": "/san-francisco/sunset-parkside/47th-avenue/2059/",
+  "apn": "2167012",
+  "block": "2167",
+  "lot": "012",
+  "eas_baseid": "331409",
+  "coordinates": {
+    "lat": 37.748066,
+    "lng": -122.506468
+  },
+  "parcel": {
+    "year_built": 1927,
+    "units": 1,
+    "stories": 2,
+    "rooms": 12,
+    "bathrooms": 3,
+    "bedrooms": 4,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 3470,
+    "basement_area_sqft": 1140,
+    "lot_depth_ft": 20,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Outer Parkside",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "0000 2059 47TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1477512,
+    "assessed_improvement_value": 633218,
+    "last_sale_date": "2019-07-01"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1927",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201812269117",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-12-26",
+      "status_date": "2019-02-01",
+      "estimated_cost": 10000,
+      "revised_cost": 26276,
+      "description": "repalce kitchen cabinets & counter in kind 16x10",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9108794",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1991-05-21",
+      "status_date": "1992-05-19",
+      "estimated_cost": 106000,
+      "description": "vertical & horizontal addition",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9105638",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1991-04-05",
+      "status_date": "1991-04-12",
+      "estimated_cost": 1,
+      "description": "for extension of app #8923247",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8923247",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1989-11-29",
+      "status_date": "1990-10-12",
+      "estimated_cost": 550,
+      "description": "ewo-ns",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=47TH&street_type=AVE&address_number=2059",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2167012&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2167&lot=012",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=2167012",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1928-02-25-n268",
+      "name": "Building and Engineering News, 25 February 1928",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2828cont/page/n268/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1928-03-03-n300",
+      "name": "Building and Engineering News, 3 March 1928",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2828cont/page/n300/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1928-02-25",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $3,000. T. Kolsberg was named as contractor.",
+      "source": "building-engineering-news-1928-02-25-n268"
+    },
+    {
+      "date": "1928-03-03",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a five-room bungalow, at $5,500. T. Kolsberg was named as contractor.",
+      "source": "building-engineering-news-1928-03-03-n300"
+    }
+  ]
+}

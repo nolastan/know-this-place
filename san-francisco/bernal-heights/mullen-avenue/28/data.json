@@ -1,0 +1,133 @@
+{
+  "address": "28 Mullen Avenue, San Francisco, CA 94110",
+  "path": "/san-francisco/bernal-heights/mullen-avenue/28/",
+  "apn": "5527028",
+  "block": "5527",
+  "lot": "028",
+  "eas_baseid": "379652",
+  "coordinates": {
+    "lat": 37.746182,
+    "lng": -122.410081
+  },
+  "parcel": {
+    "year_built": 1909,
+    "units": 2,
+    "stories": 1,
+    "rooms": 8,
+    "bathrooms": 2,
+    "bedrooms": 4,
+    "lot_area_sqft": 1875,
+    "building_area_sqft": 1435,
+    "lot_depth_ft": 75,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 9,
+    "assessor_neighborhood": "Bernal Heights",
+    "analysis_neighborhood": "Bernal Heights",
+    "property_location_raw": "0030 0028 MULLEN              AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 235130,
+    "assessed_improvement_value": 352708,
+    "last_sale_date": "1999-05-27"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1909",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202312182695",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-12-18",
+      "status_date": "2024-03-29",
+      "estimated_cost": 4000,
+      "revised_cost": 4000,
+      "description": "replace 2 front windows with the same size and style, front windows will aluminum wood clad by marvin double hung style. @ 2nd story. uf<0.3",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9515644",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1995-09-22",
+      "status_date": "1996-08-05",
+      "estimated_cost": 7500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8900292",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1989-01-06",
+      "status_date": "1989-03-28",
+      "estimated_cost": 19000,
+      "description": "repair fire damage. fix windows, doors, roof, stairs",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=MULLEN&street_type=AVE&address_number=28",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=5527028&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=5527&lot=028",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=5527028",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "daily-pacific-builder-1908-06-03-n128",
+      "name": "Daily Pacific Builder, 6 June 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui51908fwdo/page/n128/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "daily-pacific-builder-1908-03-19-n273",
+      "name": "Daily Pacific Builder, 20 March 1908",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1908fwdo/page/n273/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1908-06-03",
+      "kind": "building contract",
+      "description": "A building contract was reported for a one-storey frame residence, at $600. L. Hangel was named as contractor.",
+      "source": "daily-pacific-builder-1908-06-03-n128"
+    },
+    {
+      "date": "1908-03-19",
+      "kind": "building contract",
+      "description": "A building contract was reported for a one-storey frame dwelling, at $450.",
+      "source": "daily-pacific-builder-1908-03-19-n273"
+    }
+  ]
+}

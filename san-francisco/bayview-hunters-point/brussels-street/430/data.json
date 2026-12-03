@@ -1,0 +1,118 @@
+{
+  "address": "430 Brussels Street, San Francisco, CA 94134",
+  "path": "/san-francisco/bayview-hunters-point/brussels-street/430/",
+  "apn": "6046034",
+  "block": "6046",
+  "lot": "034",
+  "eas_baseid": "390247",
+  "coordinates": {
+    "lat": 37.726633,
+    "lng": -122.405713
+  },
+  "parcel": {
+    "year_built": 1922,
+    "units": 1,
+    "stories": 1,
+    "rooms": 7,
+    "bathrooms": 1,
+    "lot_area_sqft": 6000,
+    "building_area_sqft": 1524,
+    "lot_depth_ft": 20,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 9,
+    "assessor_neighborhood": "Portola",
+    "analysis_neighborhood": "Portola",
+    "property_location_raw": "0000 0430 BRUSSELS            ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 175698,
+    "assessed_improvement_value": 156171,
+    "last_sale_date": "1987-04-09"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1922",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201609278910",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2016-09-27",
+      "status_date": "2016-09-27",
+      "estimated_cost": 100,
+      "revised_cost": 500,
+      "description": "patch siding on the house exterior",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 3,
+    "range": "2009–2016",
+    "shown_on_page": 1,
+    "note": "2 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=BRUSSELS&street_type=ST&address_number=430",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6046034&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6046&lot=034",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6046034",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1922-12-09-n785",
+      "name": "Building and Engineering News, 9 December 1922",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2222cont/page/n785/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1922-12-09-n788",
+      "name": "Building and Engineering News, 9 December 1922",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2222cont/page/n788/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1922-12-09",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $6,287. Foy & Johnson were named as contractors. The owner was Grace English Evangelical Lutheran Church.",
+      "source": "building-engineering-news-1922-12-09-n785"
+    },
+    {
+      "date": "1922-12-09",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a one-storey frame residence and garage, at $6,287. Foy & Johnson were named as contractors. The owner was Grace English Evangelical Lutheran Church of San Francisco.",
+      "source": "building-engineering-news-1922-12-09-n788"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "address": "1554 Beach Street, San Francisco, CA 94123",
+  "path": "/san-francisco/marina/beach-street/1554/",
+  "apn": "0436B004",
+  "block": "0436B",
+  "lot": "004",
+  "eas_baseid": "282172",
+  "coordinates": {
+    "lat": 37.805055,
+    "lng": -122.434908
+  },
+  "parcel": {
+    "year_built": 1931,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 1,
+    "bedrooms": 2,
+    "lot_area_sqft": 2486,
+    "building_area_sqft": 1835,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Marina",
+    "analysis_neighborhood": "Marina",
+    "property_location_raw": "0000 1554 BEACH               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 211312,
+    "assessed_improvement_value": 316983
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "1931",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Marina Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1930–1940",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "200211141395",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2002-11-14",
+      "status_date": "2002-11-18",
+      "estimated_cost": 8900,
+      "revised_cost": 8900,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9006169",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1990-03-30",
+      "status_date": "1990-08-20",
+      "estimated_cost": 500,
+      "description": "termite & dry rot repair",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9002855",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1990-02-13",
+      "status_date": "1990-04-03",
+      "estimated_cost": 6675,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8925456",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1989-12-28",
+      "status_date": "1990-08-24",
+      "estimated_cost": 14000,
+      "description": "ewo ( ns )",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8207911",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1982-09-27",
+      "status_date": "1983-03-04",
+      "estimated_cost": 1500,
+      "description": "bldg use: dwg.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8207366",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1982-09-07",
+      "status_date": "1983-03-04",
+      "estimated_cost": 15000,
+      "description": "bldg use: dwg",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8206720",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1982-08-16",
+      "status_date": "1983-03-04",
+      "estimated_cost": 20000,
+      "description": "bldg use: dwg",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=BEACH&street_type=ST&address_number=1554",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0436B004&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0436B&lot=004",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0436B004",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.43490838563402%2037.8050545888636)%27)",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1931-10-31-n583",
+      "name": "Building and Engineering News, 31 October 1931",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer31232cont/page/n583/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1931-11-14-n647",
+      "name": "Building and Engineering News, 14 November 1931",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer31232cont/page/n647/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1931-10-31",
+      "kind": "construction",
+      "description": "A permit was sought for two one-storey frame dwellings with basements, estimated at $3,500 each.",
+      "source": "building-engineering-news-1931-10-31-n583"
+    },
+    {
+      "date": "1931-11-14",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $3,500.",
+      "source": "building-engineering-news-1931-11-14-n647"
+    }
+  ]
+}

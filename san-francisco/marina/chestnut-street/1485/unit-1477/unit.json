@@ -1,0 +1,43 @@
+{
+  "address": "1477 Chestnut Street, San Francisco, CA 94123",
+  "path": "/san-francisco/marina/chestnut-street/1485/unit-1477/",
+  "apn": "0497028",
+  "block": "0497",
+  "lot": "028",
+  "parcel": {
+    "building_area_sqft": 2046,
+    "rooms": 8,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 700855,
+    "assessed_improvement_value": 555345
+  },
+  "permits": [
+    {
+      "number": "201803294945",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "2018-03-29",
+      "status_date": "2020-10-13",
+      "estimated_cost": 380000,
+      "description": "vertical & horizontal addition. roof deck on (n) 4th flr. rebuilt interior stairs alteration to (e) bldg: 1st flr (n) bath, enlarged (e) bedrm, (n)interior stairs to 3rd flr, enclosed (e) light well. 2nd & 3rd flr remodel kitchens, bathrms & (n) laundry rms. 4th flr (n) 3 beds & 2 baths.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0497028&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0497&street_number=1477",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

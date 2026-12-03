@@ -1,0 +1,46 @@
+{
+  "address": "1981 Broadway, San Francisco, CA 94109",
+  "path": "/san-francisco/pacific-heights/broadway/1979/unit-1981/",
+  "apn": "0578089",
+  "block": "0578",
+  "lot": "089",
+  "parcel": {
+    "building_area_sqft": 2667,
+    "rooms": 6,
+    "bedrooms": 3,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1623648,
+    "assessed_improvement_value": 1082432,
+    "last_sale_date": "2021-02-22"
+  },
+  "permits": [
+    {
+      "number": "200606023065",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2006-06-02",
+      "status_date": "2008-03-21",
+      "estimated_cost": 1,
+      "revised_cost": 60000,
+      "description": "revise plans for pa# 200509011870 (reinforce @retaining wall footing & slab) per submitted plans. 200509011870 renewed w/pa# 200605252457.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0578089&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0578&street_number=1981",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

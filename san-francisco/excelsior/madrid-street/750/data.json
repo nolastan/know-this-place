@@ -1,0 +1,120 @@
+{
+  "address": "750 Madrid Street, San Francisco, CA 94112",
+  "path": "/san-francisco/excelsior/madrid-street/750/",
+  "apn": "6343010",
+  "block": "6343",
+  "lot": "010",
+  "eas_baseid": "396614",
+  "coordinates": {
+    "lat": 37.717821,
+    "lng": -122.436018
+  },
+  "parcel": {
+    "year_built": 1916,
+    "units": 1,
+    "stories": 1,
+    "rooms": 5,
+    "bathrooms": 1,
+    "bedrooms": 2,
+    "lot_area_sqft": 2500,
+    "building_area_sqft": 1225,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Excelsior",
+    "analysis_neighborhood": "Excelsior",
+    "property_location_raw": "0000 0750 MADRID              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 79633,
+    "assessed_improvement_value": 161279
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1916",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "8608028",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1986-07-08",
+      "status_date": "1987-01-05",
+      "estimated_cost": 7000,
+      "description": "solar panels on top of the roof",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8604482",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1986-04-17",
+      "status_date": "1987-01-05",
+      "estimated_cost": 20500,
+      "description": "build partition, storage closet & tool shed of wood frame",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=MADRID&street_type=ST&address_number=750",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6343010&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6343&lot=010",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6343010",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1924-04-19-n691",
+      "name": "Building and Engineering News, 19 April 1924",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer244cont/page/n691/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1916-09-13-n363",
+      "name": "Building and Engineering News, 13 September 1916",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer16916cont/page/n363/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1924-04-19",
+      "kind": "alteration",
+      "description": "A permit was sought for general alterations and repairs to a residence, estimated at $1,750.",
+      "source": "building-engineering-news-1924-04-19-n691"
+    },
+    {
+      "date": "1916-09-13",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $1,000.",
+      "source": "building-engineering-news-1916-09-13-n363"
+    }
+  ]
+}

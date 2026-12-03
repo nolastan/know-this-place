@@ -1,0 +1,47 @@
+{
+  "address": "1870 Jackson Street, San Francisco, CA 94109",
+  "path": "/san-francisco/pacific-heights/jackson-street/1870/unit-501/",
+  "unit": "501",
+  "apn": "0593082",
+  "block": "0593",
+  "lot": "082",
+  "parcel": {
+    "building_area_sqft": 1270,
+    "rooms": 5,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 554138,
+    "assessed_improvement_value": 369423,
+    "last_sale_date": "2013-02-22"
+  },
+  "permits": [
+    {
+      "number": "200101220338",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2001-01-22",
+      "status_date": "2001-10-24",
+      "estimated_cost": 15000,
+      "revised_cost": 15000,
+      "description": "remodel kitchen and bathrm, remove wall closet, replace w/sliding door closed and 1/2 bathrm.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0593082&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0593&unit=501",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

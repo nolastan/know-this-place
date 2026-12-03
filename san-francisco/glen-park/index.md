@@ -51,6 +51,7 @@ Diamond and Chenery and evaluated eight of them in detail.
 - [Milton Street](milton-street/) — 2 buildings, built 1908–1925.
 - [Moffitt Street](moffitt-street/) — 1 building, built 1951.
 - [Monterey Boulevard](monterey-boulevard/) — 1 building, built 1900.
+- [Nordhoff Street](nordhoff-street/) — 1 building, built 1910.
 - [Poppy Lane](poppy-lane/) — 1 building, built 2008.
 - [Portola Drive](portola-drive/) — 1 building.
 - [Randall Street](randall-street/) — 1 building, built 1903.

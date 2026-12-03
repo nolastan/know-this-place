@@ -1,0 +1,133 @@
+{
+  "address": "1306 Geneva Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/excelsior/geneva-avenue/1306/",
+  "apn": "6415021",
+  "block": "6415",
+  "lot": "021",
+  "eas_baseid": "397767",
+  "coordinates": {
+    "lat": 37.713135,
+    "lng": -122.434484
+  },
+  "parcel": {
+    "year_built": 1916,
+    "units": 1,
+    "stories": 2,
+    "rooms": 9,
+    "bathrooms": 1,
+    "lot_area_sqft": 2500,
+    "building_area_sqft": 1920,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Croker Amazon",
+    "analysis_neighborhood": "Excelsior",
+    "property_location_raw": "0000 1306 GENEVA              AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 313535,
+    "assessed_improvement_value": 203792,
+    "last_sale_date": "1999-04-22"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1916",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201104043445",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2011-04-04",
+      "status_date": "2011-04-11",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "to obtain final inspection for work approved under pa#200606093685 all work is complete.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200703025352",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2007-03-02",
+      "status_date": "2007-03-02",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "renew 200606093685 to address complaint #200668996 and 200793218 pid (water heater w/o vent).",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200606093685",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2006-06-09",
+      "status_date": "2006-12-28",
+      "estimated_cost": 500,
+      "revised_cost": 500,
+      "description": "remove all construction at ground floor (garage) & return to garage use. permit kitchen counter & appliance replacement as per nov# 200668996.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=GENEVA&street_type=AVE&address_number=1306",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6415021&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6415&lot=021",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6415021",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1916-03-08-n337",
+      "name": "Building and Engineering News, 8 March 1916",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer1616cont/page/n337/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1921-03-19-n311",
+      "name": "Building and Engineering News, 19 March 1921",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer21119cont/page/n311/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1916-03-08",
+      "kind": "construction",
+      "description": "A permit was sought for a one-and-a-half-storey frame dwelling with a basement, estimated at $2,000.",
+      "source": "building-engineering-news-1916-03-08-n337"
+    },
+    {
+      "date": "1921-03-19",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations and an addition to a dwelling, estimated at $1,000. H. G. Hansen was named as contractor.",
+      "source": "building-engineering-news-1921-03-19-n311"
+    }
+  ]
+}

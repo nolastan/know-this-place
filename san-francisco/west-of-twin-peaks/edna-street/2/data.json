@@ -1,0 +1,142 @@
+{
+  "address": "2 Edna Street, San Francisco, CA 94112",
+  "path": "/san-francisco/west-of-twin-peaks/edna-street/2/",
+  "apn": "3184031",
+  "block": "3184",
+  "lot": "031",
+  "eas_baseid": "356196",
+  "coordinates": {
+    "lat": 37.726821,
+    "lng": -122.446335
+  },
+  "parcel": {
+    "year_built": 1927,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 1,
+    "lot_area_sqft": 3249,
+    "building_area_sqft": 1200,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "Sunnyside",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0002 EDNA                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 24693,
+    "assessed_improvement_value": 39009
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1927",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202008061200",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-08-06",
+      "status_date": "2020-08-24",
+      "estimated_cost": 12500,
+      "revised_cost": 12500,
+      "description": "reroofing - remove the existing roof and install modified bitumen with 2 layers of base (1-28lb, 1-80lb).",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201705096008",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2017-05-09",
+      "status_date": "2017-05-09",
+      "estimated_cost": 12000,
+      "revised_cost": 12000,
+      "description": "replace 14 windows visible from street, no structural changes, max u-factor .32 wood-to-wood-clad matching in-kind.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201501297016",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2015-01-29",
+      "status_date": "2015-01-29",
+      "estimated_cost": 14902,
+      "revised_cost": 14902,
+      "description": "replacment of (11) in-kind retrofit wood windows face street. no size change (replacment in-kind wood windows).",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9320719",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1993-11-23",
+      "status_date": "1994-01-03",
+      "estimated_cost": 6000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=EDNA&street_type=ST&address_number=2",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3184031&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3184&lot=031",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3184031",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1927-05-14-n775",
+      "name": "Building and Engineering News, 14 May 1927",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer227cont/page/n775/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1927-05-14-n777",
+      "name": "Building and Engineering News, 14 May 1927",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer227cont/page/n777/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1927-05-14",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $5,000. Samuel Douglas was named as contractor.",
+      "source": "building-engineering-news-1927-05-14-n775"
+    },
+    {
+      "date": "1927-05-14",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a one-storey frame dwelling with a basement, at $7,000. Joseph Bisio was named as architect and Samuel Douglas as contractor.",
+      "source": "building-engineering-news-1927-05-14-n777"
+    }
+  ]
+}

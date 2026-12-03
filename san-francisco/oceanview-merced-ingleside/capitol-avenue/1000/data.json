@@ -1,0 +1,120 @@
+{
+  "address": "1000 Capitol Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/oceanview-merced-ingleside/capitol-avenue/1000/",
+  "apn": "6984021A",
+  "block": "6984",
+  "lot": "021A",
+  "eas_baseid": "410655",
+  "coordinates": {
+    "lat": 37.720142,
+    "lng": -122.458965
+  },
+  "parcel": {
+    "year_built": 1921,
+    "units": 1,
+    "stories": 2,
+    "rooms": 6,
+    "bathrooms": 1,
+    "lot_area_sqft": 1624,
+    "building_area_sqft": 1515,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Ingleside",
+    "analysis_neighborhood": "Oceanview/Merced/Ingleside",
+    "property_location_raw": "0000 1000 CAPITOL             AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 13363,
+    "assessed_improvement_value": 39929
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1921",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202109098039",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2021-09-09",
+      "status_date": "2021-09-24",
+      "estimated_cost": 2500,
+      "revised_cost": 1,
+      "description": "maintain egress. install 40 lf plus or minus of permeation grouting at south property line of 1006 capitol ave. ref bpa#201909050729-s1/r1 and 202107094112 (1006 capitol)",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9102650",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1991-02-19",
+      "status_date": "1992-03-02",
+      "estimated_cost": 600,
+      "description": "repair lower broken steps and paint all steps",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=CAPITOL&street_type=AVE&address_number=1000",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6984021A&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6984&lot=021A",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6984021A",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1921-07-09-n61",
+      "name": "Building and Engineering News, 9 July 1921",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2921cont/page/n61/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1921-07-30-n159",
+      "name": "Building and Engineering News, 30 July 1921",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2921cont/page/n159/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1921-07-09",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a one-and-a-half-storey frame cottage, at $3,450. James Arnott & Son were named as contractors, with plans by the contractor. The owner was the McCarthy Co.",
+      "source": "building-engineering-news-1921-07-09-n61"
+    },
+    {
+      "date": "1921-07-30",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame residence with a basement, estimated at $3,500. James Arnott & Son were named as contractors. The owner was the McCarthy Co.",
+      "source": "building-engineering-news-1921-07-30-n159"
+    }
+  ]
+}

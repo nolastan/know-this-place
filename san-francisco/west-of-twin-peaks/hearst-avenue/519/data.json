@@ -1,0 +1,138 @@
+{
+  "address": "519 Hearst Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/west-of-twin-peaks/hearst-avenue/519/",
+  "apn": "3122048",
+  "block": "3122",
+  "lot": "048",
+  "eas_baseid": "354709",
+  "coordinates": {
+    "lat": 37.730437,
+    "lng": -122.449359
+  },
+  "parcel": {
+    "year_built": 1923,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 1,
+    "lot_area_sqft": 3371,
+    "building_area_sqft": 1370,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "Sunnyside",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0519 HEARST              AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 22144,
+    "assessed_improvement_value": 52414
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1923",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200308263074",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2003-08-26",
+      "status_date": "2003-10-15",
+      "estimated_cost": 11980,
+      "revised_cost": 11980,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200205086060",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2002-05-08",
+      "status_date": "2002-05-30",
+      "estimated_cost": 850,
+      "revised_cost": 3200,
+      "description": "replace 8 windows (4 side/4 back) not visible from street replace in kind",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200202118936",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2002-02-11",
+      "status_date": "2002-06-07",
+      "estimated_cost": 19000,
+      "revised_cost": 19000,
+      "description": "kitchen remodel-main floor, remove section wall - see drawings",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 4,
+    "range": "2000–2003",
+    "shown_on_page": 3,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=HEARST&street_type=AVE&address_number=519",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3122048&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3122&lot=048",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3122048",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1923-04-14-n527",
+      "name": "Building and Engineering News, 14 April 1923",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer233cont/page/n527/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1930-04-12-n492",
+      "name": "Building and Engineering News, 12 April 1930",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer3030cont/page/n492/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1923-04-14",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work except painting, finish hardware, lighting fixtures, window shades, plumbing, sewering and gas fitting for ten one-storey frame residences with basements, at $34,370 together. James A. Arnott & Son were named as contractors, with plans by the contractor. The owner was the Moneta Investment Co.",
+      "source": "building-engineering-news-1923-04-14-n527"
+    },
+    {
+      "date": "1930-04-12",
+      "kind": "alteration",
+      "description": "A permit was sought for the repair of fire damage, estimated at $4,000. Ira W. Coburn was named as contractor.",
+      "source": "building-engineering-news-1930-04-12-n492"
+    }
+  ]
+}

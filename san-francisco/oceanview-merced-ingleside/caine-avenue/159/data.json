@@ -1,0 +1,124 @@
+{
+  "address": "159 Caine Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/oceanview-merced-ingleside/caine-avenue/159/",
+  "apn": "7062037",
+  "block": "7062",
+  "lot": "037",
+  "eas_baseid": "414098",
+  "coordinates": {
+    "lat": 37.715497,
+    "lng": -122.45174
+  },
+  "parcel": {
+    "year_built": 1931,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 1,
+    "bedrooms": 4,
+    "lot_area_sqft": 2500,
+    "building_area_sqft": 1000,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Oceanview",
+    "analysis_neighborhood": "Oceanview/Merced/Ingleside",
+    "property_location_raw": "0000 0159 CAINE               AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 643967,
+    "assessed_improvement_value": 275982,
+    "last_sale_date": "2013-07-17"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1931",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "9313339",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1993-08-05",
+      "status_date": "1993-08-24",
+      "estimated_cost": 1500,
+      "description": "horizontal",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=CAINE&street_type=AVE&address_number=159",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=7062037&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=7062&lot=037",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=7062037",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1931-08-22-n263",
+      "name": "Building and Engineering News, 22 August 1931",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer31232cont/page/n263/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1931-09-19-n390",
+      "name": "Building and Engineering News, 19 September 1931",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer31232cont/page/n390/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1931-09-26-n423",
+      "name": "Building and Engineering News, 26 September 1931",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer31232cont/page/n423/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1931-08-22",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, one of two on adjoining lots, estimated at $3,500 each. The permit was in the name of T. Kolsberg, with plans by the owner.",
+      "source": "building-engineering-news-1931-08-22-n263"
+    },
+    {
+      "date": "1931-09-19",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $3,500, in a second permit a month after the first. The permit was in the name of T. Kolsberg.",
+      "source": "building-engineering-news-1931-09-19-n390"
+    },
+    {
+      "date": "1931-09-26",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a six-room building, at $5,800. T. Kolsberg was named as contractor.",
+      "source": "building-engineering-news-1931-09-26-n423"
+    }
+  ]
+}

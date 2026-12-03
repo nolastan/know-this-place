@@ -1,0 +1,136 @@
+{
+  "address": "305 Monterey Boulevard, San Francisco, CA 94131",
+  "path": "/san-francisco/west-of-twin-peaks/monterey-boulevard/305/",
+  "apn": "3118049",
+  "block": "3118",
+  "lot": "049",
+  "eas_baseid": "354545",
+  "coordinates": {
+    "lat": 37.731413,
+    "lng": -122.442337
+  },
+  "parcel": {
+    "year_built": 1925,
+    "units": 1,
+    "stories": 2,
+    "rooms": 7,
+    "bathrooms": 1,
+    "lot_area_sqft": 2495,
+    "building_area_sqft": 1588,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "Sunnyside",
+    "analysis_neighborhood": "West of Twin Peaks",
+    "property_location_raw": "0000 0305 MONTEREY            BL0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 210789,
+    "assessed_improvement_value": 167955,
+    "last_sale_date": "1994-10-18"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1925",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201302049392",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2013-02-04",
+      "status_date": "2013-07-23",
+      "estimated_cost": 32000,
+      "revised_cost": 32000,
+      "description": "replace (6) existing windows aluminum with new fiberglass windows; repair stucco and dry rot front of the house, work visible from street, u factor not more than .4",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9006173",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1990-03-30",
+      "status_date": "1990-05-16",
+      "estimated_cost": 2000,
+      "description": "re roofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8200624",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1982-01-28",
+      "status_date": "1983-03-04",
+      "estimated_cost": 500,
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 5,
+    "range": "1982–2013",
+    "shown_on_page": 3,
+    "note": "2 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=MONTEREY&street_type=BLVD&address_number=305",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3118049&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3118&lot=049",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3118049",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1931-06-06-n775",
+      "name": "Building and Engineering News, 6 June 1931",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer3131cont/page/n775/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1931-06-20-n843",
+      "name": "Building and Engineering News, 20 June 1931",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer3131cont/page/n843/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1931-06-06",
+      "kind": "alteration",
+      "description": "A permit was sought for the repair of fire damage, estimated at $1,900. T. Hamill, Inc. was named as contractor.",
+      "source": "building-engineering-news-1931-06-06-n775"
+    },
+    {
+      "date": "1931-06-20",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a dwelling, estimated at $1,930. C. Kay was named as contractor.",
+      "source": "building-engineering-news-1931-06-20-n843"
+    }
+  ]
+}

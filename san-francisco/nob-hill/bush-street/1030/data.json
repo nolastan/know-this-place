@@ -1,0 +1,140 @@
+{
+  "address": "1030 Bush Street, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/bush-street/1030/",
+  "block": "0276",
+  "eas_baseid": "280981",
+  "coordinates": {
+    "lat": 37.789691,
+    "lng": -122.414318
+  },
+  "parcel": {
+    "year_built": 1920,
+    "units": 7,
+    "use": "Single Family Residential",
+    "property_class": "Condominium",
+    "construction_type_code": "D",
+    "zoning": "RC-4",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "Downtown",
+    "analysis_neighborhood": "Nob Hill"
+  },
+  "condominium": {
+    "lots": [
+      "110",
+      "111",
+      "112",
+      "113",
+      "114",
+      "115",
+      "116"
+    ],
+    "method": "Proposed from the 2025 roll for block 0276: every condominium parcel the roll files under 1030 BUSH ST, and the unbroken run of lots beside parcel 0276110 on the same street with the same year built (1920). 7 lots, 110–116."
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District, Historic Survey Result",
+    "yearbuilt": "1920",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Lower Nob Hill Apartment Hotel Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1906–1940",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "200901291077",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2009-01-29",
+      "status_date": "2009-04-16",
+      "estimated_cost": 20000,
+      "revised_cost": 30000,
+      "description": "one unit - move kitchen to dining room area, remodel bathroom, install washer/dryer at laundry room, 3 gfci outlets & switches. comply with his nov.200873616 & 20022549 dated 09/22/2008 & 02/11/2002.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "M15197",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2000-12-20",
+      "status_date": "2001-06-20",
+      "revised_cost": 5800,
+      "description": "street space",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 4,
+    "range": "2000–2020",
+    "shown_on_page": 2,
+    "note": "2 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=BUSH&street_type=ST&address_number=1030",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll, every parcel on block 0276)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?block=0276&closed_roll_year=2025",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0276",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0276110",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.41431757693343%2037.78969148648175)%27)",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "daily-pacific-builder-1945-07-12-n159",
+      "name": "Daily Pacific Builder, 12 July 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n159/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1920-06-09-n566",
+      "name": "Building and Engineering News, 9 June 1920",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2020cont/page/n566/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-07-12",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to apartments, estimated at $2,000.",
+      "source": "daily-pacific-builder-1945-07-12-n159"
+    },
+    {
+      "date": "1920-06-09",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work except the elevator for a four-storey Class C apartment house with a basement, at $45,721. Chas. E. J. Rogers was named as architect and W. C. Duncan & Co. as contractors.",
+      "source": "building-engineering-news-1920-06-09-n566"
+    }
+  ]
+}

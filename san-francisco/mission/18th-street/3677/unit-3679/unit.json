@@ -1,0 +1,39 @@
+{
+  "address": "3679 18th Street, San Francisco, CA 94110",
+  "path": "/san-francisco/mission/18th-street/3677/unit-3679/",
+  "apn": "3587104",
+  "block": "3587",
+  "lot": "104",
+  "parcel": {
+    "building_area_sqft": 1569,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 186091,
+    "assessed_improvement_value": 225455
+  },
+  "permits": [],
+  "permit_summary": {
+    "count_on_file": 1,
+    "range": "2014",
+    "shown_on_page": 0,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3587104&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3587&street_number=3679",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

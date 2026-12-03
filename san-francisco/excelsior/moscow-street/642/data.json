@@ -1,0 +1,154 @@
+{
+  "address": "642 Moscow Street, San Francisco, CA 94112",
+  "path": "/san-francisco/excelsior/moscow-street/642/",
+  "apn": "6280008",
+  "block": "6280",
+  "lot": "008",
+  "eas_baseid": "395139",
+  "coordinates": {
+    "lat": 37.717579,
+    "lng": -122.430752
+  },
+  "parcel": {
+    "year_built": 1924,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 1,
+    "lot_area_sqft": 2495,
+    "building_area_sqft": 1206,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Excelsior",
+    "analysis_neighborhood": "Excelsior",
+    "property_location_raw": "0000 0642 MOSCOW              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 43164,
+    "assessed_improvement_value": 80598
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1924",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202201045312",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2022-01-04",
+      "status_date": "2022-01-04",
+      "estimated_cost": 1000,
+      "revised_cost": 2000,
+      "description": "remove and replace front panels wood siding. replace in kind",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201305217504",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2013-05-21",
+      "status_date": "2013-07-29",
+      "estimated_cost": 800,
+      "revised_cost": 800,
+      "description": "wall addition 6.0ft (l) x 9.0ft (h) on property line with a front door for storage space. to comply with n.o.v. #201301643",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200504220645",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2005-04-22",
+      "status_date": "2005-11-14",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "renew permit#200407209235. to comply with nov#h9600983.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200407209235",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2004-07-20",
+      "status_date": "2022-01-03",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "to renew pa#9613656 to do remaining work",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9613656",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1996-07-26",
+      "status_date": "2004-07-20",
+      "estimated_cost": 3500,
+      "revised_cost": 18000,
+      "description": "horizontal addition",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=MOSCOW&street_type=ST&address_number=642",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6280008&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6280&lot=008",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6280008",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "daily-pacific-builder-1945-10-17-n439",
+      "name": "Daily Pacific Builder, 17 October 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n439/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1925-02-07-n234",
+      "name": "Building and Engineering News, 7 February 1925",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer255cont/page/n234/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-10-17",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a dwelling, estimated at $2,000. Roy A. Helgesson was named as contractor.",
+      "source": "daily-pacific-builder-1945-10-17-n439"
+    },
+    {
+      "date": "1925-02-07",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, one of two on adjoining lots, estimated at $3,000 each.",
+      "source": "building-engineering-news-1925-02-07-n234"
+    }
+  ]
+}

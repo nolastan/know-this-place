@@ -1,0 +1,57 @@
+{
+  "address": "1755 Jackson Street, San Francisco, CA 94109",
+  "path": "/san-francisco/pacific-heights/jackson-street/1755/unit-609/",
+  "unit": "609",
+  "apn": "0599026",
+  "block": "0599",
+  "lot": "026",
+  "parcel": {
+    "building_area_sqft": 1985,
+    "rooms": 6,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 253796,
+    "assessed_improvement_value": 495314,
+    "last_sale_date": "1987-03-11"
+  },
+  "permits": [
+    {
+      "number": "202207158599",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2022-07-15",
+      "status_date": "2022-07-15",
+      "estimated_cost": 4500,
+      "revised_cost": 4500,
+      "description": "#609: replace 2 wood bottom sash to match in kind. replace 2 vinyl windows in kind. windows not street faicing and installed into extg openings.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200309185075",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2003-09-18",
+      "status_date": "2013-12-30",
+      "estimated_cost": 25000,
+      "revised_cost": 25000,
+      "description": "kitchen and bath remodel-replace old cabinets with new, replace old appliances and fixtures with new",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0599026&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0599&unit=609",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

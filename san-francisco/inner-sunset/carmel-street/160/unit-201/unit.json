@@ -1,0 +1,80 @@
+{
+  "address": "160 Carmel Street, San Francisco, CA 94117",
+  "path": "/san-francisco/inner-sunset/carmel-street/160/unit-201/",
+  "unit": "201",
+  "apn": "1290033",
+  "block": "1290",
+  "lot": "033",
+  "parcel": {
+    "building_area_sqft": 1341,
+    "rooms": 6,
+    "bedrooms": 3,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1047470,
+    "assessed_improvement_value": 698312,
+    "last_sale_date": "2018-11-29"
+  },
+  "permits": [
+    {
+      "number": "202604179648",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2026-04-17",
+      "status_date": "2026-04-20",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "one unit. to obtain final inspection for work approved under pa#: 202009043539. all work is complete.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202009043539",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2020-09-04",
+      "status_date": "2026-04-20",
+      "estimated_cost": 35000,
+      "revised_cost": 35000,
+      "description": "master bed remodel - enlarge (e) shower pan, frame new laundry room in adjoining guest bathroom, install gfi outlets & switches, replace (e) elecrical panel w/ (n) 100 amp panel. no walls alteration or relocations. remodel in-kind.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201001084420",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2010-01-08",
+      "status_date": "2010-01-12",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "to obtain final inspection for work approved under pa#200611288530.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200611288530",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2006-11-28",
+      "status_date": "2006-11-28",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "remodel bathroom off the hallway-new vanity &faucets,ceramic tile.remodel kitchen-reface(e)cabinets,new countertops,sink,faucets,applicances&flooring.no structural or exterior work.electrical changes <50%. no lighting changes.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1290033&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1290&unit=201",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

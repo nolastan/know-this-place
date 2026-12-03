@@ -1,0 +1,46 @@
+{
+  "address": "3555 Jackson Street, San Francisco, CA 94118",
+  "path": "/san-francisco/presidio-heights/jackson-street/3555/unit-6/",
+  "unit": "6",
+  "apn": "0987032",
+  "block": "0987",
+  "lot": "032",
+  "parcel": {
+    "building_area_sqft": 1561,
+    "rooms": 6,
+    "bedrooms": 3,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 98721,
+    "assessed_improvement_value": 183367
+  },
+  "permits": [
+    {
+      "number": "202606223656",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2026-06-22",
+      "status_date": "2026-06-30",
+      "estimated_cost": 100000,
+      "revised_cost": 100000,
+      "description": "one unit: replacing knob and tube. remodel one kitchen and 2 bathrooms like to like. replacing 7 windows (non-street visible) with same size, location and design. all interior remodel only.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0987032&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0987&unit=6",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "address": "237 Valley Street, San Francisco, CA 94131",
+  "path": "/san-francisco/noe-valley/valley-street/237/",
+  "apn": "6619023",
+  "block": "6619",
+  "lot": "023",
+  "eas_baseid": "404077",
+  "coordinates": {
+    "lat": 37.744157,
+    "lng": -122.428318
+  },
+  "parcel": {
+    "year_built": 1908,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "bedrooms": 4,
+    "lot_area_sqft": 2922,
+    "building_area_sqft": 2368,
+    "basement_area_sqft": 340,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 8,
+    "assessor_neighborhood": "Noe Valley",
+    "analysis_neighborhood": "Noe Valley",
+    "property_location_raw": "0000 0237 VALLEY              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1485691,
+    "assessed_improvement_value": 636724
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1908",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202505136390",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-05-13",
+      "status_date": "2026-04-24",
+      "estimated_cost": 45000,
+      "revised_cost": 126348,
+      "description": "second floor unit: remodel bathroom. third floor unit: remodel kitchen and bathroom.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202505015641",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-05-01",
+      "status_date": "2026-04-24",
+      "estimated_cost": 8000,
+      "revised_cost": 15000,
+      "description": "add half bathroom to first floor unit",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202503112038",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-03-11",
+      "status_date": "2026-04-24",
+      "estimated_cost": 4000,
+      "revised_cost": 4000,
+      "description": "repairs to (e) rear deck. replace rotten boards and non exterior rated boards. work repairs not to exceed 50%.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202408128429",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-08-12",
+      "status_date": "2025-07-25",
+      "estimated_cost": 10000,
+      "revised_cost": 40000,
+      "description": "lateral upgrade of ground floor. partial replacement of foundation",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9905850",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1999-03-26",
+      "status_date": "1999-09-26",
+      "estimated_cost": 6880,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=VALLEY&street_type=ST&address_number=237",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6619023&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6619&lot=023",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6619023",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1920-09-25-n299",
+      "name": "Building and Engineering News, 25 September 1920",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer2010cont/page/n299/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1920-09-25",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a cottage, estimated at $6,274. Joel Johnson was named as contractor.",
+      "source": "building-engineering-news-1920-09-25-n299"
+    },
+    {
+      "date": "1920-09-25",
+      "kind": "alteration",
+      "description": "A building contract was recorded for all work for alterations and additions to a two-storey frame building with a basement, at $6,274. Joel Johnson was named as contractor.",
+      "source": "building-engineering-news-1920-09-25-n299"
+    }
+  ]
+}

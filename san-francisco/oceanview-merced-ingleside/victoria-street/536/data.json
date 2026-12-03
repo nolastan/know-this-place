@@ -1,0 +1,132 @@
+{
+  "address": "536 Victoria Street, San Francisco, CA 94132",
+  "path": "/san-francisco/oceanview-merced-ingleside/victoria-street/536/",
+  "apn": "6991033",
+  "block": "6991",
+  "lot": "033",
+  "eas_baseid": "410974",
+  "coordinates": {
+    "lat": 37.720422,
+    "lng": -122.46509
+  },
+  "parcel": {
+    "year_built": 1926,
+    "units": 1,
+    "stories": 2,
+    "rooms": 6,
+    "bathrooms": 1,
+    "bedrooms": 4,
+    "lot_area_sqft": 2500,
+    "building_area_sqft": 1568,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Merced Heights",
+    "analysis_neighborhood": "Oceanview/Merced/Ingleside",
+    "property_location_raw": "0000 0536 VICTORIA            ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 379362,
+    "assessed_improvement_value": 252903,
+    "last_sale_date": "2001-09-26"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1926",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200110251722",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2001-10-25",
+      "status_date": "2002-02-25",
+      "estimated_cost": 3500,
+      "revised_cost": 3500,
+      "description": "replace 2 sets of faucet in the bathrm.replace toilet & repair tile.replace water line to copper pip",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9721844",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1997-10-29",
+      "status_date": "1998-05-29",
+      "estimated_cost": 4500,
+      "description": "install foundation bits,plywood panels,secure floor joists",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9505199",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1995-04-11",
+      "status_date": "1995-05-17",
+      "estimated_cost": 2400,
+      "description": "remove t&g roof to wood sheathing/install new t&g roof",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=VICTORIA&street_type=ST&address_number=536",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6991033&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6991&lot=033",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6991033",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1926-11-20-n859",
+      "name": "Building and Engineering News, 20 November 1926",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer226cont/page/n859/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-engineering-news-1926-11-20-n862",
+      "name": "Building and Engineering News, 20 November 1926",
+      "label": "Building and Engineering News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingengineer226cont/page/n862/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1926-11-20",
+      "kind": "construction",
+      "description": "A permit was sought for a one-storey frame dwelling with a basement, estimated at $5,600. John Eldrup was named as contractor.",
+      "source": "building-engineering-news-1926-11-20-n859"
+    },
+    {
+      "date": "1926-11-20",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a frame building, at $5,600. John Eldrup was named as contractor.",
+      "source": "building-engineering-news-1926-11-20-n862"
+    }
+  ]
+}
