@@ -427,7 +427,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-municipal-record/permits-1908-1925.json` | 363 | 512 KB | 1910–1926 | 51 | 51 | `tenderloin`, `mission`, `nob-hill` +17 |
 | `sf-municipal-record/public-buildings-1909-1924.json` | 26 | 40 KB | 1909–1924 | 26 | 26 | `mission`, `russian-hill`, `potrero-hill` +11 |
 | `sf-municipal-record/public-buildings-1929-1937.json` | 10 | 18 KB | 1914–1932 | 10 | 10 | `tenderloin`, `portola`, `marina` +3 |
-| `sf-municipal-record/stables-laundries-1908-1925.json` | 204 | 279 KB | 1908–1925 | 113 | 113 | `mission`, `castro`, `inner-richmond` +19 |
+| `sf-municipal-record/stables-laundries-1908-1925.json` | 204 | 278 KB | 1908–1925 | 113 | 113 | `mission`, `castro`, `inner-richmond` +19 |
 | `sf-municipal-reports/bond-accounts-1913-1914.json` | 6 | 10 KB | 1914 | 6 | 6 | `mission`, `inner-sunset`, `noe-valley` +2 |
 | `sf-municipal-reports/city-architect-1907-1913.json` | 72 | 120 KB | 1908–1913 | 38 | 38 | `russian-hill`, `chinatown`, `inner-richmond` +17 |
 | `sf-municipal-reports/city-real-estate-1909-fire.json` | 6 | 10 KB | 1895–1908 | 6 | 6 | `russian-hill`, `south-of-market`, `mission` +3 |
@@ -940,8 +940,8 @@ are listed so their size is visible before anyone opens one.
 | `seed-1939-1941.json` | 72 | 26 KB | `sunset-parkside`, `inner-sunset`, `outer-richmond` +13 |
 | `seed-held-cross.json` | 33 | 12 KB | `pacific-heights`, `western-addition`, `hayes-valley` +9 |
 | `seed-held-cross2.json` | 5 | 2 KB | `pacific-heights`, `hayes-valley`, `western-addition` +2 |
-| `seed-held-mine.json` | 154 | 57 KB | `western-addition`, `sunset-parkside`, `pacific-heights` +29 |
-| `seed-held-mine2.json` | 3 | 1 KB | `marina`, `western-addition`, `bayview-hunters-point` |
+| `seed-held-mine.json` | 149 | 60 KB | `western-addition`, `sunset-parkside`, `hayes-valley` +28 |
+| `seed-held-mine2.json` | 2 | 1 KB | `marina`, `western-addition` |
 | `semaphore-1976-1999.json` | 9 | 3 KB | `north-beach` |
 | `semaphore-2000-2026.json` | 27 | 10 KB | `north-beach`, `russian-hill` |
 | `sexual-identity-subcultures.json` | 0 | 1 KB | — |
