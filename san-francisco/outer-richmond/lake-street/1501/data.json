@@ -15,13 +15,15 @@
     "supervisor_district": 1,
     "assessor_neighborhood": "Lake Street",
     "analysis_neighborhood": "Outer Richmond",
-    "units": 1
+    "units": 3
   },
   "condominium": {
     "lots": [
-      "056"
+      "056",
+      "057",
+      "058"
     ],
-    "method": "Proposed from the 2025 roll for block 1376: every condominium parcel the roll files under 1501 LAKE ST, and the unbroken run of lots beside parcel 1376056 on the same street with the same year built (1912). 1 lots, 056–056."
+    "method": "Checked against sf-parcels: the active parcels of one map lot (1376056)."
   },
   "historic_status": {
     "ceqa_status_code": "B",
@@ -73,12 +75,54 @@
       "estimated_cost": 1,
       "description": "revision appl #9003807/chg bathrms/laundry rm to closets",
       "source": "sf-building-permits"
+    },
+    {
+      "number": "9123927",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1991-12-20",
+      "status_date": "1993-06-09",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "resubvmit for fire dept's review appln #9003807",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9121780",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1991-11-18",
+      "status_date": "1993-06-09",
+      "estimated_cost": 3300,
+      "revised_cost": 16275,
+      "description": "sprinkler garage, laundry room stairway and windows per plan",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9003807",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1990-02-28",
+      "status_date": "1993-06-09",
+      "estimated_cost": 130000,
+      "description": "vertical addition",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8907905",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1989-05-10",
+      "status_date": "1990-11-19",
+      "estimated_cost": 15000,
+      "description": "replace fire damage, kitchen porch, stairs and bathroom",
+      "source": "sf-building-permits"
     }
   ],
   "permit_summary": {
-    "count_on_file": 5,
-    "range": "1993–2016",
-    "shown_on_page": 4,
+    "count_on_file": 9,
+    "range": "1989–2016",
+    "shown_on_page": 8,
     "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
   },
   "sources": [
@@ -105,6 +149,34 @@
       "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
       "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1376056",
       "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-industrial-news-1912-10-08-n616",
+      "name": "Building and Industrial News, 8 October 1912",
+      "label": "Building and Industrial News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingindustri12212cont/page/n616/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-industrial-news-1912-12-03-n928",
+      "name": "Building and Industrial News, 3 December 1912",
+      "label": "Building and Industrial News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingindustri12212cont/page/n928/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1912-10-08",
+      "kind": "building contract",
+      "description": "A building contract was recorded for all work for a two-storey frame building of flats with a basement. Arthur G. Scholz was named as architect and Henry Conrad as contractor.",
+      "source": "building-industrial-news-1912-10-08-n616"
+    },
+    {
+      "date": "1912-12-03",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a hot water heating apparatus for residence, at $720. Arthur G. Scholz was named as architect and Mangrum & Otter Inc. as contractor.",
+      "source": "building-industrial-news-1912-12-03-n928"
     }
   ]
 }

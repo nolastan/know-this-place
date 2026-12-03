@@ -1,0 +1,46 @@
+{
+  "address": "1145 Pine Street, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/pine-street/1145/unit-12/",
+  "unit": "12",
+  "apn": "0276118",
+  "block": "0276",
+  "lot": "118",
+  "parcel": {
+    "building_area_sqft": 390,
+    "rooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 63853,
+    "assessed_improvement_value": 95790,
+    "last_sale_date": "1997-08-06"
+  },
+  "permits": [
+    {
+      "number": "200503248306",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2005-03-24",
+      "status_date": "2005-05-26",
+      "estimated_cost": 12000,
+      "revised_cost": 12000,
+      "description": "replace plumbing fixtures in same location in small bathrm of studio condo unit- install new tile &w",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0276118&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0276&unit=12",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

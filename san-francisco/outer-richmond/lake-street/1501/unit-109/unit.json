@@ -1,0 +1,54 @@
+{
+  "address": "109 Lake Street, San Francisco, CA 94118",
+  "path": "/san-francisco/outer-richmond/lake-street/1501/unit-109/",
+  "apn": "1376057",
+  "block": "1376",
+  "lot": "057",
+  "parcel": {
+    "building_area_sqft": 1550
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 14663,
+    "assessed_improvement_value": 128817,
+    "last_sale_date": "2003-01-02"
+  },
+  "permits": [
+    {
+      "number": "202210255060",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-10-25",
+      "status_date": "2023-03-24",
+      "estimated_cost": 1000,
+      "revised_cost": 1000,
+      "description": "2/f: (e) f/s system, t.i., (2) relocated sprinklers. ref bpa#202108176521",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202108176521",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2021-08-17",
+      "status_date": "2023-04-10",
+      "estimated_cost": 35000,
+      "revised_cost": 90000,
+      "description": "remodel of ground flr unit kitchen, enlarging (e) opening into kit. remove (e) sliding door & window in kit to one window. remodeling 1 bathrm by replancing (e) fixtures & updating to led lights, replace (5) front in-kind w/ wood clad windows.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1376057&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1376&street_number=109",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}
