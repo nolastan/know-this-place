@@ -134,3 +134,18 @@ northwest corner of Van Ness and Hickory (January 1910) falls on 41-77 Van
 Ness, which has no roll year and no page, so it is not placed either. The
 other applications were denied, or were only passed to print. Batch
 `undertakers-1909-1911`.
+
+**Boiler and fuel-oil tank permits (2026-12-03).** The same permit lists,
+under "Engine and Boiler", "Boiler" and "Oil Storage Tank": 822 entries granted
+on final passage. Of these, 389 numbers land on one parcel whose roll year is
+no later than the permit, and 102 of them are on pages. 53 of those were kept by
+hand, where the permit says which firm or trade the building housed: Cudahy's
+ham press at 55-71 Union, the Western Fish Company's crab cookers at 517
+Washington, Ames, Harris & Neville's bag factory at 100 Potrero, the R. Petri
+Wine Co. at 550 Green, and nine laundries. Boilers that only heat a
+building and are held by people were left out, and so were the tanks of realty
+and investment companies and names the OCR garbled. The OCR often drops a
+"tank" heading, so the equipment is read from the entry itself: horsepower
+means a boiler and gallons mean a tank. Batch `boilers-oil-tanks-1910-1926`.
+Permits at parcels with no page are not held, because a boiler permit alone
+says little.
