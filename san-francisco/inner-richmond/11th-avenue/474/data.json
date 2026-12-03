@@ -1,0 +1,141 @@
+{
+  "address": "474 11th Avenue, San Francisco, CA 94118",
+  "path": "/san-francisco/inner-richmond/11th-avenue/474/",
+  "apn": "1534026",
+  "block": "1534",
+  "lot": "026",
+  "eas_baseid": "307173",
+  "coordinates": {
+    "lat": 37.779353,
+    "lng": -122.469202
+  },
+  "parcel": {
+    "year_built": 1900,
+    "units": 1,
+    "stories": 1,
+    "rooms": 5,
+    "bathrooms": 1,
+    "lot_area_sqft": 2996,
+    "building_area_sqft": 1035,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Inner Richmond",
+    "analysis_neighborhood": "Inner Richmond",
+    "property_location_raw": "0000 0474 11TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 585437,
+    "assessed_improvement_value": 390286,
+    "last_sale_date": "2005-06-14"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "Historic Survey Result and 45 years or older",
+    "yearbuilt": "1900",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202007220712",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2020-07-22",
+      "status_date": "2020-08-04",
+      "estimated_cost": 9700,
+      "revised_cost": 9700,
+      "description": "replace 600 sq ft of exterior stucco at front. replace less than 50% of front stairs. replacement of an 4 front street visible windows",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200803106731",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "2008-03-10",
+      "status_date": "2016-07-26",
+      "estimated_cost": 600000,
+      "description": "convert single family dwelling to 2 units by horizontal extension in front and rear and 2 floor vertical addition. renovation of ex. 1st and 2nd floors",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9506940",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1995-05-11",
+      "status_date": "1995-08-30",
+      "estimated_cost": 7000,
+      "description": "repair walls/paint/remove partition walls in bsmt/shower",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8717314",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "1987-12-07",
+      "status_date": "1992-01-09",
+      "estimated_cost": 1,
+      "description": "use 1 rm for office (9' x 9') @ living area",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=11TH&street_type=AVE&address_number=474",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1534026&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1534&lot=026",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1534026",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "daily-pacific-builder-1947-04-02-n293",
+      "name": "Daily Pacific Builder, 2 April 1947",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1947fwdo/page/n293/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-municipal-record-1908-12-17",
+      "name": "Municipal Record (San Francisco), December 17, 1908",
+      "label": "Municipal Record, weekly of the City and County of San Francisco, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/municipalrecordc119081909sanf",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1947-04-02",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a dwelling, estimated at $1,164. The S. & Q. Const. Co. was named as contractor.",
+      "source": "daily-pacific-builder-1947-04-02-n293"
+    },
+    {
+      "date": "1908-12-17",
+      "kind": "occupancy",
+      "description": "The Board of Supervisors granted a permit for a stable here for two horses.",
+      "source": "sf-municipal-record-1908-12-17"
+    }
+  ]
+}

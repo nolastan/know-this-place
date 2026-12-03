@@ -1,0 +1,120 @@
+{
+  "address": "1765 Waller Street, San Francisco, CA 94117",
+  "path": "/san-francisco/haight-ashbury/waller-street/1765/",
+  "apn": "1250028",
+  "block": "1250",
+  "lot": "028",
+  "eas_baseid": "298410",
+  "coordinates": {
+    "lat": 37.768035,
+    "lng": -122.452659
+  },
+  "parcel": {
+    "year_built": 1900,
+    "units": 1,
+    "stories": 2,
+    "rooms": 7,
+    "bathrooms": 1,
+    "lot_area_sqft": 3437.5,
+    "building_area_sqft": 1295,
+    "lot_depth_ft": 37.5,
+    "use": "Multi-Family Residential",
+    "property_class": "Flat & Store 4 units or less",
+    "construction_type_code": "D",
+    "zoning": "HAIGHT",
+    "supervisor_district": 8,
+    "assessor_neighborhood": "Cole Valley/Parnassus Heights",
+    "analysis_neighborhood": "Haight Ashbury",
+    "property_location_raw": "0000 1765 WALLER              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 52536,
+    "assessed_improvement_value": 24721
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1900",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201403049852",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-03-04",
+      "status_date": "2016-01-13",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "conditional use permit for planning to allow a use size that exceed 2499 sq ft of floor area on the ground floor of a 2 story building",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8204472",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1982-06-08",
+      "status_date": "1984-07-31",
+      "estimated_cost": 116000,
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=WALLER&street_type=ST&address_number=1765",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1250028&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1250&lot=028",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1250028",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "loc-newspapers-1901-05-25",
+      "name": "The San Francisco Call, 25 May 1901, p. 15",
+      "label": "The San Francisco Call, 11 February 1901, p. 9",
+      "query": "https://chroniclingamerica.loc.gov/lccn/sn85066387/1901-05-25/ed-1/seq-15/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-municipal-record-1914-08-20",
+      "name": "Municipal Record (San Francisco), August 20, 1914",
+      "label": "Municipal Record, weekly of the City and County of San Francisco, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/municipalrecordc19147sanf",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1901-05-25",
+      "kind": "building contract",
+      "description": "Christ Schweitzer & Co. contracted to build a two-story frame building with a wood and coal yard below and a flat above, to plans by the owner, at $1,713.",
+      "source": "loc-newspapers-1901-05-25"
+    },
+    {
+      "date": "1914-08-20",
+      "kind": "occupancy",
+      "description": "The Board of Supervisors granted a permit for a stable here for five horses.",
+      "source": "sf-municipal-record-1914-08-20"
+    }
+  ]
+}

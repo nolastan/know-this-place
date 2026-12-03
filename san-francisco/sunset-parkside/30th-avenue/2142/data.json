@@ -1,0 +1,135 @@
+{
+  "address": "2142 30th Avenue, San Francisco, CA 94116",
+  "path": "/san-francisco/sunset-parkside/30th-avenue/2142/",
+  "apn": "2188040",
+  "block": "2188",
+  "lot": "040",
+  "eas_baseid": "332330",
+  "coordinates": {
+    "lat": 37.747313,
+    "lng": -122.48748
+  },
+  "parcel": {
+    "year_built": 1937,
+    "units": 1,
+    "stories": 1,
+    "rooms": 5,
+    "bathrooms": 1,
+    "lot_area_sqft": 2996,
+    "building_area_sqft": 1325,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 4,
+    "assessor_neighborhood": "Parkside",
+    "analysis_neighborhood": "Sunset/Parkside",
+    "property_location_raw": "0000 2142 30TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 37163,
+    "assessed_improvement_value": 49643
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District, Historic Survey Result",
+    "yearbuilt": "1937",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Rivera Heights Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1936–1940",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "200310086958",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2003-10-08",
+      "status_date": "2004-08-18",
+      "estimated_cost": 5680,
+      "revised_cost": 5680,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9311204",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1993-07-02",
+      "status_date": "1993-07-28",
+      "estimated_cost": 5875,
+      "description": "reroofing.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=30TH&street_type=AVE&address_number=2142",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2188040&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2188&lot=040",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=2188040",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.48748046739861%2037.74731268442869)%27)",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "daily-pacific-builder-1945-06-21-n91",
+      "name": "Daily Pacific Builder, 21 June 1945",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1945fwdo/page/n91/mode/1up",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "organized-labor-1937-03-06",
+      "name": "Organized Labor, 6 March 1937",
+      "label": "Organized Labor, weekly of the San Francisco Building and Construction Trades Council: its list of San Francisco County building contracts (Labor Archives and Research Center, San Francisco State University; Internet Archive)",
+      "query": "https://archive.org/details/csfst_009222",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1945-06-21",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to a dwelling, estimated at $3,000.",
+      "source": "daily-pacific-builder-1945-06-21-n91"
+    },
+    {
+      "date": "1937-03",
+      "kind": "construction",
+      "description": "A building contract was listed for a one-storey and basement frame dwelling, at $4,000. Happy Homes Bldg. Co. was named as owner, and C. T. McKeon as contractor.",
+      "source": "organized-labor-1937-03-06"
+    }
+  ]
+}

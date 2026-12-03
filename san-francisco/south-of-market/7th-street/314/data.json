@@ -1,0 +1,99 @@
+{
+  "address": "314 7th Street, San Francisco, CA 94103",
+  "path": "/san-francisco/south-of-market/7th-street/314/",
+  "apn": "3755005",
+  "block": "3755",
+  "lot": "005",
+  "eas_baseid": "365915",
+  "coordinates": {
+    "lat": 37.776143,
+    "lng": -122.407479
+  },
+  "parcel": {
+    "year_built": 1907,
+    "units": 1,
+    "stories": 1,
+    "rooms": 4,
+    "bathrooms": 1,
+    "lot_area_sqft": 2000,
+    "building_area_sqft": 2000,
+    "lot_depth_ft": 80,
+    "use": "Industrial",
+    "property_class": "Industrial",
+    "construction_type_code": "D",
+    "zoning": "SLR",
+    "supervisor_district": 6,
+    "assessor_neighborhood": "South of Market",
+    "analysis_neighborhood": "South of Market",
+    "property_location_raw": "0000 0314 07TH                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 300242,
+    "assessed_improvement_value": 168876
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1907",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=07TH&street_type=ST&address_number=314",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3755005&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3755&lot=005",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3755005",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "sf-municipal-record-1912-12-07",
+      "name": "Municipal Record (San Francisco), December 7, 1912",
+      "label": "Municipal Record, weekly of the City and County of San Francisco, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/municipalrecordc19125sanf",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "id": "building-industrial-news-1912-12-24-n1042",
+      "name": "Building and Industrial News, 24 December 1912",
+      "label": "Building and Industrial News, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/buildingindustri12212cont/page/n1042/mode/1up",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1912-12-07",
+      "kind": "occupancy",
+      "description": "The Board of Supervisors granted a permit to run a laundry here.",
+      "source": "sf-municipal-record-1912-12-07"
+    },
+    {
+      "date": "1912-12-24",
+      "kind": "alteration",
+      "description": "A permit was sought for alterations to the laundry, at a cost of $1,000. A. G. Morris was named as contractor.",
+      "source": "building-industrial-news-1912-12-24-n1042"
+    }
+  ]
+}
