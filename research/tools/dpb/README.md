@@ -12,6 +12,12 @@ YEAR+3, an alteration standing by YEAR), and from 1910 a printed number is
 taken as today's number where the roll year fits, since the 1909 renumbering
 is behind it. BRIEF.md is written for 1908; for another reel give the reader
 the item id, the year and the contract-number range in the prompt.
+For the 1911 reel (`dailypacificbuil1911fwdo`) the brief held unchanged: the
+list is on the leaf after each front page, numbering restarts at 1 in January,
+and eight readers of about six issues each read two months in under seven
+minutes. `final.py` credits a builder only from a contract for the whole
+building ("all work", "most of the work", or a storeyed building), never from a
+trade contract.
 
 1. **Read.** Parallel readers transcribe the page images to JSON lines with
    [BRIEF.md](BRIEF.md) (one working directory and output file each).
