@@ -909,6 +909,7 @@ are listed so their size is visible before anyone opens one.
 | `news-2026-11-20.json` | 1 | 1 KB | `sunset-parkside` |
 | `news-2026-11-27.json` | 1 | 1 KB | `pacific-heights` |
 | `news-2026-11-29.json` | 1 | 1 KB | `hayes-valley` |
+| `news-2026-12-03.json` | 1 | 1 KB | `pacific-heights` |
 | `news-backfill-2026-07-sf-standard.json` | 1 | 1 KB | `north-beach` |
 | `news-backfill-2026-07.json` | 7 | 3 KB | `sunset-parkside`, `marina`, `noe-valley` +3 |
 | `news-condo-446.json` | 2 | 1 KB | `castro`, `east-cut` |
