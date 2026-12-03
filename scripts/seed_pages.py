@@ -8518,7 +8518,19 @@ def cmd_seed_list(args) -> int:
     districts = fetch_paged("districts.json", DS_DISTRICTS, select=DISTRICT_SELECT,
                             page=25, refresh=args.refresh)
     roll_by_apn = {r["parcel_number"]: r for r in roll}
-    blocks = sorted({r["block"] for r in roll if r.get("block")})
+    # A stock cooperative (2500 Steiner, the Alta Plaza Apartments) has no row
+    # in the secured roll at all, in any year, so without this it can never be
+    # seeded however much research names it. A manifest entry may say
+    # `no_roll` once the resolver has checked that: the page is written from
+    # EAS, permits, historic status and districts alone, with no assessment
+    # and no roll citation, since there is no roll row to cite.
+    no_roll = set()
+    for e in entries:
+        if e.get("no_roll") and e["apn"] not in roll_by_apn:
+            roll_by_apn[e["apn"]] = {"parcel_number": e["apn"], "block": e["apn"][:4],
+                                     "lot": e["apn"][4:]}
+            no_roll.add(e["apn"])
+    blocks = sorted({r["block"] for r in roll_by_apn.values() if r.get("block")})
     permits = fetch_keyed(f"permits__{tag}.json", DS_PERMITS, "block", blocks,
                           select=PERMIT_SELECT, chunk=1, page=1500, refresh=args.refresh)
 
@@ -8570,6 +8582,9 @@ def cmd_seed_list(args) -> int:
             city=row["city"], area=row["area"], retrieved=args.retrieved),
             {"roll_year": roll_year, "historic": historic, "districts": districts})
         rec = build_record(row, ctx)
+        if row["apn"] in no_roll:
+            rec.pop("assessment", None)
+            rec["sources"] = [s for s in rec["sources"] if s["id"] != "sf-assessor-roll"]
         prior = covered.get(row["apn"])
         if prior and prior != rec["path"]:
             print(f"  {rec['path']}: parcel {row['apn']} is already documented "
