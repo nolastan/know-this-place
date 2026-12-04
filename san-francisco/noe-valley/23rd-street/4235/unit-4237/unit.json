@@ -1,0 +1,30 @@
+{
+  "address": "4237 23rd Street, San Francisco, CA 94114",
+  "path": "/san-francisco/noe-valley/23rd-street/4235/unit-4237/",
+  "apn": "2805055",
+  "block": "2805",
+  "lot": "055",
+  "parcel": {
+    "building_area_sqft": 1255
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 140458,
+    "assessed_improvement_value": 140458
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2805055&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2805&street_number=4237",
+      "retrieved": "2026-12-04"
+    }
+  ]
+}

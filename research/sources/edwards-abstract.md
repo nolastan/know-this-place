@@ -111,4 +111,15 @@
   Street (Sunset Heights), Clara Avenue (Eureka Valley), Garfield Avenue at
   26th and Aldine Street were not identified and stay unplaced; China Avenue
   is Excelsior, D Street is Fulton, J Street is Judah.
-- **Verified:** 2026-12-04 (building contracts, 1905 and 1904 volumes: 3,439 read → 343 published, 544 held).
+- **Uptake of held contracts (2026-12-04):** 28 parcels that held an Edwards
+  contract and a second, distinct fact (a later permit in *Building and
+  Engineering News*, *Building and Industrial News* or the *Daily Pacific
+  Builder*, a Redevelopment Agency sale or appraisal, a neighborhood paper,
+  or a second contract after the first builder gave up) were given pages:
+  31 Edwards contracts and 25 facts from the other sources published. Each
+  weekly entry was read against its page image first; three turned out to
+  belong elsewhere (Alameda, Seventh Street, the next lot). Trade contracts
+  for one building are folded into the main contract's entry. A parcel whose
+  only held facts are one building's contracts, or the same contract in the
+  *Call*, stays held. Tools in `/mnt/project-files/edwards-uptake/`.
+- **Verified:** 2026-12-04 (building contracts, 1905 and 1904 volumes: 3,439 read → 374 published, 513 held).
