@@ -1,0 +1,101 @@
+{
+  "address": "2423 Larkin Street, San Francisco, CA 94109",
+  "path": "/san-francisco/russian-hill/larkin-street/2417/unit-2423/",
+  "apn": "0524060",
+  "block": "0524",
+  "lot": "060",
+  "parcel": {
+    "building_area_sqft": 1693,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 2091204,
+    "assessed_improvement_value": 1394136,
+    "last_sale_date": "2022-08-10"
+  },
+  "permits": [
+    {
+      "number": "202203119772",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-03-11",
+      "status_date": "2022-06-15",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "renew for final. to obtain final inspection for work approved under pa# 201805219646. all work is complete.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202109148421",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2021-09-14",
+      "status_date": "2022-01-11",
+      "estimated_cost": 36000,
+      "revised_cost": 48800,
+      "description": "infill of lightwell at lowest level for new office nook. demo (e) ladder. new inclined ladder and walking surface up to upper fire escape.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201906123196",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-06-12",
+      "status_date": "2022-02-09",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "install 27 new sprinklers throughout top floor & egress path per nfpa 13 ref pa 2018-0521-9646",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201805219646",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2018-05-21",
+      "status_date": "2022-06-15",
+      "estimated_cost": 30000,
+      "revised_cost": 60000,
+      "description": "roof deck addition 590 sq ft. to (e) r-2 building (4 story). addition of new fire escape from roof level & sprinklering of top floor & egress path.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201711093639",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-11-09",
+      "status_date": "2018-01-25",
+      "estimated_cost": 45000,
+      "revised_cost": 45000,
+      "description": "remove (e) kitchen cabinets & counters, replace/install new cabinets/counters in same location.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201404102978",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-04-10",
+      "status_date": "2015-01-05",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "replace 12 front vinyl windows with 12 aluminium wood clad windows. existing size of opening to remain unchanged. common area",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0524060&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0524&street_number=2423",
+      "retrieved": "2026-12-04"
+    }
+  ]
+}
