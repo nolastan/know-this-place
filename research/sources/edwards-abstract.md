@@ -7,7 +7,7 @@
 >
 > - **Kind:** daily legal abstract (scanned volumes, read from page images) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one 800-leaf scan per year whose OCR is unusable; nothing indexes a building in it.
-> - **Coverage:** building contracts filed 20 May to 30 December 1905 read. January to mid-May 1905, 1904 and 1900–1903 unread; no 1906 volume is scanned.
+> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume). 1904 and 1900–1903 unread; no 1906 volume is scanned.
 > - **Local corpus:** none committed (page images are fetched on demand)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -58,7 +58,7 @@
   building on the lot), 70 held for parcels with no page, 135 set aside as
   burned, the rest unmeasurable (no offset printed, a re-cut block, an
   irregular lot) or in conflict with the roll.
-- **Open:** January to mid-May 1905; the 1904 volume; the Notices of
+- **Open:** the 1904 volume; the Notices of
   Acceptance; about ten issues whose contract column the OCR missed entirely.
 - **Yield (20 May to 2 September 1905):** 585 contracts read; 74 published on
   57 pages (55 building facts, 19 site-history), 84 held, 171 set aside as
@@ -68,4 +68,14 @@
   warehouse, the California Casket building and Sacred Heart Church. One page
   entry summarises a building's many trade contracts where there were more
   than three.
-- **Verified:** 2026-12-04 (building contracts, 20 May to 30 December 1905: 1,028 read → 134 published, 154 held).
+- **Yield (January to 19 May 1905):** 709 contracts read, backwards from 19
+  May; 74 published on 74 pages (47 building facts, 27 site-history), 133
+  held, 190 set aside as inside the burned district. Placed by name: the
+  Monadnock Building, the Columbus Savings Bank, the Century Club, the
+  Hibernia Bank's 1905 enlargement, St. John's Presbyterian Church, and more
+  contracts for the Fairmont, the Shreve Building, the Butler Building, the
+  St. Francis, Bekins and the California Casket building. Renamings met:
+  Ridley and 13th west of Market are Duboce, Tremont Avenue is Downey, South
+  Broderick is Buena Vista Terrace, Deeth is Cornwall, 13th Avenue and I
+  Street are Funston and Irving, Lilly is Lily.
+- **Verified:** 2026-12-04 (building contracts, the whole 1905 volume: 1,737 read → 208 published, 287 held).
