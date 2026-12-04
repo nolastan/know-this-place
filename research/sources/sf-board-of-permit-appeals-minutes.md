@@ -89,6 +89,31 @@
   about 150 not confirmed against the OCR (quote or street number not
   found), duplicates and facts about a predecessor building — and 1,402
   stayed unresolved, most of them an address EAS no longer holds.
+- **Verified:** **2026-12-04** (the Board of Appeals online, September 2022 –
+  November 2026; batch `appeals-2022-2026`). sf.gov lists the Board's past
+  meetings at `www.sf.gov/departments--board-appeals/events/past` (119
+  meeting pages, the oldest 7 September 2022); each page links its agenda and
+  packet, and the adopted minutes of a meeting are linked from a later
+  meeting's page (or the draft in the next packet) as PDFs on
+  `media.api.sf.gov/documents/`. sf.gov answers fast fetches with 429: one
+  request every few seconds works. 197 minutes PDFs gave 107 meetings
+  (adopted preferred over a draft), 343 appeal items. The format is the old
+  one tidied: appeal number, appellant v. department, the address, "Appealing
+  the ISSUANCE on <date>, to <permit holder>, of a <permit> (<DBI scope of
+  work>)", the permit number, the ACTION with the vote and dissents, and the
+  speakers. **Three votes carry a motion now** (a 2-2 or 2-1 vote fails and
+  the permit stands "by operation of law"). 132 final decisions on building,
+  site, demolition, coastal-zone and entertainment permits, variances,
+  certificates of appropriateness and letters of determination; 62 that say
+  something about the building were described by hand (the DBI scope is too
+  terse to publish as written), minor repairs, fences and notice-of-violation
+  fixes left out; one dropped (2550 Irving, 8 February 2023, decided again on
+  22 February). 61 findings, 59 resolved, **34 published on 31 pages, 6 of
+  them seeded** where the decision met a held Planning Commission or SFRA
+  fact or a second appeal, 25 held. Before September 2022 nothing is posted
+  on sf.gov, and the old `sfgov.org/bdappeal` did not answer; 1997 – August
+  2022 remain unread. Scripts in `/mnt/project-files/boa-minutes/`.
+
 - **Verified:** 2026-11-13 (retired-address pass over the 528 unresolved
   rows whose number EAS no longer holds or splits across parcels: 205
   resolved, 96 by the resolver and 109 by hand; 162 published on 131 pages,
