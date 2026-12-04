@@ -7,8 +7,11 @@
 > - **Kind:** meeting minutes (scanned volumes) · **Tier:** primary · **Status:** done
 > - **Search-invisibility:** high — see the register for what that rates.
 > - **Coverage:** all 52 volumes read (July 1968 – December 1980, and
->   1994 – 2005): 15,638 pages, 8,545 findings, 6,400 resolved, 6,036 published.
->   **The source is read end to end.** Volumes 46–58 (1999 – 2005) were read
+>   1994 – 2005): 15,638 pages, 8,545 findings, 6,400 resolved, 6,036 published;
+>   and SF Planning's posted minutes of January 2018 – November 2023 (221
+>   meetings, 861 findings, 466 published). **Everything that can be had is
+>   read**: the scans end at 2005, and SF Planning posts no minutes for
+>   2006 – 2017 or from 2024. Volumes 46–58 (1999 – 2005) were read
 >   by Meta Muse, an external reader, and converted here; its claim on 54–58
 >   lifted when it finished on 2026-11-09. July–December 1975 is in no
 >   volume, nor is the regular meeting of 16 March 1978; volume 37
@@ -523,6 +526,34 @@
   findings, 153 on pages). Size by text pages: volume 40 was 199 text pages
   (486,000 characters) and one nightly run for a single reader with time to
   spare; a later volume of up to about 400 text pages should also fit.
+- **Verified:** **2026-12-04** (January 2018 – November 2023, from SF
+  Planning's own site, not the Library's scans). Each hearing page on
+  sfplanning.org links its action minutes as
+  `commissions.sfplanning.org/cpcpackets/<YYYYMMDD>_cal_min.pdf`; 221 regular
+  meetings were fetched and read as text (`research/corpora/cpc-minutes-2018/`,
+  gitignored; `urls.txt` lists them). **2006 – 2017 minutes are not posted**
+  (the hearing pages for those years link agendas only) and **2024 on are not
+  posted as minutes** — both remain unread. The format is the action minutes
+  of 1994 – 2005: item, case number, address with block and lot, request,
+  speakers, ACTION with AYES and NAYS, and the motion number. Only final
+  actions at a numbered address were drafted (approved, disapproved,
+  discretionary review taken or not); continuances, withdrawals, informational
+  items, code amendments and motions of intent were left out, and several
+  cases heard together at one address make one finding. The request is cut to
+  its purpose mechanically (`extract.py`, `draft.py`, `build.py`,
+  `polish.py`, `publish.py` in `/mnt/project-files/cpc-minutes-2018/`): code
+  section and motion citations are stripped and a request the PDF text
+  breaks off mid-clause is cut back to its last complete clause; 16 that
+  could not be cut cleanly print the action and case number alone. The
+  unedited cut is kept in `extra.draft_description`. **861 findings, 841
+  resolved, 466 published on 434 pages, 374 held for a page** (one
+  decision on a parcel with no page does not earn one), one declined as
+  already on its page from a newspaper, 20 unresolved (addresses retired or
+  not yet in EAS: big new projects such as Transbay Parcel F, the Potrero
+  Power Station and Executive Park). Sponsors, speakers, planners and
+  commissioners are never published; businesses named in a request (the
+  d.b.a.) are.
+
 - **Verified:** 2026-11-13 (retired addresses: the 782 rows left unresolved
   because the number is gone from the directory or split across parcels).
   Each was traced by hand through the printed lot, `sf-parcels` retired rows,
