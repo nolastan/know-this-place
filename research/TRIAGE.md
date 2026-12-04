@@ -282,3 +282,14 @@ the creator field. None is worth a run, for the reasons given:
   Hopkins, PG&E, Temple Emanu-El). A sweep of all 14 items on 2026-11-29
   found 221 attribution sentences and no new building news; corpus in
   `research/corpora/sf-arch-journals/`.
+- **Passed over by the Opus run, 2026-12-03.** *Parking Authority* annual
+  reports 1950-54 (garage sites are already on their pages, little else);
+  *The Grizzly Bear* (Native Sons monthly: parlor halls by name, few
+  numbered buildings); San Francisco Heritage's PDFs (`robots.txt` disallows
+  the PDF paths, so not fetched); *Here Today* (1968) and its survey cards
+  (need a person at the Library); the Pier 70 historic reports (Port land
+  with no roll row, and a multi-building site needs a page-type decision
+  first); *Engineering Record* (national, San Francisco items duplicate
+  B&EN); *Organized Labor* 1913-31 (its contract lists duplicate B&EN,
+  already read). Planning Commission minutes 2006-17 and 2024 on: SF
+  Planning posts none (see the `sf-planning-commission-minutes` dossier).
