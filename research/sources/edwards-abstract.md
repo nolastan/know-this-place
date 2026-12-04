@@ -7,7 +7,7 @@
 >
 > - **Kind:** daily legal abstract (scanned volumes, read from page images) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one 800-leaf scan per year whose OCR is unusable; nothing indexes a building in it.
-> - **Coverage:** building contracts filed 5 September to 30 December 1905 read. January to August 1905, 1904 and 1900–1903 unread; no 1906 volume is scanned.
+> - **Coverage:** building contracts filed 20 May to 30 December 1905 read. January to mid-May 1905, 1904 and 1900–1903 unread; no 1906 volume is scanned.
 > - **Local corpus:** none committed (page images are fetched on demand)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -58,6 +58,14 @@
   building on the lot), 70 held for parcels with no page, 135 set aside as
   burned, the rest unmeasurable (no offset printed, a re-cut block, an
   irregular lot) or in conflict with the roll.
-- **Open:** January to August 1905; the 1904 volume; the Notices of
+- **Open:** January to mid-May 1905; the 1904 volume; the Notices of
   Acceptance; about ten issues whose contract column the OCR missed entirely.
-- **Verified:** 2026-12-04 (building contracts, 5 September to 30 December 1905: 443 read → 60 published on 44 pages, 70 held).
+- **Yield (20 May to 2 September 1905):** 585 contracts read; 74 published on
+  57 pages (55 building facts, 19 site-history), 84 held, 171 set aside as
+  inside the burned district. Named survivors of the fire were placed by name:
+  the Chronicle annex, the Fairmont, the Shreve and Whittell buildings, the
+  Butler (Union Square) Building, the St. Francis addition, the Bekins
+  warehouse, the California Casket building and Sacred Heart Church. One page
+  entry summarises a building's many trade contracts where there were more
+  than three.
+- **Verified:** 2026-12-04 (building contracts, 20 May to 30 December 1905: 1,028 read → 134 published, 154 held).
