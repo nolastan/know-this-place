@@ -7,7 +7,7 @@
 >
 > - **Kind:** daily legal abstract (scanned volumes, read from page images) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one 800-leaf scan per year whose OCR is unusable; nothing indexes a building in it.
-> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), and late August to December 1904 (1904 volume, leaves 480–706). January to August 1904 and 1900–1903 unread; no 1906 volume is scanned.
+> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), and May to December 1904 (1904 volume, leaves 240–706). January to April 1904 and 1900–1903 unread; no 1906 volume is scanned.
 > - **Local corpus:** none committed (page images are fetched on demand)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -58,7 +58,7 @@
   building on the lot), 70 held for parcels with no page, 135 set aside as
   burned, the rest unmeasurable (no offset printed, a re-cut block, an
   irregular lot) or in conflict with the roll.
-- **Open:** January to August 1904 (leaves 1–479 of the 1904 volume), then
+- **Open:** January to April 1904 (leaves 1–239 of the 1904 volume), then
   1900–1903; the Notices of Acceptance; issues whose contract column the OCR
   missed entirely. `crops2.py` also misses a column's first entry when its
   "contractor" and "architect" fall on different lines; check each tile's
@@ -91,4 +91,15 @@
   had already put on the page were skipped. Some issues' left margin is
   clipped in the scan, so a few filing days are given to the month. Angelica
   Street is Linda, Lott is Central Avenue, Olive Avenue is Olive Street.
-- **Verified:** 2026-12-04 (building contracts, 1905 volume and Aug–Dec 1904: 2,189 read → 250 published, 348 held).
+- **Yield (May to late August 1904):** 674 contracts read, backwards from 29
+  August; 56 published on 54 pages (28 building facts, 28 site-history), 98
+  held, 205 set aside as inside the burned district. Placed by name: the
+  Flood Building, the Hibernia Bank's granite work, the Emporium in the
+  Parrott Building, the German Hospital, the Albert Pike Memorial Temple on
+  Geary (the building demolished after 1989) and the Little Sisters of the
+  Poor's home. Four contracts the *Call* had already put on the page were
+  skipped. Alterations given only by a street number (912 Alabama, 715
+  Shotwell, 171 San Carlos and others) were left unplaced. De Long Avenue is
+  Delmar, 49th Avenue is La Playa, 1st Avenue is Arguello, Howard south of
+  13th is South Van Ness.
+- **Verified:** 2026-12-04 (building contracts, 1905 volume and May–Dec 1904: 2,863 read → 306 published, 446 held).
