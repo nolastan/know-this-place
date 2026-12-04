@@ -144,4 +144,14 @@
   has the contract from a newspaper list, and three left out because the
   page's own record does not fit (485 34th Avenue, 1426 Haight, 4144 18th).
   Tool: `placeholder-uptake.py`.
-- **Verified:** 2026-12-04 (building contracts, 1905, 1904 and 1900 volumes: 4,285 read → 474 published, 603 held).
+- **Uptake of held 1900 contracts (2026-12-04):** nine parcels that held a
+  1900 contract and a second, distinct fact (a later permit in a building
+  weekly or the *Daily Pacific Builder*, a *Bay Area Reporter* item, a
+  Planning Commission decision) were given pages: 9 Edwards contracts taken
+  up (a tenth, a trade contract, is folded into the main entry) and 9 other facts.
+  The six weekly entries were read against their page images first; one cost
+  was wrong in the OCR ($450, not $4,511) and one contract ran on to the next
+  page. Parcel 1248043 has no address row and stays held. Parcels whose
+  second fact is the same contract in the *Call* stay held. Tools in
+  `/mnt/project-files/edwards-uptake/r2/`.
+- **Verified:** 2026-12-04 (building contracts, 1905, 1904 and 1900 volumes: 4,285 read → 483 published, 593 held).
