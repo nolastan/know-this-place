@@ -1,0 +1,67 @@
+{
+  "address": "1097 Howard Street, San Francisco, CA 94103",
+  "path": "/san-francisco/south-of-market/howard-street/1097/unit-201/",
+  "unit": "201",
+  "apn": "3731132",
+  "block": "3731",
+  "lot": "132",
+  "parcel": {
+    "building_area_sqft": 1401,
+    "rooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 492568,
+    "assessed_improvement_value": 492568,
+    "last_sale_date": "2013-05-15"
+  },
+  "permits": [
+    {
+      "number": "201011124847",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2010-11-12",
+      "status_date": "2011-02-11",
+      "estimated_cost": 26300,
+      "revised_cost": 26300,
+      "description": "replace couner top, cabinets, plumbing fixtures, tile in existing locations, no walls to be moved, replace existing track lts with rec. cans paint",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200812118305",
+      "type": "additions alterations or repairs",
+      "status": "filed",
+      "filed": "2008-12-11",
+      "status_date": "2008-12-11",
+      "estimated_cost": 215000,
+      "description": "one unit: int. renovation of res. loft live/work. modification include removing portion of (e) mezz., reconfiguration of an (e) stair., kitchen & bathrm. finishes remodel w/ modifications to plumbing & elec. under separate permit. merge (2) units into (1).",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200802195049",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2008-02-19",
+      "status_date": "2008-04-25",
+      "estimated_cost": 8000,
+      "revised_cost": 8000,
+      "description": "construct new bathroom on mezzanine, one unit",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3731132&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3731&unit=201",
+      "retrieved": "2026-12-04"
+    }
+  ]
+}

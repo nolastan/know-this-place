@@ -1,0 +1,35 @@
+{
+  "address": "2655 Bush Street, San Francisco, CA 94115",
+  "path": "/san-francisco/pacific-heights/bush-street/2655/unit-214/",
+  "unit": "214",
+  "apn": "1052080",
+  "block": "1052",
+  "lot": "080",
+  "parcel": {
+    "building_area_sqft": 971,
+    "rooms": 3,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 702151,
+    "assessed_improvement_value": 702151,
+    "last_sale_date": "2017-01-05"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1052080&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1052&unit=214",
+      "retrieved": "2026-12-04"
+    }
+  ]
+}

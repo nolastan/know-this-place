@@ -1,0 +1,45 @@
+{
+  "address": "725 Taraval Street, San Francisco, CA 94116",
+  "path": "/san-francisco/west-of-twin-peaks/taraval-street/725/unit-6/",
+  "unit": "6",
+  "apn": "2408057",
+  "block": "2408",
+  "lot": "057",
+  "parcel": {
+    "building_area_sqft": 1555,
+    "rooms": 7,
+    "bedrooms": 3,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 117453,
+    "assessed_improvement_value": 329725
+  },
+  "permits": [
+    {
+      "number": "201202174413",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "2012-02-17",
+      "status_date": "2013-02-05",
+      "estimated_cost": 35000,
+      "description": "unmanned tele communication facility consisting of a new 6'2\" - 11'6\" lease area with 4 new bts cabinets, 1 new ppc, new cable trays & 4 new antennas with frp blinders painted & textured to match building.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2408057&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2408&unit=6",
+      "retrieved": "2026-12-04"
+    }
+  ]
+}

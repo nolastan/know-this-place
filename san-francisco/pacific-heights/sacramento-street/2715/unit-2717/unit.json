@@ -1,0 +1,52 @@
+{
+  "address": "2717 Sacramento Street, San Francisco, CA 94115",
+  "path": "/san-francisco/pacific-heights/sacramento-street/2715/unit-2717/",
+  "apn": "0633044",
+  "block": "0633",
+  "lot": "044",
+  "parcel": {
+    "building_area_sqft": 1216,
+    "rooms": 6,
+    "bedrooms": 3,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1075476,
+    "assessed_improvement_value": 1090050,
+    "last_sale_date": "2015-07-30"
+  },
+  "permits": [
+    {
+      "number": "201601197339",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2016-01-19",
+      "status_date": "2016-01-25",
+      "estimated_cost": 150000,
+      "revised_cost": 150000,
+      "description": "1st floor unit. bathroom remodel, kitchen remodel. minor alteration to bedroom entrance. no structural",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 2,
+    "range": "2016",
+    "shown_on_page": 1,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0633044&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0633&street_number=2717",
+      "retrieved": "2026-12-04"
+    }
+  ]
+}

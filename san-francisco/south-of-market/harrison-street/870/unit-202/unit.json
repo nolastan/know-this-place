@@ -1,0 +1,57 @@
+{
+  "address": "870 Harrison Street, San Francisco, CA 94107",
+  "path": "/san-francisco/south-of-market/harrison-street/870/unit-202/",
+  "unit": "202",
+  "apn": "3752593",
+  "block": "3752",
+  "lot": "593",
+  "parcel": {
+    "building_area_sqft": 598,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 357545,
+    "assessed_improvement_value": 357545,
+    "last_sale_date": "2015-01-21"
+  },
+  "permits": [
+    {
+      "number": "202610219746",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2026-10-21",
+      "status_date": "2026-11-02",
+      "estimated_cost": 3500,
+      "revised_cost": 3500,
+      "description": "one unit 2/f: install 5/8 fire-rated drywall on two layers of drywall at the hallway wall tape and texture affected area. all work in kind.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202106071762",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2021-06-07",
+      "status_date": "2021-07-22",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "repair water damaged on the ceiling of kitchen and part of this walls. no modification of fire spinklers.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3752593&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3752&unit=202",
+      "retrieved": "2026-12-04"
+    }
+  ]
+}
