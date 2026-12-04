@@ -169,13 +169,11 @@ America itself holds *Daily Alta California* — if it does, the existing
 ask UCR whether they will grant API or bulk access.
 
 **Rejected in the 2026-08-21 pass, with what was actually checked.**
-*McCord's Edwards Abstract from Records* (37 volumes, 1900–1931, collection
-`sfpl_mccords-edwards-abstract-from-records`) is the metes-and-bounds trap in
-its purest form: a sampled 9 MB volume gives transfers as `N Haight 131-6 W
-Gough W 27-6 x N 20` with no street number anywhere, the grantors and grantees
-are individuals and barred, and the only numbered addresses in the whole file
-are the abstract company's own offices at 318 Pine (126 times) and 210
-Montgomery (54). *Tenant Times* (40 issues, `tenanttimes`) — a sampled 1981
+*McCord's Edwards Abstract from Records* was rejected here as a
+metes-and-bounds trap between private parties. That was true of its deeds and
+wrong about the source: each issue also prints the day's building contracts,
+which the lot engine can place. It is registered since 2026-12-04 as
+[`edwards-abstract`](sources/edwards-abstract.md). *Tenant Times* (40 issues, `tenanttimes`) — a sampled 1981
 issue contains no numbered street address at all, and the paper's subject is
 the people in the buildings. *SF Weekly archive* (451 issues, `sfweeklyarchive`)
 — the run starts in 2013 and the paper is fully indexed on the open web.

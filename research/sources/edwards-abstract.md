@@ -1,0 +1,63 @@
+# edwards-abstract — *McCord's Edwards Abstract from Records*, the daily abstract of the Recorder's filings (primary)
+
+> **Research dossier.** Rules: [../AGENTS.md](../AGENTS.md) · traps:
+> [../LESSONS.md](../LESSONS.md) · register:
+> [../SOURCES.md](../SOURCES.md) · cited on pages by the source id
+> `edwards-abstract-<volume year>-n<page image>`, e.g. `edwards-abstract-1905-n609`.
+>
+> - **Kind:** daily legal abstract (scanned volumes, read from page images) · **Tier:** primary · **Status:** open
+> - **Search-invisibility:** high — one 800-leaf scan per year whose OCR is unusable; nothing indexes a building in it.
+> - **Coverage:** building contracts filed 5 September to 30 December 1905 read. January to August 1905, 1904 and 1900–1903 unread; no 1906 volume is scanned.
+> - **Local corpus:** none committed (page images are fetched on demand)
+>
+> Update this dossier at the end of every pass — the `Verified:` line, the
+> coverage note, and anything the pass learned about getting at the source.
+
+- **What:** a daily sheet abstracting every instrument filed with the San
+  Francisco Recorder. It was retired as a lead in August 2026 because its
+  deeds are metes and bounds between private parties. One column was missed:
+  each issue's "Miscellaneous Papers" open with **Building Contracts**: the
+  contractor, the architect, the work, the lot by metes and bounds with its
+  old block number, the progress payments and the total price, the day after
+  filing. "Notice of Acceptances of Buildings" in the same columns gives
+  completion dates. This is the record the newspapers' contract lists were
+  abridged from, and it covers the months the site had none: the *Call*
+  printed 10 to 50 contracts a month in 1904–5 and none from September to
+  December 1905; this column has about 110 a month.
+- **Where:** Internet Archive, collection
+  `sfpl_mccords-edwards-abstract-from-records`; item ids are
+  `mccords-edwards-abstract-from-records_<last issue date>_no-<first>-no-<last>`
+  (the date in the id is the volume's END). 1905 is
+  `mccords-edwards-abstract-from-records_1905-12-30_no-4130-no-4433` (800
+  leaves); 1904 is `…_1904-12-31_no-3825-no-4129` (706 leaves).
+- **How to get at it:** the tools are in `/mnt/project-files/edwards-abstract/`.
+  `words.py` turns the item's `_chocr.html.gz` into one row of OCR lines per
+  leaf. The OCR cannot be read for content, but it finds the entries:
+  `crops2.py` looks for "owner with … contractor architect" lines, groups
+  them by column and cuts 1,000-pixel-wide tiles from the full-size page image
+  (`https://archive.org/download/<id>/page/n<leaf-1>.jpg`; chocr leaf L is
+  image n(L-1)). The tiles are read by eye into `readings-<batch>.txt`.
+  `place.py` rewrites each printed lot (`E Howard 125 S 17th S 24 x 125`) in
+  the pre-1909 lot engine's form and places it; `cand.py` applies the
+  verdict rules; `publish.py` writes the findings file and the pages.
+- **Rules this source needs:**
+  - **Owners are left out of every field.** They are private individuals. A
+    firm, a church, a bank or another institution is kept.
+  - **A contract in the district that burned in April 1906 is not placed by
+    geometry.** `cand.py` carries a generous outline of the burned district;
+    135 of this batch's 443 contracts fall inside it. They are published only
+    by name on a building a source says stood through the fire (the Hibernia
+    Bank, the California Casket Company building, the Russian Hill summit).
+  - **1905 names:** Point Lobos Avenue is Geary, Central Avenue north of Geary
+    is Presidio Avenue, Howard south of 13th is South Van Ness, West Mission is
+    Otis, lettered streets are the Sunset and Richmond names, "av South" are
+    the Bayview streets. Hardy Place is Hardie Place.
+  - **Street numbers in the Richmond are pre-renumbering** and are not used.
+- **Yield (5 September to 30 December 1905):** 443 contracts read from about
+  90 issues. 60 published on 44 pages (46 building facts, 14 as an earlier
+  building on the lot), 70 held for parcels with no page, 135 set aside as
+  burned, the rest unmeasurable (no offset printed, a re-cut block, an
+  irregular lot) or in conflict with the roll.
+- **Open:** January to August 1905; the 1904 volume; the Notices of
+  Acceptance; about ten issues whose contract column the OCR missed entirely.
+- **Verified:** 2026-12-04 (building contracts, 5 September to 30 December 1905: 443 read → 60 published on 44 pages, 70 held).
