@@ -7,7 +7,7 @@
 >
 > - **Kind:** daily legal abstract (scanned volumes, read from page images) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one 800-leaf scan per year whose OCR is unusable; nothing indexes a building in it.
-> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), and May to December 1904 (1904 volume, leaves 240–706). January to April 1904 and 1900–1903 unread; no 1906 volume is scanned.
+> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), and January to December 1904 (the whole 1904 volume). 1900–1903 unread; no 1906 volume is scanned.
 > - **Local corpus:** none committed (page images are fetched on demand)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -58,8 +58,7 @@
   building on the lot), 70 held for parcels with no page, 135 set aside as
   burned, the rest unmeasurable (no offset printed, a re-cut block, an
   irregular lot) or in conflict with the roll.
-- **Open:** January to April 1904 (leaves 1–239 of the 1904 volume), then
-  1900–1903; the Notices of Acceptance; issues whose contract column the OCR
+- **Open:** the 1900–1903 volumes; the Notices of Acceptance; issues whose contract column the OCR
   missed entirely. `crops2.py` also misses a column's first entry when its
   "contractor" and "architect" fall on different lines; check each tile's
   top against the heading and recut with `crop1.py`.
@@ -102,4 +101,14 @@
   Shotwell, 171 San Carlos and others) were left unplaced. De Long Avenue is
   Delmar, 49th Avenue is La Playa, 1st Avenue is Arguello, Howard south of
   13th is South Van Ness.
-- **Verified:** 2026-12-04 (building contracts, 1905 volume and May–Dec 1904: 2,863 read → 306 published, 446 held).
+- **Yield (January to April 1904):** 576 contracts read, backwards from the
+  end of April; 37 published on 36 pages (23 building facts, 14
+  site-history), 98 held, 174 set aside as inside the burned district. Placed
+  by name: more contracts for the Flood Building and the Fairmont (filed 24
+  December 1903, printed in January) and the chapel fittings of the Little
+  Sisters of the Poor's home. Two contracts the *Call* had already put on the
+  page were skipped, and two that conflict with what the page records. Lotta
+  Street (Sunset Heights), Clara Avenue (Eureka Valley), Garfield Avenue at
+  26th and Aldine Street were not identified and stay unplaced; China Avenue
+  is Excelsior, D Street is Fulton, J Street is Judah.
+- **Verified:** 2026-12-04 (building contracts, 1905 and 1904 volumes: 3,439 read → 343 published, 544 held).
