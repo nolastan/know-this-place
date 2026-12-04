@@ -7,7 +7,7 @@
 >
 > - **Kind:** daily legal abstract (scanned volumes, read from page images) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one 800-leaf scan per year whose OCR is unusable; nothing indexes a building in it.
-> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), and January to December 1904 (the whole 1904 volume). 1900–1903 unread; no 1906 volume is scanned.
+> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) and January to December 1900 (the whole 1900 volume). No 1901–1903 or 1906 volume is scanned.
 > - **Local corpus:** none committed (page images are fetched on demand)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -58,7 +58,7 @@
   building on the lot), 70 held for parcels with no page, 135 set aside as
   burned, the rest unmeasurable (no offset printed, a re-cut block, an
   irregular lot) or in conflict with the roll.
-- **Open:** the 1900–1903 volumes; the Notices of Acceptance; issues whose contract column the OCR
+- **Open:** the Notices of Acceptance; the 1907–1930 volumes (they overlap the newspaper and trade-weekly runs); issues whose contract column the OCR
   missed entirely. `crops2.py` also misses a column's first entry when its
   "contractor" and "architect" fall on different lines; check each tile's
   top against the heading and recut with `crop1.py`.
@@ -122,4 +122,18 @@
   for one building are folded into the main contract's entry. A parcel whose
   only held facts are one building's contracts, or the same contract in the
   *Call*, stays held. Tools in `/mnt/project-files/edwards-uptake/`.
-- **Verified:** 2026-12-04 (building contracts, 1905 and 1904 volumes: 3,439 read → 374 published, 513 held).
+- **Yield (the 1900 volume, `…_1900-12-31_no-2610-no-2912`, 632 leaves):** 846
+  contracts read, January to December 1900; 54 published on 54 pages, 90
+  held, 312 set aside as inside the burned district. Cited as
+  `edwards-abstract-1900-n<page image>`. This volume prints the contract's own
+  date, so entries read "building contract dated …". Two rules are new.
+  The assessor's year 1900 is a placeholder, so a new building on a lot whose
+  roll year is 1900 is published as that building. Where the roll year is
+  1903 to 1911 the roll neither confirms nor rules out the 1900 building, so
+  the entry says only "On this lot:" and the method note says so. Placed by
+  name or by the page's own record: the Kohl (Hayward) Building, Calvary
+  Presbyterian Church at Fillmore and Jackson, the Ghirardelli warehouse on
+  North Point and the Geneva car house. Thirteen contracts the *Call* had
+  already put on the page were skipped. "Av South" streets are the Bayview
+  names (15th is Hudson, 20th is Thomas), Santa Clara is 17th.
+- **Verified:** 2026-12-04 (building contracts, 1905, 1904 and 1900 volumes: 4,285 read → 428 published, 603 held).
