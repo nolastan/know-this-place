@@ -249,11 +249,11 @@ sit in — the three it touched most, and how many in all.
 | `loc-newspapers/sn85066387-1906-03-25-real-estate.json` | 26 | 47 KB | 1906 | 4 | 4 | `tenderloin`, `hayes-valley`, `mission` |
 | `loc-newspapers/sn85066387-1906-building-contracts.json` | 1,259 | 2.5 MB | 1906 | 262 | 216 | `mission`, `financial-district`, `south-of-market` +17 |
 | `loc-newspapers/sn85066387-1907-1908-real-estate.json` | 12 | 24 KB | 1907–1908 | 5 | 5 | `south-of-market`, `tenderloin`, `nob-hill` +2 |
-| `loc-newspapers/sn85066387-1907-building-contracts.json` | 1,957 | 4.1 MB | 1907 | 411 | 331 | `mission`, `financial-district`, `tenderloin` +21 |
-| `loc-newspapers/sn85066387-1908-building-contracts.json` | 2,204 | 4.5 MB | 1908 | 605 | 470 | `mission`, `financial-district`, `nob-hill` +23 |
+| `loc-newspapers/sn85066387-1907-building-contracts.json` | 1,957 | 4.1 MB | 1907 | 424 | 343 | `mission`, `financial-district`, `tenderloin` +21 |
+| `loc-newspapers/sn85066387-1908-building-contracts.json` | 2,204 | 4.5 MB | 1908 | 608 | 472 | `mission`, `financial-district`, `nob-hill` +23 |
 | `loc-newspapers/sn85066387-1909-building-contracts.json` | 1,244 | 2.6 MB | 1909 | 332 | 277 | `nob-hill`, `mission`, `south-of-market` +22 |
 | `loc-newspapers/sn85066387-1909-real-estate.json` | 39 | 79 KB | 1909 | 24 | 24 | `financial-district`, `tenderloin`, `south-of-market` +7 |
-| `loc-newspapers/sn85066387-1910-building-contracts.json` | 1,315 | 3.0 MB | 1910 | 307 | 243 | `nob-hill`, `tenderloin`, `mission` +24 |
+| `loc-newspapers/sn85066387-1910-building-contracts.json` | 1,315 | 3.0 MB | 1910 | 316 | 252 | `nob-hill`, `tenderloin`, `mission` +24 |
 | `loc-newspapers/sn85066387-1910-h2-real-estate.json` | 450 | 755 KB | 1910 | 132 | 128 | `nob-hill`, `inner-richmond`, `financial-district` +20 |
 | `loc-newspapers/sn85066387-1910-offsets.json` | 120 | 192 KB | 1910 | 17 | 13 | `nob-hill`, `financial-district`, `castro` +6 |
 | `loc-newspapers/sn85066387-1910-permits.json` | 178 | 355 KB | 1910 | 47 | 44 | `nob-hill`, `inner-richmond`, `financial-district` +16 |
@@ -262,8 +262,8 @@ sit in — the three it touched most, and how many in all.
 | `loc-newspapers/sn85066387-1911-real-estate.json` | 135 | 221 KB | 1911 | 63 | 54 | `east-cut`, `south-of-market`, `pacific-heights` +20 |
 | `loc-newspapers/sn85066387-1912-building-contracts.json` | 1,302 | 2.6 MB | 1912 | 284 | 236 | `mission`, `nob-hill`, `south-of-market` +25 |
 | `loc-newspapers/sn85066387-1912-real-estate.json` | 126 | 201 KB | 1906–1912 | 71 | 58 | `south-of-market`, `nob-hill`, `financial-district` +19 |
-| `loc-newspapers/sn85066387-1913-building-contracts.json` | 369 | 752 KB | 1913 | 114 | 94 | `nob-hill`, `outer-richmond`, `tenderloin` +21 |
-| `loc-newspapers/sn85066387-1913-jan-jul-building-contracts.json` | 731 | 1.4 MB | 1912–1913 | 198 | 157 | `tenderloin`, `mission`, `south-of-market` +23 |
+| `loc-newspapers/sn85066387-1913-building-contracts.json` | 369 | 752 KB | 1913 | 115 | 95 | `nob-hill`, `outer-richmond`, `tenderloin` +22 |
+| `loc-newspapers/sn85066387-1913-jan-jul-building-contracts.json` | 731 | 1.4 MB | 1912–1913 | 201 | 160 | `tenderloin`, `mission`, `south-of-market` +23 |
 | `loc-newspapers/sn85066387-1913-real-estate.json` | 59 | 101 KB | 1913 | 25 | 21 | `east-cut`, `tenderloin`, `inner-richmond` +11 |
 | `loc-newspapers/sn94052989-1892-building-contracts.json` | 29 | 49 KB | 1890–1895 | 7 | 7 | `tenderloin`, `mission`, `pacific-heights` +2 |
 | `loc-newspapers/sn94052989-1893-building-contracts.json` | 108 | 161 KB | 1891–1894 | 16 | 16 | `western-addition`, `hayes-valley`, `mission` +4 |

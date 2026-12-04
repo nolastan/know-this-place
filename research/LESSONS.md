@@ -3754,4 +3754,10 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   of a year another trade weekly covers, print each target page's entries
   within a month of the contract and read them, not only `--overlap`'s
   scores.* (2026-12-03)
-
+  *When a contract column's OCR has lost the location, the page image usually
+  has not.* Cropping each unresolved row from the Library of Congress page
+  image and reading it recovered a measurable location for about 70% of
+  1,723 rows of the 1906–1913 *Call*, and the lot engine then placed about a
+  third of those on one parcel. One in five of the placed rows was already
+  on the page from a trade paper: read the page before publishing.
+  (2026-12-04, loc-newspapers)
