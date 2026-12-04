@@ -227,7 +227,7 @@ sit in — the three it touched most, and how many in all.
 | `east-west-journal/1979-1981.json` | 96 | 138 KB | 1854–1981 | 73 | 57 | `chinatown`, `north-beach`, `financial-district` +15 |
 | `east-west-journal/1982-1984.json` | 71 | 108 KB | 1854–1984 | 60 | 53 | `chinatown`, `financial-district`, `north-beach` +15 |
 | `east-west-journal/1985-1989.json` | 59 | 93 KB | 1907–1989 | 51 | 44 | `chinatown`, `financial-district`, `pacific-heights` +10 |
-| `edwards-abstract/building-contracts-1904-09-12.json` | 452 | 738 KB | 1904 | 42 | 42 | `pacific-heights`, `mission`, `castro` +13 |
+| `edwards-abstract/building-contracts-1904-09-12.json` | 452 | 737 KB | 1904 | 42 | 42 | `pacific-heights`, `mission`, `castro` +13 |
 | `edwards-abstract/building-contracts-1905-01-05.json` | 709 | 1.1 MB | 1904–1905 | 74 | 74 | `castro`, `mission`, `pacific-heights` +17 |
 | `edwards-abstract/building-contracts-1905-05-08.json` | 585 | 952 KB | 1904–1905 | 74 | 74 | `mission`, `castro`, `haight-ashbury` +15 |
 | `edwards-abstract/building-contracts-1905-09-12.json` | 443 | 717 KB | 1905 | 60 | 60 | `mission`, `castro`, `presidio-heights` +11 |
