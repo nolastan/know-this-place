@@ -8,7 +8,7 @@
 **Never read one whole.** The largest,
 `building-engineering-news/v25-pt1-1925-jan-jun.json`, is 4.6 MB — about
 1.2M tokens, more than a context window holds. The directory as a whole is
-around 72.8M tokens, and an agent that opens one of these files has usually
+around 72.9M tokens, and an agent that opens one of these files has usually
 spent its session to reach three entries.
 
 This file is the cheap way in. The table says what each batch covers;
@@ -185,7 +185,7 @@ sit in — the three it touched most, and how many in all.
 | `daily-pacific-builder/1908-may-jun.json` | 789 | 1.4 MB | 1908 | 96 | 96 | `mission`, `inner-richmond`, `inner-sunset` +18 |
 | `daily-pacific-builder/1908-nov-b.json` | 108 | 201 KB | 1908 | 27 | 27 | `mission`, `inner-richmond`, `hayes-valley` +12 |
 | `daily-pacific-builder/1908-nov.json` | 207 | 372 KB | 1908 | 30 | 30 | `nob-hill`, `inner-richmond`, `castro` +10 |
-| `daily-pacific-builder/1908-oct-b.json` | 323 | 545 KB | 1908 | 66 | 66 | `nob-hill`, `inner-richmond`, `mission` +17 |
+| `daily-pacific-builder/1908-oct-b.json` | 323 | 582 KB | 1908 | 66 | 66 | `nob-hill`, `inner-richmond`, `mission` +17 |
 | `daily-pacific-builder/1908-oct.json` | 218 | 363 KB | 1908 | 36 | 36 | `inner-richmond`, `nob-hill`, `mission` +12 |
 | `daily-pacific-builder/1908-sep-oct.json` | 231 | 383 KB | 1908 | 39 | 39 | `mission`, `russian-hill`, `western-addition` +15 |
 | `daily-pacific-builder/1908-sep.json` | 413 | 698 KB | 1908 | 80 | 80 | `inner-richmond`, `mission`, `financial-district` +19 |
