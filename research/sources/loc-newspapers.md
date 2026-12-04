@@ -514,6 +514,38 @@ carries, and what of it is usable:
   and in January and February a savings bank's list of named depositors,
   which is people and never taken.
 
+### The 1906–1913 contracts re-read from page images (2026-12-03 to 2026-12-04)
+
+The unresolved Building Contracts rows whose OCR had lost the location (1,847
+rows, 1906–1913) were re-read from Library of Congress page-image crops: 1,723
+crops read, 124 rows had no crop. Of the readings, 340 were unusable (no
+location printed, or a narrative item), 106 doubtful and so not placed, 38
+printed a street number, and about 1,240 gave a measurable location. Placed
+with the pre-1909 lot engine and checked against each page:
+
+- **252 published** (76 in PR #864, 149 in #866, 27 in #867), as a building
+  fact when the lot matches and the roll year fits, as site history when the
+  standing building is later;
+- **65 declined** as already on the page from the *Daily Pacific Builder*,
+  *Building and Industrial News* or the same *Call* issue, which also
+  confirms those placements;
+- **160 held** on parcels with no page (`extra.placed_apn`, with the
+  corrected location and `extra.reading_note`);
+- the rest stay unresolved: about 30% of readings print no offset or
+  quadrant, and about 20% name a crossing that no longer exists (Angelica,
+  Clara Avenue, West Avenue, Commercial east of Drumm, Fulton at Van Ness).
+
+A lot printed as "an irregular lot" has no measurable depth; it is placed by
+the start of its frontage only, and counted only where that point falls well
+inside one parcel and the roll year fits the contract. Contracts that name a
+building (Chronicle, Phelan, Hearst, Westbank, Olympic Club, Southern Pacific
+hospital, Merchants' Exchange) were placed on that building's page by name.
+Printed street numbers of 1907–1908 were used only where the number is the
+page's own address today and the roll year agrees. Left: about 25 printed
+street numbers with no page or no match, and named buildings with no page
+(Hotel Stewart annex, Keating building, Lick building, Star of the Sea
+convent, the Orpheum of 1909).
+
 ### Cautions for the 1911 section
 
 - **After 1909 the numbers are today's numbers** — and still more than half
