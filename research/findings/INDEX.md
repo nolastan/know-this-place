@@ -228,12 +228,12 @@ sit in — the three it touched most, and how many in all.
 | `east-west-journal/1982-1984.json` | 71 | 108 KB | 1854–1984 | 60 | 53 | `chinatown`, `financial-district`, `north-beach` +15 |
 | `east-west-journal/1985-1989.json` | 59 | 93 KB | 1907–1989 | 51 | 44 | `chinatown`, `financial-district`, `pacific-heights` +10 |
 | `edwards-abstract/building-contracts-1900.json` | 846 | 1.4 MB | 1899–1900 | 54 | 54 | `pacific-heights`, `mission`, `presidio-heights` +15 |
-| `edwards-abstract/building-contracts-1904-01-04.json` | 576 | 955 KB | 1903–1904 | 43 | 43 | `castro`, `mission`, `western-addition` +11 |
-| `edwards-abstract/building-contracts-1904-05-08.json` | 674 | 1.1 MB | 1904 | 59 | 59 | `castro`, `pacific-heights`, `mission` +11 |
-| `edwards-abstract/building-contracts-1904-09-12.json` | 452 | 738 KB | 1904 | 47 | 47 | `pacific-heights`, `mission`, `inner-richmond` +14 |
-| `edwards-abstract/building-contracts-1905-01-05.json` | 709 | 1.1 MB | 1904–1905 | 80 | 80 | `castro`, `mission`, `pacific-heights` +17 |
-| `edwards-abstract/building-contracts-1905-05-08.json` | 585 | 954 KB | 1904–1905 | 82 | 82 | `mission`, `castro`, `haight-ashbury` +17 |
-| `edwards-abstract/building-contracts-1905-09-12.json` | 443 | 717 KB | 1905 | 63 | 63 | `mission`, `castro`, `presidio-heights` +12 |
+| `edwards-abstract/building-contracts-1904-01-04.json` | 576 | 959 KB | 1903–1904 | 51 | 51 | `castro`, `mission`, `western-addition` +12 |
+| `edwards-abstract/building-contracts-1904-05-08.json` | 674 | 1.1 MB | 1904 | 68 | 68 | `castro`, `mission`, `pacific-heights` +11 |
+| `edwards-abstract/building-contracts-1904-09-12.json` | 452 | 741 KB | 1904 | 53 | 53 | `pacific-heights`, `mission`, `inner-richmond` +16 |
+| `edwards-abstract/building-contracts-1905-01-05.json` | 709 | 1.2 MB | 1904–1905 | 89 | 89 | `mission`, `castro`, `pacific-heights` +17 |
+| `edwards-abstract/building-contracts-1905-05-08.json` | 585 | 957 KB | 1904–1905 | 89 | 89 | `mission`, `castro`, `haight-ashbury` +18 |
+| `edwards-abstract/building-contracts-1905-09-12.json` | 443 | 720 KB | 1905 | 70 | 70 | `mission`, `castro`, `presidio-heights` +13 |
 | `famsf-trustees-minutes/de-young-legion-1973-2010.json` | 16 | 23 KB | 1977–2005 | 16 | 16 | `golden-gate-park`, `outer-richmond` |
 | `habs-haer/san-francisco-2026-11.json` | 145 | 237 KB | 1782–2019 | 117 | 64 | `financial-district`, `pacific-heights`, `russian-hill` +19 |
 | `historic-structure-reports/civic-center-1993-1998.json` | 30 | 36 KB | 1915–1992 | 30 | 30 | `tenderloin`, `nob-hill` |

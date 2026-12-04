@@ -136,4 +136,12 @@
   North Point and the Geneva car house. Thirteen contracts the *Call* had
   already put on the page were skipped. "Av South" streets are the Bayview
   names (15th is Hudson, 20th is Thomas), Santa Clara is 17th.
-- **Verified:** 2026-12-04 (building contracts, 1905, 1904 and 1900 volumes: 4,285 read → 428 published, 603 held).
+- **Placeholder-year recheck (2026-12-04):** the 1904 and 1905 batches had set
+  aside every new building on a lot whose assessor year is 1900 as a conflict
+  with the roll. 1900 is the roll's placeholder, so those rows were taken up
+  again: 46 main contracts published on 46 pages, 14 trade contracts for the
+  same buildings noted and not entered, 18 left out because the page already
+  has the contract from a newspaper list, and three left out because the
+  page's own record does not fit (485 34th Avenue, 1426 Haight, 4144 18th).
+  Tool: `placeholder-uptake.py`.
+- **Verified:** 2026-12-04 (building contracts, 1905, 1904 and 1900 volumes: 4,285 read → 474 published, 603 held).
