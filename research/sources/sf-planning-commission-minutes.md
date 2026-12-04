@@ -9,9 +9,10 @@
 > - **Coverage:** all 52 volumes read (July 1968 – December 1980, and
 >   1994 – 2005): 15,638 pages, 8,545 findings, 6,400 resolved, 6,036 published;
 >   and SF Planning's posted minutes of January 2018 – November 2023 (221
->   meetings, 861 findings, 466 published). **Everything that can be had is
->   read**: the scans end at 2005, and SF Planning posts no minutes for
->   2006 – 2017 or from 2024. Volumes 46–58 (1999 – 2005) were read
+>   meetings, 861 findings, 466 published), and its archived HTML minutes of
+>   2006 – 2014 (309 meetings, 1,122 findings, 640 published). **Everything
+>   that can be had is read** except 2015 – 2017, which no archive found so
+>   far holds; SF Planning posts no minutes from 2024. Volumes 46–58 (1999 – 2005) were read
 >   by Meta Muse, an external reader, and converted here; its claim on 54–58
 >   lifted when it finished on 2026-11-09. July–December 1975 is in no
 >   volume, nor is the regular meeting of 16 March 1978; volume 37
@@ -22,9 +23,10 @@
 >   or 2 November 1995. **Watch list** — meetings a volume lists but whose
 >   minutes are not in the scans, worth a look if the Library ever rescans or
 >   they surface out of order: 27 September and 1 November 2001 (vol. 51),
->   July – November 2002 (vol. 52), 17 June 2004 (vol. 55), 1 July 2004
->   (vol. 56), 27 January 2005 (vol. 57), and 7 July, 14 July, 11 August and
->   17 November 2005 (vol. 58).
+>   July – early September 2002 (vol. 52), 17 June 2004 (vol. 55), 1 July 2004
+>   (vol. 56), and 7 July and 11 August 2005 (vol. 58). (12 September –
+>   26 November 2002, 27 January, 14 July and 17 November 2005 were read
+>   from the HTML archive on 2026-12-04.)
 > - **Local corpus:** `research/corpora/sf-planning-commission-minutes/`
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -526,6 +528,28 @@
   findings, 153 on pages). Size by text pages: volume 40 was 199 text pages
   (486,000 characters) and one nightly run for a single reader with time to
   spare; a later volume of up to about 400 text pages should also fit.
+- **Verified:** **2026-12-04** (January 2006 – December 2014, from the
+  old sf-planning.org site as SF Planning keeps it in its meeting archive:
+  `default.sfplanning.org/meetingarchive/planning_dept/sf-planning.org/index.aspx-page=1000.html`
+  lists the years, each year page lists its meetings, and each meeting's
+  minutes are one HTML page; found by web search, not linked from
+  sfplanning.org). 2015 – 2017 are not in the archive. The archive also
+  holds 2001 – 2005; only the meetings on the watch list were read from it
+  (12 September – 26 November 2002, 27 January, 14 July and 17 November
+  2005), the rest being in the scans. Same action-minute format as 2018 on,
+  but old case numbers carry suffix letters (2009.0798C: C conditional use,
+  D discretionary review, X section 309, B office allocation, Q condominium
+  conversion). Same pipeline, `/mnt/project-files/cpc-minutes-2006/`
+  (`html2txt.py` first). **1,122 findings, 640 published on 541 pages (43
+  of them seeded where a held decision met a second fact), 424 held for a
+  page, 2 declined as already on their pages from newspapers, 56
+  unresolved.** Two archive pages, labelled 4 May and 7 September 2006,
+  carry the minutes of 23 March and 7 December 2006 and were set aside;
+  check a meeting page's own heading date against its label. Where the
+  AYES line ran into the next item the vote is left out of the
+  description. Recorded actions are cut of commissioners'
+  names; a business named for a person (a dentist's practice) is described
+  by its use instead.
 - **Verified:** **2026-12-04** (January 2018 – November 2023, from SF
   Planning's own site, not the Library's scans). Each hearing page on
   sfplanning.org links its action minutes as

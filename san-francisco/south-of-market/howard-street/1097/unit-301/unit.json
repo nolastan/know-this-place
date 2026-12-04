@@ -1,0 +1,56 @@
+{
+  "address": "1097 Howard Street, San Francisco, CA 94103",
+  "path": "/san-francisco/south-of-market/howard-street/1097/unit-301/",
+  "unit": "301",
+  "apn": "3731141",
+  "block": "3731",
+  "lot": "141",
+  "parcel": {
+    "building_area_sqft": 1401,
+    "rooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 856675,
+    "assessed_improvement_value": 571113,
+    "last_sale_date": "2014-07-08"
+  },
+  "permits": [
+    {
+      "number": "201407010180",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2014-07-01",
+      "status_date": "2014-07-01",
+      "estimated_cost": 1000,
+      "revised_cost": 1000,
+      "description": "non structural soft demo, remove finishes to verify existing condition for bpa 201406269540 @ (e) mezzanine. 400 square feet of mezzanine. shall maintain fire ratings/maintain exiting. n/a maher ordinance # 155-13",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201406269540",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-06-26",
+      "status_date": "2015-01-06",
+      "estimated_cost": 50000,
+      "revised_cost": 50000,
+      "description": "reframe the mezzaine, remodel the space. n/a ordinance #155-13",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3731141&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3731&unit=301",
+      "retrieved": "2026-12-04"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "address": "1601 Larkin Street, San Francisco, CA 94109",
+  "path": "/san-francisco/russian-hill/larkin-street/1601/unit-206/",
+  "unit": "206",
+  "apn": "0620063",
+  "block": "0620",
+  "lot": "063",
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 128900,
+    "assessed_improvement_value": 1160100
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0620063&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0620&unit=206",
+      "retrieved": "2026-12-04"
+    }
+  ]
+}

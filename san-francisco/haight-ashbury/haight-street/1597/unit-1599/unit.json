@@ -1,0 +1,54 @@
+{
+  "address": "1599 Haight Street, San Francisco, CA 94117",
+  "path": "/san-francisco/haight-ashbury/haight-street/1597/unit-1599/",
+  "apn": "1245062",
+  "block": "1245",
+  "lot": "062",
+  "parcel": {
+    "building_area_sqft": 2240,
+    "basement_area_sqft": 168
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 385337,
+    "assessed_improvement_value": 385337
+  },
+  "permits": [
+    {
+      "number": "202101152827",
+      "type": "sign - erect",
+      "status": "complete",
+      "filed": "2021-01-15",
+      "status_date": "2021-05-13",
+      "estimated_cost": 6000,
+      "revised_cost": 6000,
+      "description": "install an illuminated single faced sign \" abu salim mediterrerean food\" 71 sf",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202101152828",
+      "type": "sign - erect",
+      "status": "complete",
+      "filed": "2021-01-15",
+      "status_date": "2021-05-13",
+      "estimated_cost": 6000,
+      "revised_cost": 6000,
+      "description": "install an illuminated single faced sign \" mediterrerean food abu salim\" 84 sf. sign b",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1245062&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1245&street_number=1599",
+      "retrieved": "2026-12-04"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "address": "870 Harrison Street, San Francisco, CA 94107",
+  "path": "/san-francisco/south-of-market/harrison-street/870/unit-101/",
+  "unit": "101",
+  "apn": "3752591",
+  "block": "3752",
+  "lot": "591",
+  "parcel": {
+    "building_area_sqft": 1740
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 81955,
+    "assessed_improvement_value": 712919
+  },
+  "permits": [
+    {
+      "number": "202403268644",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-03-26",
+      "status_date": "2024-04-26",
+      "estimated_cost": 15,
+      "revised_cost": 15,
+      "description": "establish art studio use at (e) ground fl. commercial space, no construction proposed",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202312152631",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-12-15",
+      "status_date": "2024-02-20",
+      "estimated_cost": 20000,
+      "revised_cost": 20000,
+      "description": "lop siding replacement like for like replacement approx 20000 sqft",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202204212710",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2022-04-21",
+      "status_date": "2022-11-14",
+      "estimated_cost": 257767,
+      "revised_cost": 257767,
+      "description": "window replacement and deck repair. 137 windows, u factor less than or equal to 0.46",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202112023516",
+      "type": "otc alterations permit",
+      "status": "cancelled",
+      "filed": "2021-12-02",
+      "status_date": "2026-01-09",
+      "estimated_cost": 257767,
+      "revised_cost": 0,
+      "description": "front windows replacement and deck repairs.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3752591&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3752&unit=101",
+      "retrieved": "2026-12-04"
+    }
+  ]
+}
