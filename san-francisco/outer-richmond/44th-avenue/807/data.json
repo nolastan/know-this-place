@@ -1,0 +1,122 @@
+{
+  "address": "807 44th Avenue, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/44th-avenue/807/",
+  "apn": "1687001B",
+  "block": "1687",
+  "lot": "001B",
+  "eas_baseid": "313919",
+  "coordinates": {
+    "lat": 37.773279,
+    "lng": -122.504932
+  },
+  "parcel": {
+    "year_built": 1925,
+    "units": 1,
+    "stories": 1,
+    "rooms": 5,
+    "bathrooms": 1,
+    "lot_area_sqft": 2060,
+    "building_area_sqft": 1240,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Outer Richmond",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0000 0807 44TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 501315,
+    "assessed_improvement_value": 282622,
+    "last_sale_date": "1992-01-07"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1925",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202309227235",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "2023-09-22",
+      "status_date": "2025-06-18",
+      "estimated_cost": 120600,
+      "revised_cost": 120600,
+      "description": "legalize adu one bedrrom one bathroom on the first floor. comply with nov #202183025",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202201125846",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "2022-01-12",
+      "status_date": "2023-08-10",
+      "estimated_cost": 2000,
+      "revised_cost": 7500,
+      "description": "demolition of non-code adu spaces in garage, 2 rooms, 1 batroom and kitchen. separate plumbing & electrical permits required for this work.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=44TH&street_type=AVE&address_number=807",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1687001B&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1687&lot=001B",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1687001B",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-board-of-permit-appeals-minutes-2023-07-26",
+      "name": "San Francisco Board of Appeals, minutes of the meeting of 26 July 2023",
+      "label": "San Francisco Board of Appeals minutes, sf.gov",
+      "query": "https://media.api.sf.gov/documents/Board_Minutes_for_7_26_2023_Minutes_adopted.pdf",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-board-of-permit-appeals-minutes-2026-01-14",
+      "name": "San Francisco Board of Appeals, minutes of the meeting of 14 January 2026",
+      "label": "San Francisco Board of Appeals minutes, sf.gov",
+      "query": "https://media.api.sf.gov/documents/1-14-26_Minutes.pdf",
+      "retrieved": "2026-12-04"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2023-07-26",
+      "kind": "permit appeal",
+      "description": "The Board of Appeals revoked, 4-0, a permit to demolish the unpermitted accessory dwelling spaces in the garage (two rooms, a bathroom and a kitchen).",
+      "source": "sf-board-of-permit-appeals-minutes-2023-07-26"
+    },
+    {
+      "date": "2026-01-14",
+      "kind": "permit appeal",
+      "description": "The Board of Appeals upheld, 3-0, a Zoning Administrator's determination on whether the unauthorized dwelling unit here could be removed without a conditional use authorization.",
+      "source": "sf-board-of-permit-appeals-minutes-2026-01-14"
+    }
+  ]
+}
