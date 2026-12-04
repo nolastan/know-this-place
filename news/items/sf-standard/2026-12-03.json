@@ -1,0 +1,88 @@
+{
+ "source_id": "sf-standard",
+ "batch": "2026-12-03",
+ "read_on": "2026-12-03",
+ "notes": "Run of 2026-12-03. Five Standard stories queued. Published: the 20 Raycliff Terrace sale and the 300 De Haro topping-out. Declined: a weekend events roundup (venues only: 2 Folsom, 220 Montgomery, Hunters Point Shipyard), a profile of an AI-in-education critic (no address), and a diner-etiquette piece (no address).",
+ "coverage": {
+  "unit": "articles",
+  "examined": 5,
+  "mentions": 2,
+  "remaining": "none"
+ },
+ "findings": [
+  {
+   "id": "2026-12-03-st-0001",
+   "date": "2026-11-20",
+   "date_precision": "day",
+   "kind": "sale",
+   "address_as_written": "20 Raycliff Terrace",
+   "street_number": "20",
+   "street_type": "TER",
+   "street_name": "RAYCLIFF",
+   "description": "The renovated 1947 house at 20 Raycliff Terrace sold off-market for just under $23.8 million on 20 November 2026, per public records cited by the article. Dated to the recorded sale. Headline names no person.",
+   "extra": {
+    "price_usd": 23800000,
+    "note": "Buyer (an LLC tied to a private individual) and seller are named in the article and recorded nowhere here, per the privacy rule."
+   },
+   "citation": {
+    "label": "The San Francisco Standard, “Small alley sees huge off-market sale at $23.8M,” 2 December 2026",
+    "url": "https://sfstandard.com/2026/12/02/20-raycliff-terrace-sale/"
+   },
+   "raw": {
+    "text": "purchased the completely renovated 1947 property for just under $23.8 million on Nov. 20"
+   },
+   "confidence": "high",
+   "resolution": {
+    "status": "resolved",
+    "apn": "0962008A",
+    "path": "/san-francisco/pacific-heights/raycliff-terrace/20/",
+    "eas_address": "20 RAYCLIFF TER",
+    "method": "EAS exact match on 20 RAYCLIFF TER → parcel 0962008A; sf-parcels has blklot 0962008A active, 20–20 RAYCLIFF; the 2025 roll records it as single family residential, built 1947.",
+    "checked_on": "2026-12-03",
+    "note": "No page at this path yet; the parcel is the publisher's to seed."
+   },
+   "publish": {
+    "status": "published",
+    "note": "Seeded /san-francisco/pacific-heights/raycliff-terrace/20/ from research/manifests/news-2026-12-03.json; entry added as sf-standard-2026-12-02, dated to the 20 November sale. No homepage card: 2026-11-20 sorts below the grid's twelve. Buyer and seller are recorded nowhere."
+   }
+  },
+  {
+   "id": "2026-12-03-st-0002",
+   "date": "2026-12-02",
+   "date_precision": "day",
+   "kind": "construction",
+   "address_as_written": "300 De Haro St.",
+   "street_number": "300",
+   "street_type": "ST",
+   "street_name": "DE HARO",
+   "description": "The 11-storey, 425-unit affordable building at 300 De Haro Street has topped out; Thompson Builders is the contractor and DM Development the developer, with opening expected in August 2027. Topping-out is a new milestone after the page's January 2026 foundation entry.",
+   "extra": {
+    "builder": "Thompson Builders",
+    "developer": "DM Development",
+    "stories": 11,
+    "units": 425,
+    "note": "Still under construction, so nothing goes into building{} yet; individuals pictured and quoted are not recorded."
+   },
+   "citation": {
+    "label": "The San Francisco Standard, “How small is too small? A 425-unit Potrero Hill project is about to find out,” 2 December 2026",
+    "url": "https://sfstandard.com/2026/12/02/dm-development-micro-apartments-potrero-hill/"
+   },
+   "raw": {
+    "text": "construction workers from Thompson Builders topped out a new 11-story apartment building in Potrero Hill"
+   },
+   "confidence": "high",
+   "resolution": {
+    "status": "resolved",
+    "apn": "3956008",
+    "path": "/san-francisco/mission-bay/de-haro-street/300/",
+    "eas_address": "300 DE HARO ST",
+    "method": "EAS exact match on 300 DE HARO ST → parcel 3956008; sf-parcels has blklot 3956008 active, 300–300 DE HARO; the 2025 roll records it as industrial, built 1984.",
+    "checked_on": "2026-12-03"
+   },
+   "publish": {
+    "status": "published",
+    "note": "Headline entry added to /san-francisco/mission-bay/de-haro-street/300/ as sf-standard-2026-12-02, and homepage card. The building is topped out but unfinished, so builder and developer stay in extra rather than building{}."
+   }
+  }
+ ]
+}

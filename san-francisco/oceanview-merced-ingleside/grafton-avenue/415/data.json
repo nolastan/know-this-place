@@ -1,0 +1,132 @@
+{
+  "address": "415 Grafton Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/oceanview-merced-ingleside/grafton-avenue/415/",
+  "apn": "7016049",
+  "block": "7016",
+  "lot": "049",
+  "eas_baseid": "412104",
+  "coordinates": {
+    "lat": 37.71981,
+    "lng": -122.457492
+  },
+  "parcel": {
+    "year_built": 1900,
+    "units": 1,
+    "stories": 1,
+    "rooms": 4,
+    "bathrooms": 2,
+    "lot_area_sqft": 2495,
+    "building_area_sqft": 920,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Ingleside",
+    "analysis_neighborhood": "Oceanview/Merced/Ingleside",
+    "property_location_raw": "0000 0415 GRAFTON             AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 546836,
+    "assessed_improvement_value": 234356,
+    "last_sale_date": "2015-06-04"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1900",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202504225013",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-04-22",
+      "status_date": "2025-06-26",
+      "estimated_cost": 6000,
+      "revised_cost": 48000,
+      "description": "two bathrooms remodel. first bathroom remove all tile, water proof floor, install new tile, new bathroom sink, cabinet and new toile. second bathroom: remove old tile, water proof floor, install new tile, new bathroom sink, cabinet and new toilet.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202208150509",
+      "type": "additions alterations or repairs",
+      "status": "reinstated",
+      "filed": "2022-08-15",
+      "status_date": "2024-02-13",
+      "estimated_cost": 500000,
+      "revised_cost": 500000,
+      "description": "2nd story addition rear of home. upstairs addition to include 2 bedrooms, 2 bathrooms, 1 laundry room. downstairs remodel to include new full bathroom, kitchen expansion, new family room. - deck remodel at backyard.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9024330",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1990-11-29",
+      "status_date": "1991-05-01",
+      "estimated_cost": 4500,
+      "description": "new bathroom addition to single family residence",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=GRAFTON&street_type=AVE&address_number=415",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=7016049&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=7016&lot=049",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=7016049",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-planning-commission-minutes-2023-03-30",
+      "name": "San Francisco Planning Commission, minutes of the meeting of 30 March 2023",
+      "label": "San Francisco Planning Commission minutes, SF Planning",
+      "query": "https://commissions.sfplanning.org/cpcpackets/20230330_cal_min.pdf",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-board-of-permit-appeals-minutes-2024-01-31",
+      "name": "San Francisco Board of Appeals, minutes of the meeting of 31 January 2024",
+      "label": "San Francisco Board of Appeals minutes, sf.gov",
+      "query": "https://media.api.sf.gov/documents/Board_Minutes_for_1_31_2024_Minutes_adopted.pdf",
+      "retrieved": "2026-12-04"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2023-03-30",
+      "kind": "planning decision",
+      "description": "The Planning Commission did not take discretionary review, by a vote of 6-0, and approved a building permit to construct a vertical addition to a single story one family residence.",
+      "source": "sf-planning-commission-minutes-2023-03-30"
+    },
+    {
+      "date": "2024-01-31",
+      "kind": "permit appeal",
+      "description": "The Board of Appeals upheld, 5-0, a permit for a second-story addition at the rear of the house with two bedrooms and two bathrooms.",
+      "source": "sf-board-of-permit-appeals-minutes-2024-01-31"
+    }
+  ]
+}

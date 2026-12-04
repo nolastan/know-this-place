@@ -1,0 +1,185 @@
+{
+  "address": "749 27th Street, San Francisco, CA 94131",
+  "path": "/san-francisco/mission/27th-street/749/",
+  "apn": "6588012",
+  "block": "6588",
+  "lot": "012",
+  "eas_baseid": "503705",
+  "coordinates": {
+    "lat": 37.746053,
+    "lng": -122.43692
+  },
+  "parcel": {
+    "year_built": 1938,
+    "units": 1,
+    "stories": 1,
+    "rooms": 8,
+    "bathrooms": 2,
+    "lot_area_sqft": 5697,
+    "building_area_sqft": 2085,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 8,
+    "assessor_neighborhood": "Noe Valley",
+    "analysis_neighborhood": "Noe Valley",
+    "property_location_raw": "0000 0749 27TH                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 45245,
+    "assessed_improvement_value": 60735
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Resource Evaluation Response",
+    "yearbuilt": "1938",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202602266591",
+      "type": "additions alterations or repairs",
+      "status": "issued",
+      "filed": "2026-03-16",
+      "status_date": "2026-06-18",
+      "estimated_cost": 19944,
+      "revised_cost": 19944,
+      "description": "revision to pa# 201611142629, to reflect modified scope of work: minor interior reconfiguration at both levels, eliminate 2nd floor south deck. horizontal addition at rear.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202001151969",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-01-15",
+      "status_date": "2020-12-09",
+      "estimated_cost": 1,
+      "revised_cost": 10000,
+      "description": "revision to 201811196317. add foundation work, roof and new siding. different window config to scope of work bedrm 4 at rear. no change to footprint and comply with nov20181119637",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202001021156",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-01-02",
+      "status_date": "2020-12-09",
+      "estimated_cost": 3500,
+      "revised_cost": 3500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201811196317",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2018-11-19",
+      "status_date": "2020-12-09",
+      "estimated_cost": 850,
+      "revised_cost": 10000,
+      "description": "rear bldg to comply with nov 201845851. code compliance work to be done 1 bedroom built without permit. verification adj storage room is code compliant. kitchen & bathroom remodel under separate permit.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201611142629",
+      "type": "additions alterations or repairs",
+      "status": "issued",
+      "filed": "2016-11-14",
+      "status_date": "2024-11-01",
+      "estimated_cost": 550000,
+      "revised_cost": 500000,
+      "description": "remodel front of main house. horizontal addition at side & rear at second floor. expand rear on both floors. remodel throughout.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201611142635",
+      "type": "additions alterations or repairs",
+      "status": "filed",
+      "filed": "2016-11-14",
+      "status_date": "2016-11-14",
+      "estimated_cost": 50000,
+      "description": "rear cottage. horizontal addition at front. remove 1 bedroom. build new bedroom. minor remodeling, extending bedroom at front.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200801243122",
+      "type": "otc alterations permit",
+      "status": "cancelled",
+      "filed": "2008-01-24",
+      "status_date": "2026-01-27",
+      "estimated_cost": 200,
+      "revised_cost": 0,
+      "description": "built awning with recycled material at rear of building on lot. not visible from the street",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9006003",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1990-03-28",
+      "status_date": "1990-08-08",
+      "estimated_cost": 3000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=27TH&street_type=ST&address_number=749",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6588012&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6588&lot=012",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6588012",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "organized-labor-1937-10-16",
+      "name": "Organized Labor, 16 October 1937",
+      "label": "Organized Labor, weekly of the San Francisco Building and Construction Trades Council: its list of San Francisco County building contracts (Labor Archives and Research Center, San Francisco State University; Internet Archive)",
+      "query": "https://archive.org/details/csfst_009254",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-planning-commission-minutes-2018-05-03",
+      "name": "San Francisco Planning Commission, minutes of the meeting of 3 May 2018",
+      "label": "San Francisco Planning Commission minutes, SF Planning",
+      "query": "https://commissions.sfplanning.org/cpcpackets/20180503_cal_min.pdf",
+      "retrieved": "2026-12-04"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1937-10",
+      "kind": "construction",
+      "description": "A building contract was listed for a one-storey and basement frame dwelling, at $3,000.",
+      "source": "organized-labor-1937-10-16"
+    },
+    {
+      "date": "2018-05-03",
+      "kind": "planning decision",
+      "description": "The Planning Commission approved, 4-0, a conditional use authorization to allow work tantamount to demolition of an existing two-story detached one-unit dwelling at the front of the property and the alteration of a detached single-family one-unit dwelling at the rear of the property.",
+      "source": "sf-planning-commission-minutes-2018-05-03"
+    }
+  ]
+}
