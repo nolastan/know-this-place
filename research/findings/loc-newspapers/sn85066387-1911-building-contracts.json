@@ -9282,9 +9282,9 @@
    "date": "1911-03-14",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "NE corner of Sixteenth street and Van Ness avenue",
+   "address_as_written": "NE corner of 16th and Kansas, an irregular lot",
    "street_name": "16TH",
-   "description": "Mason & Morrison contracted to put up a building for Schlesinger & Bender.",
+   "description": "Mason & Morrison contracted to build a basement under a building, at $3,500.",
    "extra": {
     "contractors": [
      "Mason & Morrison"
@@ -9296,7 +9296,9 @@
     "cross_street_as_printed": "Van Ness avenue",
     "lot_irregular": true,
     "record_date": "1911-03-14",
-    "street_as_printed": "Sixteenth street"
+    "street_as_printed": "Sixteenth street",
+    "reread_from_page_image": true,
+    "contract_usd": 3500
    },
    "citation": {
     "label": "The San Francisco Call, 14 March 1911, p. 25",
@@ -9312,11 +9314,17 @@
    "confidence": "medium",
    "note": "cross printed 'vanoss' (read Van Ness, uncertain); side printed 'Nß'; amount illegible; contractor printed 'Masow & J Morri-» ion'",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-09-28",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py --batch could not measure it: 16TH and VAN NESS do not meet in EAS (a street renamed or gone since 1911, a misread name, or a direction the street does not run).",
+    "status": "resolved",
+    "apn": "3936003",
+    "path": "/san-francisco/mission-bay/16th-street/1616/",
+    "eas_address": "1616 16TH ST",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): NE corner of 16th and Kansas, an irregular lot. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 3936003; assessor year built 1912.",
+    "checked_on": "2026-12-04",
     "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "866"
    }
   },
   {
@@ -12984,9 +12992,9 @@
    "date": "1911-04-01",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "corner of Seventeenth street and Howard street",
+   "address_as_written": "W line of South Van Ness, 155 S of 17th, lot S 25 by W 122:6",
    "street_name": "17TH",
-   "description": "G. B. Koenig contracted to put up a two-storey and basement frame building.",
+   "description": "L. G. B. Koenig contracted to put up a two-storey and basement frame building, at $4,500.",
    "extra": {
     "contractors": [
      "G. B. Koenig"
@@ -12996,11 +13004,12 @@
     "storeys": 2,
     "basement": true,
     "material": "frame",
-    "contract_usd": "$4,500",
+    "contract_usd": 4500,
     "cross_street_as_printed": "Howard street",
     "lot_irregular": true,
     "record_date": "1911-04-01",
-    "street_as_printed": "Seventeenth street"
+    "street_as_printed": "Seventeenth street",
+    "reread_from_page_image": true
    },
    "citation": {
     "label": "The San Francisco Call, 1 April 1911, p. 25",
@@ -13016,11 +13025,17 @@
    "confidence": "medium",
    "note": "corner side printed 'fW' (illegible); contractor printed 'I«,G.^B.iKoenlir'",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-09-28",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py --batch could not measure it: 17TH and HOWARD do not meet in EAS (a street renamed or gone since 1911, a misread name, or a direction the street does not run).",
+    "status": "resolved",
+    "apn": "3575006",
+    "path": "/san-francisco/mission/south-van-ness-avenue/630/",
+    "eas_address": "630 SOUTH VAN NESS AVE",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): W line of South Van Ness, 155 S of 17th, lot S 25 by W 122:6. Placed by lot geometry (pre1909 engine): tier same-lot, 100% of the described lot inside parcel 3575006; assessor year built 1911.",
+    "checked_on": "2026-12-04",
     "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "866"
    }
   },
   {
@@ -16740,9 +16755,9 @@
    "date": "1911-04-22",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "NW corner of Fourteenth street and Howard street",
+   "address_as_written": "NW corner of 14th and South Van Ness, lot N 26 by W 75",
    "street_name": "14TH",
-   "description": "A contract was recorded for concrete, carpenter, plumbing, electric work, painting, etc. on a three-storey and basement frame building, with Benjamin B. Halling.",
+   "description": "Benjamin R. Halling contracted for concrete, carpenter, plumbing, electric work and painting on a three-storey and basement frame building, at $9,436.",
    "extra": {
     "contractors": [
      "Benjamin B. Halling"
@@ -16752,10 +16767,13 @@
     "storeys": 3,
     "basement": true,
     "material": "frame",
-    "contract_usd": "$9,438",
+    "contract_usd": 9436,
     "cross_street_as_printed": "Howard street",
     "record_date": "1911-04-22",
-    "street_as_printed": "Fourteenth street"
+    "street_as_printed": "Fourteenth street",
+    "reread_from_page_image": true,
+    "placed_apn": "3531014",
+    "reading_note": "three-storey and basement frame; Benjamin R. Halling; printed Howard"
    },
    "citation": {
     "label": "The San Francisco Call, 22 April 1911, p. 25",
@@ -16772,10 +16790,8 @@
    "note": "lot printed 'N.26 hr T5'",
    "resolution": {
     "status": "unresolved",
-    "checked_on": "2026-09-28",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py --batch could not measure it: 14TH and HOWARD do not meet in EAS (a street renamed or gone since 1911, a misread name, or a direction the street does not run).",
-    "by_hand": true
+    "checked_on": "2026-12-04",
+    "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): NW corner of 14th and South Van Ness, lot N 26 by W 75 covers parcel 3531014, 89% of the record's lot on the parcel and 94% of the parcel under the lot; the roll gives year built 1900. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
    }
   },
   {
@@ -17179,9 +17195,9 @@
    "date": "1911-04-26",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "E line of Sixth avenue, N of Judah street, 25x120",
+   "address_as_written": "E line of 6th Avenue, 250 N of Judah, lot N 25 by E 120",
    "street_name": "SIXTH",
-   "description": "E. E. Manseau contracted for all work except heating and hardwood floors on a new frame residence.",
+   "description": "E. E. Manseau contracted for all work except heating and hardwood floors on a six-room frame residence, at $4,000.",
    "extra": {
     "contractors": [
      "E. E. Manseau"
@@ -17191,11 +17207,12 @@
     "material": "frame",
     "use": "residence",
     "units": "six room residence",
-    "contract_usd": "$4,000",
+    "contract_usd": 4000,
     "lot_as_recorded": "25x120",
     "cross_street_as_printed": "Judah street",
     "record_date": "1911-04-26",
-    "street_as_printed": "Sixth avenue"
+    "street_as_printed": "Sixth avenue",
+    "reread_from_page_image": true
    },
    "citation": {
     "label": "The San Francisco Call, 26 April 1911, p. 17",
@@ -17211,11 +17228,17 @@
    "confidence": "medium",
    "note": "offset printed '2.**»' (illegible)",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-09-28",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py --batch could not measure it: SIXTH and JUDAH do not meet in EAS (a street renamed or gone since 1911, a misread name, or a direction the street does not run).",
+    "status": "resolved",
+    "apn": "1760037",
+    "path": "/san-francisco/inner-sunset/6th-avenue/1354/",
+    "eas_address": "1354 06TH AVE",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): E line of 6th Avenue, 250 N of Judah, lot N 25 by E 120. Placed by lot geometry (pre1909 engine): tier same-lot, 100% of the described lot inside parcel 1760037; assessor year built 1911.",
+    "checked_on": "2026-12-04",
     "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "866"
    }
   },
   {
@@ -18189,7 +18212,7 @@
    "date": "1911-05-03",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "E line of Sixth avenue, 273 S of Balboa street, 25x120",
+   "address_as_written": "E line of 6th Avenue, 275 S of Balboa, lot S 25 by E 120",
    "street_name": "SIXTH",
    "description": "A contract was recorded for all work except mantels, gas fixtures and shades on a building, with George G. Moren.",
    "extra": {
@@ -18197,12 +18220,15 @@
      "George G. Moren"
     ],
     "work": "all work except mantels, gas fixtures and shades",
-    "contract_usd": "$4,460",
+    "contract_usd": 4460,
     "lot_as_recorded": "25x120",
     "offset_ft": "273",
     "cross_street_as_printed": "Balboa street",
     "record_date": "1911-05-03",
-    "street_as_printed": "Sixth avenue"
+    "street_as_printed": "Sixth avenue",
+    "reread_from_page_image": true,
+    "placed_apn": "1639036",
+    "reading_note": "building, all work except mantels, gas fixtures and shades; George G. Moren"
    },
    "citation": {
     "label": "The San Francisco Call, 3 May 1911, p. 15",
@@ -18219,10 +18245,8 @@
    "note": "contractor surname OCR \"Morcn\"",
    "resolution": {
     "status": "unresolved",
-    "checked_on": "2026-09-28",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py --batch could not measure it: SIXTH and BALBOA do not meet in EAS (a street renamed or gone since 1911, a misread name, or a direction the street does not run).",
-    "by_hand": true
+    "checked_on": "2026-12-04",
+    "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): E line of 6th Avenue, 275 S of Balboa, lot S 25 by E 120 covers parcel 1639036, 99% of the record's lot on the parcel and 99% of the parcel under the lot; the roll gives year built 1911. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
    }
   },
   {
@@ -34689,9 +34713,9 @@
    "date": "1911-07-09",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "SW line of Sixth street, 130 NW of Folsom street",
+   "address_as_written": "SW line of 6th, 150 NW of Folsom, an irregular lot",
    "street_name": "SIXTH",
-   "description": "A contract was recorded for structural steel work, lintels, fire escapes, anchors, reinforcing rods on a four-storey steel frame building, with Schrader iron works.",
+   "description": "Schrader Iron Works contracted for structural steel work, lintels and fire escapes on a four-storey steel frame building, at $23,200.",
    "extra": {
     "contractors": [
      "Schrader iron works"
@@ -34704,7 +34728,9 @@
     "cross_street_as_printed": "Folsom street",
     "lot_irregular": true,
     "record_date": "1911-07-09",
-    "street_as_printed": "Sixth street"
+    "street_as_printed": "Sixth street",
+    "reread_from_page_image": true,
+    "contract_usd": 23200
    },
    "citation": {
     "label": "The San Francisco Call, 9 July 1911, p. 43",
@@ -34720,11 +34746,17 @@
    "confidence": "medium",
    "note": "amount '$2*t,200' ($2?,200)",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-09-28",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py --batch could not measure it: SIXTH and FOLSOM do not meet in EAS (a street renamed or gone since 1911, a misread name, or a direction the street does not run).",
+    "status": "resolved",
+    "apn": "3731283",
+    "path": "/san-francisco/south-of-market/6th-street/270/",
+    "eas_address": "270 6TH ST",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): SW line of 6th, 150 NW of Folsom, an irregular lot. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 3731283; assessor year built 1913.",
+    "checked_on": "2026-12-04",
     "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "866"
    }
   },
   {
@@ -35550,9 +35582,9 @@
    "date": "1911-07-20",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "W line of Howard street, 50 S of Seventeenth street, 25x95",
+   "address_as_written": "W line of South Van Ness, 50 S of 17th, lot W 95 by S 25",
    "street_name": "HOWARD",
-   "description": "A contract was recorded for carpentering, milling, lathing, plastering, plumbing and gas fitting on three-storey and basement frame flats, with John Boms.",
+   "description": "John Burns contracted for carpentry, mill work, lathing, plastering, plumbing and gas fitting on a three-storey and basement frame building of flats, at $6,745.",
    "extra": {
     "contractors": [
      "John Boms"
@@ -35563,12 +35595,13 @@
     "basement": true,
     "material": "frame",
     "use": "flats",
-    "contract_usd": "$6,745",
+    "contract_usd": 6745,
     "lot_as_recorded": "25x95",
     "offset_ft": "50",
     "cross_street_as_printed": "Seventeenth street",
     "record_date": "1911-07-20",
-    "street_as_printed": "Howard street"
+    "street_as_printed": "Howard street",
+    "reread_from_page_image": true
    },
    "citation": {
     "label": "The San Francisco Call, 20 July 1911, p. 15",
@@ -35584,11 +35617,17 @@
    "confidence": "high",
    "note": "contractor name as printed",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-09-28",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py --batch could not measure it: HOWARD and 17TH do not meet in EAS (a street renamed or gone since 1911, a misread name, or a direction the street does not run).",
+    "status": "resolved",
+    "apn": "3575070",
+    "path": "/san-francisco/mission/south-van-ness-avenue/600/",
+    "eas_address": "600 SOUTH VAN NESS AVE",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): W line of South Van Ness, 50 S of 17th, lot W 95 by S 25. Placed by lot geometry (pre1909 engine): tier inside, 100% of the described lot inside parcel 3575070; assessor year built 2017.",
+    "checked_on": "2026-12-04",
     "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "866"
    }
   },
   {
@@ -45386,9 +45425,9 @@
    "date": "1911-09-14",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "line of Sixth street, of Folsom street",
+   "address_as_written": "SW line of 6th, 150 NW of Folsom, an irregular lot",
    "street_name": "SIXTH",
-   "description": "A contract was recorded for electrical work on a four-storey and basement class C hotel and store, with Decker Electrical company.",
+   "description": "Decker Electrical Company contracted for electrical work on a four-storey and basement class C hotel and store building, at $3,445.",
    "extra": {
     "contractors": [
      "Decker Electrical company"
@@ -45399,11 +45438,12 @@
     "basement": true,
     "class": "C",
     "use": "hotel and store",
-    "contract_usd": "$3,445",
+    "contract_usd": 3445,
     "cross_street_as_printed": "Folsom street",
     "lot_irregular": true,
     "record_date": "1911-09-14",
-    "street_as_printed": "Sixth street"
+    "street_as_printed": "Sixth street",
+    "reread_from_page_image": true
    },
    "citation": {
     "label": "The San Francisco Call, 14 September 1911, p. 17",
@@ -45419,11 +45459,17 @@
    "confidence": "medium",
    "note": "side printed 'Hup'; offset printed 'ISO' (150?) and dir 'XX'; lot runs to NE line of Harriet street",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-09-28",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py --batch could not measure it: SIXTH and FOLSOM do not meet in EAS (a street renamed or gone since 1911, a misread name, or a direction the street does not run).",
+    "status": "resolved",
+    "apn": "3731283",
+    "path": "/san-francisco/south-of-market/6th-street/270/",
+    "eas_address": "270 6TH ST",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): SW line of 6th, 150 NW of Folsom, an irregular lot. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 3731283; assessor year built 1913.",
+    "checked_on": "2026-12-04",
     "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "866"
    }
   },
   {
@@ -48240,9 +48286,9 @@
    "date": "1911-09-30",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "NW corner of Monroe street and Bush street, 91:8x80",
+   "address_as_written": "NW corner of Monroe and Bush, lot N 91:6 by W 80",
    "street_name": "MONO",
-   "description": "A contract was recorded for excavation, bulkheading on a five-storey and basement brick building, with Sibley Grading and Teaming company.",
+   "description": "Sibley Grading and Teaming Company contracted for excavation and bulkheading for a five-storey and basement brick building, at $1,675.",
    "extra": {
     "contractors": [
      "Sibley Grading and Teaming company"
@@ -48252,11 +48298,12 @@
     "storeys": 5,
     "basement": true,
     "material": "brick",
-    "contract_usd": "$1,675",
+    "contract_usd": 1675,
     "lot_as_recorded": "91:8x80",
     "cross_street_as_printed": "Bush street",
     "record_date": "1911-09-30",
-    "street_as_printed": "Monroe street"
+    "street_as_printed": "Monroe street",
+    "reread_from_page_image": true
    },
    "citation": {
     "label": "The San Francisco Call, 30 September 1911, p. 18",
@@ -48271,11 +48318,17 @@
    },
    "confidence": "high",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-09-28",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py --batch could not measure it: MONO and BUSH do not meet in EAS (a street renamed or gone since 1911, a misread name, or a direction the street does not run).",
+    "status": "resolved",
+    "apn": "0272006",
+    "path": "/san-francisco/nob-hill/bush-street/650/",
+    "eas_address": "650 BUSH ST",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): NW corner of Monroe and Bush, lot N 91:6 by W 80. Placed by lot geometry (pre1909 engine): tier same-lot, 100% of the described lot inside parcel 0272006; assessor year built 1912.",
+    "checked_on": "2026-12-04",
     "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "866"
    }
   },
   {
@@ -50689,7 +50742,7 @@
    "date": "1911-10-13",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "NW line of Natoma street, 148 SW of Sixth street, 33x75",
+   "address_as_written": "NW line of Natoma, 142 SW of 6th, lot SW 33 by NW 75",
    "street_name": "NATOMA",
    "description": "F. A. Oehm contracted to put up a three-storey frame building.",
    "extra": {
@@ -50700,12 +50753,15 @@
     "scope": "new",
     "storeys": 3,
     "material": "frame",
-    "contract_usd": "$2,500",
+    "contract_usd": 12500,
     "lot_as_recorded": "33x75",
     "offset_ft": "148",
     "cross_street_as_printed": "Sixth street",
     "record_date": "1911-10-13",
-    "street_as_printed": "Natoma street"
+    "street_as_printed": "Natoma street",
+    "reread_from_page_image": true,
+    "placed_apn": "3726058",
+    "reading_note": "three-storey frame; F. A. Oehm"
    },
    "citation": {
     "label": "The San Francisco Call, 13 October 1911, p. 17",
@@ -50722,10 +50778,8 @@
    "note": "amount printed '12.500'; contractor printed 'Oebm'",
    "resolution": {
     "status": "unresolved",
-    "checked_on": "2026-09-28",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py --batch could not measure it: NATOMA and SIXTH do not meet in EAS (a street renamed or gone since 1911, a misread name, or a direction the street does not run).",
-    "by_hand": true
+    "checked_on": "2026-12-04",
+    "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): NW line of Natoma, 142 SW of 6th, lot SW 33 by NW 75 covers parcel 3726058, 92% of the record's lot on the parcel and 95% of the parcel under the lot; the roll gives year built 1911. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
    }
   },
   {
@@ -57779,9 +57833,9 @@
    "date": "1911-12-05",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "NW corner of Monroe street and Bush street, 81:6x80",
+   "address_as_written": "NW corner of Monroe and Bush, lot N 91:6 by W 80",
    "street_name": "MONO",
-   "description": "A contract was recorded for column bases, steel and iron on a eight-storey building, with Milliken Brothers.",
+   "description": "Milliken Brothers contracted for cast iron column bases, steel and iron for an eight-storey building, at $15,000.",
    "extra": {
     "contractors": [
      "Milliken Brothers"
@@ -57789,11 +57843,12 @@
     "work": "column bases, steel and iron",
     "scope": "new",
     "storeys": 8,
-    "contract_usd": "$15,000",
+    "contract_usd": 15000,
     "lot_as_recorded": "81:6x80",
     "cross_street_as_printed": "Bush street",
     "record_date": "1911-12-05",
-    "street_as_printed": "Monroe street"
+    "street_as_printed": "Monroe street",
+    "reread_from_page_image": true
    },
    "citation": {
     "label": "The San Francisco Call, 5 December 1911, p. 15",
@@ -57809,11 +57864,17 @@
    "confidence": "medium",
    "note": "lot 'N ill:6 by V,* R0' read N 81:6 by W 80 (22 Dec entry, seven story, gives same lot)",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-09-28",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py --batch could not measure it: MONO and BUSH do not meet in EAS (a street renamed or gone since 1911, a misread name, or a direction the street does not run).",
+    "status": "resolved",
+    "apn": "0272006",
+    "path": "/san-francisco/nob-hill/bush-street/650/",
+    "eas_address": "650 BUSH ST",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): NW corner of Monroe and Bush, lot N 91:6 by W 80. Placed by lot geometry (pre1909 engine): tier same-lot, 100% of the described lot inside parcel 0272006; assessor year built 1912.",
+    "checked_on": "2026-12-04",
     "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "866"
    }
   },
   {
@@ -60371,9 +60432,9 @@
    "date": "1911-12-22",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "NW corner of Monroe street and Bush street, 81:6x80",
+   "address_as_written": "NW corner of Monroe and Bush, lot N 91:6 by W 80",
    "street_name": "MONO",
-   "description": "A contract was recorded for carpentry, roofing, glazing, excavating, concrete, brick, terra cotta etc. on a seven-storey and basement concrete building, with A. E. Long.",
+   "description": "A. E. Long contracted for carpentry, roofing, glazing, excavating, bulkheading, concrete, brick and terra cotta work on a seven-storey and basement concrete building, at $44,600.",
    "extra": {
     "contractors": [
      "A. E. Long"
@@ -60383,11 +60444,12 @@
     "storeys": 7,
     "basement": true,
     "material": "concrete",
-    "contract_usd": "$44,600",
+    "contract_usd": 44600,
     "lot_as_recorded": "81:6x80",
     "cross_street_as_printed": "Bush street",
     "record_date": "1911-12-22",
-    "street_as_printed": "Monroe street"
+    "street_as_printed": "Monroe street",
+    "reread_from_page_image": true
    },
    "citation": {
     "label": "The San Francisco Call, 22 December 1911, p. 15",
@@ -60402,11 +60464,17 @@
    },
    "confidence": "high",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-09-28",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py --batch could not measure it: MONO and BUSH do not meet in EAS (a street renamed or gone since 1911, a misread name, or a direction the street does not run).",
+    "status": "resolved",
+    "apn": "0272006",
+    "path": "/san-francisco/nob-hill/bush-street/650/",
+    "eas_address": "650 BUSH ST",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): NW corner of Monroe and Bush, lot N 91:6 by W 80. Placed by lot geometry (pre1909 engine): tier same-lot, 100% of the described lot inside parcel 0272006; assessor year built 1912.",
+    "checked_on": "2026-12-04",
     "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "866"
    }
   },
   {
