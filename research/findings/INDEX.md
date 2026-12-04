@@ -429,7 +429,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-housing-authority/annual-reports-1940-1947.json` | 2 | 5 KB | 1943 | 2 | 2 | `mission`, `bayview-hunters-point` |
 | `sf-housing-authority/minutes-1974-2005.json` | 19 | 31 KB | 1976–2005 | 19 | 19 | `mission`, `western-addition`, `chinatown` +4 |
 | `sf-housing-authority/reports-1939-1960.json` | 17 | 27 KB | 1938–1960 | 17 | 17 | `bernal-heights`, `potrero-hill`, `mission` +3 |
-| `sf-hpc-minutes/minutes-2009-2018.json` | 266 | 603 KB | 2009–2018 | 226 | 226 | `mission`, `hayes-valley`, `south-of-market` +27 |
+| `sf-hpc-minutes/minutes-2009-2018.json` | 266 | 602 KB | 2009–2018 | 226 | 226 | `mission`, `hayes-valley`, `south-of-market` +27 |
 | `sf-hpc-packets/hearings-2019-2026.json` | 11 | 18 KB | 1878–1940 | 9 | 9 | `mission`, `north-beach`, `financial-district` +4 |
 | `sf-library-commission-minutes/branch-libraries-1919-1945.json` | 12 | 18 KB | 1931–1945 | 12 | 12 | `outer-richmond`, `west-of-twin-peaks`, `bernal-heights` +1 |
 | `sf-library-commission-minutes/branch-libraries-1954-1974.json` | 27 | 39 KB | 1954–1973 | 23 | 23 | `japantown`, `sunset-parkside`, `west-of-twin-peaks` +5 |
