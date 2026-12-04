@@ -1,0 +1,43 @@
+{
+  "address": "2446 Lombard Street, San Francisco, CA 94123",
+  "path": "/san-francisco/marina/lombard-street/2444/unit-2446/",
+  "apn": "0936024",
+  "block": "0936",
+  "lot": "024",
+  "parcel": {
+    "building_area_sqft": 1109
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 607243,
+    "assessed_improvement_value": 404828,
+    "last_sale_date": "2020-12-08"
+  },
+  "permits": [
+    {
+      "number": "202012090595",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2020-12-09",
+      "status_date": "2020-12-09",
+      "estimated_cost": 6000,
+      "revised_cost": 6000,
+      "description": "tile floor vinyls. add 2 interior doors. partition poney wall for desk space. all interior space - non structural work.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0936024&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0936&street_number=2446",
+      "retrieved": "2026-12-04"
+    }
+  ]
+}
