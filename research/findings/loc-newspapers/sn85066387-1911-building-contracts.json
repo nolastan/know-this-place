@@ -3451,9 +3451,9 @@
    "date": "1911-02-04",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "NW line of Mission street, 198 SW of Sixth street, 50x85",
+   "address_as_written": "NW line of Mission, 155 SW of 6th, lot SW 50 by NW 85",
    "street_name": "MISSION",
-   "description": "A contract was recorded for steam heating apparatus, radiators, boilers, piping, etc. on a five-storey and basement class C brick building, with J. E. O'Mara.",
+   "description": "J. E. O'Mara contracted for steam heating apparatus on a five-storey and basement class C brick building, at $1,690.",
    "extra": {
     "contractors": [
      "J. E. O'Mara"
@@ -3464,12 +3464,13 @@
     "basement": true,
     "material": "brick",
     "class": "C",
-    "contract_usd": "$1,690",
+    "contract_usd": 1690,
     "lot_as_recorded": "50x85",
     "offset_ft": "198",
     "cross_street_as_printed": "Sixth street",
     "record_date": "1911-02-04",
-    "street_as_printed": "Mission street"
+    "street_as_printed": "Mission street",
+    "reread_from_page_image": true
    },
    "citation": {
     "label": "The San Francisco Call, 4 February 1911, p. 21",
@@ -3485,11 +3486,17 @@
    "confidence": "high",
    "note": "20 Jan entry for same owner gives 155 SW of Sixth.",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-09-28",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py --batch could not measure it: MISSION and SIXTH do not meet in EAS (a street renamed or gone since 1911, a misread name, or a direction the street does not run).",
+    "status": "resolved",
+    "apn": "3703081",
+    "path": "/san-francisco/south-of-market/mission-street/1018/",
+    "eas_address": "1018 MISSION ST",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): NW line of Mission, 155 SW of 6th, lot SW 50 by NW 85. Placed by lot geometry (pre1909 engine): tier same-lot, 100% of the described lot inside parcel 3703081; assessor year built 1911.",
+    "checked_on": "2026-12-04",
     "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "864"
    }
   },
   {
@@ -6945,9 +6952,9 @@
    "date": "1911-02-25",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "S line of Market street, 50 W of Sixth street, 25x85",
+   "address_as_written": "S line of Market, 50 W of 6th, lot W 25 by S 85",
    "street_name": "MARKET",
-   "description": "A contract was recorded for iron and steel work, excavating, wrecking, concrete, granite, sidewalk doors, terra cotta, hardware, carpenter, etc. on a two-storey class A building, with Western Iron works, Continental fireproofing company.",
+   "description": "Western iron works and Continental fireproofing company contracted for iron and steel work, excavating, wrecking, concrete, granite and terra cotta on a two-storey class A building, at $15,100.",
    "extra": {
     "contractors": [
      "Western Iron works",
@@ -6957,12 +6964,13 @@
     "scope": "new",
     "storeys": 2,
     "class": "A",
-    "contract_usd": "$15,100",
+    "contract_usd": 15100,
     "lot_as_recorded": "25x85",
     "offset_ft": "50",
     "cross_street_as_printed": "Sixth street",
     "record_date": "1911-02-25",
-    "street_as_printed": "Market street"
+    "street_as_printed": "Market street",
+    "reread_from_page_image": true
    },
    "citation": {
     "label": "The San Francisco Call, 25 February 1911, p. 15",
@@ -6977,11 +6985,17 @@
    },
    "confidence": "high",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-09-28",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py --batch could not measure it: MARKET and SIXTH do not meet in EAS (a street renamed or gone since 1911, a misread name, or a direction the street does not run).",
+    "status": "resolved",
+    "apn": "3703078",
+    "path": "/san-francisco/south-of-market/market-street/1007/",
+    "eas_address": "1007 MARKET ST",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): S line of Market, 50 W of 6th, lot W 25 by S 85. Placed by lot geometry (pre1909 engine): tier same-lot, 93% of the described lot inside parcel 3703078; assessor year built 1911.",
+    "checked_on": "2026-12-04",
     "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "864"
    }
   },
   {
