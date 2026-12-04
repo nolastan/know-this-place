@@ -10,7 +10,7 @@
 >   1994 – 2005): 15,638 pages, 8,545 findings, 6,400 resolved, 6,036 published;
 >   and SF Planning's posted minutes of January 2018 – November 2023 (221
 >   meetings, 861 findings, 466 published), and its archived HTML minutes of
->   2006 – 2014 (311 meetings, 1,128 findings, 574 published). **Everything
+>   2006 – 2014 (309 meetings, 1,122 findings, 640 published). **Everything
 >   that can be had is read** except 2015 – 2017, which no archive found so
 >   far holds; SF Planning posts no minutes from 2024. Volumes 46–58 (1999 – 2005) were read
 >   by Meta Muse, an external reader, and converted here; its claim on 54–58
@@ -540,9 +540,14 @@
   but old case numbers carry suffix letters (2009.0798C: C conditional use,
   D discretionary review, X section 309, B office allocation, Q condominium
   conversion). Same pipeline, `/mnt/project-files/cpc-minutes-2006/`
-  (`html2txt.py` first). **1,128 findings, 1,071 resolved, 574 published on
-  499 pages, 495 held for a page, 2 declined as already on their pages from
-  newspapers, 57 unresolved.** Recorded actions are cut of commissioners'
+  (`html2txt.py` first). **1,122 findings, 640 published on 541 pages (43
+  of them seeded where a held decision met a second fact), 424 held for a
+  page, 2 declined as already on their pages from newspapers, 56
+  unresolved.** Two archive pages, labelled 4 May and 7 September 2006,
+  carry the minutes of 23 March and 7 December 2006 and were set aside;
+  check a meeting page's own heading date against its label. Where the
+  AYES line ran into the next item the vote is left out of the
+  description. Recorded actions are cut of commissioners'
   names; a business named for a person (a dentist's practice) is described
   by its use instead.
 - **Verified:** **2026-12-04** (January 2018 – November 2023, from SF
