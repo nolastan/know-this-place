@@ -10,9 +10,11 @@
 >   1994 – 2005): 15,638 pages, 8,545 findings, 6,400 resolved, 6,036 published;
 >   and SF Planning's posted minutes of January 2018 – November 2023 (221
 >   meetings, 861 findings, 466 published), and its archived HTML minutes of
->   2006 – 2014 (309 meetings, 1,122 findings, 640 published). **Everything
->   that can be had is read** except 2015 – 2017, which no archive found so
->   far holds; SF Planning posts no minutes from 2024. Volumes 46–58 (1999 – 2005) were read
+>   2006 – 2014 (309 meetings, 1,122 findings, 640 published), and the
+>   2015 – 2017 minutes on its archived sfgov.org site (123 meetings, 420
+>   findings, 221 published). **Everything that can be had is read**,
+>   January 2006 – November 2023 without a gap but 21 April 2016 (an empty
+>   archive page); SF Planning posts no minutes from 2024. Volumes 46–58 (1999 – 2005) were read
 >   by Meta Muse, an external reader, and converted here; its claim on 54–58
 >   lifted when it finished on 2026-11-09. July–December 1975 is in no
 >   volume, nor is the regular meeting of 16 March 1978; volume 37
@@ -528,6 +530,22 @@
   findings, 153 on pages). Size by text pages: volume 40 was 199 text pages
   (486,000 characters) and one nightly run for a single reader with time to
   spare; a later volume of up to about 400 text pages should also fit.
+- **Verified:** **2026-12-04** (January 2015 – December 2017, from SF
+  Planning's archived sfgov.org site: the minutes are listed under
+  `sfgov.org/sfplanningarchive/meetings/17?page=N`, each at
+  `/sfplanningarchive/meeting/planning-commission-<month>-<day>-<year>-minutes`,
+  served as an HTML page or straight as a PDF; a `-0` suffix is a second
+  page for the date, usually a joint meeting, left out). The same site holds
+  2018 (already read from cpcpackets) and the Historic Preservation
+  Commission's minutes (`meetings/18`). PDF minutes print `ACTION` without a
+  colon; `norm.py` adds it. Scripts `/mnt/project-files/cpc-minutes-2015/`
+  (`fetch.py`, `norm.py`, then the 2006 pipeline). **420 findings, 406
+  resolved, 221 published on 214 pages (24 seeded where a held decision met
+  a second fact), 184 held, 1 declined (The Semaphore already has the Moxy
+  hotel's denial at 1196 Columbus), 14 unresolved.** 1631 Oak and 1433 Bush
+  were not seeded: their other fact is a 1920s garage permit for the
+  building the approved project replaced. A business named for a person (an
+  acupuncturist, an insurance agent) is described by its use.
 - **Verified:** **2026-12-04** (January 2006 – December 2014, from the
   old sf-planning.org site as SF Planning keeps it in its meeting archive:
   `default.sfplanning.org/meetingarchive/planning_dept/sf-planning.org/index.aspx-page=1000.html`

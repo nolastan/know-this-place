@@ -1,0 +1,90 @@
+{
+  "address": "816 Scott Street, San Francisco, CA 94117",
+  "path": "/san-francisco/western-addition/scott-street/814/unit-816/",
+  "apn": "0777075",
+  "block": "0777",
+  "lot": "075",
+  "parcel": {
+    "building_area_sqft": 1423,
+    "rooms": 6,
+    "bedrooms": 3,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1050000,
+    "assessed_improvement_value": 1050000,
+    "last_sale_date": "2021-06-08"
+  },
+  "permits": [
+    {
+      "number": "202402206153",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-02-20",
+      "status_date": "2024-05-29",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "revision to bpa# 202306150230: 2nd floor only - minor reconfiguration of (3) interior doors in non-load bearing partitions - (1) closet, (2) bedroom.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202306150230",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-06-15",
+      "status_date": "2024-05-29",
+      "estimated_cost": 10000,
+      "revised_cost": 68000,
+      "description": "2/f: interior reconfiguration at primary bathroom & bath 2, removal of existing wall and addition of new wall at bedroom 3 closet.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202205124128",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2022-05-12",
+      "status_date": "2024-11-22",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "1st fl - no work; 2nd fl - no work; roof deck - removal (e) metal tube railings; addition of (n) 1/2\" thick clear glass guardrails, addition of (n) siding at (e) roof; (n) outdoor lighting on walls and planters",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202105180540",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2021-05-18",
+      "status_date": "2021-06-02",
+      "estimated_cost": 5000,
+      "revised_cost": 1,
+      "description": "to obtain final inspection for work approved under permit 201806071320. all work is completed (replace kitchen island,replace shower tiles, replace in kind).",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201806071320",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2018-06-07",
+      "status_date": "2018-06-07",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "replace e kitchen island in kind, replace shower tiles, floor tiles.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0777075&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0777&street_number=816",
+      "retrieved": "2026-12-04"
+    }
+  ]
+}

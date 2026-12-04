@@ -1,0 +1,125 @@
+{
+  "address": "855 Stevenson Street, San Francisco, CA 94103",
+  "path": "/san-francisco/south-of-market/stevenson-street/855/",
+  "apn": "3508055",
+  "block": "3508",
+  "lot": "055",
+  "eas_baseid": "486468",
+  "coordinates": {
+    "lat": 37.776173,
+    "lng": -122.416795
+  },
+  "parcel": {
+    "lot_area_sqft": 8050,
+    "use": "Miscellaneous/Mixed-Use",
+    "property_class": "Vacant Lot",
+    "construction_type_code": "NA",
+    "zoning": "C3G",
+    "supervisor_district": 6,
+    "assessor_neighborhood": "South of Market",
+    "analysis_neighborhood": "South of Market",
+    "property_location_raw": "0000 0855 STEVENSON           ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 768700,
+    "assessed_improvement_value": 6369805,
+    "last_sale_date": "2011-03-11"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201603182440",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2016-03-18",
+      "status_date": "2017-06-27",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "an elevated walkway (skybridge) connecting 875 stevenson st, 875 stevenson st and 1355 market street at the 9th fl of both building. (spans across 855 stevenson) this is an easement for pa #201507212018. maher ordinance is not required.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201602169584",
+      "type": "sign - erect",
+      "status": "issued",
+      "filed": "2016-02-16",
+      "status_date": "2016-10-11",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "install a ground, non electric double faced sign. (new private st)maher na",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "M480067",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2014-04-15",
+      "status_date": "2014-04-15",
+      "revised_cost": 267,
+      "description": "new private street address to block 3508, lot 055 as 855 stevenson st.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=STEVENSON&street_type=ST&address_number=855",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3508055&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3508&lot=055",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3508055",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-hpc-minutes-2015-07-15",
+      "name": "San Francisco Historic Preservation Commission, minutes of the meeting of 15 July 2015",
+      "label": "San Francisco Historic Preservation Commission minutes, SF Planning",
+      "query": "https://sfgov.org/sfplanningarchive/meeting/historic-preservation-commission-july-15-2015-minutes",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-planning-commission-minutes-2015-08-06",
+      "name": "San Francisco Planning Commission, minutes of the meeting of 6 August 2015",
+      "label": "San Francisco Planning Commission minutes, SF Planning",
+      "query": "https://sfgov.org/sfplanningarchive/meeting/planning-commission-august-6-2015-minutes",
+      "retrieved": "2026-12-04"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2015-07-15",
+      "kind": "planning decision",
+      "description": "The Historic Preservation Commission approved, 6-0, a major permit to alter for the construction of a new sky-bridge, connecting two existing buildings at 1355 Market Street (Assessor’s 3508, Lot 1) and 875 Stevenson Street (Assessor’s 3508, Lot 039).",
+      "source": "sf-hpc-minutes-2015-07-15"
+    },
+    {
+      "date": "2015-08-06",
+      "kind": "planning decision",
+      "description": "The Planning Commission approved, 5-0, a downtown project authorization for the construction of a new sky-bridge connecting two existing buildings at 1355 Market Street (Lot 001, Block 3508) and 875 Stevenson Street (Lot 039, Block 3508).",
+      "source": "sf-planning-commission-minutes-2015-08-06"
+    }
+  ]
+}
