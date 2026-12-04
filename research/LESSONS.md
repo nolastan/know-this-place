@@ -2850,6 +2850,14 @@ procedure is in [RUNBOOK.md](RUNBOOK.md).
   a pre-fire contract in the burned district by geometry. Place it only by
   name, on a building a source says survived (the Sentinel Building's steel
   frame did).*
+- **A source retired for one column can be worth a run for another.** The
+  Edwards Abstract was struck off in August 2026 after a sample of its deeds:
+  metes and bounds, private parties, unusable OCR. All true, and the same
+  sheet prints every building contract filed that day, about 110 a month, in
+  months the newspapers printed none. *Before retiring a serial, list every
+  heading it prints, not only the one the sample landed on; and when the OCR
+  cannot be read, use it only to find where to cut the page image.*
+  ([sources/edwards-abstract.md](sources/edwards-abstract.md))
 - **A batch filed "years not mapped" is not a batch you have ruled out.** The
   1913 read concluded that January, March to mid-July and most of December 1913
   "are in no batch on the bulk route… all 79 `curiv_` batch listings were
@@ -3754,4 +3762,10 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   of a year another trade weekly covers, print each target page's entries
   within a month of the contract and read them, not only `--overlap`'s
   scores.* (2026-12-03)
-
+  *When a contract column's OCR has lost the location, the page image usually
+  has not.* Cropping each unresolved row from the Library of Congress page
+  image and reading it recovered a measurable location for about 70% of
+  1,723 rows of the 1906–1913 *Call*, and the lot engine then placed about a
+  third of those on one parcel. One in five of the placed rows was already
+  on the page from a trade paper: read the page before publishing.
+  (2026-12-04, loc-newspapers)

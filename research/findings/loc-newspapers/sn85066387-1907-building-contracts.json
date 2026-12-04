@@ -2277,7 +2277,7 @@
       "date": "1907-01-08",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "S (?) line of Jackson St, 87:6 (?) E (?) of Larkin St",
+      "address_as_written": "S line of Jackson, 87:6 E of Larkin",
       "street_name": "JACKSON",
       "street_type": "ST",
       "description": "N. A. Torbeek contracted to put up a two-storey frame building.",
@@ -2298,7 +2298,11 @@
         "cross_street_name": "LARKIN",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-01-08"
+        "record_date": "1907-01-08",
+        "reread_from_page_image": true,
+        "placed_apn": "0186020",
+        "reading_note": "two-storey frame; N. A. Turbeck",
+        "contract_usd": 5700
       },
       "citation": {
         "label": "The San Francisco Call, 8 January 1907, p. 7",
@@ -2314,9 +2318,8 @@
       "confidence": "low",
       "resolution": {
         "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "checked_on": "2026-12-04",
+        "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): S line of Jackson, 87:6 E of Larkin starts inside parcel 0186020 (no lot size was printed, so only the start of the frontage is placed); the roll gives year built 1908. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
       }
     },
     {
@@ -4366,7 +4369,7 @@
       "date": "1907-01-16",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "S line of Howard St, 200 ? (?) of 6th St",
+      "address_as_written": "SE line of Howard, 200 NE of 6th",
       "street_name": "HOWARD",
       "street_type": "ST",
       "description": "J. Fitzpatrick contracted for plumbing, sewering and gas fitting on a three-storey frame building, at $1,525.",
@@ -4389,7 +4392,8 @@
         "cross_street_name": "06TH",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-01-16"
+        "record_date": "1907-01-16",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 16 January 1907, p. 15",
@@ -4404,10 +4408,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "3732130",
+        "path": "/san-francisco/south-of-market/howard-street/973/",
+        "eas_address": "973 HOWARD ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): SE line of Howard, 200 NE of 6th. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 3732130; assessor year built 1909.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "declined",
+        "note": "The page already carries this contract, with the same contractor and price, from the Daily Pacific Builder."
       }
     },
     {
@@ -4471,10 +4482,10 @@
       "date": "1907-01-16",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "051 (?) Dolores St",
+      "address_as_written": "951 Dolores Street",
       "street_name": "DOLORES",
       "street_type": "ST",
-      "description": "James Madden contracted for plastering on a building.",
+      "description": "James Madden contracted for plastering, at $1,035.",
       "extra": {
         "contractors": [
           "James Madden"
@@ -4486,7 +4497,9 @@
         "use": "building",
         "street_number_as_printed": "051",
         "scope": "new",
-        "record_date": "1907-01-16"
+        "record_date": "1907-01-16",
+        "reread_from_page_image": true,
+        "contract_usd": 1035
       },
       "citation": {
         "label": "The San Francisco Call, 16 January 1907, p. 15",
@@ -4501,10 +4514,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record gives no cross street to measure from."
+        "status": "resolved",
+        "apn": "3631024",
+        "path": "/san-francisco/mission/dolores-street/951/",
+        "eas_address": "951 DOLORES ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable). The notice prints the street number, 951 Dolores Street, which is this page's address; assessor year built 1900.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "867"
       }
     },
     {
@@ -7434,7 +7454,7 @@
       "date": "1907-01-25",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "W line of Waverly Pl, 36:6 (?) N of Clay St, irregular lot",
+      "address_as_written": "W line of Waverly Place, 36:8 N of Clay, an irregular lot",
       "street_name": "WAVERLY",
       "street_type": "PL",
       "description": "Kehrlein-Swinerton Construction Company contracted to put up a four-storey and basement brick building, at $25,350.",
@@ -7459,7 +7479,8 @@
         "cross_street_name": "CLAY",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-01-25"
+        "record_date": "1907-01-25",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 25 January 1907, p. 12",
@@ -7474,10 +7495,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "0210036",
+        "path": "/san-francisco/north-beach/waverly-place/109/",
+        "eas_address": "109 WAVERLY PL",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): W line of Waverly Place, 36:8 N of Clay, an irregular lot. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 0210036; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "declined",
+        "note": "The page already carries this contract, with the same contractor and price, from the Daily Pacific Builder."
       }
     },
     {
@@ -18597,7 +18625,7 @@
       "date": "1907-03-02",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "NE (?) corner of Bush St and Stockton St",
+      "address_as_written": "NE corner of Bush and Stockton",
       "street_name": "BUSH",
       "street_type": "ST",
       "description": "John G. Murphy contracted for plumbing on the Hotel Andrea, at $18,606.",
@@ -18616,7 +18644,8 @@
         "cross_street_type": "ST",
         "building_name": "Hotel Andrea",
         "scope": "new",
-        "record_date": "1907-03-02"
+        "record_date": "1907-03-02",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 2 March 1907, p. 13",
@@ -18631,10 +18660,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record names a corner but not which of its four (or the print is illegible), and gives no lot, so nothing places it."
+        "status": "resolved",
+        "apn": "0271015",
+        "path": "/san-francisco/financial-district/bush-street/586/",
+        "eas_address": "586 BUSH ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): NE corner of Bush and Stockton. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 0271015; assessor year built 1908.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "declined",
+        "note": "The page already carries this contract, with the same contractor and price, from the Daily Pacific Builder."
       }
     },
     {
@@ -19902,7 +19938,7 @@
       "date": "1907-03-05",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "N line of Post St, 69:10 (?) W of Grant Ave, irregular lot",
+      "address_as_written": "N line of Post, 68:10½ W of Grant, an irregular lot",
       "street_name": "POST",
       "street_type": "ST",
       "description": "M. F. Gale contracted for brick, terra cotta and stone work on a five-storey and basement brick building, at $15,470.",
@@ -19927,7 +19963,8 @@
         "cross_street_name": "GRANT",
         "cross_street_type": "AVE",
         "scope": "new",
-        "record_date": "1907-03-05"
+        "record_date": "1907-03-05",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 5 March 1907, p. 11",
@@ -19942,10 +19979,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "0294007",
+        "path": "/san-francisco/financial-district/post-street/220/",
+        "eas_address": "220 POST ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): N line of Post, 68:10½ W of Grant, an irregular lot. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 0294007; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "declined",
+        "note": "The page already carries this contract, with the same contractor and price, from the Daily Pacific Builder."
       }
     },
     {
@@ -19953,7 +19997,7 @@
       "date": "1907-03-05",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "S line of Jackson St, 78:10 (?) E of Stockton St, irregular lot",
+      "address_as_written": "S line of Jackson, 78:10 E of Stockton, an irregular lot",
       "street_name": "JACKSON",
       "street_type": "ST",
       "description": "C. M. Lindsay contracted for carpentry on a three-storey and basement brick building, at $14,000.",
@@ -19978,7 +20022,8 @@
         "cross_street_name": "STOCKTON",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-03-05"
+        "record_date": "1907-03-05",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 5 March 1907, p. 11",
@@ -19993,10 +20038,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "0193025",
+        "path": "/san-francisco/chinatown/jackson-street/759/",
+        "eas_address": "759 JACKSON ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): S line of Jackson, 78:10 E of Stockton, an irregular lot. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 0193025; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "declined",
+        "note": "The page already carries this contract, with the same contractor and price, from the Daily Pacific Builder."
       }
     },
     {
@@ -23728,7 +23780,7 @@
       "date": "1907-03-15",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "NE (?) corner of 19th St and San Carlos St, lot ? 30 by 65",
+      "address_as_written": "NE corner of 19th and San Carlos, lot E 30 by S 85",
       "street_name": "19TH",
       "street_type": "ST",
       "description": "A builder contracted to put up a three-storey frame building, at $12,480.",
@@ -23748,7 +23800,8 @@
         "cross_street_name": "SAN CARLOS",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-03-15"
+        "record_date": "1907-03-15",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 15 March 1907, p. 13",
@@ -23763,10 +23816,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record names a corner but not which of its four (or the print is illegible), and gives no lot, so nothing places it."
+        "status": "resolved",
+        "apn": "3589021",
+        "path": "/san-francisco/mission/19th-street/3422/",
+        "eas_address": "3422 19TH ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): NE corner of 19th and San Carlos, lot E 30 by S 85. Placed by lot geometry (pre1909 engine): tier same-lot, 100% of the described lot inside parcel 3589021; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "declined",
+        "note": "The page already carries this contract from the Daily Pacific Builder."
       }
     },
     {
@@ -24781,7 +24841,7 @@
       "date": "1907-03-19",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "W line of Kearny St, 6? (?) N of Sutter St, irregular lot",
+      "address_as_written": "W line of Kearny, 61:6 N of Sutter, an irregular lot",
       "street_name": "KEARNY",
       "street_type": "ST",
       "description": "A builder contracted to put up a three-storey frame building, at $15,820.",
@@ -24806,7 +24866,8 @@
         "cross_street_name": "SUTTER",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-03-19"
+        "record_date": "1907-03-19",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 19 March 1907, p. 15",
@@ -24821,10 +24882,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "0287006",
+        "path": "/san-francisco/union-square/kearny-street/215/",
+        "eas_address": "215 KEARNY ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): W line of Kearny, 61:6 N of Sutter, an irregular lot. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 0287006; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "declined",
+        "note": "The page already carries this contract, with the same contractor and price, from the Daily Pacific Builder."
       }
     },
     {
@@ -27289,7 +27357,7 @@
       "date": "1907-03-26",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "W line of Waverly Pl, 75:7 (?) S of Clay St, irregular lot",
+      "address_as_written": "W line of Waverly Place, 75:7½ S of Clay, an irregular lot",
       "street_name": "WAVERLY",
       "street_type": "PL",
       "description": "A builder contracted for all work except plumbing, gas fitting and electric work on a four-storey and basement brick building, at $2,400.",
@@ -27316,7 +27384,8 @@
         "cross_street_name": "CLAY",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-03-26"
+        "record_date": "1907-03-26",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 26 March 1907, p. 13",
@@ -27331,10 +27400,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "0225023",
+        "path": "/san-francisco/chinatown/waverly-place/41/",
+        "eas_address": "41 WAVERLY PL",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): W line of Waverly Place, 75:7½ S of Clay, an irregular lot. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 0225023; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "declined",
+        "note": "The page already carries this contract from the Daily Pacific Builder."
       }
     },
     {
@@ -27502,7 +27578,7 @@
       "date": "1907-03-27",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "NE line of Morton St, 131:10 SW of New Montgomery St, irregular lot",
+      "address_as_written": "SE line of Mission, 131:10 SW of New Montgomery, an irregular lot",
       "street_name": "MORTON",
       "street_type": "ST",
       "description": "Charles H. Hock, Frank J. Klimm, Otto Schrader and F. L. Hansen contracted for brick, terra cotta, granite and cement work on a five-storey and basement brick building.",
@@ -27532,7 +27608,8 @@
         "cross_street_name": "NEW MONTGOMERY",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-03-27"
+        "record_date": "1907-03-27",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 27 March 1907, p. 10",
@@ -27547,10 +27624,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "research/tools/corner.py: MORTON ST and NEW MONTGOMERY ST do not meet in EAS"
+        "status": "resolved",
+        "apn": "3722069",
+        "path": "/san-francisco/east-cut/mission-street/647/",
+        "eas_address": "647 MISSION ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): SE line of Mission, 131:10 SW of New Montgomery, an irregular lot. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 3722069; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "declined",
+        "note": "The page already carries these contracts from the Daily Pacific Builder."
       }
     },
     {
@@ -29843,7 +29927,7 @@
       "date": "1907-03-31",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "N line of Turk St, 112:6 (?) W of Taylor St",
+      "address_as_written": "N line of Turk, 112:6 W of Taylor",
       "street_name": "TURK",
       "street_type": "ST",
       "description": "Seaton & Rourke contracted for brick work on a six-storey brick building, at $14,850.",
@@ -29865,7 +29949,8 @@
         "cross_street_name": "TAYLOR",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-03-31"
+        "record_date": "1907-03-31",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 31 March 1907, p. 59",
@@ -29880,10 +29965,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "0339005",
+        "path": "/san-francisco/tenderloin/turk-street/124/",
+        "eas_address": "124 TURK ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): N line of Turk, 112:6 W of Taylor. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 0339005; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "declined",
+        "note": "The page already carries this contract, with the same contractor and price, from the Daily Pacific Builder."
       }
     },
     {
@@ -35382,7 +35474,7 @@
       "date": "1907-04-12",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "S line of Clay St, 162 (?) E of Maple St",
+      "address_as_written": "S line of Clay, 162 E of Maple",
       "street_name": "CLAY",
       "street_type": "ST",
       "description": "Leopold F. Sterneman contracted to put up a two-storey frame building.",
@@ -35405,7 +35497,8 @@
         "cross_street_name": "MAPLE",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-04-12"
+        "record_date": "1907-04-12",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 12 April 1907, p. 15",
@@ -35420,10 +35513,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "1012031",
+        "path": "/san-francisco/presidio-heights/clay-street/3755/",
+        "eas_address": "3755 CLAY ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): S line of Clay, 162 E of Maple. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 1012031; assessor year built 1908.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "declined",
+        "note": "The page already carries this contract, with the same contractor and price, from the Daily Pacific Builder."
       }
     },
     {
@@ -36325,7 +36425,7 @@
       "date": "1907-04-14",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "location illegible",
+      "address_as_written": "E line of Kearny, 46:6 S of Bush, an irregular lot",
       "description": "Mangrum & Otter, Floodberg & McCaffery and Andrew & Wilde Company contracted to put up a six-storey brick building.",
       "extra": {
         "contractors": [
@@ -36342,7 +36442,8 @@
         "storeys": 6,
         "material": "brick",
         "scope": "new",
-        "record_date": "1907-04-14"
+        "record_date": "1907-04-14",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 14 April 1907, p. 51",
@@ -36357,10 +36458,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's street is illegible or not printed."
+        "status": "resolved",
+        "apn": "0288025",
+        "path": "/san-francisco/union-square/kearny-street/246/",
+        "eas_address": "246 KEARNY ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): E line of Kearny, 46:6 S of Bush, an irregular lot. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 0288025; assessor year built 1908.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "declined",
+        "note": "The page already carries these contracts from the Daily Pacific Builder."
       }
     },
     {
@@ -38532,7 +38640,7 @@
       "date": "1907-04-20",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "1035 Geary St",
+      "address_as_written": "1035 Geary Street",
       "street_number": "1035",
       "street_name": "GEARY",
       "street_type": "ST",
@@ -38553,7 +38661,8 @@
         "street_number_as_printed": "1035",
         "owner_firm": "Schroth Company",
         "scope": "new",
-        "record_date": "1907-04-20"
+        "record_date": "1907-04-20",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 20 April 1907, p. 11",
@@ -38568,10 +38677,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "EAS exact match on 1035 GEARY ST → parcel 0715010A; sf-parcels has blklot 0715010A active, 1029–1035 GEARY; the 2025 roll records it as multi-family residential, built 1907. EAS puts 1029, 1031, 1033, 1035 GEARY ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 1029.",
-        "note": "Dated 1907-04-20, before the 1909 renumbering, and the record gives no cross street, block face or lot dimension to check the number against. EAS holds 1035 GEARY today, but a pre-1909 number is not today's number until a cross-street check says so — see 'The renumbering traps' in research/RUNBOOK.md. Resolve it by hand if the source supplies the check material. The assessor dates the building on the parcel it would have resolved to (0715010A) to 1907, 0 year(s) from the 1907 recorded here — close enough that the modern number probably does carry this building, which is the check that would settle it."
+        "status": "resolved",
+        "apn": "0715010A",
+        "path": "/san-francisco/tenderloin/geary-street/1029/",
+        "eas_address": "1029 GEARY ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable). The notice prints the street number, 1035 Geary Street, which is this page's address.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "declined",
+        "note": "The page already carries this contract, with the same contractor and price, from the Daily Pacific Builder."
       }
     },
     {
@@ -39591,7 +39707,7 @@
       "date": "1907-04-23",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "S line of Chestnut St, 86:6 (?) E of Stockton St",
+      "address_as_written": "S line of Chestnut, 86:6 E of Stockton",
       "street_name": "CHESTNUT",
       "street_type": "ST",
       "description": "A builder contracted to put up three-storey and basement frame flats.",
@@ -39616,7 +39732,8 @@
         "cross_street_name": "STOCKTON",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-04-23"
+        "record_date": "1907-04-23",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 23 April 1907, p. 4",
@@ -39631,10 +39748,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "0062023",
+        "path": "/san-francisco/north-beach/chestnut-street/367/",
+        "eas_address": "367 CHESTNUT ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): S line of Chestnut, 86:6 E of Stockton. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 0062023; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "declined",
+        "note": "The page already carries this contract, with the same contractor, from the Daily Pacific Builder."
       }
     },
     {
@@ -43115,7 +43239,7 @@
       "date": "1907-05-02",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "W line of Larkin St, 6:3 (?) N of Filbert St",
+      "address_as_written": "W line of Larkin, 66:3¾ N of Filbert",
       "street_name": "LARKIN",
       "street_type": "ST",
       "description": "A. E. Ritchey contracted for all work, at cost plus $800 on a frame building.",
@@ -43135,7 +43259,10 @@
         "cross_street_name": "FILBERT",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-05-02"
+        "record_date": "1907-05-02",
+        "reread_from_page_image": true,
+        "placed_apn": "0524056",
+        "reading_note": "frame building at cost plus $800; A. E. Ritchey"
       },
       "citation": {
         "label": "The San Francisco Call, 2 May 1907, p. 15",
@@ -43150,10 +43277,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "0524056",
+        "path": "/san-francisco/russian-hill/larkin-street/2417/",
+        "eas_address": "2417 LARKIN ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): W line of Larkin, 66:3¾ N of Filbert starts inside parcel 0524056 (no lot size was printed, so only the start of the frontage is placed); the roll gives year built 1907. The page was seeded once the parcel held two facts.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "868"
       }
     },
     {
@@ -46186,10 +46320,10 @@
       "date": "1907-05-16",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "S line of Geary St, 107:6 (?) W of Polk St",
+      "address_as_written": "S line of Geary, 107:6 W of Polk",
       "street_name": "GEARY",
       "street_type": "ST",
-      "description": "Otis Elevator Company contracted for a freight and passenger elevator on a building for the Schroth Company.",
+      "description": "Otis Elevator Company contracted for a freight and passenger elevator in a building for the Schroth Company, at $5,400.",
       "extra": {
         "contractors": [
           "Otis Elevator Company"
@@ -46206,7 +46340,9 @@
         "cross_street_type": "ST",
         "owner_firm": "Schroth Company",
         "scope": "new",
-        "record_date": "1907-05-16"
+        "record_date": "1907-05-16",
+        "reread_from_page_image": true,
+        "contract_usd": 5400
       },
       "citation": {
         "label": "The San Francisco Call, 16 May 1907, p. 15",
@@ -46221,10 +46357,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "0715010A",
+        "path": "/san-francisco/tenderloin/geary-street/1029/",
+        "eas_address": "1029 GEARY ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): S line of Geary, 107:6 W of Polk. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 0715010A; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -53020,10 +53163,10 @@
       "date": "1907-06-13",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "E line of York St, 5? (?) N of 24th St",
+      "address_as_written": "E line of York, 59 N of 24th",
       "street_name": "YORK",
       "street_type": "ST",
-      "description": "Ploeger & De Kort contracted to put up a two-storey frame building, at $7,030.",
+      "description": "Ploeger & De Kort contracted to put up a two-storey frame building, at $7,050.",
       "extra": {
         "contractors": [
           "Ploeger & De Kort"
@@ -53035,14 +53178,15 @@
         "storeys": 2,
         "material": "frame",
         "use": "building",
-        "contract_usd": 7030,
+        "contract_usd": 7050,
         "side": "E",
         "offset_as_printed": "5?",
         "direction": "N",
         "cross_street_name": "24TH",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-06-13"
+        "record_date": "1907-06-13",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 13 June 1907, p. 15",
@@ -53057,10 +53201,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "4210020",
+        "path": "/san-francisco/mission/24th-street/2790/",
+        "eas_address": "2790 24TH ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): E line of York, 59 N of 24th. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 4210020; assessor year built 1906.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -54333,7 +54484,7 @@
       "date": "1907-06-19",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "W line of Kearny St, 92 N of Broad St, lot 17 by 80",
+      "address_as_written": "W line of Kearny, 92 N of Broadway, lot 17 by 80",
       "street_name": "KEARNY",
       "street_type": "ST",
       "description": "F. Varela contracted for all work except painting and plumbing on a three-storey and basement frame building, at $2,600.",
@@ -54359,7 +54510,8 @@
         "cross_street_name": "BROAD",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-06-19"
+        "record_date": "1907-06-19",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 19 June 1907, p. 13",
@@ -54374,10 +54526,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "research/tools/corner.py: KEARNY ST and BROAD ST do not meet in EAS"
+        "status": "resolved",
+        "apn": "0145006",
+        "path": "/san-francisco/north-beach/kearny-street/1123/",
+        "eas_address": "1123 KEARNY ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): W line of Kearny, 92 N of Broadway, lot 17 by 80. Placed by lot geometry (pre1909 engine): tier same-lot, 86% of the described lot inside parcel 0145006; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -54846,10 +55005,10 @@
       "date": "1907-06-20",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "N line of 20th St, 265 (?) W of Guerrero St",
+      "address_as_written": "N line of 20th, 255 W of Guerrero, lot W 25 by N 114",
       "street_name": "20TH",
       "street_type": "ST",
-      "description": "A builder contracted for all work except fences on a cottage.",
+      "description": "W. B. Taylor contracted for all work except fences on a cottage, at $2,500.",
       "extra": {
         "contractors": [
           "a builder"
@@ -54868,7 +55027,9 @@
         "cross_street_name": "GUERRERO",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-06-20"
+        "record_date": "1907-06-20",
+        "reread_from_page_image": true,
+        "contract_usd": 2500
       },
       "citation": {
         "label": "The San Francisco Call, 20 June 1907, p. 15",
@@ -54883,10 +55044,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "3598015",
+        "path": "/san-francisco/mission/20th-street/3746/",
+        "eas_address": "3746 20TH ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): N line of 20th, 255 W of Guerrero, lot W 25 by N 114. Placed by lot geometry (pre1909 engine): tier same-lot, 100% of the described lot inside parcel 3598015; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -55038,10 +55206,10 @@
       "date": "1907-06-21",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "N line of Frederick St, 82:6 (?) W of Stanyan St, irregular lot",
+      "address_as_written": "N line of Frederick, 32:6 W of Stanyan, an irregular lot",
       "street_name": "FREDERICK",
       "street_type": "ST",
-      "description": "John G. Sutton Company contracted for plumbing and gas fitting on a four-storey and basement building.",
+      "description": "John G. Sutton Company contracted for plumbing and gas fitting on a four-storey and basement building, at $13,419.",
       "extra": {
         "contractors": [
           "John G. Sutton Company"
@@ -55060,7 +55228,9 @@
         "cross_street_name": "STANYAN",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-06-21"
+        "record_date": "1907-06-21",
+        "reread_from_page_image": true,
+        "contract_usd": 13419
       },
       "citation": {
         "label": "The San Francisco Call, 21 June 1907, p. 15",
@@ -55075,10 +55245,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "1263006",
+        "path": "/san-francisco/inner-sunset/frederick-street/510/",
+        "eas_address": "510 FREDERICK ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): N line of Frederick, 32:6 W of Stanyan, an irregular lot. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 1263006; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -55133,7 +55310,7 @@
       "date": "1907-06-21",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "location illegible",
+      "address_as_written": "N line of Eddy, 85 W of Polk, lot W 52:6 by N 120",
       "description": "J. J. Thirion contracted to put up a four-storey and basement brick building.",
       "extra": {
         "contractors": [
@@ -55147,7 +55324,11 @@
         "basement": true,
         "material": "brick",
         "scope": "new",
-        "record_date": "1907-06-21"
+        "record_date": "1907-06-21",
+        "reread_from_page_image": true,
+        "placed_apn": "0739003",
+        "reading_note": "four-storey and basement brick; J. J. Thirion",
+        "contract_usd": 44000
       },
       "citation": {
         "label": "The San Francisco Call, 21 June 1907, p. 15",
@@ -55163,9 +55344,8 @@
       "confidence": "medium",
       "resolution": {
         "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's street is illegible or not printed."
+        "checked_on": "2026-12-04",
+        "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): N line of Eddy, 85 W of Polk, lot W 52:6 by N 120 covers parcel 0739003, 100% of the record's lot on the parcel and 100% of the parcel under the lot; the roll gives year built 1907. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
       }
     },
     {
@@ -55648,7 +55828,7 @@
       "date": "1907-06-22",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "S line of Vallejo St, 161:6 (?) W of Larkin St",
+      "address_as_written": "S line of Vallejo, 161:6 W of Larkin",
       "street_name": "VALLEJO",
       "street_type": "ST",
       "description": "G. B. Baglietto and G. Treria contracted to put up a three-storey frame building, at $19,200.",
@@ -55672,7 +55852,10 @@
         "cross_street_name": "LARKIN",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-06-22"
+        "record_date": "1907-06-22",
+        "reread_from_page_image": true,
+        "placed_apn": "0572026",
+        "reading_note": "three-storey frame; G. B. Bayliette and G. Trevia"
       },
       "citation": {
         "label": "The San Francisco Call, 22 June 1907, p. 5",
@@ -55688,9 +55871,8 @@
       "confidence": "low",
       "resolution": {
         "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "checked_on": "2026-12-04",
+        "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): S line of Vallejo, 161:6 W of Larkin starts inside parcel 0572026 (no lot size was printed, so only the start of the frontage is placed); the roll gives year built 1908. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
       }
     },
     {
@@ -56879,10 +57061,10 @@
       "date": "1907-06-27",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "E line of Taylor St, lot ? 40 by ?",
+      "address_as_written": "E line of Taylor, 60 S of Greenwich, lot 40 by 68:3",
       "street_name": "TAYLOR",
       "street_type": "ST",
-      "description": "A builder contracted to put up a two-storey and basement building.",
+      "description": "Paul Morsberger contracted to put up a two-storey and basement frame building, at $11,080.",
       "extra": {
         "contractors": [
           "a builder"
@@ -56901,7 +57083,10 @@
         "lot_as_recorded": "? 40 by ?",
         "side": "E",
         "scope": "new",
-        "record_date": "1907-06-27"
+        "record_date": "1907-06-27",
+        "reread_from_page_image": true,
+        "placed_apn": "0091041",
+        "reading_note": "two-storey and basement frame; Paul Morsberger"
       },
       "citation": {
         "label": "The San Francisco Call, 27 June 1907, p. 15",
@@ -56917,9 +57102,8 @@
       "confidence": "low",
       "resolution": {
         "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record gives no cross street to measure from."
+        "checked_on": "2026-12-04",
+        "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): E line of Taylor, 60 S of Greenwich, lot 40 by 68:3 covers parcel 0091041, 97% of the record's lot on the parcel and 97% of the parcel under the lot; the roll gives year built 1907. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
       }
     },
     {
@@ -57067,10 +57251,10 @@
       "date": "1907-06-29",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "W line of Larkin St, 66:3 (?) S of Filbert St",
+      "address_as_written": "W line of Larkin, 66:3 N of Filbert",
       "street_name": "LARKIN",
       "street_type": "ST",
-      "description": "A builder contracted for plumbing and gas fitting on a three-storey frame building of three flats, at $1,290.",
+      "description": "H. J. Perazzi contracted for plumbing and gas fitting on a three-storey frame building of three flats, at $1,299.",
       "extra": {
         "contractors": [
           "a builder"
@@ -57085,7 +57269,7 @@
         "storeys": 3,
         "material": "frame",
         "use": "three flats",
-        "contract_usd": 1290,
+        "contract_usd": 1299,
         "contract_as_printed": "$1,290",
         "side": "W",
         "offset_as_printed": "66:3",
@@ -57093,7 +57277,10 @@
         "cross_street_name": "FILBERT",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-06-29"
+        "record_date": "1907-06-29",
+        "reread_from_page_image": true,
+        "placed_apn": "0524056",
+        "reading_note": "plumbing and gas fitting, three-storey frame three flats; H. J. Perazzi; logged S of Filbert and 1290 were wrong"
       },
       "citation": {
         "label": "The San Francisco Call, 29 June 1907, p. 13",
@@ -57108,10 +57295,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "0524056",
+        "path": "/san-francisco/russian-hill/larkin-street/2417/",
+        "eas_address": "2417 LARKIN ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): W line of Larkin, 66:3 N of Filbert starts inside parcel 0524056 (no lot size was printed, so only the start of the frontage is placed); the roll gives year built 1907. The page was seeded once the parcel held two facts.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "868"
       }
     },
     {
@@ -57699,7 +57893,7 @@
       "date": "1907-07-02",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "a street near Duboce Ave, 165 N of Duboce Ave, lot 77 by 25",
+      "address_as_written": "E line of Stevenson, 185 N of Duboce, lot E 77 by N 25",
       "description": "John E. Beck contracted to put up a two-storey frame building, at $4,400.",
       "extra": {
         "contractors": [
@@ -57720,7 +57914,8 @@
         "cross_street_name": "DUBOCE",
         "cross_street_type": "AVE",
         "scope": "new",
-        "record_date": "1907-07-02"
+        "record_date": "1907-07-02",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 2 July 1907, p. 15",
@@ -57735,10 +57930,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's street is illegible or not printed."
+        "status": "resolved",
+        "apn": "3513045",
+        "path": "/san-francisco/mission/stevenson-street/1363/",
+        "eas_address": "1363 STEVENSON ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): E line of Stevenson, 185 N of Duboce, lot E 77 by N 25. Placed by lot geometry (pre1909 engine): tier same-lot, 95% of the described lot inside parcel 3513045; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -58091,10 +58293,10 @@
       "date": "1907-07-04",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "NE line of 1st St, lot 91:8 by 137:6",
+      "address_as_written": "NE line of 1st, 275 SE of Market, lot SE 91:8 by NE 137:6",
       "street_name": "01ST",
       "street_type": "ST",
-      "description": "A. Curran and Otis Elevator Company contracted to put up a three-storey and basement building.",
+      "description": "A. Curran and Otis Elevator Company contracted for work on a three-storey and basement building, at $5,905.",
       "extra": {
         "contractors": [
           "A. Curran",
@@ -58111,7 +58313,9 @@
         "lot_as_recorded": "91:8 by 137:6",
         "side": "NE",
         "scope": "new",
-        "record_date": "1907-07-04"
+        "record_date": "1907-07-04",
+        "reread_from_page_image": true,
+        "contract_usd": 5905
       },
       "citation": {
         "label": "The San Francisco Call, 4 July 1907, p. 14",
@@ -58126,10 +58330,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record gives no cross street to measure from."
+        "status": "resolved",
+        "apn": "3709019",
+        "path": "/san-francisco/east-cut/fremont-street/30/",
+        "eas_address": "30 FREMONT ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): NE line of 1st, 275 SE of Market, lot SE 91:8 by NE 137:6. Placed by lot geometry (pre1909 engine): tier inside, 98% of the described lot inside parcel 3709019; assessor year built 1985.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -59693,10 +59904,10 @@
       "date": "1907-07-12",
       "date_precision": "day",
       "kind": "alteration",
-      "address_as_written": "N line of McAllister St, 206:3 (?) W of Jones St, lot 30 by ?137:6",
+      "address_as_written": "N line of McAllister, 206:3 W of Jones, lot W 30 by N 137:6",
       "street_name": "MCALLISTER",
       "street_type": "ST",
-      "description": "Eureka Building Company contracted for to reconstruct on a two-storey brick building, at $13,400.",
+      "description": "Eureka Building Company contracted to reconstruct a two-storey brick building, at $13,400.",
       "extra": {
         "contractors": [
           "Eureka Building Company"
@@ -59716,7 +59927,8 @@
         "cross_street_name": "JONES",
         "cross_street_type": "ST",
         "scope": "alteration",
-        "record_date": "1907-07-12"
+        "record_date": "1907-07-12",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 12 July 1907, p. 15",
@@ -59731,10 +59943,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "0349014",
+        "path": "/san-francisco/tenderloin/mcallister-street/54/",
+        "eas_address": "54 MCALLISTER ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): N line of McAllister, 206:3 W of Jones, lot W 30 by N 137:6. Placed by lot geometry (pre1909 engine): tier inside, 98% of the described lot inside parcel 0349014; assessor year built 1986.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -60005,7 +60224,7 @@
       "date": "1907-07-12",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "N line of Frederick St, 82:6 (?) W of Stanyan St, irregular lot",
+      "address_as_written": "N line of Frederick, 32:6 W of Stanyan, an irregular lot",
       "street_name": "FREDERICK",
       "street_type": "ST",
       "description": "National Electrical Company contracted for electrical work on a four-storey frame building, at $3,370.",
@@ -60029,7 +60248,8 @@
         "cross_street_name": "STANYAN",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-07-12"
+        "record_date": "1907-07-12",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 12 July 1907, p. 15",
@@ -60044,10 +60264,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "1263006",
+        "path": "/san-francisco/inner-sunset/frederick-street/510/",
+        "eas_address": "510 FREDERICK ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): N line of Frederick, 32:6 W of Stanyan, an irregular lot. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 1263006; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -60309,7 +60536,7 @@
       "date": "1907-07-13",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "NW (?) corner of Sacramento St and Leidesdorff St, lot 40 by ?60",
+      "address_as_written": "NW corner of Sacramento and Leidesdorff, lot W 40 by N 60",
       "street_name": "SACRAMENTO",
       "street_type": "ST",
       "description": "C. Chisholm & Son contracted to put up a four-storey and basement brick building.",
@@ -60333,7 +60560,10 @@
         "cross_street_type": "ST",
         "owner_firm": "Insurance Company",
         "scope": "new",
-        "record_date": "1907-07-13"
+        "record_date": "1907-07-13",
+        "reread_from_page_image": true,
+        "placed_apn": "0228009",
+        "reading_note": "California insurance company four-storey and basement brick; C. Chisholm & Son"
       },
       "citation": {
         "label": "The San Francisco Call, 13 July 1907, p. 5",
@@ -60349,9 +60579,8 @@
       "confidence": "low",
       "resolution": {
         "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record names a corner but not which of its four (or the print is illegible), and gives no lot, so nothing places it."
+        "checked_on": "2026-12-04",
+        "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): NW corner of Sacramento and Leidesdorff, lot W 40 by N 60 covers parcel 0228009, 99% of the record's lot on the parcel and 100% of the parcel under the lot; the roll gives year built 1907. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
       }
     },
     {
@@ -60718,10 +60947,10 @@
       "date": "1907-07-14",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "818 (?) Mission St",
+      "address_as_written": "818 Mission Street",
       "street_name": "MISSION",
       "street_type": "ST",
-      "description": "Otis Elevator Company contracted for one passenger and one freight elevator on a building for Swett & Co., at $4,050.",
+      "description": "Otis Elevator Company contracted for a passenger elevator and a freight elevator for Swett & Co., at $4,050.",
       "extra": {
         "contractors": [
           "Otis Elevator Company"
@@ -60735,7 +60964,8 @@
         "street_number_as_printed": "818",
         "owner_firm": "Swett & Co.",
         "scope": "new",
-        "record_date": "1907-07-14"
+        "record_date": "1907-07-14",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 14 July 1907, p. 45",
@@ -60750,10 +60980,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record gives no cross street to measure from."
+        "status": "resolved",
+        "apn": "3705008",
+        "path": "/san-francisco/south-of-market/mission-street/816/",
+        "eas_address": "816 MISSION ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable). The notice prints the street number, 818 Mission Street, which is this page's address; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "867"
       }
     },
     {
@@ -62814,8 +63051,8 @@
       "date": "1907-07-24",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "a street near Jackson St, lot 45:10 by ?",
-      "description": "A builder contracted to put up a two-storey brick building.",
+      "address_as_written": "E line of Sansome, 91:8 N of Jackson, lot N 45:10 by E 137:6",
+      "description": "N. W. Lavanway contracted to put up a two-storey brick building, at $12,400.",
       "extra": {
         "contractors": [
           "a builder"
@@ -62835,7 +63072,11 @@
         "cross_street_name": "JACKSON",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-07-24"
+        "record_date": "1907-07-24",
+        "reread_from_page_image": true,
+        "placed_apn": "0174008",
+        "reading_note": "two-storey brick; N. W. Lavanway",
+        "contract_usd": 12400
       },
       "citation": {
         "label": "The San Francisco Call, 24 July 1907, p. 12",
@@ -62851,9 +63092,8 @@
       "confidence": "low",
       "resolution": {
         "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's street is illegible or not printed."
+        "checked_on": "2026-12-04",
+        "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): E line of Sansome, 91:8 N of Jackson, lot N 45:10 by E 137:6 covers parcel 0174008, 98% of the record's lot on the parcel and 98% of the parcel under the lot; the roll gives year built 1907. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
       }
     },
     {
@@ -63331,10 +63571,10 @@
       "date": "1907-07-26",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "W line of Mason St, 102:6 (?) S of Union St, lot ?23 by 137:6",
+      "address_as_written": "W line of Mason, 102 S of Union, lot 23 by 137:6",
       "street_name": "MASON",
       "street_type": "ST",
-      "description": "Baglietto & Treria contracted for all work except painting, mantels, gas fixtures and window shades on a three-storey and basement frame building, at $6,600.",
+      "description": "Baglietto & Trevia contracted to put up a three-storey and basement frame building, at $6,600.",
       "extra": {
         "contractors": [
           "Baglietto & Treria"
@@ -63355,7 +63595,8 @@
         "cross_street_name": "UNION",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-07-26"
+        "record_date": "1907-07-26",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 26 July 1907, p. 15",
@@ -63370,10 +63611,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "0119004",
+        "path": "/san-francisco/russian-hill/mason-street/1737/",
+        "eas_address": "1737 MASON ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): W line of Mason, 102 S of Union, lot 23 by 137:6. Placed by lot geometry (pre1909 engine): tier same-lot, 100% of the described lot inside parcel 0119004; assessor year built 1911.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -64093,10 +64341,10 @@
       "date": "1907-07-30",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "corner of Kearny St and Geary St",
+      "address_as_written": "Chronicle building, NE corner of Kearny and Geary",
       "street_name": "KEARNY",
       "street_type": "ST",
-      "description": "Smith, Rice & Co. contracted for painting, erecting and riveting structural steel on the Chronicle building.",
+      "description": "Smith, Rice & Co. contracted for painting, erecting and riveting the structural steel of the Chronicle Building, at $9 a ton.",
       "extra": {
         "contractors": [
           "Smith, Rice & Co."
@@ -64109,7 +64357,8 @@
         "cross_street_type": "ST",
         "building_name": "Chronicle building",
         "scope": "new",
-        "record_date": "1907-07-30"
+        "record_date": "1907-07-30",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 30 July 1907, p. 13",
@@ -64124,10 +64373,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record names a corner but not which of its four (or the print is illegible), and gives no lot, so nothing places it."
+        "status": "resolved",
+        "apn": "0311016",
+        "path": "/san-francisco/east-cut/market-street/690/",
+        "eas_address": "690 MARKET ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable). The notice names the Chronicle Building, which stands on parcel 0311016.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "867"
       }
     },
     {
@@ -66678,7 +66934,7 @@
       "date": "1907-08-09",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "E line of Montgomery St, 193:3 (?) N of California St, lot 27:6 by ?",
+      "address_as_written": "E line of Montgomery, 193:3 N of California, lot S 27:6 by 68:9",
       "street_name": "MONTGOMERY",
       "street_type": "ST",
       "description": "McPhee Company contracted for excavating, iron, metal lathing, glazing, marble, plumbing, heating and electrical work on a bank building for A. Borel & Co.",
@@ -66699,7 +66955,11 @@
         "cross_street_type": "ST",
         "owner_firm": "A. Borel & Co.",
         "scope": "new",
-        "record_date": "1907-08-09"
+        "record_date": "1907-08-09",
+        "reread_from_page_image": true,
+        "placed_apn": "0239013",
+        "reading_note": "bank building for A. Borel & Co.; McPhee company",
+        "contract_usd": 31787
       },
       "citation": {
         "label": "The San Francisco Call, 9 August 1907, p. 13",
@@ -66715,9 +66975,8 @@
       "confidence": "low",
       "resolution": {
         "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "checked_on": "2026-12-04",
+        "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): E line of Montgomery, 193:3 N of California, lot S 27:6 by 68:9 covers parcel 0239013, 100% of the record's lot on the parcel and 67% of the parcel under the lot; the roll gives year built 1986. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
       }
     },
     {
@@ -67104,7 +67363,7 @@
       "date": "1907-08-10",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "a street near 17th St, 127 S of 17th St, lot 25 by 122:6",
+      "address_as_written": "W line of South Van Ness, 127 S of 17th, lot S 28 by W 122:6",
       "description": "A. C. Hampton contracted for all work except brick and excavating on a three-storey and basement building, at $9,065.",
       "extra": {
         "contractors": [
@@ -67127,7 +67386,8 @@
         "cross_street_name": "17TH",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-08-10"
+        "record_date": "1907-08-10",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 10 August 1907, p. 13",
@@ -67142,10 +67402,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's street is illegible or not printed."
+        "status": "resolved",
+        "apn": "3575005",
+        "path": "/san-francisco/mission/south-van-ness-avenue/624/",
+        "eas_address": "624 SOUTH VAN NESS AVE",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): W line of South Van Ness, 127 S of 17th, lot S 28 by W 122:6. Placed by lot geometry (pre1909 engine): tier same-lot, 100% of the described lot inside parcel 3575005; assessor year built 1908.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -68647,10 +68914,10 @@
       "date": "1907-08-16",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "corner of Market St and Ellis St, irregular lot",
+      "address_as_written": "Westbank building, NW corner of Market and Ellis",
       "street_name": "MARKET",
       "street_type": "ST",
-      "description": "American Pacific Construction Company contracted to put up a nine-storey building, at $200,000.",
+      "description": "American Pacific Construction Company contracted to put up the nine-storey Westbank Building for the Westbank Company, at $206,000.",
       "extra": {
         "contractors": [
           "American Pacific Construction Company"
@@ -68660,13 +68927,14 @@
         ],
         "work": "all work",
         "storeys": 9,
-        "contract_usd": 200000,
+        "contract_usd": 206000,
         "contract_as_printed": "$200,000",
         "lot_as_recorded": "irregular",
         "cross_street_name": "ELLIS",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-08-16"
+        "record_date": "1907-08-16",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 16 August 1907, p. 15",
@@ -68681,10 +68949,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record names a corner but not which of its four (or the print is illegible), and gives no lot, so nothing places it."
+        "status": "resolved",
+        "apn": "0329001",
+        "path": "/san-francisco/south-of-market/market-street/800/",
+        "eas_address": "800 MARKET ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable). The notice names the West Bank Building, which stands on parcel 0329001.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "867"
       }
     },
     {
@@ -69742,11 +70017,11 @@
       "date": "1907-08-20",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "1560 Sacramento St",
+      "address_as_written": "1560 Sacramento Street",
       "street_number": "1560",
       "street_name": "SACRAMENTO",
       "street_type": "ST",
-      "description": "H. W. Tyrell contracted for painting and tinting on an apartment house, at $1,780.",
+      "description": "H. W. Tyrell contracted for painting and tinting an apartment house, at $1,780.",
       "extra": {
         "contractors": [
           "H. W. Tyrell"
@@ -69760,7 +70035,8 @@
         "contract_as_printed": "$1,780",
         "street_number_as_printed": "1560",
         "scope": "new",
-        "record_date": "1907-08-20"
+        "record_date": "1907-08-20",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 20 August 1907, p. 12",
@@ -69775,10 +70051,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "EAS exact match on 1560 SACRAMENTO ST → parcel 0218014; sf-parcels has blklot 0218014 active, 1560–1560 SACRAMENTO; the 2025 roll records it as multi-family residential, built 1907.",
-        "note": "Dated 1907-08-20, before the 1909 renumbering, and the record gives no cross street, block face or lot dimension to check the number against. EAS holds 1560 SACRAMENTO today, but a pre-1909 number is not today's number until a cross-street check says so — see 'The renumbering traps' in research/RUNBOOK.md. Resolve it by hand if the source supplies the check material. The assessor dates the building on the parcel it would have resolved to (0218014) to 1907, 0 year(s) from the 1907 recorded here — close enough that the modern number probably does carry this building, which is the check that would settle it."
+        "status": "resolved",
+        "apn": "0218014",
+        "path": "/san-francisco/nob-hill/sacramento-street/1560/",
+        "eas_address": "1560 SACRAMENTO ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable). The notice prints the street number, 1560 Sacramento Street, which is this page's address; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "867"
       }
     },
     {
@@ -73038,10 +73321,10 @@
       "date": "1907-09-01",
       "date_precision": "day",
       "kind": "alteration",
-      "address_as_written": "corner of Geary St and Kearny St, irregular lot",
+      "address_as_written": "Chronicle building, corner of Geary and Kearny",
       "street_name": "GEARY",
       "street_type": "ST",
-      "description": "M. A. Butler contracted for masonry for the reconstruction, at $28,672.",
+      "description": "M. A. Butler contracted for the masonry of the reconstruction of the Chronicle Building, at $28,672.",
       "extra": {
         "contractors": [
           "M. A. Butler"
@@ -73057,7 +73340,8 @@
         "cross_street_type": "ST",
         "building_name": "Chronicle building",
         "scope": "alteration",
-        "record_date": "1907-09-01"
+        "record_date": "1907-09-01",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 1 September 1907, p. 42",
@@ -73072,10 +73356,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record names a corner but not which of its four (or the print is illegible), and gives no lot, so nothing places it."
+        "status": "resolved",
+        "apn": "0311016",
+        "path": "/san-francisco/east-cut/market-street/690/",
+        "eas_address": "690 MARKET ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable). The notice names the Chronicle Building, which stands on parcel 0311016.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "867"
       }
     },
     {
@@ -73436,10 +73727,10 @@
       "date": "1907-09-04",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "E line of Folsom St, 85:6 (?) S of 12th St, irregular lot",
+      "address_as_written": "E line of Folsom, 53:2 S of 12th, an irregular lot",
       "street_name": "FOLSOM",
       "street_type": "ST",
-      "description": "Mager Bros. contracted to put up a two-storey frame building, at $3,000.",
+      "description": "Magee Bros. contracted to put up a two-storey frame building, at $5,000.",
       "extra": {
         "contractors": [
           "Mager Bros."
@@ -73450,7 +73741,7 @@
         "work": "all work",
         "storeys": 2,
         "material": "frame",
-        "contract_usd": 3000,
+        "contract_usd": 5000,
         "contract_as_printed": "$3,000",
         "lot_as_recorded": "irregular",
         "side": "E",
@@ -73459,7 +73750,8 @@
         "cross_street_name": "12TH",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-09-04"
+        "record_date": "1907-09-04",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 4 September 1907, p. 15",
@@ -73474,10 +73766,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "3522070",
+        "path": "/san-francisco/mission/folsom-street/1615/",
+        "eas_address": "1615 FOLSOM ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): E line of Folsom, 53:2 S of 12th, an irregular lot. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 3522070; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -74119,10 +74418,10 @@
       "date": "1907-09-06",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "NW line of Market St, 188:5 (?) E of Sanchez St, lot 100 by ?80",
+      "address_as_written": "Swedish society building, NW line of Market, 188:8 NE of Sanchez",
       "street_name": "MARKET",
       "street_type": "ST",
-      "description": "Royal Heating Company contracted for low-pressure heating and ventilating system on a building for the Swedish Society of San Francisco, at $1,443.",
+      "description": "Royal Heating Company contracted for a low-pressure heating and ventilating system for the Swedish Society's building, at $1,443.",
       "extra": {
         "contractors": [
           "Royal Heating Company"
@@ -74142,7 +74441,8 @@
         "cross_street_type": "ST",
         "owner_firm": "Swedish Society of San Francisco",
         "scope": "new",
-        "record_date": "1907-09-06"
+        "record_date": "1907-09-06",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 6 September 1907, p. 13",
@@ -74157,10 +74457,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "3542062",
+        "path": "/san-francisco/castro/market-street/2168/",
+        "eas_address": "2168 MARKET ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable). The notice names the Swedish Society's building (the Swedish American Hall), which stands on parcel 3542062.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "867"
       }
     },
     {
@@ -74168,10 +74475,10 @@
       "date": "1907-09-06",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "Geary St, irregular lot",
+      "address_as_written": "Chronicle building, NE corner of Geary and Kearny",
       "street_name": "GEARY",
       "street_type": "ST",
-      "description": "Wagner Brothers contracted for painting, tinting and lettering on the Chronicle building.",
+      "description": "Wagner Brothers contracted for painting, tinting and lettering in the Chronicle Building, at $3,190.",
       "extra": {
         "contractors": [
           "Wagner Brothers"
@@ -74181,13 +74488,14 @@
         ],
         "work": "painting, tinting and lettering",
         "use": "building",
-        "contract_usd": 3100,
+        "contract_usd": 3190,
         "contract_usd_uncertain": true,
         "lot_as_recorded": "irregular",
         "corner_quad": "NE",
         "building_name": "Chronicle building",
         "scope": "new",
-        "record_date": "1907-09-06"
+        "record_date": "1907-09-06",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 6 September 1907, p. 13",
@@ -74202,10 +74510,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record gives no cross street to measure from."
+        "status": "resolved",
+        "apn": "0311016",
+        "path": "/san-francisco/east-cut/market-street/690/",
+        "eas_address": "690 MARKET ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable). The notice names the Chronicle Building, which stands on parcel 0311016.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "867"
       }
     },
     {
@@ -75263,10 +75578,10 @@
       "date": "1907-09-11",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "E line of Kearny St, 78 (?) S of Pine St, lot ?31:6 by 57:6",
+      "address_as_written": "E line of Kearny, 79 S of Pine, lot S 19:6 by E 57:6",
       "street_name": "KEARNY",
       "street_type": "ST",
-      "description": "J. J. Thirion contracted to put up a two-storey and basement brick building.",
+      "description": "J. J. Thirion contracted to put up a two-storey and basement brick building, at $6,500.",
       "extra": {
         "contractors": [
           "J. J. Thirion"
@@ -75285,7 +75600,9 @@
         "cross_street_name": "PINE",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-09-11"
+        "record_date": "1907-09-11",
+        "reread_from_page_image": true,
+        "contract_usd": 6500
       },
       "citation": {
         "label": "The San Francisco Call, 11 September 1907, p. 13",
@@ -75300,10 +75617,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "0269009",
+        "path": "/san-francisco/union-square/kearny-street/342/",
+        "eas_address": "342 KEARNY ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): E line of Kearny, 79 S of Pine, lot S 19:6 by E 57:6. Placed by lot geometry (pre1909 engine): tier same-lot, 100% of the described lot inside parcel 0269009; assessor year built 1927.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -75506,10 +75830,10 @@
       "date": "1907-09-11",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "24th St, near Castro St, lot ? by 114",
+      "address_as_written": "N line of 24th, 80 W of Castro, lot W 25 by N 114",
       "street_name": "24TH",
       "street_type": "ST",
-      "description": "A builder contracted to put up a two-storey frame building.",
+      "description": "J. L. McInnis contracted to put up a two-storey frame building, at $4,244.",
       "extra": {
         "contractors": [
           "a builder"
@@ -75527,7 +75851,8 @@
         "cross_street_name": "CASTRO",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-09-11"
+        "record_date": "1907-09-11",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 11 September 1907, p. 13",
@@ -75542,10 +75867,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's side of the street is illegible."
+        "status": "resolved",
+        "apn": "2831006",
+        "path": "/san-francisco/noe-valley/24th-street/4112/",
+        "eas_address": "4112 24TH ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): N line of 24th, 80 W of Castro, lot W 25 by N 114. Placed by lot geometry (pre1909 engine): tier same-lot, 94% of the described lot inside parcel 2831006; assessor year built 1908.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -79882,7 +80214,7 @@
       "date": "1907-09-25",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "S line of California St, 95 (?) W of 21st St, irregular lot",
+      "address_as_written": "S line of California, 95 W of 21st Avenue, lot W 25 by 90",
       "street_name": "CALIFORNIA",
       "street_type": "ST",
       "description": "Gochel Collins Construction Company contracted for carpentry and plumbing on a one-storey and basement frame building, at $1,050.",
@@ -79907,7 +80239,10 @@
         "cross_street_name": "21ST",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-09-25"
+        "record_date": "1907-09-25",
+        "reread_from_page_image": true,
+        "placed_apn": "1412029",
+        "reading_note": "carpenter and plumbing, one-storey and basement frame; Gochel Collins construction company"
       },
       "citation": {
         "label": "The San Francisco Call, 25 September 1907, p. 15",
@@ -79923,9 +80258,8 @@
       "confidence": "low",
       "resolution": {
         "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "checked_on": "2026-12-04",
+        "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): S line of California, 95 W of 21st Avenue, lot W 25 by 90 covers parcel 1412029, 94% of the record's lot on the parcel and 94% of the parcel under the lot; the roll gives year built 1907. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
       }
     },
     {
@@ -80133,8 +80467,8 @@
       "date": "1907-09-26",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "a street near 24th St, 85 N of 24th St, lot 30 by 122:6",
-      "description": "Walker Building Company contracted to put up three-storey frame flats.",
+      "address_as_written": "E line of South Van Ness, 95 N of 24th, lot N 30 by 122:6",
+      "description": "Walker Building Company contracted to put up a three-storey frame building of six flats, at $9,200.",
       "extra": {
         "contractors": [
           "Walker Building Company"
@@ -80154,7 +80488,9 @@
         "cross_street_name": "24TH",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-09-26"
+        "record_date": "1907-09-26",
+        "reread_from_page_image": true,
+        "contract_usd": 9200
       },
       "citation": {
         "label": "The San Francisco Call, 26 September 1907, p. 15",
@@ -80169,10 +80505,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's street is illegible or not printed."
+        "status": "resolved",
+        "apn": "3641026",
+        "path": "/san-francisco/mission/south-van-ness-avenue/1271/",
+        "eas_address": "1271 SOUTH VAN NESS AVE",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): E line of South Van Ness, 95 N of 24th, lot N 30 by 122:6. Placed by lot geometry (pre1909 engine): tier same-lot, 99% of the described lot inside parcel 3641026; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -81325,7 +81668,7 @@
       "date": "1907-09-28",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "location illegible",
+      "address_as_written": "SW corner of Bay and Stockton, lot W 137:6 by S 150",
       "description": "Klenck & Zacharias contracted for carpentry, galvanized iron, glass, masonry and grading for a foundry for the Merle Ornamental Iron and Bronze Company.",
       "extra": {
         "contractors": [
@@ -81338,7 +81681,11 @@
         "use": "foundry",
         "owner_firm": "Merle Ornamental Iron and Bronze Company",
         "scope": "new",
-        "record_date": "1907-09-28"
+        "record_date": "1907-09-28",
+        "reread_from_page_image": true,
+        "placed_apn": "0040001",
+        "reading_note": "Merle ornamental iron and bronze company foundry: carpentry, galvanized iron, glass, masonry and grading; Klench & Zacharias; printed \"intersection\", quadrant from the lot directions",
+        "contract_usd": 6250
       },
       "citation": {
         "label": "The San Francisco Call, 28 September 1907, p. 15",
@@ -81354,9 +81701,8 @@
       "confidence": "medium",
       "resolution": {
         "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's street is illegible or not printed."
+        "checked_on": "2026-12-04",
+        "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): SW corner of Bay and Stockton, lot W 137:6 by S 150 covers parcel 0040001, 99% of the record's lot on the parcel and 77% of the parcel under the lot; the roll gives year built 1964. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
       }
     },
     {
@@ -81611,10 +81957,10 @@
       "date": "1907-09-29",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "N line of Post St, 311:6 (?) E of Grant Ave, irregular lot",
+      "address_as_written": "N line of Post, 111:6 E of Grant, an irregular lot",
       "street_name": "POST",
       "street_type": "ST",
-      "description": "Steiger Terra Cotta and Pottery Works contracted for plain architectural terra cotta on a seven-storey building for the Crocker Estate Company.",
+      "description": "Steiger Terra Cotta and Pottery Works contracted for plain architectural terra cotta on a seven-storey building for the Crocker Estate Company, at $12,483.",
       "extra": {
         "contractors": [
           "Steiger Terra Cotta and Pottery Works"
@@ -81633,7 +81979,9 @@
         "cross_street_type": "AVE",
         "owner_firm": "Crocker Estate Company",
         "scope": "new",
-        "record_date": "1907-09-29"
+        "record_date": "1907-09-29",
+        "reread_from_page_image": true,
+        "contract_usd": 12483
       },
       "citation": {
         "label": "The San Francisco Call, 29 September 1907, p. 59",
@@ -81648,10 +81996,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "0293006",
+        "path": "/san-francisco/financial-district/post-street/150/",
+        "eas_address": "150 POST ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): N line of Post, 111:6 E of Grant, an irregular lot. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 0293006; assessor year built 1908.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -81659,7 +82014,7 @@
       "date": "1907-09-29",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "a street near Water St",
+      "address_as_written": "SW corner of Bush and Sansome, lot S 137:6 by W 137:6",
       "description": "Sanborn & Stewart, Garden City Electric Company and R. B. Moore Mill and Lumber Company contracted for stair, electrical and mill work on a building.",
       "extra": {
         "contractors": [
@@ -81676,7 +82031,11 @@
         "cross_street_name": "WATER",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-09-29"
+        "record_date": "1907-09-29",
+        "reread_from_page_image": true,
+        "placed_apn": "0289001",
+        "reading_note": "Crocker Estate company building: stair, electrical and mill work; Sanborn & Stewart, Garden City Electric company and R. B. Moore Mill and Lumber company",
+        "contract_usd": 8754
       },
       "citation": {
         "label": "The San Francisco Call, 29 September 1907, p. 59",
@@ -81692,9 +82051,8 @@
       "confidence": "medium",
       "resolution": {
         "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's street is illegible or not printed."
+        "checked_on": "2026-12-04",
+        "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): SW corner of Bush and Sansome, lot S 137:6 by W 137:6 covers parcel 0289001, 99% of the record's lot on the parcel and 66% of the parcel under the lot; the roll gives year built 1921. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
       }
     },
     {
@@ -82173,10 +82531,10 @@
       "date": "1907-10-02",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "corner of O'Farrell St and Grant Ave, irregular lot",
+      "address_as_written": "Phelan building, SW corner of O'Farrell and Grant",
       "street_name": "OFARRELL",
       "street_type": "ST",
-      "description": "W. B. Abbott Company contracted for erecting and riveting structural steel, at $9 a ton on an eleven-storey building.",
+      "description": "W. B. Abbott Company contracted for erecting and riveting the structural steel of the eleven-storey Phelan Building, at $9 a ton.",
       "extra": {
         "contractors": [
           "W. B. Abbott Company"
@@ -82191,7 +82549,8 @@
         "cross_street_name": "GRANT",
         "cross_street_type": "AVE",
         "scope": "new",
-        "record_date": "1907-10-02"
+        "record_date": "1907-10-02",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 2 October 1907, p. 15",
@@ -82206,10 +82565,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record names a corner but not which of its four (or the print is illegible), and gives no lot, so nothing places it."
+        "status": "resolved",
+        "apn": "0328001",
+        "path": "/san-francisco/union-square/market-street/750/",
+        "eas_address": "750 MARKET ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable). The notice names the Phelan Building, which stands on parcel 0328001.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "867"
       }
     },
     {
@@ -82499,7 +82865,7 @@
       "date": "1907-10-03",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "a street near Polk St, lot 65 by 100",
+      "address_as_written": "NW corner of Washington and Polk, lot N 65 by W 100",
       "description": "William Linden contracted to put up a store building, at $16,250.",
       "extra": {
         "contractors": [
@@ -82516,7 +82882,8 @@
         "cross_street_name": "POLK",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-10-03"
+        "record_date": "1907-10-03",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 3 October 1907, p. 15",
@@ -82531,10 +82898,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's street is illegible or not printed."
+        "status": "resolved",
+        "apn": "0598014",
+        "path": "/san-francisco/tenderloin/polk-street/1801/",
+        "eas_address": "1801 POLK ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): NW corner of Washington and Polk, lot N 65 by W 100. Placed by lot geometry (pre1909 engine): tier same-lot, 97% of the described lot inside parcel 0598014; assessor year built 2001.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -82774,7 +83148,7 @@
       "date": "1907-10-04",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "NW (?) corner of Vicksburg St and Elizabeth St, lot 25 by ?",
+      "address_as_written": "NW corner of Vicksburg and Elizabeth, lot N 25 by W 92",
       "street_name": "VICKSBURG",
       "street_type": "ST",
       "description": "John Hood contracted for all work for a storey-and-a-half and basement frame building, at $4,750.",
@@ -82797,7 +83171,10 @@
         "cross_street_name": "ELIZABETH",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-10-04"
+        "record_date": "1907-10-04",
+        "reread_from_page_image": true,
+        "placed_apn": "3652009",
+        "reading_note": "storey-and-a-half and basement frame; John Hood; printed \"W corner\", quadrant from the lot directions"
       },
       "citation": {
         "label": "The San Francisco Call, 4 October 1907, p. 15",
@@ -82813,9 +83190,8 @@
       "confidence": "low",
       "resolution": {
         "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record names a corner but not which of its four (or the print is illegible), and gives no lot, so nothing places it."
+        "checked_on": "2026-12-04",
+        "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): NW corner of Vicksburg and Elizabeth, lot N 25 by W 92 covers parcel 3652009, 100% of the record's lot on the parcel and 96% of the parcel under the lot; the roll gives year built 1900. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
       }
     },
     {
@@ -84569,10 +84945,10 @@
       "date": "1907-10-11",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "corner of Market St and Ellis St",
+      "address_as_written": "Westbank building, Market, Ellis and Stockton",
       "street_name": "MARKET",
       "street_type": "ST",
-      "description": "Schastey & Vollmer, agents for Cassidy & Sons of New York contracted for electric light fixtures on a nine-storey building for the American-Pacific Construction Company, at $1,500.",
+      "description": "Schastey & Vollmer contracted for the electric light fixtures of the nine-storey Westbank Building, at $1,500.",
       "extra": {
         "contractors": [
           "Schastey & Vollmer, agents for Cassidy & Sons of New York"
@@ -84589,7 +84965,8 @@
         "cross_street_type": "ST",
         "owner_firm": "American-Pacific Construction Company",
         "scope": "new",
-        "record_date": "1907-10-11"
+        "record_date": "1907-10-11",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 11 October 1907, p. 15",
@@ -84604,10 +84981,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record names a corner but not which of its four (or the print is illegible), and gives no lot, so nothing places it."
+        "status": "resolved",
+        "apn": "0329001",
+        "path": "/san-francisco/south-of-market/market-street/800/",
+        "eas_address": "800 MARKET ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable). The notice names the West Bank Building, which stands on parcel 0329001.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "867"
       }
     },
     {
@@ -84943,10 +85327,10 @@
       "date": "1907-10-12",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "corner of Montgomery St and Columbus Ave, irregular lot",
+      "address_as_written": "Banca Popolare Operaia Italiana building, NW corner of Montgomery and Columbus",
       "street_name": "MONTGOMERY",
       "street_type": "ST",
-      "description": "A builder contracted for excavating, bulkheading and pumping on a building, at $2,300.",
+      "description": "A. Cadenasso contracted for excavating, bulkheading and pumping for the Banca Popolare Operaia Italiana building, at $2,300.",
       "extra": {
         "contractors": [
           "a builder"
@@ -84965,7 +85349,8 @@
         "cross_street_name": "COLUMBUS",
         "cross_street_type": "AVE",
         "scope": "new",
-        "record_date": "1907-10-12"
+        "record_date": "1907-10-12",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 12 October 1907, p. 15",
@@ -84980,10 +85365,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record names a corner but not which of its four (or the print is illegible), and gives no lot, so nothing places it."
+        "status": "resolved",
+        "apn": "0195002",
+        "path": "/san-francisco/chinatown/columbus-avenue/4/",
+        "eas_address": "4 COLUMBUS AVE",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable). The notice names the Banca Popolare Operaia Italiana building (the Fugazi Bank Building), which stands on parcel 0195002.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "867"
       }
     },
     {
@@ -85042,10 +85434,10 @@
       "date": "1907-10-12",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "W line of Valencia St, 120 N (?) of 23rd St, lot 25 by ?75",
+      "address_as_written": "W line of Valencia, 120 N of 23rd, lot N 25 by W 75",
       "street_name": "VALENCIA",
       "street_type": "ST",
-      "description": "A. W. Burnett contracted to put up a three-storey frame building.",
+      "description": "A. W. Burnett contracted to put up a three-storey frame building, at $7,984.",
       "extra": {
         "contractors": [
           "A. W. Burnett"
@@ -85064,7 +85456,9 @@
         "cross_street_name": "23RD",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-10-12"
+        "record_date": "1907-10-12",
+        "reread_from_page_image": true,
+        "contract_usd": 7984
       },
       "citation": {
         "label": "The San Francisco Call, 12 October 1907, p. 15",
@@ -85079,10 +85473,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "3635013",
+        "path": "/san-francisco/mission/valencia-street/1172/",
+        "eas_address": "1172 VALENCIA ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): W line of Valencia, 120 N of 23rd, lot N 25 by W 75. Placed by lot geometry (pre1909 engine): tier inside, 97% of the described lot inside parcel 3635013; assessor year built 1906.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -85475,8 +85876,8 @@
       "date": "1907-10-16",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "a street near 15th St, 110 N of 15th St, lot ?30 by ?115",
-      "description": "A builder contracted to put up a frame residence, at $2,500.",
+      "address_as_written": "E line of South Van Ness, 110 N of 15th, lot 30 by 125",
+      "description": "Joseph Goldstein contracted to put up a frame residence, at $2,500.",
       "extra": {
         "contractors": [
           "a builder"
@@ -85500,7 +85901,8 @@
         "cross_street_name": "15TH",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-10-16"
+        "record_date": "1907-10-16",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 16 October 1907, p. 15",
@@ -85515,10 +85917,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's street is illegible or not printed."
+        "status": "resolved",
+        "apn": "3549031",
+        "path": "/san-francisco/mission/south-van-ness-avenue/377/",
+        "eas_address": "377 SOUTH VAN NESS AVE",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): E line of South Van Ness, 110 N of 15th, lot 30 by 125. Placed by lot geometry (pre1909 engine): tier same-lot, 99% of the described lot inside parcel 3549031; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -85875,10 +86284,10 @@
       "date": "1907-10-18",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "N line of Post St, 311:6 (?) E of Grant Ave, irregular lot",
+      "address_as_written": "N line of Post, 111:6 E of Grant, an irregular lot",
       "street_name": "POST",
       "street_type": "ST",
-      "description": "San Francisco Cornice Company and J. Walker contracted for window frames and terra cotta work on a five-storey and basement building for the Crocker Estate Company, at $40,953.",
+      "description": "San Francisco Cornice Company and J. Walker contracted for window frames and terra cotta work on a building for the Crocker Estate Company, at $46,953.",
       "extra": {
         "contractors": [
           "San Francisco Cornice Company",
@@ -85891,7 +86300,7 @@
         "work": "window frames and terra cotta work",
         "storeys": 5,
         "basement": true,
-        "contract_usd": 40953,
+        "contract_usd": 46953,
         "contract_as_printed": "$40,953",
         "lot_as_recorded": "irregular",
         "side": "N",
@@ -85901,7 +86310,8 @@
         "cross_street_type": "AVE",
         "owner_firm": "Crocker Estate Company",
         "scope": "new",
-        "record_date": "1907-10-18"
+        "record_date": "1907-10-18",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 18 October 1907, p. 15",
@@ -85916,10 +86326,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "0293006",
+        "path": "/san-francisco/financial-district/post-street/150/",
+        "eas_address": "150 POST ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): N line of Post, 111:6 E of Grant, an irregular lot. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 0293006; assessor year built 1908.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -86276,11 +86693,11 @@
       "date": "1907-10-19",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "427 Greenwich St",
+      "address_as_written": "427 Greenwich Street",
       "street_number": "427",
       "street_name": "GREENWICH",
       "street_type": "ST",
-      "description": "Giovanni Torres & Co. contracted to put up a three-storey frame building of six flats, at $4,650.",
+      "description": "A builder contracted to put up a three-storey frame building of six flats, at $4,550.",
       "extra": {
         "contractors": [
           "Giovanni Torres & Co."
@@ -86292,11 +86709,12 @@
         "storeys": 3,
         "material": "frame",
         "use": "six flats",
-        "contract_usd": 4650,
+        "contract_usd": 4550,
         "contract_as_printed": "$4,650",
         "street_number_as_printed": "427",
         "scope": "new",
-        "record_date": "1907-10-19"
+        "record_date": "1907-10-19",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 19 October 1907, p. 15",
@@ -86311,10 +86729,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "EAS exact match on 427 GREENWICH ST → parcel 0087022; sf-parcels has blklot 0087022 active, 427–431 GREENWICH; the 2025 roll records it as multi-family residential, built 1907. EAS puts 427, 429, 431 GREENWICH ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 427.",
-        "note": "Dated 1907-10-19, before the 1909 renumbering, and the record gives no cross street, block face or lot dimension to check the number against. EAS holds 427 GREENWICH today, but a pre-1909 number is not today's number until a cross-street check says so — see 'The renumbering traps' in research/RUNBOOK.md. Resolve it by hand if the source supplies the check material. The assessor dates the building on the parcel it would have resolved to (0087022) to 1907, 0 year(s) from the 1907 recorded here — close enough that the modern number probably does carry this building, which is the check that would settle it."
+        "status": "resolved",
+        "apn": "0087022",
+        "path": "/san-francisco/north-beach/greenwich-street/427/",
+        "eas_address": "427 GREENWICH ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable). The notice prints the street number, 427 Greenwich Street, which is this page's address; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "867"
       }
     },
     {
@@ -87232,7 +87657,7 @@
       "date": "1907-10-23",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "N line of Pine St, 27:6 (?) E of Taylor St",
+      "address_as_written": "N line of Pine, 28:6 E of Taylor",
       "street_name": "PINE",
       "street_type": "ST",
       "description": "Oregon Construction Company contracted for all work except hardware on a three-storey frame building.",
@@ -87255,7 +87680,10 @@
         "cross_street_name": "TAYLOR",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-10-23"
+        "record_date": "1907-10-23",
+        "reread_from_page_image": true,
+        "placed_apn": "0254020",
+        "reading_note": "three-storey frame, all work except hardware; Oregon construction company; printed \"between Taylor and Mason about 28:6 from Taylor\""
       },
       "citation": {
         "label": "The San Francisco Call, 23 October 1907, p. 12",
@@ -87271,9 +87699,8 @@
       "confidence": "low",
       "resolution": {
         "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "checked_on": "2026-12-04",
+        "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): N line of Pine, 28:6 E of Taylor starts inside parcel 0254020 (no lot size was printed, so only the start of the frontage is placed); the roll gives year built 1907. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
       }
     },
     {
@@ -89603,7 +90030,7 @@
       "date": "1907-10-30",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "E line of Mason St, 141:3 (?) S of Jackson St, lot 4? by ?",
+      "address_as_written": "E line of Mason, 141:7 S of Jackson, lot S 43:9 by E 68:9",
       "street_name": "MASON",
       "street_type": "ST",
       "description": "Matthew & Little contracted to put up a three-storey frame building.",
@@ -89624,7 +90051,10 @@
         "cross_street_name": "JACKSON",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-10-30"
+        "record_date": "1907-10-30",
+        "reread_from_page_image": true,
+        "placed_apn": "0191042",
+        "reading_note": "three-storey frame; Matthew & Little; printed price $135,000 doubtful"
       },
       "citation": {
         "label": "The San Francisco Call, 30 October 1907, p. 11",
@@ -89640,9 +90070,8 @@
       "confidence": "low",
       "resolution": {
         "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "checked_on": "2026-12-04",
+        "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): E line of Mason, 141:7 S of Jackson, lot S 43:9 by E 68:9 covers parcel 0191042, 98% of the record's lot on the parcel and 98% of the parcel under the lot; the roll gives year built 1908. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
       }
     },
     {
@@ -90790,7 +91219,7 @@
       "date": "1907-11-05",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "S line of Broadway, 80 (?) E of Grant Ave, irregular lot",
+      "address_as_written": "S line of Broadway, 50 E of Grant, an irregular lot",
       "street_name": "BROADWAY",
       "description": "Modesto Mori contracted for cleaning, excavating and brick work on a two-storey brick building, at $3,500.",
       "extra": {
@@ -90813,7 +91242,8 @@
         "cross_street_name": "GRANT",
         "cross_street_type": "AVE",
         "scope": "new",
-        "record_date": "1907-11-05"
+        "record_date": "1907-11-05",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 5 November 1907, p. 9",
@@ -90828,10 +91258,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "0162017",
+        "path": "/san-francisco/chinatown/columbus-avenue/277/",
+        "eas_address": "277 COLUMBUS AVE",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): S line of Broadway, 50 E of Grant, an irregular lot. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 0162017; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -92049,7 +92486,7 @@
       "date": "1907-11-14",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "a street near 4th St, 132:6 W of 4th St, lot 25 by 100",
+      "address_as_written": "S line of Cornwall, 132:6 W of 4th Avenue, lot W 25 by S 100",
       "description": "Armstrong Construction Company contracted to put up a two-storey frame building.",
       "extra": {
         "contractors": [
@@ -92070,7 +92507,10 @@
         "cross_street_type": "ST",
         "location_note": "California street South",
         "scope": "new",
-        "record_date": "1907-11-14"
+        "record_date": "1907-11-14",
+        "reread_from_page_image": true,
+        "placed_apn": "1429043",
+        "reading_note": "two-storey frame; Armstrong construction company; printed California street South; price faint, about $3,590"
       },
       "citation": {
         "label": "The San Francisco Call, 14 November 1907, p. 13",
@@ -92086,9 +92526,8 @@
       "confidence": "medium",
       "resolution": {
         "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's street is illegible or not printed."
+        "checked_on": "2026-12-04",
+        "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): S line of Cornwall, 132:6 W of 4th Avenue, lot W 25 by S 100 covers parcel 1429043, 94% of the record's lot on the parcel and 94% of the parcel under the lot; the roll gives year built 1907. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
       }
     },
     {
@@ -92096,7 +92535,7 @@
       "date": "1907-11-15",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "Twelfth avenue South, 60 SE of N street",
+      "address_as_written": "SW line of La Salle, 50 SE of Newhall, lot SE 25 by SW 100",
       "description": "Happy Home Building Company contracted to put up two-storey and basement frame flats, at $4,800.",
       "extra": {
         "contractors": [
@@ -92114,7 +92553,10 @@
         "side": "SW",
         "location_note": "Twelfth avenue South, 60 SE of N street",
         "scope": "new",
-        "record_date": "1907-11-15"
+        "record_date": "1907-11-15",
+        "reread_from_page_image": true,
+        "placed_apn": "5296014",
+        "reading_note": "two-storey and basement frame flats; Happy Home building company; printed Twelfth avenue South and N street"
       },
       "citation": {
         "label": "The San Francisco Call, 15 November 1907, p. 13",
@@ -92130,9 +92572,8 @@
       "confidence": "medium",
       "resolution": {
         "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's street is illegible or not printed."
+        "checked_on": "2026-12-04",
+        "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): SW line of La Salle, 50 SE of Newhall, lot SE 25 by SW 100 covers parcel 5296014, 100% of the record's lot on the parcel and 99% of the parcel under the lot; the roll gives year built 1908. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
       }
     },
     {
@@ -92140,7 +92581,7 @@
       "date": "1907-11-15",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "W line of 6th St, irregular lot",
+      "address_as_written": "W line of 6th, 30 S of Jessie, an irregular lot",
       "street_name": "06TH",
       "street_type": "ST",
       "description": "Charles S. Amsler contracted for galvanized iron, tin work, cornice brackets and roof flashings on a building, at $2,650.",
@@ -92161,7 +92602,8 @@
         "offset_ft": 30.5,
         "direction": "S",
         "scope": "new",
-        "record_date": "1907-11-15"
+        "record_date": "1907-11-15",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 15 November 1907, p. 13",
@@ -92176,10 +92618,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record gives no cross street to measure from."
+        "status": "resolved",
+        "apn": "3703028",
+        "path": "/san-francisco/south-of-market/6th-street/72/",
+        "eas_address": "72 06TH ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): W line of 6th, 30 S of Jessie, an irregular lot. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 3703028; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -92642,10 +93091,10 @@
       "date": "1907-11-20",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "corner of 2nd St and Minna St",
+      "address_as_written": "N corner of 2nd and Minna",
       "street_name": "02ND",
       "street_type": "ST",
-      "description": "J. W. Smith contracted for carpentry, mill and metal work, ceilings, partitions, hardware and art metal work on a building, at $11,030.",
+      "description": "J. W. Smith contracted for carpentry, mill and metal work, ceilings, partitions, hardware and art metal work on a building, at $11,050.",
       "extra": {
         "contractors": [
           "J. W. Smith"
@@ -92655,12 +93104,13 @@
         ],
         "work": "carpentry, mill and metal work, ceilings, partitions, hardware and art metal work",
         "use": "building",
-        "contract_usd": 11030,
+        "contract_usd": 11050,
         "contract_as_printed": "$11, 030",
         "cross_street_name": "MINNA",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-11-20"
+        "record_date": "1907-11-20",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 20 November 1907, p. 15",
@@ -92675,10 +93125,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record names a corner but not which of its four (or the print is illegible), and gives no lot, so nothing places it."
+        "status": "resolved",
+        "apn": "3721071",
+        "path": "/san-francisco/east-cut/2nd-street/121/",
+        "eas_address": "121 02ND ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): N corner of 2nd and Minna. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 3721071; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {
@@ -93730,10 +94187,10 @@
       "date": "1907-11-30",
       "date_precision": "day",
       "kind": "building contract",
-      "address_as_written": "N line of 20th St, 150 (?) E of Sanchez St",
+      "address_as_written": "N line of 20th, 130 E of Sanchez",
       "street_name": "20TH",
       "street_type": "ST",
-      "description": "A builder contracted to put up a one-storey frame building, at $2,400.",
+      "description": "L. L. Wold contracted to put up a one-storey frame building, at $2,400.",
       "extra": {
         "contractors": [
           "a builder"
@@ -93753,7 +94210,8 @@
         "cross_street_name": "SANCHEZ",
         "cross_street_type": "ST",
         "scope": "new",
-        "record_date": "1907-11-30"
+        "record_date": "1907-11-30",
+        "reread_from_page_image": true
       },
       "citation": {
         "label": "The San Francisco Call, 30 November 1907, p. 15",
@@ -93768,10 +94226,17 @@
       },
       "confidence": "low",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-10-04",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record's offset or its direction is illegible, so the frontage cannot be measured."
+        "status": "resolved",
+        "apn": "3600021",
+        "path": "/san-francisco/castro/20th-street/3974/",
+        "eas_address": "3974 20TH ST",
+        "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): N line of 20th, 130 E of Sanchez. Placed by lot geometry (pre1909 engine): tier point, the described frontage starts inside parcel 3600021; assessor year built 1907.",
+        "checked_on": "2026-12-04",
+        "by_hand": true
+      },
+      "publish": {
+        "status": "published",
+        "pr": "866"
       }
     },
     {

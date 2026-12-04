@@ -62,10 +62,10 @@
    "date": "1912-01-03",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "E line of Thirty-first avenue, 323 N of Geary street, 25x120",
+   "address_as_written": "E line of 31st Avenue, 325 N of Geary, lot 25 by 120",
    "street_name": "31ST",
    "street_type": "AVE",
-   "description": "Edward Hoffman contracted to put up a one-storey frame cottage, at $2,150.",
+   "description": "Edward Hoffman contracted to put up a storey-and-a-half frame cottage, at $2,150.",
    "extra": {
     "contractors": [
      "Edward Hoffman"
@@ -75,12 +75,15 @@
     "storeys": 1,
     "material": "frame",
     "use": "cottage",
-    "contract_usd": "$2,150",
+    "contract_usd": 2150,
     "offset_ft": "323",
     "lot_as_recorded": "25x120",
     "cross_street_as_printed": "Geary street",
     "street_as_printed": "Thirty-first avenue",
-    "record_date": "1912-01-03"
+    "record_date": "1912-01-03",
+    "reread_from_page_image": true,
+    "placed_apn": "1462035",
+    "reading_note": "storey-and-a-half frame cottage; Edward Hoffman"
    },
    "citation": {
     "label": "The San Francisco Call, 3 January 1912, p. 15",
@@ -97,10 +100,8 @@
    "note": "'story and a half' recorded as storeys 1",
    "resolution": {
     "status": "unresolved",
-    "checked_on": "2026-10-02",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py could not measure the block: streets do not meet in EAS (31ST AVE / GEARY ST).",
-    "by_hand": true
+    "checked_on": "2026-12-04",
+    "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): E line of 31st Avenue, 325 N of Geary, lot 25 by 120 covers parcel 1462035, 99% of the record's lot on the parcel and 98% of the parcel under the lot; the roll gives year built 1912. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
    }
   },
   {
@@ -2958,7 +2959,7 @@
    "date": "1912-02-01",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "SW corner of Geary street and Fillmore street",
+   "address_as_written": "SW corner of Geary and Fillmore, lot W 95 by S 137:6",
    "street_name": "GEARY",
    "street_type": "ST",
    "description": "Mortensen Construction company and Stockholm & Allyn contracted for fabrication, erection and entire completion of steel and iron and other work on a building, then going up, at $45,635.",
@@ -2972,7 +2973,8 @@
     "contract_usd": "$45,635",
     "cross_street_as_printed": "Fillmore street",
     "street_as_printed": "Geary street",
-    "record_date": "1912-02-01"
+    "record_date": "1912-02-01",
+    "reread_from_page_image": true
    },
    "citation": {
     "label": "The San Francisco Call, 1 February 1912, p. 17",
@@ -2988,11 +2990,17 @@
    "confidence": "medium",
    "note": "lot 'W\": 0.\" by 5^.107:6' garbled (front illegible, depth S 107:6), lot null; amount '$45.635' read as $45,635",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-10-02",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py could not measure the block: streets do not meet in EAS (GEARY ST / FILLMORE ST).",
+    "status": "resolved",
+    "apn": "0707001",
+    "path": "/san-francisco/western-addition/geary-boulevard/1805/",
+    "eas_address": "1805 GEARY BLVD",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): SW corner of Geary and Fillmore, lot W 95 by S 137:6. Placed by lot geometry (pre1909 engine): tier same-lot, 87% of the described lot inside parcel 0707001; assessor year built 1912.",
+    "checked_on": "2026-12-04",
     "by_hand": true
+   },
+   "publish": {
+    "status": "declined",
+    "note": "The page already carries this contract, with the same contractor, from Building and Industrial News."
    }
   },
   {
@@ -7159,21 +7167,24 @@
    "date": "1912-02-28",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "W line of Twenty-first avenue, 90 N of Geary street",
+   "address_as_written": "W line of 21st Avenue, 90 N of Geary",
    "street_name": "21ST",
    "street_type": "AVE",
-   "description": "Willis L. Got! contracted for all work for finishing outside of building on a building, then going up, at $1,500.",
+   "description": "Willis L. Gott contracted to finish the outside of a building, at $1,500.",
    "extra": {
     "contractors": [
      "Willis L. Got!"
     ],
     "work": "all work for finishing outside of building",
     "scope": "new",
-    "contract_usd": "$1,500",
+    "contract_usd": 1500,
     "offset_ft": "90",
     "cross_street_as_printed": "Geary street",
     "street_as_printed": "Twenty-first avenue",
-    "record_date": "1912-02-28"
+    "record_date": "1912-02-28",
+    "reread_from_page_image": true,
+    "placed_apn": "1453017",
+    "reading_note": "all work for finishing outside of building; Willis L. Gott"
    },
    "citation": {
     "label": "The San Francisco Call, 28 February 1912, p. 13",
@@ -7190,10 +7201,8 @@
    "note": "contractor surname 'Got!' garbled; scope uncertain (exterior finishing)",
    "resolution": {
     "status": "unresolved",
-    "checked_on": "2026-10-02",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py could not measure the block: streets do not meet in EAS (21ST AVE / GEARY ST).",
-    "by_hand": true
+    "checked_on": "2026-12-04",
+    "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): W line of 21st Avenue, 90 N of Geary starts inside parcel 1453017 (no lot size was printed, so only the start of the frontage is placed); the roll gives year built 1912. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
    }
   },
   {
@@ -11902,10 +11911,10 @@
    "date": "1912-03-28",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "W line of Ninth avenue, 150 S of Point Lobos avenue",
+   "address_as_written": "W line of 9th Avenue, 150 S of Geary",
    "street_name": "09TH",
    "street_type": "AVE",
-   "description": "D. A. Hinson contracted for all work except mill work on a two-storey and basement frame building, then going up, at $4,100.",
+   "description": "L. A. Hinson contracted for all work except mill work on a two-storey and basement frame building, at $4,100.",
    "extra": {
     "contractors": [
      "D. A. Hinson"
@@ -11915,11 +11924,14 @@
     "storeys": 2,
     "basement": true,
     "material": "frame",
-    "contract_usd": "$4,100",
+    "contract_usd": 4100,
     "offset_ft": "150",
     "cross_street_as_printed": "Point Lobos avenue",
     "street_as_printed": "Ninth avenue",
-    "record_date": "1912-03-28"
+    "record_date": "1912-03-28",
+    "reread_from_page_image": true,
+    "placed_apn": "1535004",
+    "reading_note": "two-storey and basement frame; L. A. Hinson; printed Point Lobos"
    },
    "citation": {
     "label": "The San Francisco Call, 28 March 1912, p. 14",
@@ -11936,10 +11948,8 @@
    "note": "contractor 'I>. A. ITinson' read as D. A. Hinson (initial uncertain); cross type not printed (Point Lobos avenue)",
    "resolution": {
     "status": "unresolved",
-    "checked_on": "2026-10-02",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py could not measure the block: streets do not meet in EAS (09TH AVE / POINT LOBOS AVE).",
-    "by_hand": true
+    "checked_on": "2026-12-04",
+    "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): W line of 9th Avenue, 150 S of Geary starts inside parcel 1535004 (no lot size was printed, so only the start of the frontage is placed); the roll gives year built 1912. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
    }
   },
   {
@@ -19993,7 +20003,7 @@
    "date": "1912-05-04",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "? corner of  and Minna street",
+   "address_as_written": "NE corner of 6th and Minna, lot N 80 by E 100",
    "description": "Beach & Heffernan contracted to put up a four-storey and basement class C reinforced concrete building, at $37,006.",
    "extra": {
     "contractors": [
@@ -20007,7 +20017,8 @@
     "material": "reinforced concrete",
     "contract_usd": "$37,006",
     "cross_street_as_printed": "Minna street",
-    "record_date": "1912-05-04"
+    "record_date": "1912-05-04",
+    "reread_from_page_image": true
    },
    "citation": {
     "label": "The San Francisco Call, 4 May 1912, p. 25",
@@ -20023,10 +20034,17 @@
    "confidence": "medium",
    "note": "owner is a named-person estate (withheld); 'Hefferma' read as Heffernan; 'class r' read as class C; corner quadrant 'N_' incomplete; first street 'KUtli' illegible (Fifth or Sixth?); lot garbled; no street",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-10-02",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "The street names could not be matched to EAS streets: owner is a named-person estate (withheld); 'Hefferma' read as Heffernan; 'class r' read as class C; corner quadrant 'N_' incomplete; first street 'KUtli' illegible (Fifth or Sixth?); lot garbled; no street"
+    "status": "resolved",
+    "apn": "3725079",
+    "path": "/san-francisco/south-of-market/6th-street/117/",
+    "eas_address": "117 06TH ST",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): NE corner of 6th and Minna, lot N 80 by E 100. Placed by lot geometry (pre1909 engine): tier mostly, 100% of the described lot inside parcel 3725079; assessor year built 1911.",
+    "checked_on": "2026-12-04",
+    "by_hand": true
+   },
+   "publish": {
+    "status": "declined",
+    "note": "The page already carries this contract, with the same builders and price, from the Call of 24 August 1912."
    }
   },
   {
@@ -21821,10 +21839,10 @@
    "date": "1912-05-12",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "E line of Fifteenth avenue, 250 N of Geary street",
+   "address_as_written": "E line of 15th Avenue, 250 N of Geary, an irregular lot",
    "street_name": "15TH",
    "street_type": "AVE",
-   "description": "W. A. Savage contracted to put up a two-storey and basement frame residence, at $3,508.",
+   "description": "W. A. Savage contracted to put up a two-storey and basement frame residence, at $3,500.",
    "extra": {
     "contractors": [
      "W. A. Savage"
@@ -21835,12 +21853,15 @@
     "basement": true,
     "material": "frame",
     "use": "residence",
-    "contract_usd": "$3,508",
+    "contract_usd": 3500,
     "offset_ft": "250",
     "lot_irregular": true,
     "cross_street_as_printed": "Geary street",
     "street_as_printed": "Fifteenth avenue",
-    "record_date": "1912-05-12"
+    "record_date": "1912-05-12",
+    "reread_from_page_image": true,
+    "placed_apn": "1446037",
+    "reading_note": "two-storey and basement frame residence; W. A. Savage"
    },
    "citation": {
     "label": "The San Francisco Call, 12 May 1912, p. 59",
@@ -21857,10 +21878,8 @@
    "note": "'E Sitae' read as E line; lot given as courses N 28, E 120, S 25, W 127:8",
    "resolution": {
     "status": "unresolved",
-    "checked_on": "2026-10-02",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py could not measure the block: streets do not meet in EAS (15TH AVE / GEARY ST).",
-    "by_hand": true
+    "checked_on": "2026-12-04",
+    "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): E line of 15th Avenue, 250 N of Geary, an irregular lot starts inside parcel 1446037 (no lot size was printed, so only the start of the frontage is placed); the roll gives year built 1912. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
    }
   },
   {
@@ -21962,10 +21981,10 @@
    "date": "1912-05-14",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "W line of Howard street, 234:4½ S of Seventeenth, 23:7½x122:6",
+   "address_as_written": "W line of South Van Ness, 234:4 S of 17th, lot S 25:7 by W 122:6",
    "street_name": "HOWARD",
    "street_type": "ST",
-   "description": "William J. Ouneo contracted to put up two-storey and basement frame flats, at $4,000.",
+   "description": "William J. Cuneo contracted to put up a two-storey and basement frame building of flats, at $4,900.",
    "extra": {
     "contractors": [
      "William J. Ouneo"
@@ -21976,12 +21995,13 @@
     "basement": true,
     "material": "frame",
     "use": "flats",
-    "contract_usd": "$4,000",
+    "contract_usd": 4900,
     "offset_ft": "234:4½",
     "lot_as_recorded": "23:7½x122:6",
     "cross_street_as_printed": "Seventeenth",
     "street_as_printed": "Howard street",
-    "record_date": "1912-05-14"
+    "record_date": "1912-05-14",
+    "reread_from_page_image": true
    },
    "citation": {
     "label": "The San Francisco Call, 14 May 1912, p. 6",
@@ -21997,11 +22017,17 @@
    "confidence": "medium",
    "note": "contractor 'Ouneo' kept as printed (probably Cuneo); '8 o*' read as S of; 'bailment' read as basement; p. 9 print reads front 25:7 and amount differently",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-10-02",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py could not measure the block: streets do not meet in EAS (HOWARD ST / 17TH ST).",
+    "status": "resolved",
+    "apn": "3575009",
+    "path": "/san-francisco/mission/south-van-ness-avenue/644/",
+    "eas_address": "644 SOUTH VAN NESS AVE",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): W line of South Van Ness, 234:4 S of 17th, lot S 25:7 by W 122:6. Placed by lot geometry (pre1909 engine): tier same-lot, 100% of the described lot inside parcel 3575009; assessor year built 1914.",
+    "checked_on": "2026-12-04",
     "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "866"
    }
   },
   {
@@ -26102,10 +26128,10 @@
    "date": "1912-05-28",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "E line of Twenty-first avenue, 225 S of Point Lobos, 25x120",
+   "address_as_written": "E line of 21st Avenue, 225 S of Geary, lot S 25 by E 120",
    "street_name": "21ST",
    "street_type": "AVE",
-   "description": "Steren son and Gowan contracted to put up a cottage, at $1,980.",
+   "description": "Stevenson and Gowan contracted to put up a five-room cottage, at $1,980.",
    "extra": {
     "contractors": [
      "Steren son and Gowan"
@@ -26113,12 +26139,15 @@
     "work": "to erect",
     "scope": "new",
     "use": "cottage",
-    "contract_usd": "$1,980",
+    "contract_usd": 1980,
     "offset_ft": "225",
     "lot_as_recorded": "25x120",
     "cross_street_as_printed": "Point Lobos",
     "street_as_printed": "Twenty-first avenue",
-    "record_date": "1912-05-28"
+    "record_date": "1912-05-28",
+    "reread_from_page_image": true,
+    "placed_apn": "1524032",
+    "reading_note": "five-room and bath cottage; Stevenson and Gowan; printed Point Lobos"
    },
    "citation": {
     "label": "The San Francisco Call, 28 May 1912, p. 11",
@@ -26135,10 +26164,8 @@
    "note": "five room and bath cottage; 'B line' read as E line; contractor probably Stevenson and Gowan",
    "resolution": {
     "status": "unresolved",
-    "checked_on": "2026-10-02",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py could not measure the block: streets do not meet in EAS (21ST AVE / POINT LOBOS AVE).",
-    "by_hand": true
+    "checked_on": "2026-12-04",
+    "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): E line of 21st Avenue, 225 S of Geary, lot S 25 by E 120 covers parcel 1524032, 98% of the record's lot on the parcel and 97% of the parcel under the lot; the roll gives year built 2005. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
    }
   },
   {
@@ -29846,7 +29873,7 @@
    "date": "1912-06-09",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "E line of Twentieth avenue, 225 S of Geary street",
+   "address_as_written": "E line of 20th Avenue, 225 S of Geary",
    "street_name": "20TH",
    "street_type": "AVE",
    "description": "A. Sundberg contracted to put up two-storey frame flats, at $3,100.",
@@ -29859,11 +29886,14 @@
     "storeys": 2,
     "material": "frame",
     "use": "flats",
-    "contract_usd": "$3,100",
+    "contract_usd": 3100,
     "offset_ft": "225",
     "cross_street_as_printed": "Geary street",
     "street_as_printed": "Twentieth avenue",
-    "record_date": "1912-06-09"
+    "record_date": "1912-06-09",
+    "reread_from_page_image": true,
+    "placed_apn": "1525050",
+    "reading_note": "two-storey frame flats; A. Sundberg"
    },
    "citation": {
     "label": "The San Francisco Call, 9 June 1912, p. 56",
@@ -29880,10 +29910,8 @@
    "note": "'E Hne of Twentieth nvenne' read as E line of Twentieth avenue",
    "resolution": {
     "status": "unresolved",
-    "checked_on": "2026-10-02",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py could not measure the block: streets do not meet in EAS (20TH AVE / GEARY ST).",
-    "by_hand": true
+    "checked_on": "2026-12-04",
+    "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): E line of 20th Avenue, 225 S of Geary starts inside parcel 1525050 (no lot size was printed, so only the start of the frontage is placed); the roll gives year built 1912. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
    }
   },
   {
@@ -33038,10 +33066,10 @@
    "date": "1912-06-26",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "E line of Howard street, near Twenty-first street, 30x122:6",
+   "address_as_written": "E line of South Van Ness, 245 S of 21st, lot S 30 by E 122:6",
    "street_name": "HOWARD",
    "street_type": "ST",
-   "description": "Magrer Brothers contracted to put up two-storey and basement frame flats, at $4,444.",
+   "description": "Mager Brothers contracted to put up a two-storey and basement frame building of flats, at $4,444.",
    "extra": {
     "contractors": [
      "Magrer Brothers"
@@ -33052,11 +33080,14 @@
     "basement": true,
     "material": "frame",
     "use": "flats",
-    "contract_usd": "$4,444",
+    "contract_usd": 4444,
     "lot_as_recorded": "30x122:6",
     "cross_street_as_printed": "Twenty-first street",
     "street_as_printed": "Howard street",
-    "record_date": "1912-06-26"
+    "record_date": "1912-06-26",
+    "reread_from_page_image": true,
+    "placed_apn": "3614094",
+    "reading_note": "two-storey and basement frame flat; Mager Brothers; printed Howard"
    },
    "citation": {
     "label": "The San Francisco Call, 26 June 1912, p. 19",
@@ -33073,10 +33104,8 @@
    "note": "offset ''J43' garbled (?43), left null; 'To a' (erect lost)",
    "resolution": {
     "status": "unresolved",
-    "checked_on": "2026-10-02",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py could not measure the block: streets do not meet in EAS (HOWARD ST / 21ST ST).",
-    "by_hand": true
+    "checked_on": "2026-12-04",
+    "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): E line of South Van Ness, 245 S of 21st, lot S 30 by E 122:6 covers parcel 3614094, 99% of the record's lot on the parcel and 98% of the parcel under the lot; the roll gives year built 1912. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
    }
   },
   {
@@ -36778,10 +36807,10 @@
    "date": "1912-07-14",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "W line of Willard street, 75 S of Turk, 25x95",
+   "address_as_written": "W line of Willard, 75 S of Turk, lot S 25 by W 95",
    "street_name": "WILLARD",
    "street_type": "ST",
-   "description": "W. F. Dulfer contracted to put up a one-storey frame cottage, at $1,000.",
+   "description": "W. F. Dulfer contracted to put up a storey-and-a-half frame cottage, at $1,000.",
    "extra": {
     "contractors": [
      "W. F. Dulfer"
@@ -36791,12 +36820,15 @@
     "storeys": 1,
     "material": "frame",
     "use": "cottage",
-    "contract_usd": "$1,000",
+    "contract_usd": 1000,
     "offset_ft": "75",
     "lot_as_recorded": "25x95",
     "cross_street_as_printed": "Turk",
     "street_as_printed": "Willard street",
-    "record_date": "1912-07-14"
+    "record_date": "1912-07-14",
+    "reread_from_page_image": true,
+    "placed_apn": "1142002",
+    "reading_note": "storey-and-a-half frame cottage; W. F. Dulfer"
    },
    "citation": {
     "label": "The San Francisco Call, 14 July 1912, p. 55",
@@ -36812,11 +36844,17 @@
    "confidence": "high",
    "note": "printed 'story and a half'; storeys recorded as 1",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-10-02",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py could not measure the block: streets do not meet in EAS (WILLARD ST / TURK ST).",
+    "status": "resolved",
+    "apn": "1142002",
+    "path": "/san-francisco/lone-mountain/willard-street/127/",
+    "eas_address": "127 WILLARD ST",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): W line of Willard, 75 S of Turk, lot S 25 by W 95 covers parcel 1142002, 98% of the record's lot on the parcel and 93% of the parcel under the lot; the roll gives year built 1913. The page was seeded once the parcel held two facts.",
+    "checked_on": "2026-12-04",
     "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "868"
    }
   },
   {
@@ -42844,10 +42882,10 @@
    "date": "1912-08-20",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "E line of Howard street, 173 S of Seventeenth, 24x122:''",
+   "address_as_written": "E line of South Van Ness, 173 S of 17th, lot S 24 by E 122:6",
    "street_name": "HOWARD",
    "street_type": "ST",
-   "description": "William J. Cuneo contracted to put up a two-storey building.",
+   "description": "William J. Cuneo contracted to put up a two-storey building, at $5,725.",
    "extra": {
     "contractors": [
      "William J. Cuneo"
@@ -42855,12 +42893,13 @@
     "work": "to erect",
     "scope": "new",
     "storeys": 2,
-    "contract_usd": "$.*i,725",
+    "contract_usd": 5725,
     "offset_ft": "173",
     "lot_as_recorded": "24x122:''",
     "cross_street_as_printed": "Seventeenth",
     "street_as_printed": "Howard street",
-    "record_date": "1912-08-20"
+    "record_date": "1912-08-20",
+    "reread_from_page_image": true
    },
    "citation": {
     "label": "The San Francisco Call, 20 August 1912, p. 6",
@@ -42876,11 +42915,17 @@
    "confidence": "medium",
    "note": "depth inches illegible; amount first digit illegible",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-10-02",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py could not measure the block: streets do not meet in EAS (HOWARD ST / 17TH ST).",
+    "status": "resolved",
+    "apn": "3574040",
+    "path": "/san-francisco/mission/south-van-ness-avenue/635/",
+    "eas_address": "635 SOUTH VAN NESS AVE",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): E line of South Van Ness, 173 S of 17th, lot S 24 by E 122:6. Placed by lot geometry (pre1909 engine): tier same-lot, 100% of the described lot inside parcel 3574040; assessor year built 1912.",
+    "checked_on": "2026-12-04",
     "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "866"
    }
   },
   {
@@ -42935,10 +42980,10 @@
    "date": "1912-08-20",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "S corner of Bryant and Joe street, 125x?00",
+   "address_as_written": "S corner of Bryant and Zoe, lot SW 125 by SE 160",
    "street_name": "BRYANT",
    "street_type": "ST",
-   "description": "H. H. Larsen & Bros. et al. contracted for masonry work, etc on a four-storey class B building, then going up.",
+   "description": "H. H. Larsen & Bros. and others contracted for masonry work on a four-storey class B building for Shreve & Co., at $21,575.",
    "extra": {
     "contractors": [
      "H. H. Larsen & Bros. et al."
@@ -42948,11 +42993,12 @@
     "scope": "new",
     "storeys": 4,
     "class": "B",
-    "contract_usd": "$21 .f*\"\"*",
+    "contract_usd": 21575,
     "lot_as_recorded": "125x?00",
     "cross_street_as_printed": "Joe street",
     "street_as_printed": "Bryant",
-    "record_date": "1912-08-20"
+    "record_date": "1912-08-20",
+    "reread_from_page_image": true
    },
    "citation": {
     "label": "The San Francisco Call, 20 August 1912, p. 6",
@@ -42968,10 +43014,17 @@
    "confidence": "medium",
    "note": "cross street printed 'Joe' (perhaps Zoe); depth 'SE WO' illegible; amount $21,xxx illegible",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-10-02",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "The street names could not be matched to EAS streets: cross street printed 'Joe' (perhaps Zoe); depth 'SE WO' illegible; amount $21,xxx illegible"
+    "status": "resolved",
+    "apn": "3776041",
+    "path": "/san-francisco/south-of-market/bryant-street/539/",
+    "eas_address": "539 BRYANT ST",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): S corner of Bryant and Zoe, lot SW 125 by SE 160. Placed by lot geometry (pre1909 engine): tier mostly, 100% of the described lot inside parcel 3776041; assessor year built 1912.",
+    "checked_on": "2026-12-04",
+    "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "866"
    }
   },
   {
@@ -44790,8 +44843,8 @@
    "date": "1912-09-08",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "N line of , near Powell",
-   "description": "Secondino Macchetto contracted for painting on a three-storey and basement class C building, then going up.",
+   "address_as_written": "N line of Green, 70 E of Powell, lot E 43:4 by N 137:6",
+   "description": "Secondino Macchetto contracted for painting on the Casa Coloniale Italiana, a three-storey and basement class C building, at $1,300.",
    "extra": {
     "contractors": [
      "Secondino Macchetto"
@@ -44802,9 +44855,10 @@
     "storeys": 3,
     "basement": true,
     "class": "C",
-    "contract_usd": "$L3OO",
+    "contract_usd": 1300,
     "cross_street_as_printed": "Powell",
-    "record_date": "1912-09-08"
+    "record_date": "1912-09-08",
+    "reread_from_page_image": true
    },
    "citation": {
     "label": "The San Francisco Call, 8 September 1912, p. 50",
@@ -44820,10 +44874,17 @@
    "confidence": "medium",
    "note": "Location badly garbled: N line of an illegible street, some distance of Powell, front E 43:4½, depth lost; amount '$L3OO' probably $1,300. Owner's parenthetical personal name omitted.; no street",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-10-02",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "The street names could not be matched to EAS streets: Location badly garbled: N line of an illegible street, some distance of Powell, front E 43:4½, depth lost; amount '$L3OO' probably $1,300. Owner's parenthetical personal name omitted.; no street"
+    "status": "resolved",
+    "apn": "0117010",
+    "path": "/san-francisco/chinatown/green-street/678/",
+    "eas_address": "678 GREEN ST",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): N line of Green, 70 E of Powell, lot E 43:4 by N 137:6. Placed by lot geometry (pre1909 engine): tier same-lot, 98% of the described lot inside parcel 0117010; assessor year built 1912.",
+    "checked_on": "2026-12-04",
+    "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "866"
    }
   },
   {
@@ -49341,10 +49402,10 @@
    "date": "1912-10-01",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "E line of Eighth avenue, 220:6 N of Geary street, 25x120",
+   "address_as_written": "E line of 8th Avenue, 220:6 N of Geary, lot N 25 by E 120",
    "street_name": "08TH",
    "street_type": "AVE",
-   "description": "Edward Ginley contracted for all work except mantels, shades, chandeliers, grading, concrete work and street connections on a two-storey and basement frame residence, then going up, at $3,025.",
+   "description": "Edward Ginley contracted for most of the work on a two-storey and basement frame residence, at $3,625.",
    "extra": {
     "contractors": [
      "Edward Ginley"
@@ -49355,12 +49416,15 @@
     "basement": true,
     "material": "frame",
     "use": "residence",
-    "contract_usd": "$3,025",
+    "contract_usd": 3625,
     "offset_ft": "220:6",
     "lot_as_recorded": "25x120",
     "cross_street_as_printed": "Geary street",
     "street_as_printed": "Eighth avenue",
-    "record_date": "1912-10-01"
+    "record_date": "1912-10-01",
+    "reread_from_page_image": true,
+    "placed_apn": "1439027",
+    "reading_note": "two-storey and basement frame residence; Edward Ginley"
    },
    "citation": {
     "label": "The San Francisco Call, 1 October 1912, p. 21",
@@ -49376,10 +49440,8 @@
    "confidence": "high",
    "resolution": {
     "status": "unresolved",
-    "checked_on": "2026-10-02",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py could not measure the block: streets do not meet in EAS (08TH AVE / GEARY ST).",
-    "by_hand": true
+    "checked_on": "2026-12-04",
+    "note": "Location re-read from the Library of Congress page image (the OCR text was unusable) and placed with the pre-1909 lot engine (today's street centrelines and parcel outlines): E line of 8th Avenue, 220:6 N of Geary, lot N 25 by E 120 covers parcel 1439027, 100% of the record's lot on the parcel and 99% of the parcel under the lot; the roll gives year built 1912. The parcel has no page, and a building contract alone does not earn one, so it is held until another fact gives this parcel a page."
    }
   },
   {
@@ -51886,10 +51948,10 @@
    "date": "1912-10-17",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "W line of Woodward avenue, 145 S of Thirteenth street, 25x70",
+   "address_as_written": "W line of Woodward, 145 S of Duboce, lot S 25 by W 70",
    "street_name": "WOODWARD",
    "street_type": "ST",
-   "description": "P. Burns contracted to put up two-storey frame flats, at $4,101.",
+   "description": "P. Burns contracted to put up a two-storey frame building of flats, at $4,101.",
    "extra": {
     "contractors": [
      "P. Burns"
@@ -51899,12 +51961,13 @@
     "storeys": 2,
     "material": "frame",
     "use": "flats",
-    "contract_usd": "$4,101",
+    "contract_usd": 4101,
     "offset_ft": "145",
     "lot_as_recorded": "25x70",
     "cross_street_as_printed": "Thirteenth street",
     "street_as_printed": "Woodward avenue",
-    "record_date": "1912-10-17"
+    "record_date": "1912-10-17",
+    "reread_from_page_image": true
    },
    "citation": {
     "label": "The San Francisco Call, 17 October 1912, p. 18",
@@ -51920,11 +51983,17 @@
    "confidence": "high",
    "note": "printed avenue, EAS has ST",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-10-02",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py could not measure the block: streets do not meet in EAS (WOODWARD ST / 13TH ST).",
+    "status": "resolved",
+    "apn": "3532044",
+    "path": "/san-francisco/mission/woodward-street/22/",
+    "eas_address": "22 WOODWARD ST",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): W line of Woodward, 145 S of Duboce, lot S 25 by W 70. Placed by lot geometry (pre1909 engine): tier same-lot, 100% of the described lot inside parcel 3532044; assessor year built 1912.",
+    "checked_on": "2026-12-04",
     "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "866"
    }
   },
   {
@@ -53462,7 +53531,7 @@
    "date": "1912-10-25",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "E line of Seventh avenue, 200 S of Geary street",
+   "address_as_written": "E line of 7th Avenue, 200 S of Geary, lot S 25 by E 120",
    "street_name": "07TH",
    "street_type": "AVE",
    "description": "Otto E. Awfcrson contracted to put up two-storey and basement frame flats, at $5,775.",
@@ -53480,7 +53549,8 @@
     "offset_ft": "200",
     "cross_street_as_printed": "Geary street",
     "street_as_printed": "Seventh avenue",
-    "record_date": "1912-10-25"
+    "record_date": "1912-10-25",
+    "reread_from_page_image": true
    },
    "citation": {
     "label": "The San Francisco Call, 25 October 1912, p. 18",
@@ -53496,11 +53566,17 @@
    "confidence": "medium",
    "note": "contractor surname garbled 'Awfcrson' (perhaps Anderson); '200 gof Ueary' read as 200 S of Geary; lot printed 's 23 by E 15*0' (illegible) so null",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-10-02",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py could not measure the block: streets do not meet in EAS (07TH AVE / GEARY ST).",
+    "status": "resolved",
+    "apn": "1538026",
+    "path": "/san-francisco/inner-richmond/7th-avenue/434/",
+    "eas_address": "434 07TH AVE",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): E line of 7th Avenue, 200 S of Geary, lot S 25 by E 120. Placed by lot geometry (pre1909 engine): tier same-lot, 99% of the described lot inside parcel 1538026; assessor year built 1912.",
+    "checked_on": "2026-12-04",
     "by_hand": true
+   },
+   "publish": {
+    "status": "declined",
+    "note": "The page already carries this contract, with the same contractor and price, from Building and Industrial News."
    }
   },
   {
@@ -54473,7 +54549,7 @@
    "date": "1912-10-31",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "W line of , ITS:t S of Thirtieth street",
+   "address_as_written": "W line of Sanchez, 178:4 S of 30th, lot W 125 by S 26:8",
    "description": "3. Pront contracted to put up a one-storey frame building.",
    "extra": {
     "contractors": [
@@ -54485,7 +54561,8 @@
     "material": "frame",
     "offset_ft": "ITS:t",
     "cross_street_as_printed": "Thirtieth street",
-    "record_date": "1912-10-31"
+    "record_date": "1912-10-31",
+    "reread_from_page_image": true
    },
    "citation": {
     "label": "The San Francisco Call, 31 October 1912, p. 19",
@@ -54501,10 +54578,17 @@
    "confidence": "medium",
    "note": "'story and a half' (storeys given as 1); contractor initial '3.' perhaps J.; street name illegible; offset garbled (perhaps 175:x); entry cut off, no amount; no street",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-10-02",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "The street names could not be matched to EAS streets: 'story and a half' (storeys given as 1); contractor initial '3.' perhaps J.; street name illegible; offset garbled (perhaps 175:x); entry cut off, no amount; no street"
+    "status": "resolved",
+    "apn": "6653004",
+    "path": "/san-francisco/glen-park/sanchez-street/1736/",
+    "eas_address": "1736 SANCHEZ ST",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): W line of Sanchez, 178:4 S of 30th, lot W 125 by S 26:8. Placed by lot geometry (pre1909 engine): tier same-lot, 100% of the described lot inside parcel 6653004; assessor year built 1912.",
+    "checked_on": "2026-12-04",
+    "by_hand": true
+   },
+   "publish": {
+    "status": "declined",
+    "note": "The page already carries this contract, with the same contractor and price, from Building and Industrial News."
    }
   },
   {
@@ -55093,7 +55177,7 @@
    "date": "1912-11-05",
    "date_precision": "day",
    "kind": "building contract",
-   "address_as_written": "W line of Fourth avenue, L'2o N of Geary street, 25x120",
+   "address_as_written": "W line of 4th Avenue, 225 N of Geary, lot N 25 by W 120",
    "street_name": "04TH",
    "street_type": "AVE",
    "description": "O. B. Denaartinl contracted for all work except mantels, shades, gas fixtures and hardware on two-storey and basement frame flats, then going up, at $3,950.",
@@ -55112,7 +55196,8 @@
     "lot_as_recorded": "25x120",
     "cross_street_as_printed": "Geary street",
     "street_as_printed": "Fourth avenue",
-    "record_date": "1912-11-05"
+    "record_date": "1912-11-05",
+    "reread_from_page_image": true
    },
    "citation": {
     "label": "The San Francisco Call, 5 November 1912, p. 17",
@@ -55128,11 +55213,17 @@
    "confidence": "medium",
    "note": "contractor printed 'Denaartinl' (perhaps Demartini); 'VT line' read as W line; offset garbled (perhaps 220)",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-10-02",
-    "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-    "note": "research/tools/corner.py could not measure the block: streets do not meet in EAS (04TH AVE / GEARY ST).",
+    "status": "resolved",
+    "apn": "1436010A",
+    "path": "/san-francisco/inner-richmond/4th-avenue/359/",
+    "eas_address": "359 04TH AVE",
+    "method": "Location re-read from the Library of Congress page image (the OCR text was unusable): W line of 4th Avenue, 225 N of Geary, lot N 25 by W 120. Placed by lot geometry (pre1909 engine): tier same-lot, 100% of the described lot inside parcel 1436010A; assessor year built 1912.",
+    "checked_on": "2026-12-04",
     "by_hand": true
+   },
+   "publish": {
+    "status": "declined",
+    "note": "The page already carries this contract from Building and Industrial News."
    }
   },
   {

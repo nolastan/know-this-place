@@ -1,0 +1,80 @@
+{
+  "address": "2102 Baker Street, San Francisco, CA 94115",
+  "path": "/san-francisco/pacific-heights/baker-street/2100/unit-2100/",
+  "unit": "2100",
+  "apn": "0981046",
+  "block": "0981",
+  "lot": "046",
+  "parcel": {
+    "building_area_sqft": 2034,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1312800,
+    "assessed_improvement_value": 875200,
+    "last_sale_date": "2018-07-24"
+  },
+  "permits": [
+    {
+      "number": "202608046032",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2026-08-04",
+      "status_date": "2026-10-19",
+      "estimated_cost": 2500,
+      "revised_cost": 2500,
+      "description": "one unit: install kitchen exhaust hood (less than 30#), mounted to exterior wall and vented through the wall exterior.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201910033412",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-10-03",
+      "status_date": "2020-06-12",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "one unit - replace 2 posts and 1 beam ref pa 2019-0702-4976.to comply with complaint 201986471 & 201980581",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201908057890",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-08-05",
+      "status_date": "2020-06-12",
+      "estimated_cost": 2000,
+      "revised_cost": 2000,
+      "description": "relocate non-structural bedroom wall.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201907024976",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-07-02",
+      "status_date": "2020-06-12",
+      "estimated_cost": 15000,
+      "revised_cost": 38000,
+      "description": "renovate extg kitchen and extg basthroom.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0981046&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0981&unit=2100",
+      "retrieved": "2026-12-04"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+# edwards-abstract — *McCord's Edwards Abstract from Records*, the daily abstract of the Recorder's filings (primary)
+
+> **Research dossier.** Rules: [../AGENTS.md](../AGENTS.md) · traps:
+> [../LESSONS.md](../LESSONS.md) · register:
+> [../SOURCES.md](../SOURCES.md) · cited on pages by the source id
+> `edwards-abstract-<volume year>-n<page image>`, e.g. `edwards-abstract-1905-n609`.
+>
+> - **Kind:** daily legal abstract (scanned volumes, read from page images) · **Tier:** primary · **Status:** open
+> - **Search-invisibility:** high — one 800-leaf scan per year whose OCR is unusable; nothing indexes a building in it.
+> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) and January to December 1900 (the whole 1900 volume). No 1901–1903 or 1906 volume is scanned.
+> - **Local corpus:** none committed (page images are fetched on demand)
+>
+> Update this dossier at the end of every pass — the `Verified:` line, the
+> coverage note, and anything the pass learned about getting at the source.
+
+- **What:** a daily sheet abstracting every instrument filed with the San
+  Francisco Recorder. It was retired as a lead in August 2026 because its
+  deeds are metes and bounds between private parties. One column was missed:
+  each issue's "Miscellaneous Papers" open with **Building Contracts**: the
+  contractor, the architect, the work, the lot by metes and bounds with its
+  old block number, the progress payments and the total price, the day after
+  filing. "Notice of Acceptances of Buildings" in the same columns gives
+  completion dates. This is the record the newspapers' contract lists were
+  abridged from, and it covers the months the site had none: the *Call*
+  printed 10 to 50 contracts a month in 1904–5 and none from September to
+  December 1905; this column has about 110 a month.
+- **Where:** Internet Archive, collection
+  `sfpl_mccords-edwards-abstract-from-records`; item ids are
+  `mccords-edwards-abstract-from-records_<last issue date>_no-<first>-no-<last>`
+  (the date in the id is the volume's END). 1905 is
+  `mccords-edwards-abstract-from-records_1905-12-30_no-4130-no-4433` (800
+  leaves); 1904 is `…_1904-12-31_no-3825-no-4129` (706 leaves).
+- **How to get at it:** the tools are in `/mnt/project-files/edwards-abstract/`.
+  `words.py` turns the item's `_chocr.html.gz` into one row of OCR lines per
+  leaf. The OCR cannot be read for content, but it finds the entries:
+  `crops2.py` looks for "owner with … contractor architect" lines, groups
+  them by column and cuts 1,000-pixel-wide tiles from the full-size page image
+  (`https://archive.org/download/<id>/page/n<leaf-1>.jpg`; chocr leaf L is
+  image n(L-1)). The tiles are read by eye into `readings-<batch>.txt`.
+  `place.py` rewrites each printed lot (`E Howard 125 S 17th S 24 x 125`) in
+  the pre-1909 lot engine's form and places it; `cand.py` applies the
+  verdict rules; `publish.py` writes the findings file and the pages.
+- **Rules this source needs:**
+  - **Owners are left out of every field.** They are private individuals. A
+    firm, a church, a bank or another institution is kept.
+  - **A contract in the district that burned in April 1906 is not placed by
+    geometry.** `cand.py` carries a generous outline of the burned district;
+    135 of this batch's 443 contracts fall inside it. They are published only
+    by name on a building a source says stood through the fire (the Hibernia
+    Bank, the California Casket Company building, the Russian Hill summit).
+  - **1905 names:** Point Lobos Avenue is Geary, Central Avenue north of Geary
+    is Presidio Avenue, Howard south of 13th is South Van Ness, West Mission is
+    Otis, lettered streets are the Sunset and Richmond names, "av South" are
+    the Bayview streets. Hardy Place is Hardie Place.
+  - **Street numbers in the Richmond are pre-renumbering** and are not used.
+- **Yield (5 September to 30 December 1905):** 443 contracts read from about
+  90 issues. 60 published on 44 pages (46 building facts, 14 as an earlier
+  building on the lot), 70 held for parcels with no page, 135 set aside as
+  burned, the rest unmeasurable (no offset printed, a re-cut block, an
+  irregular lot) or in conflict with the roll.
+- **Open:** the Notices of Acceptance; the 1907–1930 volumes (they overlap the newspaper and trade-weekly runs); issues whose contract column the OCR
+  missed entirely. `crops2.py` also misses a column's first entry when its
+  "contractor" and "architect" fall on different lines; check each tile's
+  top against the heading and recut with `crop1.py`.
+- **Yield (20 May to 2 September 1905):** 585 contracts read; 74 published on
+  57 pages (55 building facts, 19 site-history), 84 held, 171 set aside as
+  inside the burned district. Named survivors of the fire were placed by name:
+  the Chronicle annex, the Fairmont, the Shreve and Whittell buildings, the
+  Butler (Union Square) Building, the St. Francis addition, the Bekins
+  warehouse, the California Casket building and Sacred Heart Church. One page
+  entry summarises a building's many trade contracts where there were more
+  than three.
+- **Yield (January to 19 May 1905):** 709 contracts read, backwards from 19
+  May; 74 published on 74 pages (47 building facts, 27 site-history), 133
+  held, 190 set aside as inside the burned district. Placed by name: the
+  Monadnock Building, the Columbus Savings Bank, the Century Club, the
+  Hibernia Bank's 1905 enlargement, St. John's Presbyterian Church, and more
+  contracts for the Fairmont, the Shreve Building, the Butler Building, the
+  St. Francis, Bekins and the California Casket building. Renamings met:
+  Ridley and 13th west of Market are Duboce, Tremont Avenue is Downey, South
+  Broderick is Buena Vista Terrace, Deeth is Cornwall, 13th Avenue and I
+  Street are Funston and Irving, Lilly is Lily.
+- **Yield (late August to December 1904):** 452 contracts read; 42 published
+  on 40 pages (23 building facts, 19 site-history), 61 held, 140 set aside as
+  inside the burned district. Cited as `edwards-abstract-1904-n<page image>`.
+  Placed by name: the Atlas Building, the Flood Building, the Merchants'
+  Exchange, the Hibernia Bank's additions, the Fairmont's plumbing, the
+  Townsend Company's warehouse at King and 7th (Baker and Hamilton), and the
+  Little Sisters of the Poor's home on Lake Street. Three contracts the *Call*
+  had already put on the page were skipped. Some issues' left margin is
+  clipped in the scan, so a few filing days are given to the month. Angelica
+  Street is Linda, Lott is Central Avenue, Olive Avenue is Olive Street.
+- **Yield (May to late August 1904):** 674 contracts read, backwards from 29
+  August; 56 published on 54 pages (28 building facts, 28 site-history), 98
+  held, 205 set aside as inside the burned district. Placed by name: the
+  Flood Building, the Hibernia Bank's granite work, the Emporium in the
+  Parrott Building, the German Hospital, the Albert Pike Memorial Temple on
+  Geary (the building demolished after 1989) and the Little Sisters of the
+  Poor's home. Four contracts the *Call* had already put on the page were
+  skipped. Alterations given only by a street number (912 Alabama, 715
+  Shotwell, 171 San Carlos and others) were left unplaced. De Long Avenue is
+  Delmar, 49th Avenue is La Playa, 1st Avenue is Arguello, Howard south of
+  13th is South Van Ness.
+- **Yield (January to April 1904):** 576 contracts read, backwards from the
+  end of April; 37 published on 36 pages (23 building facts, 14
+  site-history), 98 held, 174 set aside as inside the burned district. Placed
+  by name: more contracts for the Flood Building and the Fairmont (filed 24
+  December 1903, printed in January) and the chapel fittings of the Little
+  Sisters of the Poor's home. Two contracts the *Call* had already put on the
+  page were skipped, and two that conflict with what the page records. Lotta
+  Street (Sunset Heights), Clara Avenue (Eureka Valley), Garfield Avenue at
+  26th and Aldine Street were not identified and stay unplaced; China Avenue
+  is Excelsior, D Street is Fulton, J Street is Judah.
+- **Uptake of held contracts (2026-12-04):** 28 parcels that held an Edwards
+  contract and a second, distinct fact (a later permit in *Building and
+  Engineering News*, *Building and Industrial News* or the *Daily Pacific
+  Builder*, a Redevelopment Agency sale or appraisal, a neighborhood paper,
+  or a second contract after the first builder gave up) were given pages:
+  31 Edwards contracts and 25 facts from the other sources published. Each
+  weekly entry was read against its page image first; three turned out to
+  belong elsewhere (Alameda, Seventh Street, the next lot). Trade contracts
+  for one building are folded into the main contract's entry. A parcel whose
+  only held facts are one building's contracts, or the same contract in the
+  *Call*, stays held. Tools in `/mnt/project-files/edwards-uptake/`.
+- **Yield (the 1900 volume, `…_1900-12-31_no-2610-no-2912`, 632 leaves):** 846
+  contracts read, January to December 1900; 54 published on 54 pages, 90
+  held, 312 set aside as inside the burned district. Cited as
+  `edwards-abstract-1900-n<page image>`. This volume prints the contract's own
+  date, so entries read "building contract dated …". Two rules are new.
+  The assessor's year 1900 is a placeholder, so a new building on a lot whose
+  roll year is 1900 is published as that building. Where the roll year is
+  1903 to 1911 the roll neither confirms nor rules out the 1900 building, so
+  the entry says only "On this lot:" and the method note says so. Placed by
+  name or by the page's own record: the Kohl (Hayward) Building, Calvary
+  Presbyterian Church at Fillmore and Jackson, the Ghirardelli warehouse on
+  North Point and the Geneva car house. Thirteen contracts the *Call* had
+  already put on the page were skipped. "Av South" streets are the Bayview
+  names (15th is Hudson, 20th is Thomas), Santa Clara is 17th.
+- **Placeholder-year recheck (2026-12-04):** the 1904 and 1905 batches had set
+  aside every new building on a lot whose assessor year is 1900 as a conflict
+  with the roll. 1900 is the roll's placeholder, so those rows were taken up
+  again: 46 main contracts published on 46 pages, 14 trade contracts for the
+  same buildings noted and not entered, 18 left out because the page already
+  has the contract from a newspaper list, and three left out because the
+  page's own record does not fit (485 34th Avenue, 1426 Haight, 4144 18th).
+  Tool: `placeholder-uptake.py`.
+- **Uptake of held 1900 contracts (2026-12-04):** nine parcels that held a
+  1900 contract and a second, distinct fact (a later permit in a building
+  weekly or the *Daily Pacific Builder*, a *Bay Area Reporter* item, a
+  Planning Commission decision) were given pages: 9 Edwards contracts taken
+  up (a tenth, a trade contract, is folded into the main entry) and 9 other facts.
+  The six weekly entries were read against their page images first; one cost
+  was wrong in the OCR ($450, not $4,511) and one contract ran on to the next
+  page. Parcel 1248043 has no address row and stays held. Parcels whose
+  second fact is the same contract in the *Call* stay held. Tools in
+  `/mnt/project-files/edwards-uptake/r2/`.
+- **January to June 1909 volume (2026-12-04):** IA item
+  `mccords-edwards-abstract-from-records_1909-06-30_no-5322-no-5471`, source ids
+  `edwards-abstract-1909-n<page image>`, batch `edwards-1909a`. From 1909 each
+  issue also prints "Building Permits of the Value of $1000 and Over Issued by
+  the Board of Public Works", and both lists were read: 1,349 contracts and
+  1,323 permits. A permit gives the work, the lot and the estimated cost, not
+  the builder. Everything the volume says of one lot goes into one page entry:
+  the general contract, the trade contracts and the permit. 188 entries were
+  published on 188 pages (302 rows), 220 contracts are held for a page, and
+  374 rows were left out because the page already has the 1908-09 contract
+  from the *Call* or another list. Alterations to a building since replaced,
+  and alterations under $2,000, were dropped. The burned-district rule no
+  longer applies after April 1906. The 1909 street names are renamed before
+  placing (A to D streets in the Richmond, H to W in the Sunset, the "South"
+  avenues of the Bayview, Point Lobos, Dupont, Railroad Avenue, East Street).
+  Page image 593 is bound upside-down. Seven issues print no permit list that
+  could be found. Fourteen rows printed with a street number and a matching
+  page were not placed by number and stay unpublished. Tools: `prep-1909.py`,
+  `publish-1909.py` and `hand-1909.py` in `/mnt/project-files/edwards-abstract/`.
+- **Uptake of held 1909 contracts (2026-12-04):** twelve parcels that held a
+  1909 contract and a second, distinct fact (a Legacy Business entry, a
+  Planning Commission decision, a Redevelopment Agency sale sheet, a *Bay Area
+  Reporter* item, an 1893 *Call* contract, a later permit in a building weekly
+  or an earlier contract in the *Daily Pacific Builder*) were given pages: 13
+  Edwards contracts and 11 other facts. Three trade contracts are folded into
+  the main entry and one *Call* repeat is noted. The three weekly entries were
+  read against their page images (one cost was unreadable in the OCR: $875).
+  136 Palm Avenue stays held (roll year 1920, a 95% fit). The same change
+  corrects the kind of 111 held 1909 contracts that the "all work except …
+  fixtures" wording had marked as alterations, and removes eight owner names
+  that are estates or may be private partnerships. Tools in
+  `/mnt/project-files/edwards-uptake/r3/`.
+- **Verified:** 2026-12-04 (1905, 1904, 1900 and January to June 1909 volumes: 6,957 read → 684 published, 796 held).

@@ -2308,7 +2308,7 @@
     "locator": "1914-01-14-n90 : item (71), Building Permit Applications, San Francisco County"
    },
    "raw": {
-    "text": "(71) 27 SEVENTH. Electric sign. Contractor - Brumfield Elec. Sign Co., 18 7th, San Francisco. $400",
+    "text": "(71) NO. 27 SEVENTH. Electric sign. Owner - The Keystone Bar, Prem. Architect - None. Contractor - Brumfield Elec. Sign Co., 18 7th, San Francisco. COST, $400",
     "ocr_uncertain": true,
     "note": "Rebuilt from the OCR heading and the architect, contractor and cost fields; the owner, sureties and payment schedule are cut."
    },
@@ -2317,7 +2317,7 @@
     "status": "unresolved",
     "checked_on": "2026-11-24",
     "method": "Lot built from the block corner on the DPW centrelines and the sf-parcels shapes; street numbers matched exactly in sf-eas-addresses.",
-    "note": "Placed on parcel 1351006 (number; roll year 1907 fits) but not checked against the page image and not published: a single house with no architect named and no page yet, held until another fact gives this parcel a page (research/AGENTS.md, Facts held for a page)."
+    "note": "Placed on parcel 1351006 and read against the page image on 2026-12-04, but not published: the page image gives the owner as the Keystone Bar and the sign maker at 18 7th: this is 27 Seventh Street, not Seventh Avenue."
    }
   },
   {
@@ -41756,13 +41756,12 @@
    "address_as_written": "3652 CLAY",
    "street_number": "3652",
    "street_name": "CLAY",
-   "description": "A permit was sought for alterations: repair root and add porch, estimated at $4,511. MacDonald & Kahn were named as architects and E. T. Leiter & Sons as contractors.",
+   "description": "A permit was sought for repairing the roof and adding a porch, estimated at $450. MacDonald & Kahn were named as architects and E. T. Leiter & Sons as contractors.",
    "extra": {
     "item": "2109",
     "section": "Building Permit Applications",
     "heading": "",
-    "cost_usd": 4511,
-    "placed_apn": "0994006"
+    "cost_usd": 450
    },
    "citation": {
     "label": "Building and Industrial News, 24 June 1914",
@@ -41771,16 +41770,23 @@
     "locator": "1914-06-24-n1371 : item (2109), Building Permit Applications, San Francisco County"
    },
    "raw": {
-    "text": "(2109) 3652 CLAY. Repair root and add porch.. Architect - MacDonald & Kahn. Rialtn Bldg., San Francisco. Contractor - E. T. Leiter & Sons. 461 Market. San Francisco. $4511",
+    "text": "(2109) NO. 3652 CLAY. Repair roof and add porch. Architect - MacDonald & Kahn, Rialto Bldg., San Francisco. Contractor - E. T. Leiter & Sons, 461 Market, San Francisco. COST, $450",
     "ocr_uncertain": true,
     "note": "Rebuilt from the OCR heading and the architect, contractor and cost fields; the owner, sureties and payment schedule are cut."
    },
-   "confidence": "low",
+   "confidence": "high",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-11-24",
-    "method": "Lot built from the block corner on the DPW centrelines and the sf-parcels shapes; street numbers matched exactly in sf-eas-addresses.",
-    "note": "Placed on parcel 0994006 (number; roll year 1905 fits) and read against the page image, but not published: a single house with no architect or builder left to name and no page yet, held until another fact gives this parcel a page (research/AGENTS.md, Facts held for a page)."
+    "status": "resolved",
+    "apn": "0994006",
+    "path": "/san-francisco/presidio-heights/clay-street/3652/",
+    "eas_address": "3652 CLAY ST",
+    "method": "Placed on parcel 0994006 when the record was logged (number; the roll dates the building 1905); held for a page and taken up on 2026-12-04, when the parcel held 2 distinct facts and was given a page: location, wording, names and cost read against the page image.",
+    "checked_on": "2026-12-04",
+    "by_hand": true
+   },
+   "publish": {
+    "status": "published",
+    "pr": "879"
    }
   },
   {
