@@ -154,4 +154,23 @@
   page. Parcel 1248043 has no address row and stays held. Parcels whose
   second fact is the same contract in the *Call* stay held. Tools in
   `/mnt/project-files/edwards-uptake/r2/`.
-- **Verified:** 2026-12-04 (building contracts, 1905, 1904 and 1900 volumes: 4,285 read → 483 published, 593 held).
+- **January to June 1909 volume (2026-12-04):** IA item
+  `mccords-edwards-abstract-from-records_1909-06-30_no-5322-no-5471`, source ids
+  `edwards-abstract-1909-n<page image>`, batch `edwards-1909a`. From 1909 each
+  issue also prints "Building Permits of the Value of $1000 and Over Issued by
+  the Board of Public Works", and both lists were read: 1,349 contracts and
+  1,323 permits. A permit gives the work, the lot and the estimated cost, not
+  the builder. Everything the volume says of one lot goes into one page entry:
+  the general contract, the trade contracts and the permit. 188 entries were
+  published on 188 pages (302 rows), 220 contracts are held for a page, and
+  374 rows were left out because the page already has the 1908-09 contract
+  from the *Call* or another list. Alterations to a building since replaced,
+  and alterations under $2,000, were dropped. The burned-district rule no
+  longer applies after April 1906. The 1909 street names are renamed before
+  placing (A to D streets in the Richmond, H to W in the Sunset, the "South"
+  avenues of the Bayview, Point Lobos, Dupont, Railroad Avenue, East Street).
+  Page image 593 is bound upside-down. Seven issues print no permit list that
+  could be found. Fourteen rows printed with a street number and a matching
+  page were not placed by number and stay unpublished. Tools: `prep-1909.py`,
+  `publish-1909.py` and `hand-1909.py` in `/mnt/project-files/edwards-abstract/`.
+- **Verified:** 2026-12-04 (1905, 1904, 1900 and January to June 1909 volumes: 6,957 read → 671 published, 813 held).
