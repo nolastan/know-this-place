@@ -108,7 +108,7 @@ sit in — the three it touched most, and how many in all.
 | `bay-area-reporter/bay-area-reporter-1998-1999.json` | 27 | 40 KB | 1998–2000 | 23 | 23 | `castro`, `hayes-valley`, `nob-hill` +4 |
 | `bay-area-reporter/bay-area-reporter-2000-2001.json` | 24 | 36 KB | 1999–2001 | 24 | 24 | `castro`, `south-of-market`, `tenderloin` +3 |
 | `bay-area-reporter/bay-area-reporter-2002-2003.json` | 29 | 47 KB | 2002–2003 | 25 | 25 | `castro`, `south-of-market`, `hayes-valley` +3 |
-| `bay-area-reporter/bay-area-reporter-2004-2005.json` | 32 | 46 KB | 2003–2005 | 27 | 27 | `castro`, `south-of-market`, `mission` +3 |
+| `bay-area-reporter/bay-area-reporter-2004-2005.json` | 32 | 46 KB | 2003–2005 | 28 | 28 | `castro`, `south-of-market`, `mission` +4 |
 | `building-engineering-news/v15-pt1-1915-jan-jun.json` | 1,556 | 2.4 MB | 1915 | 218 | 218 | `outer-richmond`, `mission`, `pacific-heights` +29 |
 | `building-engineering-news/v15-pt2-1915-jul-dec.json` | 1,110 | 1.7 MB | 1915 | 111 | 111 | `outer-richmond`, `mission`, `nob-hill` +25 |
 | `building-engineering-news/v16-pt1-1916-jan-jun.json` | 1,033 | 1.6 MB | 1916 | 113 | 113 | `inner-richmond`, `outer-richmond`, `pacific-heights` +24 |
@@ -121,7 +121,7 @@ sit in — the three it touched most, and how many in all.
 | `building-engineering-news/v19-pt2-1919-jul-dec.json` | 1,475 | 2.3 MB | 1919 | 134 | 134 | `outer-richmond`, `nob-hill`, `pacific-heights` +26 |
 | `building-engineering-news/v20-pt1-1920-jan-jun.json` | 1,282 | 2.0 MB | 1920 | 132 | 132 | `pacific-heights`, `tenderloin`, `inner-richmond` +25 |
 | `building-engineering-news/v20-pt2-1920-jul-dec.json` | 1,064 | 1.7 MB | 1920 | 100 | 100 | `mission`, `outer-richmond`, `tenderloin` +23 |
-| `building-engineering-news/v21-pt1-1921-jan-jun.json` | 1,322 | 2.0 MB | 1921 | 149 | 149 | `outer-richmond`, `mission`, `tenderloin` +23 |
+| `building-engineering-news/v21-pt1-1921-jan-jun.json` | 1,322 | 2.0 MB | 1921 | 150 | 150 | `outer-richmond`, `mission`, `inner-richmond` +23 |
 | `building-engineering-news/v21-pt2-1921-jul-dec.json` | 1,553 | 2.4 MB | 1921 | 181 | 181 | `outer-richmond`, `inner-richmond`, `mission` +24 |
 | `building-engineering-news/v22-pt1-1922-jan-jun.json` | 1,596 | 2.5 MB | 1922 | 174 | 174 | `outer-richmond`, `inner-richmond`, `mission` +20 |
 | `building-engineering-news/v22-pt2-1922-jul-dec.json` | 1,519 | 2.4 MB | 1922 | 199 | 199 | `outer-richmond`, `inner-richmond`, `marina` +25 |
@@ -129,7 +129,7 @@ sit in — the three it touched most, and how many in all.
 | `building-engineering-news/v23-pt2-1923-jul-dec.json` | 1,982 | 3.2 MB | 1923 | 311 | 311 | `outer-richmond`, `inner-richmond`, `marina` +29 |
 | `building-engineering-news/v24-pt1-1924-jan-jun.json` | 2,513 | 4.0 MB | 1924 | 369 | 369 | `outer-richmond`, `marina`, `inner-sunset` +29 |
 | `building-engineering-news/v24-pt2-1924-jul-dec.json` | 1,969 | 3.1 MB | 1924 | 273 | 273 | `marina`, `outer-richmond`, `mission` +28 |
-| `building-engineering-news/v25-pt1-1925-jan-jun.json` | 2,891 | 4.6 MB | 1925 | 554 | 554 | `outer-richmond`, `marina`, `mission` +31 |
+| `building-engineering-news/v25-pt1-1925-jan-jun.json` | 2,891 | 4.6 MB | 1925 | 555 | 555 | `outer-richmond`, `marina`, `mission` +31 |
 | `building-engineering-news/v25-pt2-1925-jul-dec.json` | 2,382 | 3.8 MB | 1925 | 388 | 388 | `outer-richmond`, `inner-sunset`, `mission` +34 |
 | `building-engineering-news/v26-pt1-1926-jan-jun.json` | 2,404 | 3.8 MB | 1926 | 417 | 417 | `sunset-parkside`, `marina`, `outer-richmond` +31 |
 | `building-engineering-news/v26-pt2-1926-jul-dec.json` | 2,264 | 3.6 MB | 1926 | 336 | 336 | `marina`, `sunset-parkside`, `outer-richmond` +30 |
@@ -145,12 +145,12 @@ sit in — the three it touched most, and how many in all.
 | `building-engineering-news/v31-pt2-1931-jul-1932-jan.json` | 1,054 | 1.6 MB | 1931–1932 | 128 | 128 | `sunset-parkside`, `marina`, `outer-richmond` +25 |
 | `building-industrial-news/v11-pt1-1911-jan-jun.json` | 1,507 | 2.3 MB | 1911 | 138 | 138 | `nob-hill`, `inner-richmond`, `mission` +24 |
 | `building-industrial-news/v11-pt2-1911-jul-dec.json` | 1,846 | 2.8 MB | 1911 | 160 | 160 | `mission`, `inner-richmond`, `inner-sunset` +26 |
-| `building-industrial-news/v12-pt1-1912-jan-jun.json` | 1,383 | 2.1 MB | 1912 | 99 | 99 | `nob-hill`, `mission`, `haight-ashbury` +21 |
+| `building-industrial-news/v12-pt1-1912-jan-jun.json` | 1,383 | 2.1 MB | 1912 | 100 | 100 | `nob-hill`, `mission`, `haight-ashbury` +21 |
 | `building-industrial-news/v12-pt2-1912-jul-dec.json` | 1,549 | 2.4 MB | 1912 | 170 | 170 | `mission`, `tenderloin`, `nob-hill` +25 |
 | `building-industrial-news/v13-pt1-1913-jan-jun.json` | 1,494 | 2.3 MB | 1913 | 164 | 164 | `tenderloin`, `mission`, `nob-hill` +23 |
 | `building-industrial-news/v13-pt2-1913-jul-dec.json` | 1,339 | 2.1 MB | 1913 | 143 | 141 | `outer-richmond`, `inner-richmond`, `nob-hill` +21 |
-| `building-industrial-news/v14-pt1-1914-jan-jun.json` | 1,282 | 2.0 MB | 1914 | 108 | 108 | `outer-richmond`, `nob-hill`, `inner-sunset` +24 |
-| `building-industrial-news/v14-pt2-1914-jul-dec.json` | 1,416 | 2.2 MB | 1914 | 173 | 173 | `nob-hill`, `pacific-heights`, `outer-richmond` +25 |
+| `building-industrial-news/v14-pt1-1914-jan-jun.json` | 1,282 | 2.0 MB | 1914 | 109 | 109 | `outer-richmond`, `nob-hill`, `inner-sunset` +24 |
+| `building-industrial-news/v14-pt2-1914-jul-dec.json` | 1,416 | 2.2 MB | 1914 | 174 | 174 | `nob-hill`, `pacific-heights`, `outer-richmond` +25 |
 | `celebrity-residence-guides/sftourismtips.json` | 31 | 48 KB | 1876–1996 | 29 | 25 | `haight-ashbury`, `pacific-heights`, `seacliff` +11 |
 | `chinese-digest/chinese-digest-1935-1940.json` | 7 | 10 KB | 1906–1938 | 7 | 7 | `chinatown`, `financial-district`, `nob-hill` |
 | `coast-review/insurance-offices-1906-1921.json` | 21 | 39 KB | 1907–1919 | 20 | 20 | `financial-district`, `chinatown` |
@@ -193,10 +193,10 @@ sit in — the three it touched most, and how many in all.
 | `daily-pacific-builder/1910-jul.json` | 465 | 763 KB | 1910 | 86 | 86 | `nob-hill`, `mission`, `inner-richmond` +20 |
 | `daily-pacific-builder/1910-jun.json` | 239 | 394 KB | 1910 | 49 | 49 | `inner-richmond`, `mission`, `tenderloin` +20 |
 | `daily-pacific-builder/1911-jan-feb.json` | 571 | 988 KB | 1910–1911 | 86 | 62 | `nob-hill`, `mission`, `inner-richmond` +18 |
-| `daily-pacific-builder/1945-may-dec.json` | 1,871 | 3.3 MB | 1945 | 367 | 367 | `sunset-parkside`, `mission`, `south-of-market` +34 |
+| `daily-pacific-builder/1945-may-dec.json` | 1,871 | 3.3 MB | 1945 | 368 | 368 | `sunset-parkside`, `mission`, `south-of-market` +34 |
 | `daily-pacific-builder/1946-apr-dec.json` | 977 | 1.7 MB | 1946 | 149 | 149 | `sunset-parkside`, `mission`, `inner-sunset` +32 |
 | `daily-pacific-builder/1946-jan-mar.json` | 1,390 | 2.4 MB | 1946 | 329 | 329 | `sunset-parkside`, `marina`, `mission` +34 |
-| `daily-pacific-builder/1947-jan-jul.json` | 1,467 | 2.5 MB | 1947 | 248 | 248 | `sunset-parkside`, `mission`, `south-of-market` +29 |
+| `daily-pacific-builder/1947-jan-jul.json` | 1,467 | 2.5 MB | 1947 | 249 | 249 | `sunset-parkside`, `mission`, `south-of-market` +29 |
 | `digitalsf/no-citation-field.json` | 0 | 4 KB | — | 0 | 0 | — |
 | `digitalsf/sfh-3.json` | 3 | 9 KB | — | 3 | 0 | `tenderloin`, `pacific-heights` |
 | `digitalsf/sfh-371.json` | 421 | 815 KB | 1873–1996 | 125 | 121 | `tenderloin`, `japantown`, `pacific-heights` +11 |
@@ -227,7 +227,7 @@ sit in — the three it touched most, and how many in all.
 | `east-west-journal/1979-1981.json` | 96 | 138 KB | 1854–1981 | 73 | 57 | `chinatown`, `north-beach`, `financial-district` +15 |
 | `east-west-journal/1982-1984.json` | 71 | 108 KB | 1854–1984 | 60 | 53 | `chinatown`, `financial-district`, `north-beach` +15 |
 | `east-west-journal/1985-1989.json` | 59 | 93 KB | 1907–1989 | 51 | 44 | `chinatown`, `financial-district`, `pacific-heights` +10 |
-| `edwards-abstract/building-contracts-1900.json` | 846 | 1.4 MB | 1899–1900 | 54 | 54 | `pacific-heights`, `mission`, `presidio-heights` +15 |
+| `edwards-abstract/building-contracts-1900.json` | 846 | 1.4 MB | 1899–1900 | 63 | 63 | `pacific-heights`, `mission`, `presidio-heights` +15 |
 | `edwards-abstract/building-contracts-1904-01-04.json` | 576 | 959 KB | 1903–1904 | 51 | 51 | `castro`, `mission`, `western-addition` +12 |
 | `edwards-abstract/building-contracts-1904-05-08.json` | 674 | 1.1 MB | 1904 | 68 | 68 | `castro`, `mission`, `pacific-heights` +11 |
 | `edwards-abstract/building-contracts-1904-09-12.json` | 452 | 741 KB | 1904 | 53 | 53 | `pacific-heights`, `mission`, `inner-richmond` +16 |
@@ -490,7 +490,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-planning-commission-minutes/minutes-2003-h2.json` | 263 | 530 KB | 2003 | 242 | 240 | `mission`, `castro`, `outer-richmond` +35 |
 | `sf-planning-commission-minutes/minutes-2004.json` | 557 | 1.1 MB | 2004 | 499 | 488 | `mission`, `south-of-market`, `outer-richmond` +36 |
 | `sf-planning-commission-minutes/minutes-2005.json` | 544 | 1.1 MB | 2005 | 497 | 492 | `mission`, `pacific-heights`, `inner-sunset` +33 |
-| `sf-planning-commission-minutes/minutes-2006-2014.json` | 1,122 | 2.5 MB | 2002–2014 | 643 | 641 | `mission`, `castro`, `south-of-market` +37 |
+| `sf-planning-commission-minutes/minutes-2006-2014.json` | 1,122 | 2.5 MB | 2002–2014 | 644 | 642 | `mission`, `castro`, `south-of-market` +37 |
 | `sf-planning-commission-minutes/minutes-2018-2023.json` | 861 | 1.9 MB | 2018–2023 | 504 | 503 | `mission`, `castro`, `marina` +39 |
 | `sf-puc-reports/muni-buildings-1949-1951.json` | 2 | 4 KB | 1950–1951 | 2 | 2 | `mission`, `outer-mission` |
 | `sf-recreation-park-minutes/annual-report-1889.json` | 2 | 3 KB | 1889 | 2 | 1 | `golden-gate-park` |
@@ -958,6 +958,7 @@ are listed so their size is visible before anyone opens one.
 | `seed-cpc06-held.json` | 43 | 16 KB | `mission`, `pacific-heights`, `south-of-market` +20 |
 | `seed-held-cross.json` | 33 | 12 KB | `pacific-heights`, `western-addition`, `hayes-valley` +9 |
 | `seed-held-cross2.json` | 5 | 2 KB | `pacific-heights`, `hayes-valley`, `western-addition` +2 |
+| `seed-held-edwards-1900.json` | 9 | 3 KB | `marina`, `pacific-heights`, `presidio-heights` +3 |
 | `seed-held-edwards.json` | 28 | 10 KB | `pacific-heights`, `presidio-heights`, `noe-valley` +5 |
 | `seed-held-mine.json` | 149 | 60 KB | `western-addition`, `sunset-parkside`, `hayes-valley` +28 |
 | `seed-held-mine2.json` | 2 | 1 KB | `marina`, `western-addition` |
