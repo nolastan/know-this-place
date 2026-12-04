@@ -7,7 +7,7 @@
 >
 > - **Kind:** meeting minutes (HTML and PDF) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high: the minutes sit on two retired copies of SF Planning's old sites.
-> - **Coverage:** February 2009 (the Commission's first meetings) – December 2018.
+> - **Coverage:** February 2009 (the Commission's first meetings) – November 2026 (2019 on: 124 of the meetings found; 2023 thin).
 > - **Local corpus:** `research/corpora/hpc-minutes/` (gitignored: `<YYYYMMDD>_cal_min.txt` per meeting)
 >
 > Update this dossier at the end of every pass: the `Verified:` line, the
@@ -26,8 +26,11 @@
   `sfgov.org/sfplanningarchive/meetings/18?page=N`, each meeting at
   `/sfplanningarchive/meeting/historic-preservation-commission-<month>-<day>-<year>-minutes`
   (an HTML page or straight a PDF; a `-0` page for the same date is
-  usually the Architectural Review Committee). 2019 on: the hearing pages
-  on sfplanning.org (their packets were read as `sf-hpc-packets`).
+  usually the Architectural Review Committee). 2019 on: the minutes PDFs
+  ride in the next hearing's packet (`/mnt/project-files/hpc-packets/events.jsonl`
+  lists them), and the rest are at
+  `commissions.sfplanning.org/hpcpackets/<YYYYMMDD>_hpc_min.pdf`
+  (`fetch19.py` tries every Wednesday).
 - **How to get at it:** `/mnt/project-files/hpc-minutes/`: `crawl.py` and
   `html2txt.py` (2009-14), `fetch.py` then the Planning Commission's
   `norm.py` (2015-18), `extract.py`, `draft.py`, `build.py`.
@@ -48,3 +51,13 @@
   Board's designation from `article-10-landmarks`; they are separate steps,
   not repeats. 55 Laguna (0857002) was not seeded: its other fact describes
   the Woods Hall Annex on a lot the 2016 building now covers.
+- **Verified:** **2026-12-04** (2019 – November 2026: 124 meetings, 857
+  calendar items; `fetch19.py`, then `norm.py`, `extract.py`, `draft.py`,
+  `build19.py`, `publish19.py`). **129 findings, 127 resolved, 109
+  published on 93 pages (7 seeded where an action met a second, older one),
+  15 held, 3 declined (the landmark initiations and recommendations
+  `article-10-landmarks` already gives for 2868 Mission, 2261 Fillmore and
+  200 Rhode Island), 2 unresolved.** 3250 18th Street has no roll row and
+  was not seeded. The PDF page header ("San Francisco Historic Preservation
+  Commission Wednesday, …") falls mid-request and is cut before the
+  purpose is read.
