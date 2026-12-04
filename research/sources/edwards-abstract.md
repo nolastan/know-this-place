@@ -7,7 +7,7 @@
 >
 > - **Kind:** daily legal abstract (scanned volumes, read from page images) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one 800-leaf scan per year whose OCR is unusable; nothing indexes a building in it.
-> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume). 1904 and 1900–1903 unread; no 1906 volume is scanned.
+> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), and late August to December 1904 (1904 volume, leaves 480–706). January to August 1904 and 1900–1903 unread; no 1906 volume is scanned.
 > - **Local corpus:** none committed (page images are fetched on demand)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -58,8 +58,11 @@
   building on the lot), 70 held for parcels with no page, 135 set aside as
   burned, the rest unmeasurable (no offset printed, a re-cut block, an
   irregular lot) or in conflict with the roll.
-- **Open:** the 1904 volume; the Notices of
-  Acceptance; about ten issues whose contract column the OCR missed entirely.
+- **Open:** January to August 1904 (leaves 1–479 of the 1904 volume), then
+  1900–1903; the Notices of Acceptance; issues whose contract column the OCR
+  missed entirely. `crops2.py` also misses a column's first entry when its
+  "contractor" and "architect" fall on different lines; check each tile's
+  top against the heading and recut with `crop1.py`.
 - **Yield (20 May to 2 September 1905):** 585 contracts read; 74 published on
   57 pages (55 building facts, 19 site-history), 84 held, 171 set aside as
   inside the burned district. Named survivors of the fire were placed by name:
@@ -78,4 +81,14 @@
   Ridley and 13th west of Market are Duboce, Tremont Avenue is Downey, South
   Broderick is Buena Vista Terrace, Deeth is Cornwall, 13th Avenue and I
   Street are Funston and Irving, Lilly is Lily.
-- **Verified:** 2026-12-04 (building contracts, the whole 1905 volume: 1,737 read → 208 published, 287 held).
+- **Yield (late August to December 1904):** 452 contracts read; 42 published
+  on 40 pages (23 building facts, 19 site-history), 61 held, 140 set aside as
+  inside the burned district. Cited as `edwards-abstract-1904-n<page image>`.
+  Placed by name: the Atlas Building, the Flood Building, the Merchants'
+  Exchange, the Hibernia Bank's additions, the Fairmont's plumbing, the
+  Townsend Company's warehouse at King and 7th (Baker and Hamilton), and the
+  Little Sisters of the Poor's home on Lake Street. Three contracts the *Call*
+  had already put on the page were skipped. Some issues' left margin is
+  clipped in the scan, so a few filing days are given to the month. Angelica
+  Street is Linda, Lott is Central Avenue, Olive Avenue is Olive Street.
+- **Verified:** 2026-12-04 (building contracts, 1905 volume and Aug–Dec 1904: 2,189 read → 250 published, 348 held).
