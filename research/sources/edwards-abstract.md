@@ -173,4 +173,17 @@
   could be found. Fourteen rows printed with a street number and a matching
   page were not placed by number and stay unpublished. Tools: `prep-1909.py`,
   `publish-1909.py` and `hand-1909.py` in `/mnt/project-files/edwards-abstract/`.
-- **Verified:** 2026-12-04 (1905, 1904, 1900 and January to June 1909 volumes: 6,957 read → 671 published, 813 held).
+- **Uptake of held 1909 contracts (2026-12-04):** twelve parcels that held a
+  1909 contract and a second, distinct fact (a Legacy Business entry, a
+  Planning Commission decision, a Redevelopment Agency sale sheet, a *Bay Area
+  Reporter* item, an 1893 *Call* contract, a later permit in a building weekly
+  or an earlier contract in the *Daily Pacific Builder*) were given pages: 13
+  Edwards contracts and 11 other facts. Three trade contracts are folded into
+  the main entry and one *Call* repeat is noted. The three weekly entries were
+  read against their page images (one cost was unreadable in the OCR: $875).
+  136 Palm Avenue stays held (roll year 1920, a 95% fit). The same change
+  corrects the kind of 111 held 1909 contracts that the "all work except …
+  fixtures" wording had marked as alterations, and removes eight owner names
+  that are estates or may be private partnerships. Tools in
+  `/mnt/project-files/edwards-uptake/r3/`.
+- **Verified:** 2026-12-04 (1905, 1904, 1900 and January to June 1909 volumes: 6,957 read → 684 published, 796 held).

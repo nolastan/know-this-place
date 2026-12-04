@@ -1,0 +1,57 @@
+{
+  "address": "22 Presidio Avenue, San Francisco, CA 94115",
+  "path": "/san-francisco/presidio-heights/presidio-avenue/20/unit-22/",
+  "apn": "0974020",
+  "block": "0974",
+  "lot": "020",
+  "parcel": {
+    "building_area_sqft": 3198,
+    "rooms": 8,
+    "bedrooms": 4,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 2053749,
+    "assessed_improvement_value": 1369166,
+    "last_sale_date": "2022-07-01"
+  },
+  "permits": [
+    {
+      "number": "200802275725",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2008-02-27",
+      "status_date": "2008-10-15",
+      "estimated_cost": 2000,
+      "revised_cost": 2000,
+      "description": "revision to appl #200802054000: voluntary added two plywood shearwall at kitchen and dining room on 1st floor & bathroom 2nd floor.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200711218778",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2007-11-21",
+      "status_date": "2007-11-28",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "renew pa# 2006/01/23/2764 for final inspection only.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0974020&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0974&street_number=22",
+      "retrieved": "2026-12-04"
+    }
+  ]
+}
