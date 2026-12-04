@@ -1,0 +1,32 @@
+{
+  "address": "20 Presidio Avenue, San Francisco, CA 94115",
+  "path": "/san-francisco/presidio-heights/presidio-avenue/20/unit-lot-019/",
+  "apn": "0974019",
+  "block": "0974",
+  "lot": "019",
+  "parcel": {
+    "building_area_sqft": 300,
+    "rooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 13351,
+    "assessed_improvement_value": 30935
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0974019&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0974&street_number=20",
+      "retrieved": "2026-12-04"
+    }
+  ]
+}
