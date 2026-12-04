@@ -2850,6 +2850,14 @@ procedure is in [RUNBOOK.md](RUNBOOK.md).
   a pre-fire contract in the burned district by geometry. Place it only by
   name, on a building a source says survived (the Sentinel Building's steel
   frame did).*
+- **A source retired for one column can be worth a run for another.** The
+  Edwards Abstract was struck off in August 2026 after a sample of its deeds:
+  metes and bounds, private parties, unusable OCR. All true, and the same
+  sheet prints every building contract filed that day, about 110 a month, in
+  months the newspapers printed none. *Before retiring a serial, list every
+  heading it prints, not only the one the sample landed on; and when the OCR
+  cannot be read, use it only to find where to cut the page image.*
+  ([sources/edwards-abstract.md](sources/edwards-abstract.md))
 - **A batch filed "years not mapped" is not a batch you have ruled out.** The
   1913 read concluded that January, March to mid-July and most of December 1913
   "are in no batch on the bulk route… all 79 `curiv_` batch listings were
