@@ -186,4 +186,14 @@
   fixtures" wording had marked as alterations, and removes eight owner names
   that are estates or may be private partnerships. Tools in
   `/mnt/project-files/edwards-uptake/r3/`.
-- **Verified:** 2026-12-04 (1905, 1904, 1900 and January to June 1909 volumes: 6,957 read → 684 published, 796 held).
+- **July to December 1909 volume (2026-12-04):** IA item
+  `mccords-edwards-abstract-from-records_1909-12-31_no-5472-no-5623`, source ids
+  `edwards-abstract-1909b-n<page image>`, batch `edwards-1909b`. Every issue
+  from 1 July to 30 December was read: 1,071 contracts and 1,141 building
+  permits, 179 page entries, 194 held. About two dozen issues print no permit
+  list, and the scan cuts a column on 3 September and 26 October. `prep-1909.py`
+  renames every "Central av" to Presidio Avenue, which is wrong south of Geary
+  (that part is still Central Avenue); those rows are set right in
+  `overrides-1909b.json`. Tools: `prep-1909b.py`, `publish-1909b.py` and
+  `hand-1909b.py`.
+- **Verified:** 2026-12-04 (1905, 1904, 1900 and 1909 volumes: 9,169 read → 863 published, 990 held).
