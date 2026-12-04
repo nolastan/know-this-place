@@ -1,0 +1,35 @@
+{
+  "address": "950 Tennessee Street, San Francisco, CA 94107",
+  "path": "/san-francisco/dogpatch/tennessee-street/950/unit-326/",
+  "unit": "326",
+  "apn": "4107140",
+  "block": "4107",
+  "lot": "140",
+  "parcel": {
+    "building_area_sqft": 1018,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 592000,
+    "assessed_improvement_value": 592000,
+    "last_sale_date": "2021-01-21"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=4107140&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=4107&unit=326",
+      "retrieved": "2026-12-04"
+    }
+  ]
+}
