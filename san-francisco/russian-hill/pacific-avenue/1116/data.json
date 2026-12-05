@@ -1,0 +1,135 @@
+{
+  "address": "1116–1118 Pacific Avenue, San Francisco, CA 94133",
+  "path": "/san-francisco/russian-hill/pacific-avenue/1116/",
+  "apn": "0157008",
+  "block": "0157",
+  "lot": "008",
+  "eas_baseid": "484000",
+  "coordinates": {
+    "lat": 37.796211,
+    "lng": -122.413785
+  },
+  "address_range": "1116–1118",
+  "street_numbers_on_parcel": [
+    "1116",
+    "1118"
+  ],
+  "parcel": {
+    "year_built": 1911,
+    "units": 2,
+    "stories": 2,
+    "rooms": 9,
+    "bathrooms": 2,
+    "lot_area_sqft": 1376,
+    "building_area_sqft": 2136,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "NC-2",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "Nob Hill",
+    "analysis_neighborhood": "Nob Hill",
+    "property_location_raw": "1118 1116 PACIFIC             AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1473487,
+    "assessed_improvement_value": 732412,
+    "last_sale_date": "2017-08-08"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "Historic Survey Result and 45 years or older",
+    "yearbuilt": "1911",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201805219660",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2018-05-21",
+      "status_date": "2018-05-21",
+      "estimated_cost": 15000,
+      "revised_cost": 25000,
+      "description": "replace (32) windows in-kind @ front w/wood ogee fins; replace rear windows w/vinyl. u-factor 0.32 max",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201801057956",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2018-01-05",
+      "status_date": "2018-04-11",
+      "estimated_cost": 95000,
+      "revised_cost": 95000,
+      "description": "enlage and new garage door, new unconditioned storage spaces at 1st fl. interior work at both units to include new powder rm and remodel of bathroom, kitchens, new laundry closet for each of the two units; enclose storage at basement at rear of building.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200604149033",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2006-04-14",
+      "status_date": "2006-04-27",
+      "estimated_cost": 6000,
+      "revised_cost": 6000,
+      "description": "voluntary seismic upgrade. bolt foundation, install shear ply & hold downs. add fasteners @ post & beam connections.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 5,
+    "range": "2006–2018",
+    "shown_on_page": 3,
+    "note": "2 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=PACIFIC&street_type=AVE&address_number=1116",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0157008&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0157&lot=008",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0157008",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "daily-pacific-builder-1911-04-13-n339",
+      "name": "Daily Pacific Builder, 13 April 1911",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1911fwdo/page/n339/mode/1up",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1911-04-12",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a two-storey frame building of flats with a basement, at $4,000. M. Lauthere was named as architect and Pierre Ducasse as contractor.",
+      "source": "daily-pacific-builder-1911-04-13-n339"
+    }
+  ],
+  "building": {
+    "architect": "M. Lauthere",
+    "builder": "Pierre Ducasse"
+  }
+}
