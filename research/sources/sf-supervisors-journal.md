@@ -187,4 +187,9 @@ batch, 2232 Webster's 1967 rezoning, was taken up on a page seeded here.)
   designations already on the page, 33 held, 6 pages seeded from held
   pairs. `board-legislation-1998-2016.json`; scripts
   `/mnt/project-files/bos-legistar/` (fetch_matters.py, classify.py,
-  build.py, publish.py).)
+  build.py, publish.py). Second pass, `board-legislation-1998-2016b.json`
+  (build2.py, publish2.py): Mills Act contracts titled only "historical
+  property contract" (pre-2010) and City purchases of one property,
+  hand-read from title searches; 22 findings, 16 published, 2 pages
+  seeded (4 Guy Place, 1101 Connecticut), 2 addresses retired. Sellers
+  who are people are never named.)
