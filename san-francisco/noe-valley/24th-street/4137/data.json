@@ -1,0 +1,105 @@
+{
+  "address": "4137 24th Street, San Francisco, CA 94114",
+  "path": "/san-francisco/noe-valley/24th-street/4137/",
+  "apn": "6506040",
+  "block": "6506",
+  "lot": "040",
+  "eas_baseid": "400543",
+  "coordinates": {
+    "lat": 37.751003,
+    "lng": -122.434901
+  },
+  "parcel": {
+    "year_built": 1913,
+    "units": 8,
+    "stories": 4,
+    "rooms": 28,
+    "bathrooms": 7,
+    "lot_area_sqft": 2848,
+    "building_area_sqft": 6195,
+    "use": "Commercial Misc",
+    "property_class": "Apartment  & Commercial Store",
+    "construction_type_code": "D",
+    "zoning": "24NOE",
+    "supervisor_district": 8,
+    "assessor_neighborhood": "Noe Valley",
+    "analysis_neighborhood": "Noe Valley",
+    "property_location_raw": "0000 4137 24TH                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 187117,
+    "assessed_improvement_value": 346541
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1913",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "8917961",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1989-09-22",
+      "status_date": "1989-10-26",
+      "estimated_cost": 8400,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 2,
+    "range": "1989–2008",
+    "shown_on_page": 1,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=24TH&street_type=ST&address_number=4137",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6506040&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6506&lot=040",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6506040",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "daily-pacific-builder-1912-12-03-n523",
+      "name": "Daily Pacific Builder, 3 December 1912",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui71912fwdo/page/n523/mode/1up",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1912-12-03",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a three-storey frame building of flats with a basement, at $5,200. H. Nelson was named as architect.",
+      "source": "daily-pacific-builder-1912-12-03-n523"
+    }
+  ],
+  "building": {
+    "architect": "H. Nelson"
+  }
+}
