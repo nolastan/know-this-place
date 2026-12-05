@@ -320,8 +320,12 @@ def check_address_dir(page_dir: Path, on_disk: str) -> None:
                 if not isinstance(s, dict) or not s.get(key):
                     err(data_path, f'sources[{i}] missing "{key}"')
 
+    # A parcel that is wholly a place is listed on its district hub as the
+    # place (`seed_pages.district_members`): its address page only forwards.
+    place = seed_pages.parcel_place(data) if seed_pages.districts_named(data) else None
     for name in seed_pages.districts_named(data):
-        district_pages[name].add("/" + page_dir.relative_to(ROOT).as_posix() + "/")
+        district_pages[name].add(place[0] if place else
+                                 "/" + page_dir.relative_to(ROOT).as_posix() + "/")
 
     check_narrative(data_path, data)
     check_condominium(page_dir, data)

@@ -36,6 +36,10 @@ relationship label the renderer prints supplies the context a hook would have gi
 
 Output is parallel arrays — paths, titles and icons stored once, `near[i]`
 holding `[index, class]` pairs for page `i` — one page per line so a diff is readable.
+`forwards` maps the index of every page that is wholly one place
+(`seed_pages.parcel_place`) to that place's path: such an address page is only
+a stub that sends the reader on, so a neighbor links straight to the place
+rather than to a page search engines see as a meta-refresh with no content.
 Note that indices are positional: inserting a page renumbers every entry after
 it, which churns this file but not, by design, anyone's HTML.
 
@@ -55,7 +59,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from seed_pages import (ADDRESS_DIR, building_name, named_icon,  # noqa: E402
-                        num_key, page_title)
+                        num_key, page_title, parcel_place)
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -119,6 +123,9 @@ def load_pages():
             # the type glyph its heading shows beside the name.
             "title": building_name(data) or page_title(data),
             "icon": named_icon(data),
+            # Where a link to this page should go: the place, for a parcel
+            # that is one (see the module docstring), else None.
+            "forward": (parcel_place(data) or (None,))[0],
             # The street slug, not the street directory: address numbers are
             # unique per street citywide (verified — no slug/number collides),
             # so Mission Street is one street even where it crosses four
@@ -227,7 +234,10 @@ def main() -> None:
     text = ('{"paths":[\n' + rows([p["path"] for p in pages])
             + '\n],\n"titles":[\n' + rows([p["title"] for p in pages])
             + '\n],\n"icons":[\n' + rows([p["icon"] for p in pages])
-            + '\n],\n"near":[\n' + rows(near) + '\n]}\n')
+            + '\n],\n"near":[\n' + rows(near)
+            + '\n],\n"forwards":' + json.dumps(
+                {str(i): p["forward"] for i, p in enumerate(pages) if p["forward"]},
+                separators=(",", ":"), ensure_ascii=False) + '}\n')
 
     out = ROOT / "shared" / "nearby.json"
     out.write_text(text, encoding="utf-8")
