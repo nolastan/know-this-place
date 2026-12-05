@@ -43,4 +43,9 @@
   rows2.json OUT new-wood-buildings-2001-2026 permit-architects-wood`:
   817 permits, 139 entries (71 pages seeded from held pairs), 451 held,
   most of them single houses whose parcel has no page.
+- **Major alterations batch, 2026-12-05:** alteration permits (types 3
+  and 8) complete, over $10 million, with an architect: 161 screened by
+  hand, tenant improvements and maintenance set aside, 49 worded by hand
+  (`alts_hand.py`, `build_alts.py`): 40 entries (2 pages seeded from held
+  pairs), 6 held, 1 declined.
 - **Verified:** 2026-12-05.
