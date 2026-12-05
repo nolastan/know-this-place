@@ -1,0 +1,142 @@
+{
+  "address": "1496 Oakdale Avenue, San Francisco, CA 94124",
+  "path": "/san-francisco/bayview-hunters-point/oakdale-avenue/1496/",
+  "apn": "5309016",
+  "block": "5309",
+  "lot": "016",
+  "eas_baseid": "375255",
+  "coordinates": {
+    "lat": 37.733674,
+    "lng": -122.388165
+  },
+  "parcel": {
+    "year_built": 1911,
+    "units": 2,
+    "stories": 2,
+    "rooms": 7,
+    "bathrooms": 2,
+    "lot_area_sqft": 2495,
+    "building_area_sqft": 1520,
+    "use": "Multi-Family Residential",
+    "property_class": "Flat & Store 4 units or less",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 10,
+    "assessor_neighborhood": "Bayview",
+    "analysis_neighborhood": "Bayview Hunters Point",
+    "property_location_raw": "0000 1496 OAKDALE             AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 23070,
+    "assessed_improvement_value": 11282
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1911",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201512034076",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-12-03",
+      "status_date": "2016-01-25",
+      "estimated_cost": 8979,
+      "revised_cost": 8979,
+      "description": "replace portion of damaged siding in-kind with market square dutchlap vinyl siding. one side of the house only.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200603106395",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2006-03-10",
+      "status_date": "2006-12-18",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "revision to appl#200512301333 eliminate transaction counter from scope of work.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200512301333",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "2005-12-30",
+      "status_date": "2007-03-06",
+      "estimated_cost": 29000,
+      "revised_cost": 29000,
+      "description": "damage repair to wall, stair & foundation.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9602436",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1996-02-14",
+      "status_date": "1996-08-08",
+      "estimated_cost": 3800,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=OAKDALE&street_type=AVE&address_number=1496",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=5309016&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=5309&lot=016",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=5309016",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-film-locations",
+      "name": "San Francisco Film Commission, Film Locations in San Francisco (DataSF dataset yitu-d5am)",
+      "label": "Film Locations in San Francisco, DataSF",
+      "query": "https://data.sfgov.org/resource/yitu-d5am.json",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-streetsmarts-murals",
+      "name": "San Francisco Arts Commission and Public Works, StreetSmARTS Murals (DataSF dataset wg8w-68vc)",
+      "label": "StreetSmARTS Murals, DataSF",
+      "query": "https://data.sfgov.org/resource/wg8w-68vc.json",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2019",
+      "kind": "event",
+      "description": "Scenes for “The Last Black Man in San Francisco”, released in 2019 and directed by Joe Talbot, were filmed here.",
+      "source": "sf-film-locations"
+    },
+    {
+      "date": "2011",
+      "kind": "artwork",
+      "description": "A mural by Shawn Bullen was painted on the building in fiscal year 2011–12 through StreetSmARTS, the Public Works and Arts Commission program that pairs artists with property owners to deter graffiti.",
+      "source": "sf-streetsmarts-murals"
+    }
+  ]
+}
