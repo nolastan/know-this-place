@@ -595,7 +595,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-supervisors-journal/board-actions-1946-1966.json` | 93 | 169 KB | 1946–1966 | 64 | 61 | `mission`, `south-of-market`, `tenderloin` +23 |
 | `sf-supervisors-journal/board-actions-1967-1997.json` | 160 | 303 KB | 1967–1997 | 78 | 73 | `mission`, `pacific-heights`, `haight-ashbury` +24 |
 | `sf-supervisors-journal/board-measures-1926-1945.json` | 46 | 76 KB | 1926–1945 | 24 | 23 | `tenderloin`, `financial-district`, `south-of-market` +9 |
-| `sf-supervisors-journal/board-minutes-2016-2026.json` | 367 | 833 KB | 2016–2026 | 283 | 244 | `mission`, `south-of-market`, `tenderloin` +34 |
+| `sf-supervisors-journal/board-minutes-2016-2026.json` | 367 | 832 KB | 2016–2026 | 283 | 244 | `mission`, `south-of-market`, `tenderloin` +34 |
 | `sf-supervisors-journal/board-permits-1926-1931.json` | 315 | 458 KB | 1926–1931 | 83 | 83 | `tenderloin`, `mission`, `south-of-market` +19 |
 | `sf-supervisors-journal/laundry-permits-1926-1931.json` | 28 | 39 KB | 1926–1931 | 19 | 19 | `mission`, `castro`, `nob-hill` +10 |
 | `sf-theatre-research/little-theatres-1940.json` | 2 | 4 KB | 1925–1937 | 2 | 2 | `nob-hill` |
