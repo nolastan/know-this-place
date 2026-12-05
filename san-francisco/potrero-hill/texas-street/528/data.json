@@ -1,0 +1,123 @@
+{
+  "address": "528–530 Texas Street, San Francisco, CA 94107",
+  "path": "/san-francisco/potrero-hill/texas-street/528/",
+  "apn": "4101003",
+  "block": "4101",
+  "lot": "003",
+  "eas_baseid": "456715",
+  "coordinates": {
+    "lat": 37.759598,
+    "lng": -122.395583
+  },
+  "address_range": "528–530",
+  "street_numbers_on_parcel": [
+    "528",
+    "530"
+  ],
+  "parcel": {
+    "year_built": 1912,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 4,
+    "lot_area_sqft": 2495,
+    "building_area_sqft": 2547,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 10,
+    "assessor_neighborhood": "Potrero Hill",
+    "analysis_neighborhood": "Potrero Hill",
+    "property_location_raw": "0530 0528 TEXAS               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 228005,
+    "assessed_improvement_value": 758773,
+    "last_sale_date": "1997-02-28"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1912",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201106178401",
+      "type": "additions alterations or repairs",
+      "status": "issued",
+      "filed": "2011-06-17",
+      "status_date": "2012-06-06",
+      "estimated_cost": 250000,
+      "revised_cost": 316000,
+      "description": "interior alterations & remodel thruout 2nd & 3rd fl of(e)3-story, 2-family res. replace all(e)windows in kind. replace siding on north & south facades. construct 2-story addition at west (rear) facade. add an exterior deck over living space at 3rd fl.rear yard site improv: stair,walls,patio.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9708738",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1997-05-15",
+      "status_date": "1997-09-18",
+      "estimated_cost": 4375,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 3,
+    "range": "1997–2013",
+    "shown_on_page": 2,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=TEXAS&street_type=ST&address_number=528",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=4101003&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=4101&lot=003",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=4101003",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "daily-pacific-builder-1912-08-22-n188",
+      "name": "Daily Pacific Builder, 22 August 1912",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui71912fwdo/page/n188/mode/1up",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1912-08-22",
+      "kind": "building contract",
+      "description": "A building contract was recorded for two-storey frame flats with a basement, at $2,400. Paul De Martini was named as architect and A. Peruzzo as contractor.",
+      "source": "daily-pacific-builder-1912-08-22-n188"
+    }
+  ],
+  "building": {
+    "architect": "Paul De Martini",
+    "builder": "A. Peruzzo"
+  }
+}

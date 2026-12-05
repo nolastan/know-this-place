@@ -1,0 +1,112 @@
+{
+  "address": "4148 26th Street, San Francisco, CA 94131",
+  "path": "/san-francisco/mission/26th-street/4148/",
+  "apn": "6554011",
+  "block": "6554",
+  "lot": "011",
+  "eas_baseid": "402235",
+  "coordinates": {
+    "lat": 37.748407,
+    "lng": -122.432673
+  },
+  "parcel": {
+    "year_built": 1912,
+    "units": 1,
+    "stories": 1,
+    "rooms": 6,
+    "bathrooms": 2,
+    "bedrooms": 3,
+    "lot_area_sqft": 3419,
+    "building_area_sqft": 1430,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 8,
+    "assessor_neighborhood": "Noe Valley",
+    "analysis_neighborhood": "Noe Valley",
+    "property_location_raw": "0000 4148 26TH                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1577342,
+    "assessed_improvement_value": 676002,
+    "last_sale_date": "2019-03-20"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1912",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202305198210",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-05-19",
+      "status_date": "2026-02-12",
+      "estimated_cost": 100000,
+      "revised_cost": 120000,
+      "description": "foundation replacement, seismic strengthening",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9706275",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1997-04-08",
+      "status_date": "1999-03-03",
+      "estimated_cost": 9870,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=26TH&street_type=ST&address_number=4148",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6554011&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6554&lot=011",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6554011",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "daily-pacific-builder-1912-07-24-n88",
+      "name": "Daily Pacific Builder, 24 July 1912",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui71912fwdo/page/n88/mode/1up",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1912-07-24",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a one-storey frame dwelling with a basement, at $2,000. James E. Day was named as architect.",
+      "source": "daily-pacific-builder-1912-07-24-n88"
+    }
+  ],
+  "building": {
+    "architect": "James E. Day"
+  }
+}

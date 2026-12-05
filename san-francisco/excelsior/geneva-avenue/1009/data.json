@@ -1,0 +1,126 @@
+{
+  "address": "1009 Geneva Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/excelsior/geneva-avenue/1009/",
+  "apn": "6408012",
+  "block": "6408",
+  "lot": "012",
+  "eas_baseid": "397570",
+  "coordinates": {
+    "lat": 37.715785,
+    "lng": -122.438968
+  },
+  "parcel": {
+    "year_built": 1912,
+    "units": 1,
+    "stories": 2,
+    "rooms": 5,
+    "bathrooms": 2,
+    "bedrooms": 2,
+    "lot_area_sqft": 2495,
+    "building_area_sqft": 1762,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "NC-3",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Excelsior",
+    "analysis_neighborhood": "Excelsior",
+    "property_location_raw": "0000 1009 GENEVA              AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 565462,
+    "assessed_improvement_value": 242330,
+    "last_sale_date": "2013-06-10"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1912",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201803204166",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-03-20",
+      "status_date": "2018-05-14",
+      "estimated_cost": 2000,
+      "revised_cost": 3000,
+      "description": "1st floor: create hallway for exit. remove half bathroom",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200701121657",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2007-01-12",
+      "status_date": "2007-01-19",
+      "estimated_cost": 9000,
+      "revised_cost": 9000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=GENEVA&street_type=AVE&address_number=1009",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6408012&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6408&lot=012",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6408012",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "daily-pacific-builder-1912-07-22-n80",
+      "name": "Daily Pacific Builder, 22 July 1912",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui71912fwdo/page/n80/mode/1up",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "daily-pacific-builder-1912-08-15-n164",
+      "name": "Daily Pacific Builder, 15 August 1912",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui71912fwdo/page/n164/mode/1up",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1912-07-22",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a two-storey dwelling with a basement, at $1,000. A. W. Richardson was named as architect.",
+      "source": "daily-pacific-builder-1912-07-22-n80"
+    },
+    {
+      "date": "1912-08-15",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a two-storey frame dwelling with a basement, at $1,000.",
+      "source": "daily-pacific-builder-1912-08-15-n164"
+    }
+  ],
+  "building": {
+    "architect": "A. W. Richardson"
+  }
+}
