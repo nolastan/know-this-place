@@ -1,0 +1,148 @@
+{
+  "address": "1235 Pine Street, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/pine-street/1235/",
+  "apn": "0277022",
+  "block": "0277",
+  "lot": "022",
+  "eas_baseid": "280993",
+  "coordinates": {
+    "lat": 37.789897,
+    "lng": -122.41611
+  },
+  "parcel": {
+    "year_built": 1912,
+    "units": 12,
+    "stories": 3,
+    "rooms": 32,
+    "bathrooms": 12,
+    "lot_area_sqft": 3781,
+    "building_area_sqft": 9981,
+    "use": "Multi-Family Residential",
+    "property_class": "Apartment 5 to 14 Units",
+    "construction_type_code": "D",
+    "zoning": "RC-4",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "Downtown",
+    "analysis_neighborhood": "Nob Hill",
+    "property_location_raw": "0000 1235 PINE                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 131888,
+    "assessed_improvement_value": 398289,
+    "assessed_fixtures_value": 396
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1912",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202208180844",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-08-18",
+      "status_date": "2022-12-23",
+      "estimated_cost": 29800,
+      "revised_cost": 29800,
+      "description": "like-for-like voluntary system replacement and 20 mandatory lf horns upgrade to meet sffc 2019 section 1103.7.6.1. to include new wireless communicator.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201607273521",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2016-07-27",
+      "status_date": "2017-03-08",
+      "estimated_cost": 20000,
+      "revised_cost": 20000,
+      "description": "seismic retrofit for soft story program per 2012 iebc a4. n/a maher ord. 155-13",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9401696",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1994-02-02",
+      "status_date": "1994-09-20",
+      "estimated_cost": 14100,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9018266",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1990-09-10",
+      "status_date": "1990-12-13",
+      "estimated_cost": 5000,
+      "description": "remove cracked stucco",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 6,
+    "range": "1990–2022",
+    "shown_on_page": 4,
+    "note": "2 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=PINE&street_type=ST&address_number=1235",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0277022&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0277&lot=022",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0277022",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "daily-pacific-builder-1912-02-21-n179",
+      "name": "Daily Pacific Builder, 21 February 1912",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1912fwdo/page/n179/mode/1up",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "daily-pacific-builder-1912-02-28-n199",
+      "name": "Daily Pacific Builder, 28 February 1912",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1912fwdo/page/n199/mode/1up",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1912-02-21",
+      "kind": "alteration",
+      "description": "A building contract was recorded for installing a concrete foundation, at $500.",
+      "source": "daily-pacific-builder-1912-02-21-n179"
+    },
+    {
+      "date": "1912-02-28",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a three-storey frame dwelling with a basement, at $15,000.",
+      "source": "daily-pacific-builder-1912-02-28-n199"
+    }
+  ]
+}

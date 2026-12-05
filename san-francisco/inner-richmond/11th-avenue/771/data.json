@@ -1,0 +1,178 @@
+{
+  "address": "771 11th Avenue, San Francisco, CA 94118",
+  "path": "/san-francisco/inner-richmond/11th-avenue/771/",
+  "apn": "1654015",
+  "block": "1654",
+  "lot": "015",
+  "eas_baseid": "312365",
+  "coordinates": {
+    "lat": 37.773801,
+    "lng": -122.469461
+  },
+  "parcel": {
+    "year_built": 1912,
+    "units": 1,
+    "stories": 2,
+    "rooms": 6,
+    "bathrooms": 2,
+    "bedrooms": 3,
+    "lot_area_sqft": 2996,
+    "building_area_sqft": 2360,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Inner Richmond",
+    "analysis_neighborhood": "Inner Richmond",
+    "property_location_raw": "0000 0771 11TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1787299,
+    "assessed_improvement_value": 765985,
+    "last_sale_date": "2016-07-07"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "Historic Survey Result and 45 years or older",
+    "yearbuilt": "1912",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201608013821",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2016-08-01",
+      "status_date": "2016-11-10",
+      "estimated_cost": 90000,
+      "revised_cost": 90000,
+      "description": "new electrical upgrade, new line for fireplace, new heating, patching wall, floor and painting.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201607081889",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2016-07-08",
+      "status_date": "2016-07-08",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "to obtain final inspection for work approved under pa#2013-07-29-2959. all work is complete.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201504173979",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-04-17",
+      "status_date": "2016-07-08",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "to obtain final inspection for work approved under pa#201112080323. all work is complete.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201407090828",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-07-09",
+      "status_date": "2016-07-08",
+      "estimated_cost": 77000,
+      "revised_cost": 75000,
+      "description": "bay window in dining room and bedroom alteration, new bath in e study adjacent to master bedroom, new deck, replacement of all windows and doors on west side of house",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201307292959",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2013-07-29",
+      "status_date": "2016-05-27",
+      "estimated_cost": 500,
+      "revised_cost": 500,
+      "description": "repair leaks in exterior window visible from the street, by remove stucco & repair & replace",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201112080323",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2011-12-08",
+      "status_date": "2016-05-27",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "replace cabinets, minor general repairs. kitchen lighting to comply with cec 150(k). no change to windows walls & doors.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200206199434",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2002-06-19",
+      "status_date": "2002-07-19",
+      "estimated_cost": 4860,
+      "revised_cost": 4860,
+      "description": "window replacement size for size not visible from the street. 5 windows total.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9009546",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1990-05-16",
+      "status_date": "1990-05-31",
+      "estimated_cost": 1100,
+      "description": "replace damaged stucco in front of building",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=11TH&street_type=AVE&address_number=771",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1654015&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1654&lot=015",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1654015",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "daily-pacific-builder-1912-02-27-n195",
+      "name": "Daily Pacific Builder, 27 February 1912",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1912fwdo/page/n195/mode/1up",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1912-02-27",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a two-storey frame residence with a basement, at $2,900. F. Holland was named as architect.",
+      "source": "daily-pacific-builder-1912-02-27-n195"
+    }
+  ],
+  "building": {
+    "architect": "F. Holland"
+  }
+}
