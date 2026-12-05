@@ -151,3 +151,14 @@ batch, 2232 Webster's 1967 rezoning, was taken up on a page seeded here.)
   (`laundry-permits-1926-1931.json`; `early/laundries.py`, `early/pubjl.py`).
   Permittees are left out; a laundry's own name is kept. Continues the
   Municipal Record's 1908-1925 laundry permits.
+- **Verified:** 2026-12-05 (the Board's own meeting minutes, July 2016 to
+  April 2026, from sfbos.org: 395 meetings, 3,414 address-bearing file
+  items, 367 findings from templated final actions (landmark designations,
+  Mills Act contracts, rezonings and special use districts, appeals with the
+  vote, liquor-license findings, city purchases and leases, housing revenue
+  financing). 244 published, 24 pages seeded where a held Planning
+  Commission, HPC or other fact paired up, 67 held, 39 declined as
+  designations the page already had. File `board-minutes-2016-2026.json`;
+  corpus `research/corpora/bos-minutes/`; scripts
+  `/mnt/project-files/bos-minutes/` (extract.py, build.py, publish.py,
+  seed.py, uptake.py). 1998 to mid-2016 minutes are not on sfbos.org's list.)
