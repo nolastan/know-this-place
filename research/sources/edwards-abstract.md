@@ -214,4 +214,12 @@
   page entries, 78 held; 500 rows already on their pages from the *Daily Pacific
   Builder* and the *Call*. Tools: `prep-1911a.py`, `publish-1911a.py`,
   `hand-1911a.py` (adds a REPL dict of spelling fixes applied to the text).
-- **Verified:** 2026-12-05 (1905, 1904, 1900, 1909 and 1911 volumes: 13,246 read → 1,042 published, 1,161 held).
+- **1911 Acceptances (2026-12-05):** the owners' notices that a contractor's
+  work was accepted as completed, every issue of 1911 (288 issue pages):
+  1,789 notices read, batch `edwards-1911-acceptances`, cited as
+  `edwards-abstract-1911-n<page image>`. A completion is entered only where the
+  page already carries the same contractor's 1909-11 contract for its building
+  (198 entries); the rest are kept unresolved with the reason (no contractor
+  printed, no page, no matching contract). Tools: `acc-1911.py prep|publish`,
+  `BRIEF-ACC-1911.md`. Acceptances of the other volumes are unread.
+- **Verified:** 2026-12-05 (1905, 1904, 1900, 1909 and 1911 volumes: 13,246 read → 1,042 published, 1,161 held; plus 198 completions).
