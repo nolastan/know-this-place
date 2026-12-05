@@ -12,9 +12,11 @@
 >   meetings, 861 findings, 466 published), and its archived HTML minutes of
 >   2006 – 2014 (309 meetings, 1,122 findings, 640 published), and the
 >   2015 – 2017 minutes on its archived sfgov.org site (123 meetings, 420
->   findings, 221 published). **Everything that can be had is read**,
->   January 2006 – November 2023 without a gap but 21 April 2016 (an empty
->   archive page); SF Planning posts no minutes from 2024. Volumes 46–58 (1999 – 2005) were read
+>   findings, 221 published), and the November 2023 – November 2026 minutes
+>   found inside later hearings' packets (96 meetings, 262 findings, 159
+>   published). **Everything that can be had is read**, January 2006 –
+>   November 2026 without a gap but 21 April 2016 (an empty archive page) and
+>   the meetings whose minutes ride in no later packet. Volumes 46–58 (1999 – 2005) were read
 >   by Meta Muse, an external reader, and converted here; its claim on 54–58
 >   lifted when it finished on 2026-11-09. July–December 1975 is in no
 >   volume, nor is the regular meeting of 16 March 1978; volume 37
@@ -568,6 +570,16 @@
   description. Recorded actions are cut of commissioners'
   names; a business named for a person (a dentist's practice) is described
   by its use instead.
+- **Verified:** **2026-12-05** (November 2023 – November 2026: SF Planning
+  posts no minutes page for these years, but each meeting's draft minutes
+  ride in a later hearing's packet, at
+  `citypln-m-extnl.sfgov.org/Commissions/CPC/<M_D_YYYY>/Commission%20Packet/<YYYYMMDD>_cpc_min.pdf`;
+  `/mnt/project-files/cpc-minutes-2024/probe.py` tries the packets of the
+  next five Thursdays for every Thursday. 97 meetings found (16 November
+  2023 was already read). The 2018 pipeline ran unchanged. **262 findings,
+  258 resolved, 159 published on 152 pages (7 seeded where a held decision
+  met a second fact), 97 held, 2 declined (news reports of the same
+  approval already on the page: 536 Mission, 32 Clement), 4 unresolved.**)
 - **Verified:** **2026-12-04** (January 2018 – November 2023, from SF
   Planning's own site, not the Library's scans). Each hearing page on
   sfplanning.org links its action minutes as
