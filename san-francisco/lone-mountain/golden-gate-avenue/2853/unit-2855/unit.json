@@ -1,0 +1,45 @@
+{
+  "address": "2855 , San Francisco, CA 94118",
+  "path": "/san-francisco/lone-mountain/golden-gate-avenue/2853/unit-2855/",
+  "apn": "1167046",
+  "block": "1167",
+  "lot": "046",
+  "parcel": {
+    "building_area_sqft": 1335,
+    "rooms": 5,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 607920,
+    "assessed_improvement_value": 607920,
+    "last_sale_date": "2024-03-06"
+  },
+  "permits": [
+    {
+      "number": "201512245904",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2015-12-24",
+      "status_date": "2016-03-24",
+      "estimated_cost": 45000,
+      "revised_cost": 75000,
+      "description": "remodel kitchen/dining/laundry/pantry/bathroom. remove & replace fixtures & finishes, new master bath, direct vent fireplace, partition walls & structural ceiling. replace window/door & modify with insul.at rear, new skylights, exterior infill between bays at rear, r/r siding as required",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1167046&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1167&street_number=2855",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

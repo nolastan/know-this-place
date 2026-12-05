@@ -1,0 +1,124 @@
+{
+  "address": "1359 4th Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/inner-sunset/4th-avenue/1359/",
+  "apn": "1759015",
+  "block": "1759",
+  "lot": "015",
+  "eas_baseid": "316334",
+  "coordinates": {
+    "lat": 37.763156,
+    "lng": -122.46121
+  },
+  "parcel": {
+    "year_built": 1912,
+    "units": 1,
+    "stories": 2,
+    "rooms": 6,
+    "bathrooms": 2,
+    "bedrooms": 3,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 2000,
+    "lot_depth_ft": 20,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "Inner Sunset",
+    "analysis_neighborhood": "Inner Sunset",
+    "property_location_raw": "0000 1359 04TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1400000,
+    "assessed_improvement_value": 600000,
+    "last_sale_date": "2021-09-30"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1912",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202211307395",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2022-11-30",
+      "status_date": "2022-11-30",
+      "estimated_cost": 19730,
+      "revised_cost": 19730,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202204142259",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-04-14",
+      "status_date": "2023-12-18",
+      "estimated_cost": 135000,
+      "revised_cost": 160000,
+      "description": "basement: demo (e) stair, provide (n) stair & mdida rm w/ (n) toilet, 1st/f: remove wall & expand garag and (n) family rm. 2nd/f: remoddel & relocate kitchen, (n) toilet. 3rd/f: remodel (e) bedroom w/ master suite and remodel (e) bathroom to new 2 bathrooms.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9310502",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1993-06-22",
+      "status_date": "1994-02-15",
+      "estimated_cost": 6850,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=04TH&street_type=AVE&address_number=1359",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1759015&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1759&lot=015",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1759015",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "daily-pacific-builder-1912-08-06-n132",
+      "name": "Daily Pacific Builder, 6 August 1912",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui71912fwdo/page/n132/mode/1up",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1912-08-06",
+      "kind": "building contract",
+      "description": "A building contract was recorded for two-storey frame flats with a basement, at $4,950. E. E. Young was named as architect.",
+      "source": "daily-pacific-builder-1912-08-06-n132"
+    }
+  ],
+  "building": {
+    "architect": "E. E. Young"
+  }
+}

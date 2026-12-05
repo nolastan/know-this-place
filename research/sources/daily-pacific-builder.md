@@ -553,3 +553,16 @@
 - **Verified:** 2026-12-05 (2 May – 29 June 1912: every issue's index
   checked against its paragraphs by the readers; `corner.py --retest` 127
   of 127 ok.)
+- **Coverage, 1 July – 28 August 1912** (`dailypacificbui71912fwdo`, the
+  July–December reel; leaves 0–6 are blank, targets and title cards;
+  issues on leaves 9–209, 50 issues). Contracts 2776–3619, none missing;
+  no paper on 4 July. The 3 July Oakland front and the 24 August San
+  Francisco front are filmed twice, which shifts the parity of the fronts.
+  3430 was released two days after it was recorded and is left out. 843
+  contracts after corrections merged; 107 resolved, 20 declined as
+  repeats, 2 kept only for the architect credit; 87 facts on 74 pages, 23
+  seeded; 70 held. 2853 Golden Gate, now a condominium, is paged as the
+  building with its units.
+- **Verified:** 2026-12-05 (1 July – 28 August 1912: every issue's index
+  checked against its paragraphs by the readers; `corner.py --retest` 88
+  of 88 ok.)

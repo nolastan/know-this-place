@@ -1,0 +1,144 @@
+{
+  "address": "223 14th Avenue, San Francisco, CA 94118",
+  "path": "/san-francisco/outer-richmond/14th-avenue/223/",
+  "apn": "1419003",
+  "block": "1419",
+  "lot": "003",
+  "eas_baseid": "303129",
+  "coordinates": {
+    "lat": 37.783909,
+    "lng": -122.47343
+  },
+  "parcel": {
+    "year_built": 1912,
+    "units": 1,
+    "stories": 2,
+    "rooms": 9,
+    "bathrooms": 2,
+    "lot_area_sqft": 3825,
+    "building_area_sqft": 2920,
+    "lot_depth_ft": 27.5,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Central Richmond",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0000 0223 14TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1328313,
+    "assessed_improvement_value": 885540,
+    "last_sale_date": "2005-12-01"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1912",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201802201745",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-02-20",
+      "status_date": "2018-04-04",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "to obtain final inspection for work approved under pa#200912183480. all work is complete. maher n/a",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200912183480",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "2009-12-18",
+      "status_date": "2018-04-05",
+      "estimated_cost": 105000,
+      "revised_cost": 174560,
+      "description": "one -story horizontal rear addition at ground level for new /second residential unit with rood deck above. work to include remodelling of (e) kitchen and family room",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200512160555",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2005-12-16",
+      "status_date": "2005-12-16",
+      "estimated_cost": 8000,
+      "revised_cost": 8000,
+      "description": "remodel full bath on second fl, chage tub, toilet, vanity.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8608897",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1986-07-24",
+      "status_date": "1986-10-15",
+      "estimated_cost": 350,
+      "description": "repair damage on rear deck",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8601732",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1986-02-14",
+      "status_date": "1986-07-31",
+      "estimated_cost": 7470,
+      "description": "solar panels to be installed on roof",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=14TH&street_type=AVE&address_number=223",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1419003&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1419&lot=003",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1419003",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "daily-pacific-builder-1912-07-29-n104",
+      "name": "Daily Pacific Builder, 29 July 1912",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui71912fwdo/page/n104/mode/1up",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1912-07-29",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a two-storey frame dwelling with a basement, at $5,000. E. E. Young was named as architect.",
+      "source": "daily-pacific-builder-1912-07-29-n104"
+    }
+  ],
+  "building": {
+    "architect": "E. E. Young"
+  }
+}
