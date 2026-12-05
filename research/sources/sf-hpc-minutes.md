@@ -61,3 +61,11 @@
   was not seeded. The PDF page header ("San Francisco Historic Preservation
   Commission Wednesday, …") falls mid-request and is cut before the
   purpose is read.
+- **Verified:** **2026-12-05** (gaps pass: the 291 Wednesdays of 2019 –
+  November 2026 with no minutes read were tried in the packets of the next
+  five Wednesdays at
+  `citypln-m-extnl.sfgov.org/Commissions/HPC/<M_D_YYYY>/Commission%20Packet/<YYYYMMDD>_hpc_min.pdf`;
+  19 meetings found, 10 of them in 2023. `minutes-2019-2026-gaps.json`:
+  **16 findings, all resolved, 13 published on 13 pages, 3 held; 67 Potomac
+  seeded where its 2023 certificate met its 2026 Mills Act
+  recommendation.** Scripts in `/mnt/project-files/hpc-minutes-gap/`.)
