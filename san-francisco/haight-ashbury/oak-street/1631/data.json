@@ -1,0 +1,145 @@
+{
+  "address": "1631 Oak Street, San Francisco, CA 94117",
+  "path": "/san-francisco/haight-ashbury/oak-street/1631/",
+  "apn": "1223045",
+  "block": "1223",
+  "lot": "045",
+  "eas_baseid": "297683",
+  "coordinates": {
+    "lat": 37.771769,
+    "lng": -122.446257
+  },
+  "parcel": {
+    "year_built": 2016,
+    "units": 1,
+    "stories": 3,
+    "lot_area_sqft": 17068,
+    "building_area_sqft": 54400,
+    "basement_area_sqft": 16800,
+    "use": "Commercial Misc",
+    "property_class": "Schools",
+    "construction_type_code": "NA",
+    "supervisor_district": 5,
+    "assessor_neighborhood": "Haight Ashbury",
+    "analysis_neighborhood": "Haight Ashbury",
+    "property_location_raw": "1639 1631 OAK                 ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 2727137,
+    "assessed_improvement_value": 34392520
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "2016",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Panhandle Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1870–1915",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202603268319",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2026-03-26",
+      "status_date": "2026-08-21",
+      "estimated_cost": 465000,
+      "revised_cost": 465000,
+      "description": "tenant improvement on the second floor of the building at 1639 oak street on the campus of the urban school of sf to convert two classrooms and an office into a fitness center space and an office. project scope, affecting 1,455 sf of (e) interior space, includes: new interior partitions, new..",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202212239139",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2022-12-23",
+      "status_date": "2025-05-16",
+      "estimated_cost": 75000,
+      "revised_cost": 75000,
+      "description": "scope of work includes alterations to the ext plaza occupying the southeast corner of the property at 1639 oak st., including alterations to an ext stair leading to the parking garage, a new ramped approach to the ext plaza and a reshaped flow-thru planter",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201608235812",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2016-08-23",
+      "status_date": "2017-04-14",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "reference pa #201501266630/s4 - elevator #1 @ lines c.5/2.5 shall have a designated address of 1631 oak street.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=OAK&street_type=ST&address_number=1631",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1223045&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1223&lot=045",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1223045",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.44625675328881%2037.77176936419855)%27)",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-permit-architects-201501266630",
+      "name": "Department of Building Inspection, building permit 201501266630 (DataSF dataset cw8k-gwb7, Building Permits with Contractor, Subcontractor, Architect, Designer, or Engineer)",
+      "label": "Building permit 201501266630, DBI",
+      "query": "https://dbiweb02.sfgov.org/dbipts/default.aspx?page=Permit&PermitNumber=201501266630",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning-commission-minutes-2015-02-05",
+      "name": "San Francisco Planning Commission, minutes of the meeting of 5 February 2015",
+      "label": "San Francisco Planning Commission minutes, SF Planning",
+      "query": "https://sfgov.org/sfplanningarchive/meeting/planning-commission-february-5-2015-minutes",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2015-02-05",
+      "kind": "planning decision",
+      "description": "The Planning Commission approved, 7-0, a conditional use authorization for a Planned Unit Development (PUD) to allow a two-phase expansion of the Urban School of San Francisco.",
+      "source": "sf-planning-commission-minutes-2015-02-05"
+    },
+    {
+      "date": "2017-04",
+      "kind": "construction",
+      "description": "A new school building was built here from 2015 to April 2017, designed by Pfau Long Architecture, with Plant Construction Co as general contractor.",
+      "source": "sf-permit-architects-201501266630"
+    }
+  ]
+}

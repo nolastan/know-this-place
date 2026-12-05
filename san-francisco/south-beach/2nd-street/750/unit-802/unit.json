@@ -1,0 +1,53 @@
+{
+  "address": "750 2nd Street, San Francisco, CA 94107",
+  "path": "/san-francisco/south-beach/2nd-street/750/unit-802/",
+  "unit": "802",
+  "apn": "3794305",
+  "block": "3794",
+  "lot": "305",
+  "parcel": {
+    "building_area_sqft": 2617,
+    "rooms": 7,
+    "bedrooms": 4,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 2267842,
+    "assessed_improvement_value": 2267842,
+    "last_sale_date": "2013-10-16"
+  },
+  "permits": [
+    {
+      "number": "201708094370",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-08-09",
+      "status_date": "2019-05-29",
+      "estimated_cost": 400000,
+      "revised_cost": 400000,
+      "description": "construction of new partitions, associated electrical power/lighting distribution, associated mechanical system distribution, associated life safety system changes, finishes, construction of accessible single occ restrooms",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 2,
+    "range": "2017",
+    "shown_on_page": 1,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3794305&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3794&unit=802",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

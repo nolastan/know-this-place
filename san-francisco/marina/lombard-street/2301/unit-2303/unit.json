@@ -1,0 +1,43 @@
+{
+  "address": "2303 Lombard Street, San Francisco, CA 94123",
+  "path": "/san-francisco/marina/lombard-street/2301/unit-2303/",
+  "apn": "0512092",
+  "block": "0512",
+  "lot": "092",
+  "parcel": {
+    "building_area_sqft": 1214
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 600557,
+    "assessed_improvement_value": 400371,
+    "last_sale_date": "2022-02-14"
+  },
+  "permits": [
+    {
+      "number": "202411195269",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2024-11-19",
+      "status_date": "2026-09-30",
+      "estimated_cost": 2200,
+      "revised_cost": 5000,
+      "description": "revision to pa#202206216655 to address nov #202311161: new egress door from lot 9 to sidewalk, relocation of existing store front and door and associated path of travel. permit #202206216655 was original issued under lot 0512/031, then was subdivided as 2301 lombard (0512/91) and",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0512092&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0512&street_number=2303",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

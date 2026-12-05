@@ -1,0 +1,35 @@
+{
+  "address": "1 Steuart Lane, San Francisco, CA 94105",
+  "path": "/san-francisco/south-beach/howard-street/75/unit-201/",
+  "unit": "201",
+  "apn": "3741048",
+  "block": "3741",
+  "lot": "048",
+  "parcel": {
+    "building_area_sqft": 1286,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1170000,
+    "assessed_improvement_value": 780000,
+    "last_sale_date": "2024-08-09"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3741048&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3741&unit=201",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

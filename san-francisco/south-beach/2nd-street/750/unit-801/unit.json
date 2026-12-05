@@ -1,0 +1,35 @@
+{
+  "address": "750 2nd Street, San Francisco, CA 94107",
+  "path": "/san-francisco/south-beach/2nd-street/750/unit-801/",
+  "unit": "801",
+  "apn": "3794304",
+  "block": "3794",
+  "lot": "304",
+  "parcel": {
+    "building_area_sqft": 1930,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1153200,
+    "assessed_improvement_value": 768800,
+    "last_sale_date": "2021-01-12"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3794304&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3794&unit=801",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}
