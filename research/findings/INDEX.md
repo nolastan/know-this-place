@@ -455,7 +455,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-library-commission-minutes/branch-libraries-1975-1997.json` | 22 | 31 KB | 1976–1997 | 22 | 22 | `bernal-heights`, `chinatown`, `haight-ashbury` +7 |
 | `sf-library-commission-minutes/branch-libraries-2002-2010.json` | 14 | 20 KB | 2002–2010 | 14 | 14 | `inner-richmond`, `outer-mission`, `west-of-twin-peaks` +10 |
 | `sf-lpab-minutes/minutes-2001-2008.json` | 207 | 459 KB | 2001–2008 | 175 | 174 | `mission`, `financial-district`, `north-beach` +22 |
-| `sf-mohcd-affordable-portfolio/affordable-portfolio-2026.json` | 392 | 729 KB | 1978–2026 | 308 | 291 | `mission`, `tenderloin`, `south-of-market` +29 |
+| `sf-mohcd-affordable-portfolio/affordable-portfolio-2026.json` | 392 | 728 KB | 1978–2026 | 308 | 291 | `mission`, `tenderloin`, `south-of-market` +29 |
 | `sf-municipal-green-buildings/leed-municipal-2026.json` | 57 | 91 KB | 2007–2024 | 51 | 51 | `bayview-hunters-point`, `south-of-market`, `mission` +16 |
 | `sf-municipal-record/boilers-oil-tanks-1910-1926.json` | 53 | 75 KB | 1910–1926 | 53 | 53 | `mission`, `south-of-market`, `east-cut` +11 |
 | `sf-municipal-record/permits-1908-1925.json` | 363 | 512 KB | 1910–1926 | 51 | 51 | `tenderloin`, `mission`, `nob-hill` +17 |
