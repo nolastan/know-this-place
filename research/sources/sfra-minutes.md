@@ -7,7 +7,7 @@
 >
 > - **Kind:** meeting minutes (scanned volumes, Internet Archive OCR) · **Tier:** primary · **Status:** done
 > - **Search-invisibility:** high — one OCR text per year or half-year, no index by address.
-> - **Coverage:** 1974-2011 read (45 volumes, every volume on IA, through the Agency's dissolution in 2012). Exhausted.
+> - **Coverage:** 1974-2011 read (45 volumes, every volume on IA, through the Agency's dissolution in 2012), and the Successor Agency's adopted resolutions 2012-2026 from sfocii.org.
 > - **Local corpus:** `research/corpora/sfra-minutes/` (IA `_djvu.txt`, one per volume)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -79,4 +79,16 @@
   2008 SRO rehabilitation loans (owners are private people: not named). Watch
   the side of the street: pages.py matched 988-992 Howard to 989 and 1355-1375
   Sutter to 1368, both wrong.
-- **Verified:** 2026-11-25 (1974-2011, all 45 volumes: items split, 100 curated findings published on existing pages).
+- **Successor Agency resolutions, 2012-2026** (batch `ocii-resolutions-2013-2026`):
+  after the Agency's dissolution its commission (the Commission on Community
+  Investment and Infrastructure, OCII) lists every adopted resolution by year
+  at `sfocii.org/adopted-resolutions-<year>` (2012 is
+  `2012-commision-adopted-resolutions`, 2013 and 2022 put the year first), each
+  row linking the signed PDF, which prints `Adopted <date>` under the number.
+  735 titles; the 142 approving a design, variance, variation or lease, or
+  naming a street address, were read, and 33 described by hand. Most designs
+  are for project-area blocks (Mission Bay South Block 6W, Hunters Point
+  Shipyard Block 52, Candlestick North Block 10A) with no street number in the
+  resolution: left. Commission minutes and agendas from 2014 are on
+  `sfocii.org/commission/public-meetings`, unread.
+- **Verified:** 2026-12-05 (1974-2011, all 45 volumes: items split, 100 curated findings published on existing pages; OCII resolutions 2013-2026: 33 findings, 11 published on 10 pages, 3 seeded, 16 held).
