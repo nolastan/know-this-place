@@ -605,7 +605,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-schools-reports/school-reports-1870-1897.json` | 16 | 33 KB | 1870–1895 | 16 | 16 | `castro`, `north-beach`, `mission` +7 |
 | `sf-schools-reports/school-reports-1924-1929.json` | 28 | 53 KB | 1925–1929 | 25 | 25 | `hayes-valley`, `outer-richmond`, `noe-valley` +9 |
 | `sf-schools-reports/school-reports-1930-1931.json` | 6 | 13 KB | 1930–1931 | 6 | 6 | `outer-mission`, `inner-richmond`, `ingleside-terraces` +3 |
-| `sf-streetsmarts-murals/murals-2024.json` | 67 | 102 KB | 2009–2020 | 38 | 37 | `mission`, `bayview-hunters-point`, `south-of-market` +15 |
+| `sf-streetsmarts-murals/murals-2024.json` | 67 | 101 KB | 2009–2020 | 38 | 37 | `mission`, `bayview-hunters-point`, `south-of-market` +15 |
 | `sf-supervisors-journal/board-actions-1946-1966.json` | 93 | 169 KB | 1946–1966 | 64 | 61 | `mission`, `south-of-market`, `tenderloin` +23 |
 | `sf-supervisors-journal/board-actions-1967-1997.json` | 160 | 304 KB | 1967–1997 | 81 | 76 | `mission`, `pacific-heights`, `bayview-hunters-point` +24 |
 | `sf-supervisors-journal/board-final-maps-1998-2018.json` | 436 | 728 KB | 1998–2018 | 199 | 199 | `mission`, `south-of-market`, `east-cut` +29 |
