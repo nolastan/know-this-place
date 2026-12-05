@@ -19,6 +19,7 @@ The blocks between Golden Gate Park and Mount Sutro, laid out along the Muni N-J
 - [23rd Avenue](23rd-avenue/) — 2 buildings, built 1924–1950.
 - [24th Avenue](24th-avenue/) — 4 buildings, built 1911–1950.
 - [2nd Avenue](2nd-avenue/) — 4 buildings, built 1908–1923.
+- [3rd Avenue](3rd-avenue/) — 8 buildings, built 1909–1961.
 - [4th Avenue](4th-avenue/) — 5 buildings, built 1904–1910.
 - [5th Avenue](5th-avenue/) — 17 buildings, built 1900–1954.
 - [7th Avenue](7th-avenue/) — 13 buildings, built 1900–1925.
@@ -57,7 +58,6 @@ The blocks between Golden Gate Park and Mount Sutro, laid out along the Muni N-J
 - [Shrader Street](shrader-street/) — 4 buildings, built 1907–1911.
 - [Sixth Avenue](6th-avenue/) — 28 buildings, built 1900–1916.
 - [Stanyan Street](stanyan-street/) — 1 building; 1 in the San Francisco 1952 Firehouse Bond Act Thematic District (Discontiguous).
-- [Third Avenue](3rd-avenue/) — 8 buildings, built 1909–1961.
 - [Twin Peaks Boulevard](twin-peaks-boulevard/) — 1 building, built 1950.
 - [Ventura Avenue](ventura-avenue/) — 1 building, built 1927; 1 in the Forest Hill Historic District.
 - [Villa Terrace](villa-terrace/) — 1 building, built 1951.

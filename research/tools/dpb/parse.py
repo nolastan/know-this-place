@@ -135,6 +135,17 @@ def parse(loc):
     s = re.sub(r"(?<![\d.])(\d+)-(\d{1,2})(?=( \d/\d)?(?:[^\d/]|$))",
                lambda m: f"{m.group(1)}.{m.group(2)}" if int(m.group(2)) < 12 else m.group(0), s)
     s = s.replace(" x ", "x").replace(" X ", "x")
+    # 1912 prints the side first: "E Folsom 225 N Ripley", "SE Nineteenth and Noe E 105xS 57",
+    # "No. 3249 Folsom" -> the street-first forms below
+    m = re.match(r"^No\.? (\d+[A-Z]?) ([A-Za-z].*)$", s)
+    if m:
+        s = f"{m.group(2)} No. {m.group(1)}"
+    m = re.match(rf"^(N|S|E|W) (.+?),? ({FT}) (N|S|E|W) (.+)$", s)
+    if m and not re.match(r"^(?:and|&) ", m.group(2)):
+        s = f"{m.group(2)} {m.group(1)} {m.group(3)} {m.group(4)} {m.group(5)}"
+    m = re.match(r"^(NE|NW|SE|SW) (.+?) (?:and|&) (.+?)(?:,? ((?:[NSEW]{1,2} )?\d.*))?$", s)
+    if m:
+        s = f"{m.group(2)} and {m.group(3)} {m.group(1)}" + (f" {m.group(4)}" if m.group(4) else "")
     # a range of numbers: "Mission Nos. 1873-83" -> the first number
     m = re.match(r"^(.+?),? Nos\.? (\d+)(?:[-.&]| and |\s).*$", s, re.I)
     if m and not re.search(r"\bNos?\..*\bNos?\.", s):

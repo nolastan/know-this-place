@@ -1,0 +1,128 @@
+{
+  "address": "1530 9th Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/inner-sunset/9th-avenue/1530/",
+  "apn": "1854027",
+  "block": "1854",
+  "lot": "027",
+  "eas_baseid": "320640",
+  "coordinates": {
+    "lat": 37.759702,
+    "lng": -122.465679
+  },
+  "parcel": {
+    "year_built": 1909,
+    "units": 1,
+    "stories": 2,
+    "rooms": 7,
+    "bathrooms": 2,
+    "lot_area_sqft": 2996,
+    "building_area_sqft": 2060,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "Inner Sunset",
+    "analysis_neighborhood": "Inner Sunset",
+    "property_location_raw": "0000 1530 09TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 37163,
+    "assessed_improvement_value": 54733
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1909",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200505182765",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2005-05-18",
+      "status_date": "2005-05-18",
+      "estimated_cost": 8000,
+      "revised_cost": 8000,
+      "description": "install 3 wood windows- visible from street",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200412101160",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2004-12-10",
+      "status_date": "2004-12-10",
+      "estimated_cost": 2770,
+      "revised_cost": 2770,
+      "description": "install 6 replacement windows/not visible from street",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9605035",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1996-03-26",
+      "status_date": "1996-04-18",
+      "estimated_cost": 3500,
+      "description": "repair dmgd foundation at rear portion of garage",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9304604",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1993-03-22",
+      "status_date": "1993-11-29",
+      "estimated_cost": 3985,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=09TH&street_type=AVE&address_number=1530",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1854027&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1854&lot=027",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1854027",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "daily-pacific-builder-1912-02-01-n115",
+      "name": "Daily Pacific Builder, 1 February 1912",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1912fwdo/page/n115/mode/1up",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1912-02-01",
+      "kind": "alteration",
+      "description": "A building contract was recorded for moving a house, at $900. Chester Gilligan was named as architect and Otto L. Reese as contractor.",
+      "source": "daily-pacific-builder-1912-02-01-n115"
+    }
+  ]
+}

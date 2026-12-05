@@ -511,3 +511,19 @@
 - **Verified:** 2026-12-05 (2 May – 30 June 1911: every issue's index
   checked against its paragraphs by the readers; `corner.py --retest` 144
   of 144 ok.)
+- **Coverage, 2 January – 1 March 1912** (`dailypacificbuil1912fwdo`,
+  leaves 10–207, 50 issues). Contracts 4886–4890 (2 January, the last of
+  the 1911 count), then 1–788: the count restarts with the year. 109, 164
+  and 695 are printed twice. From 1912 the locations put the side first
+  ("E Folsom 225 N Ripley", "SE Nineteenth and Noe E 105xS 57", "No. 3249
+  Folsom"); `parse.py` rewrites those to the street-first forms, without
+  which three in five rows went unparsed. 797 contracts after corrections
+  merged; 144 resolved, 21 declined as repeats, 4 kept only for the
+  architect credit; 123 facts on 92 pages, 24 seeded; 65 held. The German
+  House at 601 Polk (contracts 233–243) and the Native Sons' building at 414 Mason
+  (664–671) carry a day's trade contracts each. Contract 285, a garage at
+  Fourth and Harrison, sits on retired parcel 3762112, now part of the
+  vacant 401–425 4th Street.
+- **Verified:** 2026-12-05 (2 January – 1 March 1912: every issue's index
+  checked against its paragraphs by the readers; `corner.py --retest` 114
+  of 114 ok.)
