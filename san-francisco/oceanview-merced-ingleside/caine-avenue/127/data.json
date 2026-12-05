@@ -1,0 +1,123 @@
+{
+  "address": "127 Caine Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/oceanview-merced-ingleside/caine-avenue/127/",
+  "apn": "7062043",
+  "block": "7062",
+  "lot": "043",
+  "eas_baseid": "414104",
+  "coordinates": {
+    "lat": 37.715839,
+    "lng": -122.451451
+  },
+  "parcel": {
+    "year_built": 1913,
+    "units": 1,
+    "stories": 1,
+    "rooms": 8,
+    "bathrooms": 2,
+    "lot_area_sqft": 2500,
+    "building_area_sqft": 1445,
+    "basement_area_sqft": 195,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Oceanview",
+    "analysis_neighborhood": "Oceanview/Merced/Ingleside",
+    "property_location_raw": "0000 0127 CAINE               AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 405952,
+    "assessed_improvement_value": 292343,
+    "last_sale_date": "2002-06-27"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1913",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200305164782",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2003-05-16",
+      "status_date": "2003-05-23",
+      "estimated_cost": 200,
+      "revised_cost": 200,
+      "description": "comply nov 200340472 ( replace bathtub & toilet & lavatory fixtures at exist bathroom upstairs)",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200212173684",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2002-12-17",
+      "status_date": "2003-04-10",
+      "estimated_cost": 15000,
+      "revised_cost": 15000,
+      "description": "legalize n.o.v. #200234622 in basement",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8206667",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1982-08-12",
+      "status_date": "1983-03-04",
+      "estimated_cost": 17500,
+      "description": "bldg use: dwg.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=CAINE&street_type=AVE&address_number=127",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=7062043&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=7062&lot=043",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=7062043",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "daily-pacific-builder-1912-06-06-n530",
+      "name": "Daily Pacific Builder, 6 June 1912",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1912fwdo/page/n530/mode/1up",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1912-06-06",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a one-storey frame barn with a basement, at $700. R. J. Patcha was named as architect.",
+      "source": "daily-pacific-builder-1912-06-06-n530"
+    }
+  ],
+  "building": {
+    "architect": "R. J. Patcha"
+  }
+}

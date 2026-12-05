@@ -539,3 +539,17 @@
 - **Verified:** 2026-12-05 (2 March – 1 May 1912: every issue's index
   checked against its paragraphs by the readers; `corner.py --retest` 123
   of 123 ok.)
+- **Coverage, 2 May – 29 June 1912** (`dailypacificbuil1912fwdo`, leaves
+  418–615, 49 issues, to the end of the reel; 616–619 are end cards and
+  targets). Contracts 1772–2775, none missing. The 30 May issue is
+  lacking but the count runs on unbroken; no paper on 14 May (election
+  day). The 29 May issue is filmed again at leaf 610, out of order, and
+  was read once. From about leaf 520 the San Francisco fronts fall on odd
+  leaves. 1804 and 2669 are each printed for two contracts; 1779 was
+  cancelled and is left out. 1,004 contracts after corrections merged;
+  159 resolved, 33 declined as repeats, 7 kept only for the architect
+  credit; 126 facts on 97 pages, 21 seeded; 65 held. A held Richmond
+  Review fact at 617 Clement was published with the stores built there.
+- **Verified:** 2026-12-05 (2 May – 29 June 1912: every issue's index
+  checked against its paragraphs by the readers; `corner.py --retest` 127
+  of 127 ok.)
