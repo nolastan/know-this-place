@@ -1,0 +1,131 @@
+{
+  "address": "1032 Anza Street, San Francisco, CA 94118",
+  "path": "/san-francisco/inner-richmond/anza-street/1032/",
+  "apn": "1543022",
+  "block": "1543",
+  "lot": "022",
+  "eas_baseid": "307497",
+  "coordinates": {
+    "lat": 37.779552,
+    "lng": -122.459428
+  },
+  "parcel": {
+    "year_built": 1912,
+    "units": 1,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 4,
+    "bedrooms": 5,
+    "lot_area_sqft": 2495,
+    "building_area_sqft": 2845,
+    "basement_area_sqft": 270,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "WOO",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Inner Richmond",
+    "analysis_neighborhood": "Inner Richmond",
+    "property_location_raw": "0000 1032 ANZA                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 519854,
+    "assessed_improvement_value": 829966,
+    "last_sale_date": "2001-05-15"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "Historic Survey Result and 45 years or older",
+    "yearbuilt": "1912",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200402025355",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2004-02-02",
+      "status_date": "2004-04-06",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "change (e) reinforced foundation (detail \"b\") w/ (n) foundation (detail \"a\") that (e) foundation",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200202078750",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2002-02-07",
+      "status_date": "2004-04-06",
+      "estimated_cost": 190000,
+      "revised_cost": 220000,
+      "description": "vertical and horizontal addition-addition to top & rear of existing single family residence, convert",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9006259",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1990-04-02",
+      "status_date": "1990-08-02",
+      "estimated_cost": 1800,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 4,
+    "range": "1990–2004",
+    "shown_on_page": 3,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=ANZA&street_type=ST&address_number=1032",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1543022&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1543&lot=022",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1543022",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "daily-pacific-builder-1911-04-21-n367",
+      "name": "Daily Pacific Builder, 21 April 1911",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1911fwdo/page/n367/mode/1up",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1911-04-20",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a one-storey frame cottage, at $1,800. Jno. V. Stiefel was named as architect and contractor.",
+      "source": "daily-pacific-builder-1911-04-21-n367"
+    }
+  ],
+  "building": {
+    "architect": "Jno. V. Stiefel",
+    "builder": "Jno. V. Stiefel"
+  }
+}

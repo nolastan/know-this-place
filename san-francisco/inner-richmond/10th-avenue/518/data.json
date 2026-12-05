@@ -1,0 +1,177 @@
+{
+  "address": "518 10th Avenue, San Francisco, CA 94118",
+  "path": "/san-francisco/inner-richmond/10th-avenue/518/",
+  "apn": "1552040",
+  "block": "1552",
+  "lot": "040",
+  "eas_baseid": "307956",
+  "coordinates": {
+    "lat": 37.77849,
+    "lng": -122.468064
+  },
+  "parcel": {
+    "year_built": 1911,
+    "units": 1,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 3,
+    "lot_area_sqft": 3999.6,
+    "building_area_sqft": 2475,
+    "lot_depth_ft": 20,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1(D)",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Inner Richmond",
+    "analysis_neighborhood": "Inner Richmond",
+    "property_location_raw": "0000 0518 10TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 47334,
+    "assessed_improvement_value": 75286
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "yearbuilt": "1911",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Richmond Heights Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1910–1911",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202305228226",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-05-22",
+      "status_date": "2024-01-30",
+      "estimated_cost": 7000,
+      "revised_cost": 7000,
+      "description": "replace one fixed wooden sash into (e) frame replace in kind to match (e) street facing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202303244322",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-03-24",
+      "status_date": "2024-01-30",
+      "estimated_cost": 7000,
+      "revised_cost": 7000,
+      "description": "install (1) fixed wooden sash into existing frame. replace in kind to match existing, street facing.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9723592",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1997-11-21",
+      "status_date": "1998-03-03",
+      "estimated_cost": 1500,
+      "description": "repl 24 l.f. 8\"terra cotta flue w/8\" metal besides flue",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9715719",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1997-08-18",
+      "status_date": "1998-02-18",
+      "estimated_cost": 11500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9025967",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1990-12-21",
+      "status_date": "1991-03-01",
+      "estimated_cost": 500,
+      "description": "reduce brick in attic chimney, repl flues, fabric transition",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9010432",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1990-05-29",
+      "status_date": "1990-10-01",
+      "estimated_cost": 1200,
+      "description": "complete work under permit # 633821. replace attic window",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9001914",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1990-01-29",
+      "status_date": "1990-07-31",
+      "estimated_cost": 3000,
+      "description": "repair eve,attc wndw,metalgutter,plywd,insulatn,chmney,brcng",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=10TH&street_type=AVE&address_number=518",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1552040&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1552&lot=040",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1552040",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.46806441626353%2037.77849007386262)%27)",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "daily-pacific-builder-1911-03-29-n287",
+      "name": "Daily Pacific Builder, 29 March 1911",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1911fwdo/page/n287/mode/1up",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1911-03-29",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a two-storey frame dwelling, at $5,000. Jos. A. Leonard was named as architect. The Urban Realty Imp. Co. was listed as owner.",
+      "source": "daily-pacific-builder-1911-03-29-n287"
+    }
+  ],
+  "building": {
+    "architect": "Jos. A. Leonard"
+  }
+}

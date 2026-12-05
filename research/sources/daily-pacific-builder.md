@@ -6,9 +6,9 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 30 December 1908 (the end of the reel): 345 facts on 322 pages (87 seeded), 110 held. Read from 3 to 22 June 1910 (the start of the 1910 reel): 49 facts on 46 pages (14 seeded), 16 held; from 23 June to 3 August 1910: 86 facts on 83 pages (19 seeded), 48 held; from 5 August to 30 September 1910 (the end of the reel): 94 facts on 75 pages (19 seeded), 53 held. Read from 4 January to 28 February 1911 (the start of the 1911 reel): 62 facts on 53 pages (11 seeded), 63 held. Unread: 1 March – 30 June 1911 (leaves 193–605 of the 1911 reel) and 1912 (the 1 September 1910 issue is not on the reel). See the `Verified:` lines.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 30 December 1908 (the end of the reel): 345 facts on 322 pages (87 seeded), 110 held. Read from 3 to 22 June 1910 (the start of the 1910 reel): 49 facts on 46 pages (14 seeded), 16 held; from 23 June to 3 August 1910: 86 facts on 83 pages (19 seeded), 48 held; from 5 August to 30 September 1910 (the end of the reel): 94 facts on 75 pages (19 seeded), 53 held. Read from 4 January to 28 February 1911 (the start of the 1911 reel): 62 facts on 53 pages (11 seeded), 63 held; from 1 March to 1 May 1911: 111 facts on 94 pages (24 seeded), 96 held. Unread: 2 May – 30 June 1911 (leaves 401–605 of the 1911 reel) and 1912 (the 1 September 1910 issue is not on the reel). See the `Verified:` lines.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
-> - **Claimed:** nothing at present; March–June 1911 and the 1912 volumes are unclaimed. The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
+> - **Claimed:** nothing at present; May–June 1911 and the 1912 volumes are unclaimed (Opus took March–April 1911 on 2026-12-05 and means to go on to May–June). The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
 > coverage note, and anything the pass learned about getting at the source.
@@ -473,3 +473,23 @@
   Church at Sacramento and Van Ness, and 439–441 re-read against the page
   image after publishing and agreed on location, work, names and cost;
   `corner.py --retest` 67 of 67 ok.)
+- **Coverage, 1 March – 1 May 1911** (`dailypacificbuil1911fwdo`, leaves
+  193–400, contracts 600–1555): the San Francisco front page and its
+  contracts leaf (front + 1) alternate with the Oakland edition's front
+  page and text leaf, so the San Francisco lists sit four leaves apart
+  (194, 198 … in March; the parity shifts, e.g. 246, 250 … then 275, 279 …
+  and 327, 331 …: find the masthead). The 21 March issue is not on the
+  reel (leaf 261 is an "Issue lacking" card), so 879–898 are missing; 949
+  was never printed; 945 is printed twice on 23 March. Long lists run onto
+  the right-hand page. Read by eight parallel readers with the brief and
+  placed at `DPB_YEAR=1911`: 957 lines (935 contracts after corrections
+  merged); 139 resolved, 28 declined as repeats of the Call's contract
+  column or *Building and Industrial News*, 3 kept only for the architect
+  credit the page lacked; 111 facts on 94 pages, 24 seeded; 96 held.
+  The Builders' Realty Co. building at 340 Eddy (trade contracts of 31
+  March) and the Rousseau apartments at 955 Pine (4 March) are one entry
+  each.
+- **Verified:** 2026-12-05 (1 March – 1 May 1911: every issue's index
+  checked against its paragraphs by the readers; `corner.py --retest` 119
+  of 120 ok, the one disagreement, 1239 on Leavenworth south of
+  Francisco, retracted and its page not seeded.)

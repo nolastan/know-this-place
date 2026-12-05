@@ -1,0 +1,110 @@
+{
+  "address": "366 11th Avenue, San Francisco, CA 94118",
+  "path": "/san-francisco/inner-richmond/11th-avenue/366/",
+  "apn": "1442030",
+  "block": "1442",
+  "lot": "030",
+  "eas_baseid": "304026",
+  "coordinates": {
+    "lat": 37.781478,
+    "lng": -122.469353
+  },
+  "parcel": {
+    "year_built": 1912,
+    "units": 2,
+    "stories": 2,
+    "rooms": 9,
+    "bathrooms": 2,
+    "lot_area_sqft": 2996,
+    "building_area_sqft": 2260,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RM-1",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Inner Richmond",
+    "analysis_neighborhood": "Inner Richmond",
+    "property_location_raw": "0368 0366 11TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 85450,
+    "assessed_improvement_value": 90073
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "Historic Survey Result and 45 years or older",
+    "yearbuilt": "1912",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "9121468",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1991-11-12",
+      "status_date": "1991-12-30",
+      "estimated_cost": 3400,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8607219",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1986-06-19",
+      "status_date": "1986-09-10",
+      "estimated_cost": 9420,
+      "description": "replace existing garage door front door and dry rot",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=11TH&street_type=AVE&address_number=366",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1442030&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1442&lot=030",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1442030",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "daily-pacific-builder-1911-04-26-n383",
+      "name": "Daily Pacific Builder, 26 April 1911",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1911fwdo/page/n383/mode/1up",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1911-04-26",
+      "kind": "building contract",
+      "description": "A building contract was recorded for two-storey frame flats, at $3,715. Geo. L. Streshly Co. was named as architect and Jas. T. Shannon as contractor.",
+      "source": "daily-pacific-builder-1911-04-26-n383"
+    }
+  ],
+  "building": {
+    "architect": "Geo. L. Streshly Co.",
+    "builder": "Jas. T. Shannon"
+  }
+}
