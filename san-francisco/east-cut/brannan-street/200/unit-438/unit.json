@@ -1,0 +1,58 @@
+{
+  "address": "200 Brannan Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/brannan-street/200/unit-438/",
+  "unit": "438",
+  "apn": "3774414",
+  "block": "3774",
+  "lot": "414",
+  "parcel": {
+    "building_area_sqft": 2025,
+    "rooms": 6,
+    "bedrooms": 3,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1333937,
+    "assessed_improvement_value": 889292,
+    "last_sale_date": "2022-05-06"
+  },
+  "permits": [
+    {
+      "number": "202412136780",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-12-13",
+      "status_date": "2025-06-11",
+      "estimated_cost": 65000,
+      "revised_cost": 84600,
+      "description": "3 bathroom remodel in (e) covered multi-story dwelling unit. (e) layout to remain. new curbed shower pan at master bathroom to replace tub. maintain existing adaptabiity per2001 cbc chapter 11a at main entry floor bathroom. replace all fixtures like for like",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201807063887",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-07-06",
+      "status_date": "2019-07-10",
+      "estimated_cost": 26215,
+      "revised_cost": 26000,
+      "description": "in-kind kitchen remodel, counters/cabinets/surfaces, remove lights, upgrade outlets, relocate outlet, install n outlets gfci, elect under cabinet lights, n recesed lights, relocate water line for fridge, move gas line to adj cabinet, new sink faucet air gap, install new door bifold door to bathrm",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3774414&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3774&unit=438",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

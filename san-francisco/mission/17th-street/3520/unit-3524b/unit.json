@@ -1,0 +1,35 @@
+{
+  "address": "3524B 17th Street, San Francisco, CA 94110",
+  "path": "/san-francisco/mission/17th-street/3520/unit-3524b/",
+  "apn": "3567078",
+  "block": "3567",
+  "lot": "078",
+  "parcel": {
+    "building_area_sqft": 591,
+    "rooms": 4,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "basement_area_sqft": 23
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 306000,
+    "assessed_improvement_value": 204000,
+    "last_sale_date": "2024-06-27"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3567078&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3567&street_number=3524b",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

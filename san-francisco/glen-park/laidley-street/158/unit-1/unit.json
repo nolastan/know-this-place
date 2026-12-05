@@ -1,0 +1,57 @@
+{
+  "address": "158 Laidley Street, San Francisco, CA 94131",
+  "path": "/san-francisco/glen-park/laidley-street/158/unit-1/",
+  "unit": "1",
+  "apn": "6665102",
+  "block": "6665",
+  "lot": "102",
+  "parcel": {
+    "building_area_sqft": 1254,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 687844,
+    "assessed_improvement_value": 458558
+  },
+  "permits": [
+    {
+      "number": "201908280012",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-08-28",
+      "status_date": "2019-09-30",
+      "estimated_cost": 12000,
+      "revised_cost": 12000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201709016779",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-09-01",
+      "status_date": "2018-10-04",
+      "estimated_cost": 35000,
+      "revised_cost": 40000,
+      "description": "soft story retrofit per sfebc chapter 4d per engineering creteria 2016 cebc appendix a-4.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6665102&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6665&unit=1",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

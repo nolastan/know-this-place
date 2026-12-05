@@ -1,0 +1,69 @@
+{
+  "address": "700 Cabrillo Street, San Francisco, CA 94118",
+  "path": "/san-francisco/inner-richmond/cabrillo-street/700/unit-5/",
+  "unit": "5",
+  "apn": "1636050",
+  "block": "1636",
+  "lot": "050",
+  "parcel": {
+    "building_area_sqft": 1017,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 595200,
+    "assessed_improvement_value": 396800,
+    "last_sale_date": "2019-03-19"
+  },
+  "permits": [
+    {
+      "number": "202501299270",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-01-29",
+      "status_date": "2025-02-07",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "to obtain final inspection for work approved under pa# 2018-0122-9191. all work is complete.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201801229191",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2018-01-22",
+      "status_date": "2025-02-07",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "revision to pa 201708316605 minor change to shear walls upgrade add two new sections of grade beams",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201708316605",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-08-31",
+      "status_date": "2018-01-31",
+      "estimated_cost": 20000,
+      "revised_cost": 55000,
+      "description": "common area-soft story retrofit per sfebc chapter 4d, 2016 cebc appendix a-4.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1636050&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1636&unit=5",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

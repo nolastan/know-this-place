@@ -1,0 +1,47 @@
+{
+  "address": "828 Innes Avenue, San Francisco, CA 94124",
+  "path": "/san-francisco/bayview-hunters-point/innes-avenue/828/unit-103/",
+  "unit": "103",
+  "apn": "4645024",
+  "block": "4645",
+  "lot": "024",
+  "parcel": {
+    "building_area_sqft": 879,
+    "rooms": 4,
+    "bedrooms": 1,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 384000,
+    "assessed_improvement_value": 256000,
+    "last_sale_date": "2024-10-17"
+  },
+  "permits": [
+    {
+      "number": "202111011579",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2021-11-01",
+      "status_date": "2021-11-04",
+      "estimated_cost": 20000,
+      "revised_cost": 20000,
+      "description": "one unit. new kitchen remodel, like to like, install new led recess lighting, install new vinyl floor, install new counter top sink and plumbing, paint wall and ceilings.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=4645024&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=4645&unit=103",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

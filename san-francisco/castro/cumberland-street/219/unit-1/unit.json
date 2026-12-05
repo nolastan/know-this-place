@@ -1,0 +1,63 @@
+{
+  "address": "219 Cumberland Street, San Francisco, CA 94114",
+  "path": "/san-francisco/castro/cumberland-street/219/unit-1/",
+  "unit": "1",
+  "apn": "3600125",
+  "block": "3600",
+  "lot": "125",
+  "parcel": {
+    "building_area_sqft": 622,
+    "rooms": 3,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 393872,
+    "assessed_improvement_value": 293806
+  },
+  "permits": [
+    {
+      "number": "202307051475",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-07-05",
+      "status_date": "2024-03-21",
+      "estimated_cost": 17960,
+      "revised_cost": 17960,
+      "description": "upgrade (e) fire alarm system to compy w/ sffc section 1103.7.6.1",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201807184825",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-07-18",
+      "status_date": "2018-10-01",
+      "estimated_cost": 26825,
+      "revised_cost": 26825,
+      "description": "no exterior alterations. interior remodel of kitchen: minor movement of sink, vent, upgrade circuits to code, replace cabinets, counters, floors and finishes",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 5,
+    "range": "2018–2023",
+    "shown_on_page": 2,
+    "note": "3 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3600125&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3600&unit=1",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

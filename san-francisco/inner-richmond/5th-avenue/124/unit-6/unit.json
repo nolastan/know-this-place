@@ -1,0 +1,28 @@
+{
+  "address": "124 5th Avenue, San Francisco, CA 94118",
+  "path": "/san-francisco/inner-richmond/5th-avenue/124/unit-6/",
+  "unit": "6",
+  "apn": "1364087",
+  "block": "1364",
+  "lot": "087",
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 348502,
+    "assessed_improvement_value": 348502
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1364087&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1364&unit=6",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

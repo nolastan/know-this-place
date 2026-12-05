@@ -1,0 +1,68 @@
+{
+  "address": "3522 17th Street, San Francisco, CA 94110",
+  "path": "/san-francisco/mission/17th-street/3520/unit-3522/",
+  "apn": "3567075",
+  "block": "3567",
+  "lot": "075",
+  "parcel": {
+    "building_area_sqft": 1299,
+    "rooms": 5,
+    "bedrooms": 3,
+    "bathrooms": 1,
+    "basement_area_sqft": 25
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 341628,
+    "assessed_improvement_value": 227746
+  },
+  "permits": [
+    {
+      "number": "202305167909",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-05-16",
+      "status_date": "2023-05-30",
+      "estimated_cost": 15000,
+      "revised_cost": 15000,
+      "description": "repair rear stairs in kind - (30-40%)",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202207118199",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-07-11",
+      "status_date": "2023-03-01",
+      "estimated_cost": 100000,
+      "revised_cost": 115000,
+      "description": "2nd flr - remodel kitchen and one bathroom, drywall and insulation. replace all 9 wood windows in-kind (marvin) with integral lugs and 5 vinyl windows at the rear.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202203018974",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-03-01",
+      "status_date": "2023-03-01",
+      "estimated_cost": 7500,
+      "revised_cost": 7500,
+      "description": "lead demo abatement, repair burnt members in kind. hall area.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3567075&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3567&street_number=3522",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

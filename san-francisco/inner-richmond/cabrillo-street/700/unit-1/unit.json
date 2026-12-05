@@ -1,0 +1,53 @@
+{
+  "address": "700 Cabrillo Street, San Francisco, CA 94118",
+  "path": "/san-francisco/inner-richmond/cabrillo-street/700/unit-1/",
+  "unit": "1",
+  "apn": "1636046",
+  "block": "1636",
+  "lot": "046",
+  "parcel": {
+    "building_area_sqft": 728,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 440400,
+    "assessed_improvement_value": 293600,
+    "last_sale_date": "2019-04-10"
+  },
+  "permits": [
+    {
+      "number": "202309015819",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-09-01",
+      "status_date": "2023-12-18",
+      "estimated_cost": 20600,
+      "revised_cost": 20600,
+      "description": "upgrade existing fire alarm system to comply with sffc section 1103.7.6.1",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 2,
+    "range": "2017–2023",
+    "shown_on_page": 1,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1636046&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1636&unit=1",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "address": "828 Innes Avenue, San Francisco, CA 94124",
+  "path": "/san-francisco/bayview-hunters-point/innes-avenue/828/unit-110/",
+  "unit": "110",
+  "apn": "4645019",
+  "block": "4645",
+  "lot": "019",
+  "parcel": {
+    "building_area_sqft": 1905,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 42063,
+    "assessed_improvement_value": 292784
+  },
+  "permits": [
+    {
+      "number": "201907246782",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-07-24",
+      "status_date": "2019-07-26",
+      "estimated_cost": 828,
+      "revised_cost": 825,
+      "description": "suite 110: construct new non-structural wall to divide office space from common area. no other work performed. establish new 2,020 square foot cannabis retail storefront.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=4645019&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=4645&unit=110",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

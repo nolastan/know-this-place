@@ -1,0 +1,63 @@
+{
+  "address": "200 Brannan Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/brannan-street/200/unit-238/",
+  "unit": "238",
+  "apn": "3774325",
+  "block": "3774",
+  "lot": "325",
+  "parcel": {
+    "building_area_sqft": 2000,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 683010,
+    "assessed_improvement_value": 683010,
+    "last_sale_date": "2004-11-01"
+  },
+  "permits": [
+    {
+      "number": "200906251239",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2009-06-25",
+      "status_date": "2009-10-05",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "to complete work and obtain final inspection for work approved under pa 200807217125; (refer to pa 200510175762)",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200812057921",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2008-12-05",
+      "status_date": "2008-12-05",
+      "estimated_cost": 3000,
+      "revised_cost": 3000,
+      "description": "2nd floor #238 - relocate 1 1/2 line in upstairs loft to other side of wall. add 1 head at 1st floor living room soffit at window. add 1 head at living room soffit at kitchen. plug 1 head at each removed closet, raise 1 sidewall head at relocated 1 1/2 sprinkler line",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 3,
+    "range": "2008–2009",
+    "shown_on_page": 2,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3774325&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3774&unit=238",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

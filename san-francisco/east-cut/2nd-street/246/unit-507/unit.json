@@ -1,0 +1,58 @@
+{
+  "address": "246 2nd Street, San Francisco, CA 94105",
+  "path": "/san-francisco/east-cut/2nd-street/246/unit-507/",
+  "unit": "507",
+  "apn": "3735074",
+  "block": "3735",
+  "lot": "074",
+  "parcel": {
+    "building_area_sqft": 982,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 558950,
+    "assessed_improvement_value": 558950,
+    "last_sale_date": "2005-06-16"
+  },
+  "permits": [
+    {
+      "number": "202205275192",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-05-27",
+      "status_date": "2022-06-16",
+      "estimated_cost": 5200,
+      "revised_cost": 10000,
+      "description": "amendment to bpa #202205124129: second bathroom- replace new toilet, new lavy faucet, replace shower cartridge. install new vanity, new shower sliding door.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202205124129",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-05-12",
+      "status_date": "2022-06-16",
+      "estimated_cost": 9000,
+      "revised_cost": 9000,
+      "description": "one unit: one in kind primary bathroom and 2nd bathroom insulation and and drywall repair due to leak. in kind primary bathroom tile replacement.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3735074&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3735&unit=507",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

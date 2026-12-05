@@ -203,4 +203,11 @@ batch, 2232 Webster's 1967 rezoning, was taken up on a page seeded here.)
   templated from the titles as in board-minutes-2016-2026, d.b.a. only and
   only when not a person's name; licensee names are scrubbed from the raw
   text too. 136 findings, 106 published on 100 pages, 5 seeded from held
-  pairs, 20 held.)
+  pairs, 20 held. Condominium final maps 1998-2018,
+  `board-final-maps-1998-2018.json` (fetch_matters2.py for 2016-18; the
+  Legistar API holds Board matters only to 2018; build5.py, publish5.py):
+  motions approving the final map of a condominium project at one address,
+  with units and type from the title. 436 findings, 143 published, 269
+  held; 56 pages seeded where a held fact from another source waited (Fable's
+  B&EN/B&IN/DPB/Edwards parcels and the predecessor and condo cases left
+  in the 2026-12-05 pairs round excluded).)

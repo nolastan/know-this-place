@@ -1,0 +1,69 @@
+{
+  "address": "200 Brannan Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/brannan-street/200/unit-510/",
+  "unit": "510",
+  "apn": "3774429",
+  "block": "3774",
+  "lot": "429",
+  "parcel": {
+    "building_area_sqft": 2793,
+    "rooms": 6,
+    "bedrooms": 4,
+    "bathrooms": 4
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 2887658,
+    "assessed_improvement_value": 2022524,
+    "last_sale_date": "2018-10-12"
+  },
+  "permits": [
+    {
+      "number": "201909060845",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-09-06",
+      "status_date": "2019-09-11",
+      "estimated_cost": 500,
+      "revised_cost": 500,
+      "description": "one unit, fire sprinkler as-built for ref #201908138598. relocate or demolish sprinklers as required by ti. replace specified pendent sprinklers with concealed. add head in new closet. ref arch #201904026941. maher na",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201908138598",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-08-13",
+      "status_date": "2019-09-11",
+      "estimated_cost": 5000,
+      "revised_cost": 8000,
+      "description": "relocate or dem sprinklers as reqd by ti replace specified pendent sprinklers with consuite 510 - cealed",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201904026941",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-04-02",
+      "status_date": "2020-09-15",
+      "estimated_cost": 120000,
+      "revised_cost": 120000,
+      "description": "#501: interior remodel and reconfiguration of e kitchen remodel of 4 baths to include new fixtures and fixtures, replacement of 2 e gas fireplances and replacement of hardwood floors no structural work",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3774429&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3774&unit=510",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

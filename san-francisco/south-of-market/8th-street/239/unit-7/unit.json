@@ -1,0 +1,58 @@
+{
+  "address": "239 8th Street, San Francisco, CA 94103",
+  "path": "/san-francisco/south-of-market/8th-street/239/unit-7/",
+  "unit": "7",
+  "apn": "3730242",
+  "block": "3730",
+  "lot": "242",
+  "parcel": {
+    "building_area_sqft": 1072,
+    "rooms": 3,
+    "bedrooms": 1,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 351135,
+    "assessed_improvement_value": 351135,
+    "last_sale_date": "2022-11-15"
+  },
+  "permits": [
+    {
+      "number": "201409156307",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-09-15",
+      "status_date": "2014-11-19",
+      "estimated_cost": 5000,
+      "revised_cost": 9000,
+      "description": "one unit bathroom remodel: remove/replace tub/shower with tile-in shower, install led lights. compliance with maher ordinance no. 155-13 not required.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201403241485",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-03-24",
+      "status_date": "2014-05-14",
+      "estimated_cost": 3000,
+      "revised_cost": 4500,
+      "description": "replace bathtub to shower, replace lights to led lights, per cec 150(k). maher no required.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3730242&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3730&unit=7",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

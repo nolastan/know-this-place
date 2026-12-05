@@ -1,0 +1,58 @@
+{
+  "address": "1580 Lombard Street, San Francisco, CA 94123",
+  "path": "/san-francisco/russian-hill/lombard-street/1580/unit-1/",
+  "unit": "1",
+  "apn": "0497063",
+  "block": "0497",
+  "lot": "063",
+  "parcel": {
+    "building_area_sqft": 714,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 571523,
+    "assessed_improvement_value": 381014,
+    "last_sale_date": "2021-03-02"
+  },
+  "permits": [
+    {
+      "number": "202603046898",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2026-03-04",
+      "status_date": "2026-03-26",
+      "estimated_cost": 21500,
+      "revised_cost": 21500,
+      "description": "remove (e) roof and isntall 2 layers of modified bitumen. torch down.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202504214829",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-04-21",
+      "status_date": "2025-04-30",
+      "estimated_cost": 61100,
+      "revised_cost": 61100,
+      "description": "will remove the old wood siding on the left side wall only, installing like for like",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0497063&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0497&unit=1",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

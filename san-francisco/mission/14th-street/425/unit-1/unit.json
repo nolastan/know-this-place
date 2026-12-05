@@ -1,0 +1,88 @@
+{
+  "address": "425 14th Street, San Francisco, CA 94103",
+  "path": "/san-francisco/mission/14th-street/425/unit-1/",
+  "unit": "1",
+  "apn": "3546032",
+  "block": "3546",
+  "lot": "032",
+  "parcel": {
+    "building_area_sqft": 1307
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 565364,
+    "assessed_improvement_value": 376902,
+    "last_sale_date": "2009-09-11"
+  },
+  "permits": [
+    {
+      "number": "202006128509",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2020-06-12",
+      "status_date": "2020-06-25",
+      "estimated_cost": 17000,
+      "revised_cost": 18000,
+      "description": "one unit: like to like kitchen remodel. update/upgrade electrical and plumbing to current codes. new floors new cabinets and new appliances",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201705015261",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2017-05-01",
+      "status_date": "2017-05-01",
+      "estimated_cost": 4900,
+      "revised_cost": 4900,
+      "description": "replace (1) patio door not visible max u-factor 0.32, no structural changes.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201701268023",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-01-26",
+      "status_date": "2017-05-15",
+      "estimated_cost": 8000,
+      "revised_cost": 8000,
+      "description": "repair interior stairs at all floors",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201311040998",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2013-11-04",
+      "status_date": "2013-11-04",
+      "estimated_cost": 2000,
+      "revised_cost": 2000,
+      "description": "replace 2 windows not visable from street, no structural changes, max u factor 0.40 vinyl, like for like.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200908265580",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2009-08-26",
+      "status_date": "2009-11-16",
+      "estimated_cost": 7000,
+      "revised_cost": 7000,
+      "description": "repair/replace siding; repair replace tile, courtyard, rear stairs, repaint back stairs",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3546032&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3546&unit=1",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

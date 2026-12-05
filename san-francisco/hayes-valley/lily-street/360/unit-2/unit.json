@@ -1,0 +1,34 @@
+{
+  "address": "360 Lily Street, San Francisco, CA 94102",
+  "path": "/san-francisco/hayes-valley/lily-street/360/unit-2/",
+  "unit": "2",
+  "apn": "0840046",
+  "block": "0840",
+  "lot": "046",
+  "parcel": {
+    "building_area_sqft": 964,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 453161,
+    "assessed_improvement_value": 453161
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0840046&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0840&unit=2",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

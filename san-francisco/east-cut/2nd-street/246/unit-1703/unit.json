@@ -1,0 +1,35 @@
+{
+  "address": "246 2nd Street, San Francisco, CA 94105",
+  "path": "/san-francisco/east-cut/2nd-street/246/unit-1703/",
+  "unit": "1703",
+  "apn": "3735158",
+  "block": "3735",
+  "lot": "158",
+  "parcel": {
+    "building_area_sqft": 1289,
+    "rooms": 5,
+    "bedrooms": 3,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 601000,
+    "assessed_improvement_value": 601000,
+    "last_sale_date": "2016-12-27"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3735158&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3735&unit=1703",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

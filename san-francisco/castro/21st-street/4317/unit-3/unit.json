@@ -1,0 +1,47 @@
+{
+  "address": "4317 21st Street, San Francisco, CA 94114",
+  "path": "/san-francisco/castro/21st-street/4317/unit-3/",
+  "unit": "3",
+  "apn": "2766035",
+  "block": "2766",
+  "lot": "035",
+  "parcel": {
+    "building_area_sqft": 801,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 614876,
+    "assessed_improvement_value": 409917,
+    "last_sale_date": "2023-04-20"
+  },
+  "permits": [
+    {
+      "number": "202508284113",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-08-28",
+      "status_date": "2025-11-12",
+      "estimated_cost": 15000,
+      "revised_cost": 27237,
+      "description": "one unit: remodel (e) bathroom. replace fixtures and tile.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2766035&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2766&unit=3",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

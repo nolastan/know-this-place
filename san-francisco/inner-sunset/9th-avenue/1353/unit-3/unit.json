@@ -1,0 +1,46 @@
+{
+  "address": "1353 9th Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/inner-sunset/9th-avenue/1353/unit-3/",
+  "unit": "3",
+  "apn": "1764059",
+  "block": "1764",
+  "lot": "059",
+  "parcel": {
+    "building_area_sqft": 744,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 366310,
+    "assessed_improvement_value": 244205
+  },
+  "permits": [
+    {
+      "number": "202410163062",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-10-16",
+      "status_date": "2024-12-16",
+      "estimated_cost": 6000,
+      "revised_cost": 6000,
+      "description": "one unit: replace 4 vinyl windows in kind, not visible from the street.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1764059&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1764&unit=3",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

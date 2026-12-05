@@ -1,0 +1,46 @@
+{
+  "address": "3731 Fillmore Street, San Francisco, CA 94123",
+  "path": "/san-francisco/marina/fillmore-street/3731/unit-6/",
+  "unit": "6",
+  "apn": "0438A069",
+  "block": "0438A",
+  "lot": "069",
+  "parcel": {
+    "rooms": 5,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 623480,
+    "assessed_improvement_value": 415653,
+    "last_sale_date": "2020-08-11"
+  },
+  "permits": [
+    {
+      "number": "201607122091",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2016-07-12",
+      "status_date": "2016-08-30",
+      "estimated_cost": 15000,
+      "revised_cost": 15000,
+      "description": "hall bathroom remodel - remove (e) corner shower, convert (e) tub to shower, relocate sink & vanity. new lights & gfci, new wall cabinet. replace existing window (same size and location). does not face street.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0438A069&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0438A&unit=6",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

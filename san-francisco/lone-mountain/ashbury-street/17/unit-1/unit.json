@@ -1,0 +1,46 @@
+{
+  "address": "17 Ashbury Street, San Francisco, CA 94117",
+  "path": "/san-francisco/lone-mountain/ashbury-street/17/unit-1/",
+  "unit": "1",
+  "apn": "1188071",
+  "block": "1188",
+  "lot": "071",
+  "parcel": {
+    "building_area_sqft": 917,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 514097,
+    "assessed_improvement_value": 405933
+  },
+  "permits": [
+    {
+      "number": "201708033780",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-08-03",
+      "status_date": "2021-08-11",
+      "estimated_cost": 500,
+      "revised_cost": 500,
+      "description": "soft story upgrade - revision to app#201609299163 - to add holdowns to satisfy special inspection requirments. n/a for maher.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1188071&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1188&unit=1",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}
