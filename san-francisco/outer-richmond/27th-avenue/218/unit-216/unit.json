@@ -1,0 +1,45 @@
+{
+  "address": "216 27th Avenue, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/27th-avenue/218/unit-216/",
+  "apn": "1386082",
+  "block": "1386",
+  "lot": "082",
+  "parcel": {
+    "building_area_sqft": 1550,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 970940,
+    "assessed_improvement_value": 647292,
+    "last_sale_date": "2020-11-18"
+  },
+  "permits": [
+    {
+      "number": "M1169067",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2019-11-20",
+      "status_date": "2019-11-21",
+      "revised_cost": 244,
+      "description": "new address for 3 units building as \"216 - 27th avenue\" for block# 1386 / lot# 082, under pa# 2016/07/05/1548-s per condo map.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1386082&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1386&street_number=216",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

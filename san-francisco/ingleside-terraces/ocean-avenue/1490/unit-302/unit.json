@@ -1,0 +1,35 @@
+{
+  "address": "1490 Ocean Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/ingleside-terraces/ocean-avenue/1490/unit-302/",
+  "unit": "302",
+  "apn": "3197030",
+  "block": "3197",
+  "lot": "030",
+  "parcel": {
+    "building_area_sqft": 1336,
+    "rooms": 5,
+    "bedrooms": 3,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 909242,
+    "assessed_improvement_value": 606160,
+    "last_sale_date": "2021-04-30"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3197030&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3197&unit=302",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

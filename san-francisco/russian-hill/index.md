@@ -20,6 +20,7 @@ A steep district above North Beach and the waterfront, known for its cable-car g
 - [Francisco Street](francisco-street/) — A 1914 corner house beside the Powell–Hyde cable car line; tied to Nicolas Cage.
 - [Green Street](green-street/) — 1 building, built 1950.
 - [Greenwich Street](greenwich-street/) — 1 building, built 1912.
+- [Grenard Terrace](grenard-terrace/) — 1 building, built 2012.
 - [Hyde Street](hyde-street/) — 1 building, built 1908.
 - [Jackson Street](jackson-street/) — 1 building, built 1914.
 - [Jansen Street](jansen-street/) — 1 building, built 1926.

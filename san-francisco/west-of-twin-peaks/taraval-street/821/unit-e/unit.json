@@ -1,0 +1,58 @@
+{
+  "address": "821 Taraval Street, San Francisco, CA 94116",
+  "path": "/san-francisco/west-of-twin-peaks/taraval-street/821/unit-e/",
+  "unit": "E",
+  "apn": "2407045",
+  "block": "2407",
+  "lot": "045",
+  "parcel": {
+    "building_area_sqft": 1573,
+    "rooms": 5,
+    "bedrooms": 3,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 764069,
+    "assessed_improvement_value": 509379,
+    "last_sale_date": "2022-03-18"
+  },
+  "permits": [
+    {
+      "number": "202106303494",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2021-06-30",
+      "status_date": "2021-06-30",
+      "estimated_cost": 10100,
+      "revised_cost": 10000,
+      "description": "replace 2 fire rated windows in kind to fire rated windows, the same size and style. existing windows have rusted frame and leak. 60 minutes rated.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201908128469",
+      "type": "otc alterations permit",
+      "status": "cancelled",
+      "filed": "2019-08-12",
+      "status_date": "2021-05-11",
+      "estimated_cost": 9000,
+      "revised_cost": 9000,
+      "description": "replacing kitchen window from fixed to double glider, replacing 2 fixed windows in bedroom w/double hung. replacing bathroom window with double glider. all windows will be inserts and tempered glass. no windows are street facing.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2407045&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2407&unit=E",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

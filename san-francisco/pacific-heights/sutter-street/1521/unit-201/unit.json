@@ -1,0 +1,80 @@
+{
+  "address": "1521 Sutter Street, San Francisco, CA 94109",
+  "path": "/san-francisco/pacific-heights/sutter-street/1521/unit-201/",
+  "unit": "201",
+  "apn": "0688206",
+  "block": "0688",
+  "lot": "206",
+  "parcel": {
+    "building_area_sqft": 618,
+    "rooms": 3,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 428818,
+    "assessed_improvement_value": 285874,
+    "last_sale_date": "2008-08-22"
+  },
+  "permits": [
+    {
+      "number": "202604139294",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2026-04-13",
+      "status_date": "2026-04-21",
+      "estimated_cost": 20000,
+      "revised_cost": 11000,
+      "description": "revision to permit 202402155993: whole bldg: adding scope, remove and replace in kind stucco east and west elevations 400 sq ft and 660 sq ft.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202402155993",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-02-15",
+      "status_date": "2026-04-21",
+      "estimated_cost": 650000,
+      "revised_cost": 650000,
+      "description": "install small expansion joints b/t window frames and surrounding stucco wall, b/t stucco wall control joints, and fill with sealant. seal exterior window frame and sash seams with sealant. clean and service window hard sashes and hardware. seal and repair or replace deck access doors as req'd.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202303294609",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-03-29",
+      "status_date": "2024-01-17",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "to verify (e) sound levels in sleeping areas, comply with sffc section 1103.7.6.1",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201902203422",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-02-20",
+      "status_date": "2019-08-27",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "replace phone lines with radio frequency unit to communicate to central station. ref app#200411290175",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0688206&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0688&unit=201",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

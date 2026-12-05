@@ -29,6 +29,7 @@ A hillside residential district in the city's south-east, between McLaren Park a
 - [University Street](university-street/) — 1 building, built 1932.
 - [Valmar Terrace](valmar-terrace/) — 1 building, built 1950.
 - [Wayland Street](wayland-street/) — 1 building, built 2004.
+- [Wilde Avenue](wilde-avenue/) — 1 building.
 - [Woolsey Street](woolsey-street/) — 1 building, built 1961.
 
 ## Parks and public spaces

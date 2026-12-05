@@ -1,0 +1,47 @@
+{
+  "address": "1860 Page Street, San Francisco, CA 94117",
+  "path": "/san-francisco/haight-ashbury/page-street/1860/unit-201/",
+  "unit": "201",
+  "apn": "1226057",
+  "block": "1226",
+  "lot": "057",
+  "parcel": {
+    "building_area_sqft": 1660,
+    "rooms": 7,
+    "bedrooms": 3,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 975000,
+    "assessed_improvement_value": 650000,
+    "last_sale_date": "2020-06-09"
+  },
+  "permits": [
+    {
+      "number": "202204252895",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-04-25",
+      "status_date": "2022-12-20",
+      "estimated_cost": 67000,
+      "revised_cost": 67000,
+      "description": "hallway bathroom and master bathroom full remodel - no fixture relocations. no work on fire sprinkler system.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1226057&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1226&unit=201",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}
