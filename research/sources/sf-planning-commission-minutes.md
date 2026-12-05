@@ -1242,3 +1242,9 @@ instead, and change it here when a run learns something a reader needs.
   amendments, district rezonings, and street vacations — unless the passage
   pins a fact to one property.
 
+- **Verified:** 2026-12-05 (the 2018-2023 batch's four missing meetings, 14 and
+  28 September and 19 and 26 October 2023, found in later packets on
+  citypln-m-extnl by the same probe and appended to `minutes-2023-2026.json`:
+  21 findings, 12 published on 12 pages, 7 held; 2100 Jones seeded, taking up
+  its held 2020 decision; one lot-split and one condominium-unit decision not
+  placed. Scripts `/mnt/project-files/cpc-minutes-gap/`.)
