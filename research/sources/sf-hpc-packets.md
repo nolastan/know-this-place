@@ -53,3 +53,15 @@
   2 held (714 Steiner, 1216 Fulton: no page). Most subjects already carried
   their architect; 2731 Folsom's architect conflict (Pissis vs. James F.
   Dunn) was already noted on its page.)
+- **Verified:** **2026-12-05** (2015 – 2018: the 350 record numbers printed
+  in the Commission's minutes (`sf-hpc-minutes`) tried at
+  `commissions.sfplanning.org/hpcpackets/<record>.pdf`; only the long-form
+  numbers (2015-001234COA) are posted, and 96 of them answered; the 2009-14
+  numbers (2012.0123A) never do). 35 packets gave a dated subject-property
+  sentence, almost all already on the page. **6 findings: 3 published (1876
+  Real Estate Associates house at 347 Lexington, the 1155-1179 Hayes
+  development, the 1923 concrete church at 1345 Ocean), 2 held (2321
+  Webster, 903 Minnesota, one of the Pelton Cottages), 1 left on a
+  condominium unit lot.** The staff reports give today's address for the
+  building standing today, so an old construction year is not a pre-1909
+  number: resolve those by hand. Scripts in `/mnt/project-files/hpc-packets-2015/`.
