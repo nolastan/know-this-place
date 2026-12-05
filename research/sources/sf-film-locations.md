@@ -45,6 +45,12 @@
   `publish.py <file> --write`): rows naming a park, square, plaza or park
   building with a place page, 107 findings, 52 entries on 33 place pages.
   Golden Gate Park's own places carry no parcel in `place.json`: use the
-  park's parcel 1700001.
+  park's parcel 1700001. Batch `film-landmarks-2026` (`build_lm2.py` with
+  the hand list `lm2.txt`, 140 named hotels, churches, bars, restaurants
+  and theatres mapped to their street address, then `resolve_eas.py` and
+  `publish.py <file> --write`): rows naming such a building with no street
+  number and not already taken by `build.py`, 60 findings, 39 published on
+  32 pages, 5 held, 10 declined. Streets, intersections, bridges, piers and
+  neighborhoods stay unread.
 - **Verified:** 2026-12-05 (address resolution compared with the dataset's
   own points: 547 of 550 within 300 m).
