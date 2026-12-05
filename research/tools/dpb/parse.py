@@ -27,7 +27,7 @@ ORD_WORDS = {"first": 1, "second": 2, "third": 3, "fourth": 4, "fifth": 5, "sixt
              "forty-third": 43, "forty-fourth": 44, "forty-fifth": 45,
              "forty-sixth": 46, "forty-seventh": 47, "forty-eighth": 48}
 # 1909 renames (pure renames; numbers carried over)
-RENAME = {"DUPONT": "GRANT", "H": "LINCOLN", "I": "IRVING", "J": "JUDAH", "K": "KIRKHAM",
+RENAME = {"DUPONT": "GRANT", "BERLIN": "BRUSSELS", "H": "LINCOLN", "I": "IRVING", "J": "JUDAH", "K": "KIRKHAM",
           "L": "LAWTON", "M": "MORAGA", "N": "NORIEGA", "O": "ORTEGA", "P": "PACHECO",
           "Q": "QUINTARA", "R": "RIVERA", "S": "SANTIAGO", "T": "TARAVAL", "U": "ULLOA",
           "V": "VICENTE", "W": "WAWONA", "A": "ANZA", "B": "BALBOA", "C": "CABRILLO",
@@ -140,8 +140,8 @@ def parse(loc):
     m = re.match(r"^No\.? (\d+[A-Z]?) ([A-Za-z].*)$", s)
     if m:
         s = f"{m.group(2)} No. {m.group(1)}"
-    m = re.match(rf"^(N|S|E|W) (.+?),? ({FT}) (N|S|E|W) (.+)$", s)
-    if m and not re.match(r"^(?:and|&) ", m.group(2)):
+    m = re.match(rf"^(N|S|E|W|NE|NW|SE|SW) (.+?),? ({FT}) (N|S|E|W|NE|NW|SE|SW) (.+)$", s)
+    if m and not re.search(r"(?:^| )(?:and|&) ", m.group(2)):
         s = f"{m.group(2)} {m.group(1)} {m.group(3)} {m.group(4)} {m.group(5)}"
     m = re.match(r"^(NE|NW|SE|SW) (.+?) (?:and|&) (.+?)(?:,? ((?:[NSEW]{1,2} )?\d.*))?$", s)
     if m:
