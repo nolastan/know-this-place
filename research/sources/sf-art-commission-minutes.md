@@ -71,7 +71,15 @@
   1962-66 `res6.py`, `F2.py`, `convert2.py`; for 1970-83 `res8.py`, `where.py` (meeting-date evidence around a match), `F6.py`, `convert6.py`, and `AC_ONLY` in `publish.py` to publish named findings of an older file). A design approval that
   contradicts a page's date or credit goes in `conflict` and so in the page's
   `unknowns`.
-- **Verified:** 2026-11-25 (14 volumes, 1970-1983: 1,940 resolutions split
+- **Verified:** 2026-12-05 (full-commission minutes Feb 2025 - Sep 2026 from sf.gov,
+  `departments--arts-commission/events/past?page=N`, each meeting page links its
+  minutes PDF on media.api.sf.gov; only nine full-commission minutes are posted
+  for the period, fetch slowly, 429 if fast): mural designs, Balmy Alley mural
+  restorations and installed artworks at a street address, 24 hand-described,
+  16 published, 2000 Marin and 1685 Haight seeded, batch `visual-arts-2025-2026`;
+  scripts /mnt/project-files/arts-cdr/ crawl_vac.sh, build_vac.py, publish_vac.py.
+  The Civic Design Review minutes of the same site are batch civic-design-2024-2026.
+- **Verified (1970-83):** 2026-11-25 (14 volumes, 1970-1983: 1,940 resolutions split
   (res8.py), architects almost never named; 36 findings curated onto 28 pages,
   29 of them murals and works of art of the Neighborhood Arts Program and CETA
   years (Crumpler at George Washington High, the Blue Whale on the Oak Street
