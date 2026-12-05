@@ -196,4 +196,19 @@
   (that part is still Central Avenue); those rows are set right in
   `overrides-1909b.json`. Tools: `prep-1909b.py`, `publish-1909b.py` and
   `hand-1909b.py`.
-- **Verified:** 2026-12-04 (1905, 1904, 1900 and 1909 volumes: 9,169 read → 863 published, 990 held).
+- **July to December 1911 (2026-12-05):** IA item
+  `mccords-edwards-abstract-from-records_1911-12-30_no-5925-no-6225` (the whole
+  year in one item), images 620-1208, source ids `edwards-abstract-1911-n<page
+  image>`, batch `edwards-1911`. Every issue from 1 July to 30 December was read:
+  957 contracts and 987 building permits, 96 page entries, 93 held. 318 rows are
+  not entered because the page already has the same filing from the *Daily
+  Pacific Builder*, the *Call* or *Building and Industrial News*, which all
+  printed the Recorder's 1911 contracts. The automatic column cutter missed
+  sections headed in the singular ("Building Contract"): check the OCR's
+  headings against the tiles (12 pages were recut by hand). Two scans cut the
+  left edge of a column (images 1072 and 1146); doubtful readings carry a `?`.
+  The January to June 1911 issues (images 1-619) are unread: their contracts are
+  the same filings the *Daily Pacific Builder* printed, but their permit lists
+  may be new. Tools: `prep-1911.py`, `publish-1911.py`, `hand-1911.py`,
+  `BRIEF-1911.md` (the readers' brief).
+- **Verified:** 2026-12-05 (1905, 1904, 1900, 1909 and July-December 1911: 11,113 read → 959 published, 1,083 held).
