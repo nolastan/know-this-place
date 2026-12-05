@@ -162,3 +162,11 @@ batch, 2232 Webster's 1967 rezoning, was taken up on a page seeded here.)
   corpus `research/corpora/bos-minutes/`; scripts
   `/mnt/project-files/bos-minutes/` (extract.py, build.py, publish.py,
   seed.py, uptake.py). 1998 to mid-2016 minutes are not on sfbos.org's list.)
+- **Verified:** 2026-12-05 (minutes of October 2009 to December 2013, from
+  the archived site's full-board meeting archive,
+  `sfbos.archive.sf.gov/ftp/meetingarchive/full_board/meeting.aspx-page=2315&subpage=<year>.html`,
+  which lists minutes PDFs only for those years; 1998-2009 and 2014 have
+  agendas only. 161 meetings, 124 findings with the same templates: 95
+  published, 4 pages seeded from held Planning Commission pairs, 26 held,
+  4 declined as designations already on the page.
+  `board-minutes-2009-2013.json`.)
