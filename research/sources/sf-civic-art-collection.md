@@ -41,4 +41,9 @@
   pairs), 187 declined, 11 held, 40 unresolved. About 270 rows name only a
   facility, park or intersection (the 3rd Street light-rail stations,
   Golden Gate Park): unread.
+- **Place pages, 2026-12-05:** `build_places.py` maps facility names (and,
+  in Golden Gate Park, the location text) to place pages, then `publish.py
+  <file> --write`: 105 works, 33 entries on 27 place pages (batch `civic-art-places-2024`).
+  Facilities with no place page (the 3rd Street light-rail stations,
+  Octavia Boulevard, sidewalks) are left.
 - **Verified:** 2026-12-05.
