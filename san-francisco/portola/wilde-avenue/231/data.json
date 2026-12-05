@@ -1,0 +1,158 @@
+{
+  "address": "231 Wilde Avenue, San Francisco, CA 94134",
+  "path": "/san-francisco/portola/wilde-avenue/231/",
+  "apn": "6198051",
+  "block": "6198",
+  "lot": "051",
+  "eas_baseid": "393419",
+  "coordinates": {
+    "lat": 37.715957,
+    "lng": -122.401594
+  },
+  "parcel": {
+    "lot_area_sqft": 2500,
+    "lot_frontage_ft": 25,
+    "use": "Miscellaneous/Mixed-Use",
+    "property_class": "Vacant Lot Residential",
+    "construction_type_code": "NA",
+    "supervisor_district": 10,
+    "assessor_neighborhood": "Visitacion Valley",
+    "analysis_neighborhood": "Visitacion Valley",
+    "property_location_raw": "0000 0235 WILDE               AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 317155,
+    "assessed_improvement_value": 60000
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Resource Evaluation Response",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202606183498",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2026-06-18",
+      "status_date": "2026-07-29",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "remodel existing rear deck railing from wood to glass. change window and door onto deck on 2nd floor. ref: 202011138809",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202606183499",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2026-06-18",
+      "status_date": "2026-07-29",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "revise previously approved pa#: 202011138806 for rear deck railing (existing deck) wood to glass. window and door change. relocate kitchen within 2nd floor",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202505025664",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2025-05-02",
+      "status_date": "2025-05-05",
+      "estimated_cost": 21114,
+      "revised_cost": 26400,
+      "description": "install new fire sprinkler system per nfpa 13-d throughout building including 1\" combination fire service per nfpa 24 (total sprinklers 34) rf pa 202011138809",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202505025666",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-05-02",
+      "status_date": "2026-02-26",
+      "estimated_cost": 21114,
+      "revised_cost": 26400,
+      "description": "install new fire sprinlker system per nfpa 13d throughout bldg including 1\" combination fire service per nfpa 24 (total sprinklers 34) ref pa 202011138806",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202011138803",
+      "type": "demolitions",
+      "status": "complete",
+      "filed": "2020-11-13",
+      "status_date": "2022-01-12",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "to demolish one story single family dwelling.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202011138806",
+      "type": "new construction wood frame",
+      "status": "complete",
+      "filed": "2020-11-13",
+      "status_date": "2026-05-07",
+      "estimated_cost": 600000,
+      "revised_cost": 600000,
+      "description": "to erect 2 stories, no basement, type v-b, single family dwelling.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=WILDE&street_type=AVE&address_number=231",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6198051&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6198&lot=051",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6198051",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-permit-architects-202011138806",
+      "name": "Department of Building Inspection, building permit 202011138806 (DataSF dataset cw8k-gwb7, Building Permits with Contractor, Subcontractor, Architect, Designer, or Engineer)",
+      "label": "Building permit 202011138806, DBI",
+      "query": "https://dbiweb02.sfgov.org/dbipts/default.aspx?page=Permit&PermitNumber=202011138806",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning-commission-minutes-2021-04-29",
+      "name": "San Francisco Planning Commission, minutes of the meeting of 29 April 2021",
+      "label": "San Francisco Planning Commission minutes, SF Planning",
+      "query": "https://commissions.sfplanning.org/cpcpackets/20210429_cal_min.pdf",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2026-05",
+      "kind": "construction",
+      "description": "A new 2-story house was built here from 2021 to May 2026, designed by Schaub Ly Architects, with Galco Construction & Development as general contractor.",
+      "source": "sf-permit-architects-202011138806"
+    },
+    {
+      "date": "2021-04-29",
+      "kind": "planning decision",
+      "description": "The Planning Commission approved, 7-0, a conditional use authorization to demolish an existing single-family dwelling unit, subdivide the existing 50 foot wide lot into two 25 foot wide lots and to construct two single-family dwelling units (one on each new lot).",
+      "source": "sf-planning-commission-minutes-2021-04-29"
+    }
+  ]
+}

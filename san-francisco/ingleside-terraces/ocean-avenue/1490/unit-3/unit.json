@@ -1,0 +1,67 @@
+{
+  "address": "1490 Ocean Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/ingleside-terraces/ocean-avenue/1490/unit-3/",
+  "unit": "3",
+  "apn": "3197023",
+  "block": "3197",
+  "lot": "023",
+  "parcel": {
+    "building_area_sqft": 864,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 400000,
+    "assessed_improvement_value": 400000,
+    "last_sale_date": "2017-11-22"
+  },
+  "permits": [
+    {
+      "number": "202608146577",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2026-08-14",
+      "status_date": "2026-09-03",
+      "estimated_cost": 40000,
+      "revised_cost": 79400,
+      "description": "electrical deferred. electrical work requires electrical plans reviewed and approved under a separate building permit. ti for (e) coffee cafe. new food service equipment for coffee service area and boh area. no structural work. ref pa#202306029152.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202310209202",
+      "type": "otc alterations permit",
+      "status": "filed",
+      "filed": "2023-10-20",
+      "status_date": "2023-10-20",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "revison to bpa#201711023021 to change (e) mini split system to a water fan coil heating system",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202306029152",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-06-02",
+      "status_date": "2024-11-26",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "to obtain final inspection for work approved under pa# 201711023021. all work is complete.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3197023&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3197&unit=3",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

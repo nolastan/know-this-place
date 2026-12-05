@@ -1,0 +1,35 @@
+{
+  "address": "641 Peralta Avenue, San Francisco, CA 94110",
+  "path": "/san-francisco/bernal-heights/peralta-avenue/639/unit-641/",
+  "apn": "5634033",
+  "block": "5634",
+  "lot": "033",
+  "parcel": {
+    "building_area_sqft": 1024,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "basement_area_sqft": 470
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 482000,
+    "assessed_improvement_value": 482000,
+    "last_sale_date": "2018-08-06"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=5634033&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=5634&street_number=641",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

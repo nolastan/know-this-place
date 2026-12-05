@@ -1,0 +1,139 @@
+{
+  "address": "520 9th Street, San Francisco, CA 94103",
+  "path": "/san-francisco/south-of-market/9th-street/520/",
+  "apn": "3526005",
+  "block": "3526",
+  "lot": "005",
+  "eas_baseid": "489011",
+  "coordinates": {
+    "lat": 37.77078,
+    "lng": -122.408323
+  },
+  "parcel": {
+    "year_built": 2016,
+    "units": 12,
+    "stories": 4,
+    "bathrooms": 21,
+    "bedrooms": 21,
+    "lot_area_sqft": 4778,
+    "building_area_sqft": 15954,
+    "use": "Multi-Family Residential",
+    "property_class": "Apartment 5 to 14 Units",
+    "construction_type_code": "D",
+    "zoning": "UMU",
+    "supervisor_district": 6,
+    "assessor_neighborhood": "South of Market",
+    "analysis_neighborhood": "South of Market",
+    "property_location_raw": "0000 0520 09TH                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 954351,
+    "assessed_improvement_value": 7398733,
+    "last_sale_date": "2013-01-30"
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Not 45 years or older",
+    "yearbuilt": "2016",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201603243024",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2016-03-24",
+      "status_date": "2016-09-07",
+      "estimated_cost": 12000,
+      "revised_cost": 37000,
+      "description": "all fl: installation of manual and automatic fire alarm system ref pa 2013-1212-4038. maher na",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201511193063",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2015-11-19",
+      "status_date": "2016-09-07",
+      "estimated_cost": 58000,
+      "revised_cost": 104902,
+      "description": "install new fire sprinkler system throughout the building per nfpa13 underground per nfpa 24 (total heads= 203) maher n/a",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201312124038",
+      "type": "new construction wood frame",
+      "status": "complete",
+      "filed": "2013-12-12",
+      "status_date": "2016-09-07",
+      "estimated_cost": 2000000,
+      "revised_cost": 3160510,
+      "description": "erect 4 stories of 12 dwelling units.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 6,
+    "range": "2013–2016",
+    "shown_on_page": 3,
+    "note": "3 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=09TH&street_type=ST&address_number=520",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3526005&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3526&lot=005",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3526005",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-permit-architects-201312124038",
+      "name": "Department of Building Inspection, building permit 201312124038 (DataSF dataset cw8k-gwb7, Building Permits with Contractor, Subcontractor, Architect, Designer, or Engineer)",
+      "label": "Building permit 201312124038, DBI",
+      "query": "https://dbiweb02.sfgov.org/dbipts/default.aspx?page=Permit&PermitNumber=201312124038",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-supervisors-journal-2016-11-29",
+      "name": "San Francisco Board of Supervisors",
+      "label": "Board of Supervisors Journal of Proceedings, San Francisco Public Library (Internet Archive)",
+      "query": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=31466&GUID=6E182FCD-B4E9-4B6D-BF25-E65531163945",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2016-09",
+      "kind": "construction",
+      "description": "A new 4-story apartment building with 12 homes was built here from 2015 to September 2016, designed by Schaub LY Architects.",
+      "source": "sf-permit-architects-201312124038"
+    },
+    {
+      "date": "2016-11-29",
+      "kind": "planning decision",
+      "description": "The Board of Supervisors approved the final map making the property a 12-unit residential condominium project (Final Map 8881, Motion No. M16-172).",
+      "source": "sf-supervisors-journal-2016-11-29"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "address": "1810 Polk Street, San Francisco, CA 94109",
+  "path": "/san-francisco/tenderloin/polk-street/1810/unit-2/",
+  "unit": "2",
+  "apn": "0597056",
+  "block": "0597",
+  "lot": "056",
+  "parcel": {
+    "building_area_sqft": 782,
+    "rooms": 3,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 500264,
+    "assessed_improvement_value": 500264,
+    "last_sale_date": "2015-05-21"
+  },
+  "permits": [
+    {
+      "number": "200811126367",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2008-11-12",
+      "status_date": "2009-02-24",
+      "estimated_cost": 500,
+      "revised_cost": 500,
+      "description": "work @ one unit only. replace damaged sheet rock due to water leak from above one unit approx 20 sq. ft. in hallway.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0597056&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0597&unit=2",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

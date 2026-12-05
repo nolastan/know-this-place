@@ -1,0 +1,35 @@
+{
+  "address": "2224 Clement Street, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/clement-street/2224/unit-102/",
+  "unit": "102",
+  "apn": "1410059",
+  "block": "1410",
+  "lot": "059",
+  "parcel": {
+    "building_area_sqft": 1462,
+    "rooms": 5,
+    "bedrooms": 3,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 831000,
+    "assessed_improvement_value": 554000,
+    "last_sale_date": "2022-06-10"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1410059&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1410&unit=102",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

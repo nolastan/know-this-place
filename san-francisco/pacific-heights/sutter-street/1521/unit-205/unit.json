@@ -1,0 +1,58 @@
+{
+  "address": "1521 Sutter Street, San Francisco, CA 94109",
+  "path": "/san-francisco/pacific-heights/sutter-street/1521/unit-205/",
+  "unit": "205",
+  "apn": "0688210",
+  "block": "0688",
+  "lot": "210",
+  "parcel": {
+    "building_area_sqft": 929,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 685178,
+    "assessed_improvement_value": 456784,
+    "last_sale_date": "2020-10-28"
+  },
+  "permits": [
+    {
+      "number": "202012100703",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-12-10",
+      "status_date": "2021-05-03",
+      "estimated_cost": 20000,
+      "revised_cost": 30000,
+      "description": "kitchen remodel like for like, update electric up to code, install gfci, upgrade plumbing up to code, pass rough plumbing inspection, pass rough electric inspection, replace the subpanel electric for new, up to code and pass rough electric inspection.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202011179015",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-11-17",
+      "status_date": "2021-05-03",
+      "estimated_cost": 80000,
+      "revised_cost": 80000,
+      "description": "dry wall insulation change counter top 2 bathroom remodel like to like",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0688210&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0688&unit=205",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

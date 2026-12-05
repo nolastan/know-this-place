@@ -1,0 +1,133 @@
+{
+  "address": "106 Bache Street, San Francisco, CA 94110",
+  "path": "/san-francisco/bernal-heights/bache-street/106/",
+  "apn": "5826003",
+  "block": "5826",
+  "lot": "003",
+  "eas_baseid": "472855",
+  "coordinates": {
+    "lat": 37.733722,
+    "lng": -122.417788
+  },
+  "parcel": {
+    "year_built": 2021,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 3,
+    "bedrooms": 4,
+    "lot_area_sqft": 1751,
+    "building_area_sqft": 2293,
+    "basement_area_sqft": 493,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "NA",
+    "zoning": "RH-2",
+    "supervisor_district": 9,
+    "assessor_neighborhood": "Bernal Heights",
+    "analysis_neighborhood": "Bernal Heights",
+    "property_location_raw": "0000 0106 BACHE               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1857114,
+    "assessed_improvement_value": 795906,
+    "last_sale_date": "2022-02-04"
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Not 45 years or older",
+    "yearbuilt": "2021",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201905302016",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-05-30",
+      "status_date": "2020-07-30",
+      "estimated_cost": 8000,
+      "revised_cost": 8000,
+      "description": "install 28 sprinklers throughout per npfa#13-d underground per nfpa#24 ref 201704279893",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200704279893",
+      "type": "new construction wood frame",
+      "status": "complete",
+      "filed": "2007-04-27",
+      "status_date": "2021-11-03",
+      "estimated_cost": 300000,
+      "revised_cost": 612000,
+      "description": "to erect 3 stories, 1 family residential building.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9915788S",
+      "type": "new construction wood frame",
+      "status": "withdrawn",
+      "filed": "1999-08-02",
+      "status_date": "1999-12-09",
+      "estimated_cost": 135000,
+      "description": "erect a three story two unit residential bldg",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=BACHE&street_type=ST&address_number=106",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=5826003&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=5826&lot=003",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=5826003",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-permit-architects-200704279893",
+      "name": "Department of Building Inspection, building permit 200704279893 (DataSF dataset cw8k-gwb7, Building Permits with Contractor, Subcontractor, Architect, Designer, or Engineer)",
+      "label": "Building permit 200704279893, DBI",
+      "query": "https://dbiweb02.sfgov.org/dbipts/default.aspx?page=Permit&PermitNumber=200704279893",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning-commission-minutes-2017-04-27",
+      "name": "San Francisco Planning Commission, minutes of the meeting of 27 April 2017",
+      "label": "San Francisco Planning Commission minutes, SF Planning",
+      "query": "https://sfgov.org/sfplanningarchive/meeting/planning-commission-april-27-2017-minutes",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2017-04-27",
+      "kind": "planning decision",
+      "description": "The Planning Commission approved, 5-0, a conditional use authorization to allow the construction of a new three-story (30-ft tall) single-family dwelling on a vacant lot.",
+      "source": "sf-planning-commission-minutes-2017-04-27"
+    },
+    {
+      "date": "2021-11",
+      "kind": "construction",
+      "description": "A new 3-story house was built here from 2017 to November 2021, designed by Schaub LY Architects.",
+      "source": "sf-permit-architects-200704279893"
+    }
+  ]
+}

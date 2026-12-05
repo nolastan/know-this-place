@@ -1,0 +1,47 @@
+{
+  "address": "601 Alabama Street, San Francisco, CA 94110",
+  "path": "/san-francisco/mission/alabama-street/601/unit-401/",
+  "unit": "401",
+  "apn": "4021032",
+  "block": "4021",
+  "lot": "032",
+  "parcel": {
+    "building_area_sqft": 1209,
+    "rooms": 5,
+    "bedrooms": 3,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 396921,
+    "assessed_improvement_value": 565362,
+    "last_sale_date": "2009-08-05"
+  },
+  "permits": [
+    {
+      "number": "201809271657",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-09-27",
+      "status_date": "2019-04-01",
+      "estimated_cost": 150000,
+      "revised_cost": 150000,
+      "description": "#401 -interior ti of (e) residential bld. top flr unit - removal of (e) finishes to be replace, door, flooring and fixtures to be replaced. all work is non structural only.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=4021032&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=4021&unit=401",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}
