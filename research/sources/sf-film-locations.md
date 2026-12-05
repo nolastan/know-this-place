@@ -41,7 +41,10 @@
   by landmark name with `landmarks.py`: City Hall, Coit Tower, the Ferry
   Building and nine more); 415 entries on 361 pages (pages with more than
   four films get one grouped entry), 203 declined or grouped, 154 held for
-  a page, 86 unresolved. Parks and plazas (Dolores Park, Washington
-  Square, Alamo Square) have place pages (`place.json`) and are not done.
+  a page, 86 unresolved. Batch `film-places-2026` (`build_places.py`, then
+  `publish.py <file> --write`): rows naming a park, square, plaza or park
+  building with a place page, 107 findings, 52 entries on 33 place pages.
+  Golden Gate Park's own places carry no parcel in `place.json`: use the
+  park's parcel 1700001.
 - **Verified:** 2026-12-05 (address resolution compared with the dataset's
   own points: 547 of 550 within 300 m).
