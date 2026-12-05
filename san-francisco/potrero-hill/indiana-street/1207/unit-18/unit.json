@@ -1,0 +1,58 @@
+{
+  "address": "1207 Indiana Street, San Francisco, CA 94107",
+  "path": "/san-francisco/potrero-hill/indiana-street/1207/unit-18/",
+  "unit": "18",
+  "apn": "4228055",
+  "block": "4228",
+  "lot": "055",
+  "parcel": {
+    "building_area_sqft": 4277,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 742844,
+    "assessed_improvement_value": 495230,
+    "last_sale_date": "2022-10-06"
+  },
+  "permits": [
+    {
+      "number": "201510079093",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-10-07",
+      "status_date": "2015-11-20",
+      "estimated_cost": 2800,
+      "revised_cost": 2800,
+      "description": "3rd floor, one unit: ti- add 1 sprinkler head to condo layout. ref pa 2015 0904 6195",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201509046195",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2015-09-04",
+      "status_date": "2015-09-04",
+      "estimated_cost": 2500,
+      "revised_cost": 2500,
+      "description": "remove trim and door around (e) wall closet. build new non-bearing wallt o create walk-in closet. sprinker revisions under spearate appl.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=4228055&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=4228&unit=18",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

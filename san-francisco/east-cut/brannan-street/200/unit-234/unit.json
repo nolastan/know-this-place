@@ -1,0 +1,58 @@
+{
+  "address": "200 Brannan Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/brannan-street/200/unit-234/",
+  "unit": "234",
+  "apn": "3774321",
+  "block": "3774",
+  "lot": "321",
+  "parcel": {
+    "building_area_sqft": 1892,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 370749,
+    "assessed_improvement_value": 370749,
+    "last_sale_date": "2020-12-07"
+  },
+  "permits": [
+    {
+      "number": "201511132568",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-11-13",
+      "status_date": "2016-04-25",
+      "estimated_cost": 80000,
+      "revised_cost": 80000,
+      "description": "complete remodel of master bath - remove non-bearing walls near tub and vanity; replace floor tile in guest bath, vanity and toilet plus light fixtures. repair sheetrock damaged from water leak above unit. replace all fixtures in master bath",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201207023951",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2012-07-02",
+      "status_date": "2012-07-03",
+      "estimated_cost": 5450,
+      "revised_cost": 5450,
+      "description": "install recessed lighting in hallway, lving room & dining room, install automated lighting controls & one stair railing, replace stair railing in kind with new stair railing & patch drywall.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3774321&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3774&unit=234",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "address": "200 Brannan Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/brannan-street/200/unit-137/",
+  "unit": "137",
+  "apn": "3774278",
+  "block": "3774",
+  "lot": "278",
+  "parcel": {
+    "building_area_sqft": 866,
+    "rooms": 3,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 537621,
+    "assessed_improvement_value": 596742,
+    "last_sale_date": "2018-04-24"
+  },
+  "permits": [
+    {
+      "number": "201807033592",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-07-03",
+      "status_date": "2019-01-28",
+      "estimated_cost": 60000,
+      "revised_cost": 60000,
+      "description": "remodel bath- replace existing tub/shower, change fl/wall title, replace vanity sink, remodel kitchen- repaint cabinets, replace countertop, change sink /faucet, add 220 outlet add additional cabinets, update lighting- add new recessed lighting & replace exisiting fixtures; replacd floor coverings",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3774278&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3774&unit=137",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

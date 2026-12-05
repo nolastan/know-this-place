@@ -1,0 +1,34 @@
+{
+  "address": "700 Cabrillo Street, San Francisco, CA 94118",
+  "path": "/san-francisco/inner-richmond/cabrillo-street/700/unit-2/",
+  "unit": "2",
+  "apn": "1636047",
+  "block": "1636",
+  "lot": "047",
+  "parcel": {
+    "building_area_sqft": 960,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 459722,
+    "assessed_improvement_value": 308667
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1636047&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1636&unit=2",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

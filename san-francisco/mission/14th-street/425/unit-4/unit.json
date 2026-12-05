@@ -1,0 +1,65 @@
+{
+  "address": "425 14th Street, San Francisco, CA 94103",
+  "path": "/san-francisco/mission/14th-street/425/unit-4/",
+  "unit": "4",
+  "apn": "3546035",
+  "block": "3546",
+  "lot": "035",
+  "parcel": {
+    "building_area_sqft": 1952
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 960840,
+    "assessed_improvement_value": 640560,
+    "last_sale_date": "2023-10-23"
+  },
+  "permits": [
+    {
+      "number": "M948007",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2018-07-11",
+      "status_date": "2018-07-11",
+      "revised_cost": 0,
+      "description": "streetspace",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201804166401",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-04-16",
+      "status_date": "2019-04-09",
+      "estimated_cost": 60000,
+      "revised_cost": 60000,
+      "description": "all work on (e) roof level. new deck install on risers. plant containers, planting, kitchen & bar installation. fence in storage.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201307262842",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2013-07-26",
+      "status_date": "2013-07-26",
+      "estimated_cost": 20000,
+      "revised_cost": 20000,
+      "description": "install 2400 sq ft of vinyl siding to back wall only. not visible from street, no structural changes.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3546035&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3546&unit=4",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "address": "200 Brannan Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/brannan-street/200/unit-111/",
+  "unit": "111",
+  "apn": "3774252",
+  "block": "3774",
+  "lot": "252",
+  "parcel": {
+    "building_area_sqft": 1625,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 800508,
+    "assessed_improvement_value": 800508,
+    "last_sale_date": "2006-10-04"
+  },
+  "permits": [
+    {
+      "number": "200801072002",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2008-01-07",
+      "status_date": "2008-01-11",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "renew pa#200612220457 for final inspection.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200612220457",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2006-12-22",
+      "status_date": "2008-01-11",
+      "estimated_cost": 40000,
+      "revised_cost": 40000,
+      "description": "remodel (e) kitchen & 2 bathrooms in kind. new finishes, cabinets, fixtures all at (e) locations using (e) plumbing and electrical locations.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3774252&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3774&unit=111",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

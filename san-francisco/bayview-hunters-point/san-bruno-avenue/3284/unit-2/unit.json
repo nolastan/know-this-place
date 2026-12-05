@@ -1,0 +1,35 @@
+{
+  "address": "3284 San Bruno Avenue, San Francisco, CA 94134",
+  "path": "/san-francisco/bayview-hunters-point/san-bruno-avenue/3284/unit-2/",
+  "unit": "2",
+  "apn": "6157028",
+  "block": "6157",
+  "lot": "028",
+  "parcel": {
+    "building_area_sqft": 1585,
+    "rooms": 6,
+    "bedrooms": 2,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 330018,
+    "assessed_improvement_value": 330018,
+    "last_sale_date": "2006-03-22"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6157028&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6157&unit=2",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

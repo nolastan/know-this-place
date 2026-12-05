@@ -1,0 +1,35 @@
+{
+  "address": "310 Townsend Street, San Francisco, CA 94107",
+  "path": "/san-francisco/south-of-market/townsend-street/310/unit-102/",
+  "unit": "102",
+  "apn": "3786264",
+  "block": "3786",
+  "lot": "264",
+  "parcel": {
+    "building_area_sqft": 1462,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 748700,
+    "assessed_improvement_value": 499128,
+    "last_sale_date": "2007-08-16"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3786264&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3786&unit=102",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

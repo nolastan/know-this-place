@@ -1,0 +1,69 @@
+{
+  "address": "200 Brannan Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/brannan-street/200/unit-420/",
+  "unit": "420",
+  "apn": "3774396",
+  "block": "3774",
+  "lot": "396",
+  "parcel": {
+    "building_area_sqft": 1949,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1226178,
+    "assessed_improvement_value": 817452,
+    "last_sale_date": "2021-02-17"
+  },
+  "permits": [
+    {
+      "number": "201911197638",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-11-19",
+      "status_date": "2020-07-24",
+      "estimated_cost": 57000,
+      "revised_cost": 57000,
+      "description": "one unit - remodel (e) bathroom, remove & re-install in place (e) toilet, shower & double vanity/sink, removal of (e) wall & replace w/(n) wall in same location. no new plumbing connections are porposed. some mep work consisting of replacing and/or relocating light fixtures, switches & install new",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201106148104",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2011-06-14",
+      "status_date": "2011-10-28",
+      "estimated_cost": 21000,
+      "revised_cost": 21000,
+      "description": "remodel kitchen, demo kitchen, move pumbing a bit, upgrade electrical to code, new cabinet, counter top, install new appliance, paint kuitchen, moving fridge to a new location; no moving or adding walls",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201104274908",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2011-04-27",
+      "status_date": "2011-04-29",
+      "estimated_cost": 7500,
+      "revised_cost": 9100,
+      "description": "tile installation, remove outlets above sink, install light fixtures, install stove 220 volt cable, relocation of wine fridge outet, relocate sink plumbing, modify 16 in.x16in. tile into 8in.x3in. kitchen remodel, non-structural, in-kind. min. 50% of kitchen light wattage shall be of high efficacy",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3774396&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3774&unit=420",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

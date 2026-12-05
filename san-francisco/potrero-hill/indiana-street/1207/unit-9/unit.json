@@ -1,0 +1,44 @@
+{
+  "address": "1207 Indiana Street, San Francisco, CA 94107",
+  "path": "/san-francisco/potrero-hill/indiana-street/1207/unit-9/",
+  "unit": "9",
+  "apn": "4228046",
+  "block": "4228",
+  "lot": "046",
+  "parcel": {
+    "building_area_sqft": 1589
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 696918,
+    "assessed_improvement_value": 696918,
+    "last_sale_date": "2017-07-24"
+  },
+  "permits": [
+    {
+      "number": "202008192077",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-08-19",
+      "status_date": "2021-04-21",
+      "estimated_cost": 20000,
+      "revised_cost": 20000,
+      "description": "one unit. 2 bathrooms remodel in kind. 2 new tub / shower. 2 new toilets. 2 new vanities. all new fixtures are located at same location as (e). no structural changes. new lighting shall comply with cec 150.0 (k) 5. no new wall & no (e) wall relocation.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=4228046&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=4228&unit=9",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

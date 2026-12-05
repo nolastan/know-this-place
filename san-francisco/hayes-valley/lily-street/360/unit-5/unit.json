@@ -1,0 +1,47 @@
+{
+  "address": "360 Lily Street, San Francisco, CA 94102",
+  "path": "/san-francisco/hayes-valley/lily-street/360/unit-5/",
+  "unit": "5",
+  "apn": "0840047",
+  "block": "0840",
+  "lot": "047",
+  "parcel": {
+    "building_area_sqft": 954,
+    "rooms": 6,
+    "bedrooms": 3,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 721804,
+    "assessed_improvement_value": 481202,
+    "last_sale_date": "2019-08-29"
+  },
+  "permits": [
+    {
+      "number": "201602119379",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2016-02-11",
+      "status_date": "2016-03-21",
+      "estimated_cost": 9500,
+      "revised_cost": 9500,
+      "description": "remove 4' pocket door and open wall approx 10' long, lower bathroom and hallway ceiling, install 6\" duct pipe to outside wall for kitchen hood, install bath fan, add 7 down lights.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0840047&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0840&unit=5",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

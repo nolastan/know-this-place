@@ -1,0 +1,55 @@
+{
+  "address": "1 Federal Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/federal-street/1/unit-3/",
+  "unit": "3",
+  "apn": "3774194",
+  "block": "3774",
+  "lot": "194",
+  "parcel": {
+    "building_area_sqft": 838
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 230462,
+    "assessed_improvement_value": 230462,
+    "last_sale_date": "2017-03-31"
+  },
+  "permits": [
+    {
+      "number": "201611042015",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2016-11-04",
+      "status_date": "2017-02-03",
+      "estimated_cost": 500,
+      "revised_cost": 1500,
+      "description": "one unit - comply with 201640991; to remove storage room and walk in closet room at existing studio. n/a maher ordinance",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200801071926",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2008-01-07",
+      "status_date": "2008-04-04",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "one unit - propsed remodeling existing studio), install new storage room and walk-in closet room to existing studio (install a low non-bearing wall).",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3774194&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3774&unit=3",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

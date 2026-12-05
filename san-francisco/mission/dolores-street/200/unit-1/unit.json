@@ -1,0 +1,58 @@
+{
+  "address": "200 Dolores Street, San Francisco, CA 94103",
+  "path": "/san-francisco/mission/dolores-street/200/unit-1/",
+  "unit": "1",
+  "apn": "3557135",
+  "block": "3557",
+  "lot": "135",
+  "parcel": {
+    "building_area_sqft": 1124,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 867290,
+    "assessed_improvement_value": 867290,
+    "last_sale_date": "2013-10-11"
+  },
+  "permits": [
+    {
+      "number": "202605211743",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2026-05-21",
+      "status_date": "2026-07-21",
+      "estimated_cost": 30000,
+      "revised_cost": 30000,
+      "description": "replacement of 2 deteriorated beams in kind, remove/repl the subfloor balcony on (2nd and 3rd floors).put new torch down roof. separate hot works permit req'd from sffd",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202504174652",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-04-17",
+      "status_date": "2025-05-16",
+      "estimated_cost": 1200,
+      "revised_cost": 1200,
+      "description": "replace 4 sheets tile 12 x 24 outside of the building. no structural damage.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3557135&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3557&unit=1",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

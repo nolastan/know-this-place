@@ -1,0 +1,47 @@
+{
+  "address": "246 2nd Street, San Francisco, CA 94105",
+  "path": "/san-francisco/east-cut/2nd-street/246/unit-1006/",
+  "unit": "1006",
+  "apn": "3735113",
+  "block": "3735",
+  "lot": "113",
+  "parcel": {
+    "building_area_sqft": 1101,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 672738,
+    "assessed_improvement_value": 672738,
+    "last_sale_date": "2017-11-15"
+  },
+  "permits": [
+    {
+      "number": "202406285520",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-06-28",
+      "status_date": "2024-08-28",
+      "estimated_cost": 10000,
+      "revised_cost": 12000,
+      "description": "one unit: replace bath tub, same location, same size. replace cabinet door (faces only), in kitchen same hinges to maintain removability. install tile @ kitchen floor, existing wood floor to be removed and new tile to be flush with surrounding floor surfaces.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3735113&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3735&unit=1006",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

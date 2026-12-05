@@ -1,0 +1,58 @@
+{
+  "address": "246 2nd Street, San Francisco, CA 94105",
+  "path": "/san-francisco/east-cut/2nd-street/246/unit-602/",
+  "unit": "602",
+  "apn": "3735077",
+  "block": "3735",
+  "lot": "077",
+  "parcel": {
+    "building_area_sqft": 1049,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 598800,
+    "assessed_improvement_value": 399200,
+    "last_sale_date": "2019-03-25"
+  },
+  "permits": [
+    {
+      "number": "202009184495",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2020-09-18",
+      "status_date": "2020-10-09",
+      "estimated_cost": 3300,
+      "revised_cost": 3300,
+      "description": "one unit:add 1 fire sprinkler inside new closet per fd request",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201906052595",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-06-05",
+      "status_date": "2021-01-22",
+      "estimated_cost": 8000,
+      "revised_cost": 8000,
+      "description": "build/frame new closet in bedroom, frame new wall with pocket door to create office space in living room, frame (n) b/fold door opening closet in kitchen. sprinkler revision under sep permit if required.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3735077&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3735&unit=602",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

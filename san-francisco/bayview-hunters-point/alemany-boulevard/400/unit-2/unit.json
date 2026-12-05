@@ -1,0 +1,47 @@
+{
+  "address": "400 Alemany Boulevard, San Francisco, CA 94110",
+  "path": "/san-francisco/bayview-hunters-point/alemany-boulevard/400/unit-2/",
+  "unit": "2",
+  "apn": "5843020",
+  "block": "5843",
+  "lot": "020",
+  "parcel": {
+    "building_area_sqft": 868,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 356964,
+    "assessed_improvement_value": 356964,
+    "last_sale_date": "2019-01-03"
+  },
+  "permits": [
+    {
+      "number": "201902072412",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-02-07",
+      "status_date": "2020-02-18",
+      "estimated_cost": 18719,
+      "revised_cost": 18719,
+      "description": "replace original failed vinyl windows (gl) and (dh) (8 total) with renewal by anderson fibrex (6l) +dh. 6 street facing windows. no other work.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=5843020&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=5843&unit=2",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

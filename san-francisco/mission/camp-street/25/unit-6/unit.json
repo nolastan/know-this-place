@@ -1,0 +1,47 @@
+{
+  "address": "25 Camp Street, San Francisco, CA 94110",
+  "path": "/san-francisco/mission/camp-street/25/unit-6/",
+  "unit": "6",
+  "apn": "3568100",
+  "block": "3568",
+  "lot": "100",
+  "parcel": {
+    "building_area_sqft": 976,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 568800,
+    "assessed_improvement_value": 379200,
+    "last_sale_date": "2020-09-24"
+  },
+  "permits": [
+    {
+      "number": "202010146458",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-10-14",
+      "status_date": "2021-02-18",
+      "estimated_cost": 22775,
+      "revised_cost": 22775,
+      "description": "in-kind bathroom remodel. no change to plan or walls. like for like. replacing everything at same locations. add 3 recessed lights.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3568100&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3568&unit=6",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "address": "310 Townsend Street, San Francisco, CA 94107",
+  "path": "/san-francisco/south-of-market/townsend-street/310/unit-305/",
+  "unit": "305",
+  "apn": "3786288",
+  "block": "3786",
+  "lot": "288",
+  "parcel": {
+    "building_area_sqft": 1238,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 885194,
+    "assessed_improvement_value": 590129,
+    "last_sale_date": "2020-02-25"
+  },
+  "permits": [
+    {
+      "number": "202102235168",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2021-02-23",
+      "status_date": "2021-04-12",
+      "estimated_cost": 20000,
+      "revised_cost": 24000,
+      "description": "2 bathroom remodeling likfe for like. 1 tub to tub,1 shower, upgrade subpanel 100-200. upgrade elec/mech/plum up to code.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3786288&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3786&unit=305",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}
