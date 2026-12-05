@@ -1,0 +1,46 @@
+{
+  "address": "706 Mission Street, San Francisco, CA 94103",
+  "path": "/san-francisco/financial-district/mission-street/706/unit-1003/",
+  "unit": "1003",
+  "apn": "3706342",
+  "block": "3706",
+  "lot": "342",
+  "parcel": {
+    "building_area_sqft": 2944,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 298330,
+    "assessed_improvement_value": 4750411
+  },
+  "permits": [
+    {
+      "number": "202609168181",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2026-09-16",
+      "status_date": "2026-11-20",
+      "estimated_cost": 50000,
+      "revised_cost": 50000,
+      "description": "#1003 - minor interior remodel including wall partiton and 2 new doors. new closet cabinets and interior refinishing. convert library to 3rd bedroom.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3706342&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3706&unit=1003",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

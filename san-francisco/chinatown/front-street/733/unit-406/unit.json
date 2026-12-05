@@ -1,0 +1,47 @@
+{
+  "address": "733 Front Street, San Francisco, CA 94111",
+  "path": "/san-francisco/chinatown/front-street/733/unit-406/",
+  "unit": "406",
+  "apn": "0166044",
+  "block": "0166",
+  "lot": "044",
+  "parcel": {
+    "building_area_sqft": 632,
+    "rooms": 2,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 350809,
+    "assessed_improvement_value": 233871,
+    "last_sale_date": "2012-06-14"
+  },
+  "permits": [
+    {
+      "number": "202411145024",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-11-14",
+      "status_date": "2025-02-06",
+      "estimated_cost": 7500,
+      "revised_cost": 7500,
+      "description": "one unit remove existing tub, valve, and surround. install new formed tub, new valve and new acrylic walls. tub to tub, no shower.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0166044&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0166&unit=406",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

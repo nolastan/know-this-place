@@ -1,0 +1,35 @@
+{
+  "address": "1580 Pacific Avenue, San Francisco, CA 94109",
+  "path": "/san-francisco/russian-hill/pacific-avenue/1580/unit-410/",
+  "unit": "410",
+  "apn": "0573081",
+  "block": "0573",
+  "lot": "081",
+  "parcel": {
+    "building_area_sqft": 1104,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 996336,
+    "assessed_improvement_value": 664224,
+    "last_sale_date": "2024-02-29"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0573081&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0573&unit=410",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}
