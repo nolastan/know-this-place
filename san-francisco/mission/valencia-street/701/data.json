@@ -1,0 +1,130 @@
+{
+  "address": "701 Valencia Street, San Francisco, CA 94110",
+  "path": "/san-francisco/mission/valencia-street/701/",
+  "apn": "3589098",
+  "block": "3589",
+  "lot": "098",
+  "eas_baseid": "361248",
+  "coordinates": {
+    "lat": 37.7615,
+    "lng": -122.421277
+  },
+  "parcel": {
+    "year_built": 1900,
+    "stories": 1,
+    "rooms": 2,
+    "bathrooms": 1,
+    "lot_area_sqft": 2000,
+    "lot_depth_ft": 80,
+    "use": "Commercial Retail",
+    "property_class": "Commercial Stores",
+    "construction_type_code": "D",
+    "zoning": "VALEN",
+    "supervisor_district": 9,
+    "assessor_neighborhood": "Inner Mission",
+    "analysis_neighborhood": "Mission",
+    "property_location_raw": "0000 0701 VALENCIA            ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 177462,
+    "assessed_improvement_value": 2062
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1900",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202110070029",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2021-10-07",
+      "status_date": "2021-12-15",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "administrative only change of use from existing commercial parking lot to proposed outdoor activity area with 4 restaurant, mobile food facilities, serving alcohol.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201810183630",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2018-10-18",
+      "status_date": "2018-12-21",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "revision to app# 2017004489, cua establish a commercial parking lot in an existing accesory parking lot & operation of a single food truck under a tua by separate permit, accessible parking stall re-stripping",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8105924",
+      "type": "new construction wood frame",
+      "status": "complete",
+      "filed": "1981-07-02",
+      "status_date": "1983-03-04",
+      "estimated_cost": 938100,
+      "description": "bldg use: apts./com'l",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=VALENCIA&street_type=ST&address_number=701",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3589098&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3589&lot=098",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3589098",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-entertainment-commission-minutes-2023-05-16",
+      "name": "San Francisco Entertainment Commission, minutes of the meeting of 16 May 2023",
+      "label": "San Francisco Entertainment Commission minutes, sf.gov",
+      "query": "https://media.api.sf.gov/documents/EC_Meeting_Minutes_May_16_2023.pdf",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning-commission-minutes-2018-03-15",
+      "name": "San Francisco Planning Commission, minutes of the meeting of 15 March 2018",
+      "label": "San Francisco Planning Commission minutes, SF Planning",
+      "query": "https://commissions.sfplanning.org/cpcpackets/20180315_cal_min.pdf",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2023-05-16",
+      "kind": "occupancy",
+      "description": "The Entertainment Commission granted The City Station a limited live performance permit, for small-scale live entertainment ending by 10 p.m.",
+      "source": "sf-entertainment-commission-minutes-2023-05-16"
+    },
+    {
+      "date": "2018-03-15",
+      "kind": "planning decision",
+      "description": "The Planning Commission approved, 6-0, a conditional use authorization to legalize the temporary conversion of an existing parking lot (currently accessory to 711 Valencia Street DBA Cherin’s Appliance) into a commercial parking lot.",
+      "source": "sf-planning-commission-minutes-2018-03-15"
+    }
+  ]
+}
