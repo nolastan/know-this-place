@@ -1,0 +1,58 @@
+{
+  "address": "950 Steiner Street, San Francisco, CA 94117",
+  "path": "/san-francisco/western-addition/steiner-street/950/unit-6/",
+  "unit": "6",
+  "apn": "0779213",
+  "block": "0779",
+  "lot": "213",
+  "parcel": {
+    "building_area_sqft": 1519,
+    "rooms": 5,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 608940,
+    "assessed_improvement_value": 405960,
+    "last_sale_date": "2024-06-17"
+  },
+  "permits": [
+    {
+      "number": "202409271770",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-09-27",
+      "status_date": "2025-02-12",
+      "estimated_cost": 49000,
+      "revised_cost": 54383,
+      "description": "one unit: remodel kitchen w/ new cabinets, countertops, fixtures, and appliances. remodel bathroom: replace vanity, tub/shower combo, plumbing fixtures, tile, and toilet in kind. electrical and plumbing under separate permit. all work on 3rd flr.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201709016764",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-09-01",
+      "status_date": "2020-09-18",
+      "estimated_cost": 80000,
+      "revised_cost": 120000,
+      "description": "soft story retrofit per sfebc chapter 4d: 2016 cebc appendix a-4. n/a for maher",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0779213&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0779&unit=6",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

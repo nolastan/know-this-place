@@ -1,0 +1,77 @@
+{
+  "address": "241 10th Street, San Francisco, CA 94103",
+  "path": "/san-francisco/south-of-market/10th-street/241/unit-101/",
+  "unit": "-101",
+  "apn": "3518119",
+  "block": "3518",
+  "lot": "119",
+  "parcel": {
+    "building_area_sqft": 1465,
+    "rooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 125390,
+    "assessed_improvement_value": 734231
+  },
+  "permits": [
+    {
+      "number": "202307202613",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2023-07-20",
+      "status_date": "2023-07-20",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "to obtain final inspetion for work approved under pa# 201703282569. all work is complete.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202104269340",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2021-04-26",
+      "status_date": "2021-09-29",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "as-built permit for errcs. replace yagi antenna and bda. reprogram to new frequencies. (errcs upgrades)",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202008202169",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2020-08-20",
+      "status_date": "2020-08-25",
+      "estimated_cost": 2500,
+      "revised_cost": 2500,
+      "description": "modify extg fire alarm for t.i. ref app#201810052404 and ref fa#201701207611",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201810052404",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-10-05",
+      "status_date": "2020-09-25",
+      "estimated_cost": 80000,
+      "revised_cost": 110000,
+      "description": "g/f: #101: tenant improvement to formerly unoccupied space for professional services office. space is fully compliant per cbc chapter 11b ada. ada compliant bath is existing.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3518119&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3518&unit=-101",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

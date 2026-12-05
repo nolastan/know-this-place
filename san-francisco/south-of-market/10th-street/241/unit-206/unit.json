@@ -1,0 +1,35 @@
+{
+  "address": "241 10th Street, San Francisco, CA 94103",
+  "path": "/san-francisco/south-of-market/10th-street/241/unit-206/",
+  "unit": "206",
+  "apn": "3518125",
+  "block": "3518",
+  "lot": "125",
+  "parcel": {
+    "building_area_sqft": 613,
+    "rooms": 2,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 172068,
+    "assessed_improvement_value": 172068,
+    "last_sale_date": "2018-01-08"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3518125&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3518&unit=206",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

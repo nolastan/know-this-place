@@ -1,0 +1,58 @@
+{
+  "address": "706 Mission Street, San Francisco, CA 94103",
+  "path": "/san-francisco/financial-district/mission-street/706/unit-703/",
+  "unit": "703",
+  "apn": "3706324",
+  "block": "3706",
+  "lot": "324",
+  "parcel": {
+    "building_area_sqft": 2944,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 2891791,
+    "assessed_improvement_value": 2891791,
+    "last_sale_date": "2021-12-30"
+  },
+  "permits": [
+    {
+      "number": "202209061861",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-09-06",
+      "status_date": "2022-10-21",
+      "estimated_cost": 12375,
+      "revised_cost": 12375,
+      "description": "7th flr #703 - relocate 12 existing ssp sprinklers. add 4 to accomodate modified lighting and ceilings. agcc ref 202208190930.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202208190930",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-08-19",
+      "status_date": "2023-06-28",
+      "estimated_cost": 200000,
+      "revised_cost": 200000,
+      "description": "work is located in one unit,7th fl of aronson building northeast side along 3rd. project is 2944 sq ft. no sq ft change anticipated from renovation. removal of partial kitchen, primary bdrm and closet partitions, in kind millwork installation, built in closet installation,2 new closet build outs, 1",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3706324&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3706&unit=703",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "address": "706 Mission Street, San Francisco, CA 94103",
+  "path": "/san-francisco/financial-district/mission-street/706/unit-35d/",
+  "unit": "35D",
+  "apn": "3706434",
+  "block": "3706",
+  "lot": "434",
+  "parcel": {
+    "building_area_sqft": 2854,
+    "rooms": 6,
+    "bedrooms": 2,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 291286,
+    "assessed_improvement_value": 4639836
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3706434&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3706&unit=35D",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}
