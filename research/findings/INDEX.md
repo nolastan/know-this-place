@@ -250,7 +250,7 @@ sit in — the three it touched most, and how many in all.
 | `historic-structure-reports/ferry-building-guidelines-1978.json` | 8 | 11 KB | 1903–1961 | 8 | 8 | `south-beach` |
 | `hittell-1878/full-text.json` | 14 | 23 KB | 1837–1878 | 3 | 2 | `financial-district` |
 | `journal-of-electricity/building-news-1917-1924.json` | 9 | 14 KB | 1919–1924 | 5 | 5 | `south-of-market`, `east-cut` |
-| `legacy-business-registry/registry-2015-2026.json` | 1,052 | 1.6 MB | 1851–2025 | 781 | 669 | `mission`, `north-beach`, `south-of-market` +35 |
+| `legacy-business-registry/registry-2015-2026.json` | 1,052 | 1.6 MB | 1851–2025 | 783 | 671 | `mission`, `north-beach`, `south-of-market` +35 |
 | `loc-newspapers/sn85066387-1895-1905-building-news.json` | 13 | 22 KB | 1895–1905 | 4 | 4 | `western-addition`, `noe-valley`, `pacific-heights` +1 |
 | `loc-newspapers/sn85066387-1895-building-contracts.json` | 18 | 29 KB | 1895 | 2 | 2 | `pacific-heights`, `castro` |
 | `loc-newspapers/sn85066387-1896-building-contracts.json` | 2 | 6 KB | 1896 | 2 | 2 | `marina`, `mission` |
@@ -440,7 +440,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-environmental-review/planning-site-2017-2026.json` | 42 | 76 KB | 1907–2018 | 42 | 42 | `mission`, `financial-district`, `south-of-market` +8 |
 | `sf-environmental-review/st-peters-technical-memo-2007.json` | 3 | 5 KB | 1913–1989 | 3 | 3 | `outer-richmond` |
 | `sf-environmental-review/unread-docs.json` | 1,100 | 2.2 MB | 1849–2012 | 579 | 413 | `east-cut`, `financial-district`, `south-of-market` +22 |
-| `sf-film-locations/film-landmarks-2026.json` | 60 | 103 KB | 1974–2024 | 49 | 39 | `north-beach`, `chinatown`, `nob-hill` +13 |
+| `sf-film-locations/film-landmarks-2026.json` | 60 | 103 KB | 1974–2024 | 51 | 41 | `north-beach`, `chinatown`, `nob-hill` +13 |
 | `sf-film-locations/film-locations-2026.json` | 858 | 1.4 MB | 1924–2025 | 636 | 433 | `mission`, `nob-hill`, `north-beach` +35 |
 | `sf-film-locations/film-places-2026.json` | 107 | 157 KB | 1947–2025 | 107 | 52 | `golden-gate-park`, `castro`, `north-beach` +14 |
 | `sf-housing-authority/annual-reports-1940-1947.json` | 2 | 5 KB | 1943 | 2 | 2 | `mission`, `bayview-hunters-point` |
@@ -849,6 +849,7 @@ are listed so their size is visible before anyone opens one.
 | `edwards-1909-uptake.json` | 12 | 5 KB | `pacific-heights`, `inner-sunset`, `castro` +6 |
 | `environmental-review-retired-addresses.json` | 7 | 3 KB | `inner-richmond`, `financial-district`, `tenderloin` +2 |
 | `eureka-valley-context-statement.json` | 54 | 21 KB | `castro`, `mission`, `haight-ashbury` +3 |
+| `film-legacy-pairs.json` | 2 | 1 KB | `haight-ashbury`, `mission-bay` |
 | `fitnesssf-2026-09-11.json` | 4 | 1 KB | `financial-district`, `russian-hill`, `western-addition` +1 |
 | `flats-small-apartments-hcs.json` | 0 | 1 KB | — |
 | `glen-park-1977-2012.json` | 20 | 7 KB | `glen-park`, `west-of-twin-peaks` |
