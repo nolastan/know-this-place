@@ -1,0 +1,52 @@
+{
+  "address": "461 2nd Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/2nd-street/461/unit-456t/",
+  "unit": "456T",
+  "apn": "3764176",
+  "block": "3764",
+  "lot": "176",
+  "parcel": {
+    "building_area_sqft": 1560,
+    "bedrooms": 1,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 529679,
+    "assessed_improvement_value": 529679,
+    "last_sale_date": "2004-12-31"
+  },
+  "permits": [
+    {
+      "number": "200903244793",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2009-03-24",
+      "status_date": "2012-02-03",
+      "estimated_cost": 45000,
+      "revised_cost": 45000,
+      "description": "installing rakks shening on walls, new doors closet in hall. install new kitchen island cabinets. add shelving to main bathroom. remove and install new kitchen appliances, paint interior. new vct tile kitchen. lighting work shall comply with title 24 mandatory lighting measure.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 3,
+    "range": "2009",
+    "shown_on_page": 1,
+    "note": "2 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3764176&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3764&unit=456T",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

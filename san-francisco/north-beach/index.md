@@ -5,6 +5,7 @@ and the upper reaches of Grant Avenue, which was formerly Dupont Street.
 
 ## Streets documented so far
 
+- [Al Scoma Way](al-scoma-way/) — 1 building, built 1900.
 - [Alta Street](alta-street/) — 1 building, built 1900; 1 in the Telegraph Hill Historic District.
 - [Bannan Place](bannan-place/) — 4 buildings, built 1906–1909; 4 in the Upper Grant Avenue Historic District.
 - [Bay Street](bay-street/) — 1 building, built 1970.

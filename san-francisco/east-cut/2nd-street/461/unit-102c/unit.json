@@ -1,0 +1,69 @@
+{
+  "address": "461 2nd Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/2nd-street/461/unit-102c/",
+  "unit": "102C",
+  "apn": "3764071",
+  "block": "3764",
+  "lot": "071",
+  "parcel": {
+    "building_area_sqft": 1635,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1157375,
+    "assessed_improvement_value": 771583,
+    "last_sale_date": "2015-02-27"
+  },
+  "permits": [
+    {
+      "number": "202608216986",
+      "type": "otc alterations permit",
+      "status": "filed",
+      "filed": "2026-08-21",
+      "status_date": "2026-08-21",
+      "estimated_cost": 215000,
+      "revised_cost": 0,
+      "description": "removal of (e) roof assembly down to (e) structural concrete deck. install of (n) roofing assembly including new self adhered vapor retarder (as temp membrane) tapered insulation cover board and 2 ply sbs roof membrane. portion of roof in scope is only one area 9000sf of total roof. torch down",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201805300515",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2018-05-30",
+      "status_date": "2024-12-09",
+      "estimated_cost": 1000,
+      "revised_cost": 1000,
+      "description": "the owner of general advertising sign located at 461 2nd st, will perform customary sign maintenance as shown on plans by dated may 24, 2018. cco sign no 1607.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201501226470",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-01-22",
+      "status_date": "2015-01-23",
+      "estimated_cost": 12000,
+      "revised_cost": 12000,
+      "description": "replace granite counter top, replace kitchen cabinet, doors, drawers, reface.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3764071&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3764&unit=102C",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

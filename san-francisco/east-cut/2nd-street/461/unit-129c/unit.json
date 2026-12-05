@@ -1,0 +1,111 @@
+{
+  "address": "461 2nd Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/2nd-street/461/unit-129c/",
+  "unit": "129C",
+  "apn": "3764098",
+  "block": "3764",
+  "lot": "098",
+  "parcel": {
+    "building_area_sqft": 2036,
+    "rooms": 6,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1125000,
+    "assessed_improvement_value": 750000,
+    "last_sale_date": "2024-11-22"
+  },
+  "permits": [
+    {
+      "number": "201804186724",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-04-18",
+      "status_date": "2018-04-30",
+      "estimated_cost": 6800,
+      "revised_cost": 6800,
+      "description": "#129c: t.i. for fire sprinkler to relocate 6 heads. ref app#201708114669 n/a for maher",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201802151423",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-02-15",
+      "status_date": "2018-03-05",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "this permit is being obtained to pay a 2 times penalty on $40,000. the penalty was applied to nov 201715751, however when pa#201708114669 was issued it did not include the 2x penalty. n/a for maher.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "M889327",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2018-02-14",
+      "status_date": "2018-02-14",
+      "revised_cost": 1,
+      "description": "street spce permit",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201709077184",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2017-09-07",
+      "status_date": "2017-09-07",
+      "estimated_cost": 7000,
+      "revised_cost": 7000,
+      "description": "remodel bathroom. no moving of walls, doors or windows, in same location. maher n/a.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201709056914",
+      "type": "otc alterations permit",
+      "status": "cancelled",
+      "filed": "2017-09-05",
+      "status_date": "2026-01-09",
+      "estimated_cost": 7000,
+      "revised_cost": 7000,
+      "description": "remodel bathroo, change shower, tub, sink, same location, no moving of walls/doors/windows.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201708114669",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-08-11",
+      "status_date": "2019-02-06",
+      "estimated_cost": 150000,
+      "revised_cost": 150000,
+      "description": "at #129: remodel of (e) live work unit. relocate walls and interior stairs , relocate bathroom, remodel lower level studio and meeting area. meher ordinance not apply.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200406095913",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "2004-06-09",
+      "status_date": "2005-04-29",
+      "estimated_cost": 68000,
+      "description": "move walls & install pices-all interior work. cabinets, sheetrock plumbing carpet, bathrm, fix,sprin",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3764098&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3764&unit=129C",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

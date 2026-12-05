@@ -1,0 +1,91 @@
+{
+  "address": "461 2nd Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/2nd-street/461/unit-454t/",
+  "unit": "454T",
+  "apn": "3764174",
+  "block": "3764",
+  "lot": "174",
+  "parcel": {
+    "building_area_sqft": 1723,
+    "rooms": 4,
+    "bedrooms": 1,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1059141,
+    "assessed_improvement_value": 706091,
+    "last_sale_date": "2014-02-19"
+  },
+  "permits": [
+    {
+      "number": "201403049768",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2014-03-04",
+      "status_date": "2014-03-04",
+      "estimated_cost": 2800,
+      "revised_cost": 2800,
+      "description": "relocate 5 (e) ssp. ref pa#2014.0131.7532.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201401317532",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-01-31",
+      "status_date": "2014-06-03",
+      "estimated_cost": 50000,
+      "revised_cost": 50000,
+      "description": "minor renovation- remove kitchen island, reconfigure small bedroom, and closet, new partition at living room",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201210051383",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2012-10-05",
+      "status_date": "2012-11-26",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "for new wall add 3 new ssp and one ssu for raised floor. relocate one extg ssp.ti app#201207185161",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201207185161",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2012-07-18",
+      "status_date": "2012-11-21",
+      "estimated_cost": 65000,
+      "revised_cost": 65000,
+      "description": "interior renovation of (e) unit to create new bathroom & bedroom within same footprint.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200608230351",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2006-08-23",
+      "status_date": "2007-01-23",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "remodel (e) bathroom: replace (e) tub with (n) shower tile shoer-tile floor-replace (e) toilet. cabinet doors, no structural work. no change to partitions or window.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3764174&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3764&unit=454T",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

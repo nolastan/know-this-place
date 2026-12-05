@@ -1,0 +1,68 @@
+{
+  "address": "461 2nd Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/2nd-street/461/unit-460t/",
+  "unit": "460T",
+  "apn": "3764180",
+  "block": "3764",
+  "lot": "180",
+  "parcel": {
+    "building_area_sqft": 1788,
+    "bedrooms": 1,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 748120,
+    "assessed_improvement_value": 748120,
+    "last_sale_date": "2017-12-29"
+  },
+  "permits": [
+    {
+      "number": "201707252907",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2017-07-25",
+      "status_date": "2017-07-25",
+      "estimated_cost": 27000,
+      "revised_cost": 27000,
+      "description": "one unit: remodel 1.5 bathrooms in kind. new tile, vanity, plumbing and electrical fixtures. no walls, moved, removed, added or infilled. all existing layouts to remaain unchanged. n/a maher",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200401264782",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2004-01-26",
+      "status_date": "2005-01-14",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "revision to app 200401093712- relocate approved of shower relocation to not move fire sprinkler",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200401093712",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2004-01-09",
+      "status_date": "2004-01-09",
+      "estimated_cost": 850,
+      "revised_cost": 850,
+      "description": "install shower stoll",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3764180&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3764&unit=460T",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}
