@@ -222,4 +222,12 @@
   (198 entries); the rest are kept unresolved with the reason (no contractor
   printed, no page, no matching contract). Tools: `acc-1911.py prep|publish`,
   `BRIEF-ACC-1911.md`. Acceptances of the other volumes are unread.
-- **Verified:** 2026-12-05 (1905, 1904, 1900, 1909 and 1911 volumes: 13,246 read → 1,042 published, 1,161 held; plus 198 completions).
+- **1912 volume (2026-12-05):** item
+  `mccords-edwards-abstract-from-records_1913-01-02_no-6226-no-6527` (the 1912
+  issues; the volumes for 1913-1930 follow as one or two items a year), batch
+  `edwards-1912`, source ids `edwards-abstract-1912-n<page image>`. Every issue
+  of 1912 read from the page images: 2,088 contracts and 2,544 permits, 140 page
+  entries, 198 held; pages that already carry an entry from the *Daily Pacific
+  Builder*, the *Call*, *Building and Industrial News* or the 1911 volume are
+  skipped. Tools: `prep-1912.py`, `publish-1912.py`, `hand-1912.py`.
+- **Verified:** 2026-12-05 (1905, 1904, 1900, 1909, 1911 and 1912 volumes: 17,878 read → 1,182 published, 1,359 held; plus 198 completions).
