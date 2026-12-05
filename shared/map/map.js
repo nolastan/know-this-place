@@ -393,9 +393,11 @@ const card = (place, story, links) => {
   body.append(el("p", "map-card-title", t));
   if (s) body.append(el("p", "map-card-sub", s));
   if (story) body.append(story);
-  const row = el("p", "map-card-links");
-  row.append(...links);
-  body.append(row);
+  if (links.length) {
+    const row = el("p", "map-card-links");
+    row.append(...links);
+    body.append(row);
+  }
   root.append(sv, body);
   return root;
 };
@@ -849,16 +851,19 @@ async function init() {
     const place = (await places()).get(props.p) ?? {
       geometry: { coordinates: [ll.lng, ll.lat] }, properties: { t: props.t, s: props.s ?? "" },
     };
-    const here = link(props.p, "See this place");
+    /* No link to the page the reader is already on: Golden Gate Park's lot
+       opens the park, whose page is its hub, and on that hub (or with it
+       picked here, its URL pushed) the link would only reload it. */
+    const here = props.p === location.pathname ? [] : [link(props.p, "See this place")];
     let content;
     if (f.source === "news") {
       content = card(place, newsStory(props),
-        [here, ...(props.u ? [link(props.u, "Read article", true)] : [])]);
+        [...here, ...(props.u ? [link(props.u, "Read article", true)] : [])]);
     } else if (f.source === "events") {
       content = card(place, eventStory(props, place),
-        [here, ...(props.u ? [link(props.u, "See event", true)] : [])]);
+        [...here, ...(props.u ? [link(props.u, "See event", true)] : [])]);
     } else {
-      content = card(place, null, [here]);
+      content = card(place, null, here);
     }
     popup.remove();
     active = f;
