@@ -1,0 +1,171 @@
+{
+  "address": "67 Potomac Street, San Francisco, CA 94117",
+  "path": "/san-francisco/haight-ashbury/potomac-street/67/",
+  "apn": "0865004",
+  "block": "0865",
+  "lot": "004",
+  "eas_baseid": "289851",
+  "coordinates": {
+    "lat": 37.770321,
+    "lng": -122.432854
+  },
+  "parcel": {
+    "year_built": 1900,
+    "units": 1,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 1,
+    "bedrooms": 4,
+    "lot_area_sqft": 2250,
+    "building_area_sqft": 1675,
+    "lot_depth_ft": 90,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 8,
+    "assessor_neighborhood": "Hayes Valley",
+    "analysis_neighborhood": "Haight Ashbury",
+    "property_location_raw": "0000 0067 POTOMAC             ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1970092,
+    "assessed_improvement_value": 844323,
+    "last_sale_date": "2016-11-07"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A*",
+    "ceqa_status_label": "Historic resource",
+    "reason": "Article 10 Historic District, National Register Historic District, California Register Historic District, Historic Survey Result",
+    "yearbuilt": "1901",
+    "in_article_10_11_historic_district": true,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Duboce Park Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Eligible (not listed)",
+    "article_10_11_status": "Article 10 historic district",
+    "local_landmark_protection": true,
+    "period_of_significance": "1896–1913",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202606223630",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2026-06-22",
+      "status_date": "2026-07-14",
+      "estimated_cost": 12000,
+      "revised_cost": 12000,
+      "description": "replace 6 windows in kind at front facade.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202512161878",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2025-12-16",
+      "status_date": "2025-12-16",
+      "estimated_cost": 26650,
+      "revised_cost": 26650,
+      "description": "(n) fire sprinkler system and underground service for house per nfpa 13r. ref 202505156539",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202505156539",
+      "type": "additions alterations or repairs",
+      "status": "issued",
+      "filed": "2025-05-21",
+      "status_date": "2025-09-11",
+      "estimated_cost": 1,
+      "revised_cost": 100000,
+      "description": "revision to pa# 202205103946. new elevator at all 4 floors & changes to interior layout to accomodate new elevator, building footprint is the same as previously permitted drawings. revised structural design & calculations.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202205103946",
+      "type": "additions alterations or repairs",
+      "status": "issued",
+      "filed": "2022-05-10",
+      "status_date": "2024-12-23",
+      "estimated_cost": 500501,
+      "revised_cost": 768000,
+      "description": "horizontal additions at 4 floors, legalize attic as new 4th floor with new stair, interior remodel, facade to be preserved as-is, replace windows in-kind.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9902311",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1999-02-04",
+      "status_date": "1999-08-04",
+      "estimated_cost": 18000,
+      "description": "rmve (e)chimney pipe,install chimney system",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=POTOMAC&street_type=ST&address_number=67",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0865004&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0865&lot=004",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0865004",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.43285371663966%2037.77032096960105)%27)",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-hpc-minutes-2026-10-21",
+      "name": "San Francisco Historic Preservation Commission, minutes of the meeting of 21 October 2026",
+      "label": "San Francisco Historic Preservation Commission minutes, SF Planning",
+      "query": "https://citypln-m-extnl.sfgov.org/Commissions/HPC/11_4_2026/Commission%20Packet/20261021_hpc_min.pdf",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-hpc-minutes-2023-09-20",
+      "name": "San Francisco Historic Preservation Commission, minutes of the meeting of 20 September 2023",
+      "label": "San Francisco Historic Preservation Commission minutes, SF Planning",
+      "query": "https://citypln-m-extnl.sfgov.org/Commissions/HPC/10_4_2023/Commission%20Packet/20230920_hpc_min.pdf",
+      "retrieved": "2026-12-04"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2026-10-21",
+      "kind": "planning decision",
+      "description": "The Historic Preservation Commission recommended, 6-0, that the Board of Supervisors approve a Mills Act historical property contract for the building.",
+      "source": "sf-hpc-minutes-2026-10-21"
+    },
+    {
+      "date": "2023-09-20",
+      "kind": "planning decision",
+      "description": "The Historic Preservation Commission approved, 4-0, a certificate of appropriateness to replace existing front steps, enlarge garage door, and construct a horizontal rear addition to an existing three-story over garage single family home. 67 Potomac Street is a contributing property to the Duboce Park Historic District and.",
+      "source": "sf-hpc-minutes-2023-09-20"
+    }
+  ]
+}
