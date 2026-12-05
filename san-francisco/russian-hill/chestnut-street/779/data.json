@@ -1,0 +1,127 @@
+{
+  "address": "779–781 Chestnut Street, San Francisco, CA 94133",
+  "path": "/san-francisco/russian-hill/chestnut-street/779/",
+  "apn": "0066020",
+  "block": "0066",
+  "lot": "020",
+  "eas_baseid": "276518",
+  "coordinates": {
+    "lat": 37.803201,
+    "lng": -122.416091
+  },
+  "address_range": "779–781",
+  "street_numbers_on_parcel": [
+    "779",
+    "781"
+  ],
+  "parcel": {
+    "year_built": 1912,
+    "units": 2,
+    "stories": 2,
+    "rooms": 11,
+    "bathrooms": 2,
+    "lot_area_sqft": 1777,
+    "building_area_sqft": 2737,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RM-1",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "Russian Hill",
+    "analysis_neighborhood": "Russian Hill",
+    "property_location_raw": "0781 0779 CHESTNUT            ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 334047,
+    "assessed_improvement_value": 211353
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1912",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "M621727",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2015-09-11",
+      "status_date": "2015-09-11",
+      "revised_cost": 0,
+      "description": "stret space",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201411171601",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2014-11-17",
+      "status_date": "2015-01-23",
+      "estimated_cost": 10100,
+      "revised_cost": 10100,
+      "description": "install 6 anderson fibrex windows in the front and 12 vinyl windows in the rear. hung at the front.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200903305089",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2009-03-30",
+      "status_date": "2009-04-07",
+      "estimated_cost": 6850,
+      "revised_cost": 6850,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=CHESTNUT&street_type=ST&address_number=779",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0066020&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0066&lot=020",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0066020",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "daily-pacific-builder-1912-10-03-n321",
+      "name": "Daily Pacific Builder, 3 October 1912",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui71912fwdo/page/n321/mode/1up",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1912-10-02",
+      "kind": "building contract",
+      "description": "A building contract was recorded for most of the work on a two-storey frame building of flats with a basement, at $4,050. Louis Mastropasqua was named as architect and A. Brisa as contractor.",
+      "source": "daily-pacific-builder-1912-10-03-n321"
+    }
+  ],
+  "building": {
+    "architect": "Louis Mastropasqua",
+    "builder": "A. Brisa"
+  }
+}

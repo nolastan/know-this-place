@@ -566,3 +566,13 @@
 - **Verified:** 2026-12-05 (1 July – 28 August 1912: every issue's index
   checked against its paragraphs by the readers; `corner.py --retest` 88
   of 88 ok.)
+- **Coverage, 29 August – 1 November 1912** (`dailypacificbui71912fwdo`,
+  leaves 212–417, about 49 issues). Contracts 3620–4540, none missing; no
+  paper on 2–3 September, 9 September or 12 October. Unnumbered
+  cancellation and release notices match no numbered contract. 921
+  contracts after corrections merged; 135 resolved, 23 declined as
+  repeats, 5 kept only for the architect credit; 112 facts on 97 pages,
+  26 seeded; 61 held.
+- **Verified:** 2026-12-05 (29 August – 1 November 1912: every issue's
+  index checked against its paragraphs by the readers; `corner.py
+  --retest` 104 of 105 ok, 1 untested.)
