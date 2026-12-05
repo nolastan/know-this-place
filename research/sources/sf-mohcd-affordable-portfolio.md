@@ -42,4 +42,10 @@
 - **Coverage, 2026-12-05:** 850 rows; 392 findings; 291 entries on 289
   pages (33 seeded from held cross-source pairs), 17 declined, 72 held for
   a page, 12 unresolved (multi-address rows such as "1441 & 1443 Chinook").
+- **Bond issuances, 2026-12-05:** MOHCD Bond Issuances (DataSF `2sdw-jdpk`,
+  68 multifamily revenue bond issues, no addresses) joined to the portfolio
+  by development name (`build_bonds.py`, `publish_bonds.py`; page source id
+  `sf-mohcd-affordable-portfolio-bonds`): 41 published, 3 declined where the
+  page already has the Supervisors' authorization, 5 held with their
+  development. 15 market-rate issues (Fillmore Center, Rincon Center) left.
 - **Verified:** 2026-12-05.
