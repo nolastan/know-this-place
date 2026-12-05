@@ -1,0 +1,27 @@
+{
+  "address": "245 First Street, San Francisco, CA 94105",
+  "path": "/san-francisco/east-cut/fremont-street/250/unit-245-lot-051/",
+  "apn": "3737051",
+  "block": "3737",
+  "lot": "051",
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 157834,
+    "assessed_improvement_value": 695524
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3737051&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3737&street_number=245",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

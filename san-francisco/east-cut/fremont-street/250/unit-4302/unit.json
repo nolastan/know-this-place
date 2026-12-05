@@ -1,0 +1,47 @@
+{
+  "address": "488 Folsom Street, San Francisco, CA 94105",
+  "path": "/san-francisco/east-cut/fremont-street/250/unit-4302/",
+  "unit": "4302",
+  "apn": "3737116",
+  "block": "3737",
+  "lot": "116",
+  "parcel": {
+    "building_area_sqft": 1888,
+    "rooms": 8,
+    "bedrooms": 3,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 2160000,
+    "assessed_improvement_value": 1440000,
+    "last_sale_date": "2024-08-30"
+  },
+  "permits": [
+    {
+      "number": "202409060208",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-09-06",
+      "status_date": "2025-07-28",
+      "estimated_cost": 1,
+      "revised_cost": 795,
+      "description": "wall mount speaker to one unit converted bedroom",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3737116&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3737&unit=4302",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

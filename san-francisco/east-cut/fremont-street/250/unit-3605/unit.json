@@ -1,0 +1,58 @@
+{
+  "address": "488 Folsom Street, San Francisco, CA 94105",
+  "path": "/san-francisco/east-cut/fremont-street/250/unit-3605/",
+  "unit": "3605",
+  "apn": "3737077",
+  "block": "3737",
+  "lot": "077",
+  "parcel": {
+    "building_area_sqft": 1673,
+    "rooms": 8,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1088000,
+    "assessed_improvement_value": 1088000,
+    "last_sale_date": "2020-07-15"
+  },
+  "permits": [
+    {
+      "number": "202103237102",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2021-03-23",
+      "status_date": "2022-12-27",
+      "estimated_cost": 2000,
+      "revised_cost": 1000,
+      "description": "as-builts - relocated one side wall sprinkler head and add one sprinkler head ref app: 2020 1210 0771",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202012100771",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-12-10",
+      "status_date": "2021-04-14",
+      "estimated_cost": 8000,
+      "revised_cost": 8000,
+      "description": "(#3605): interior remodel. add partition & door at (e) den. add new dropped ceiling & recessed downlights. add new electrical outlets at hall & closet.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3737077&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3737&unit=3605",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}
