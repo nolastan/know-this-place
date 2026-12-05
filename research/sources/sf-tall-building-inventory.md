@@ -42,4 +42,7 @@
   174 findings (5 retrofits); 127 entries on as many pages (3 seeded from
   held cross-source pairs: Golden Gateway's Buckelew House, One Embarcadero
   Center, the Van Ness Holiday Inn), 23 declined, 24 held.
+- **Follow-up, 2026-12-05:** the Infinity's taller tower placed on the
+  condominium's building page (300 Spear); 706 Mission declined (the
+  inventory's 2010 completion is the planned date; built 2020).
 - **Verified:** 2026-12-05.
