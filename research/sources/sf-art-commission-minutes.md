@@ -125,3 +125,9 @@
   (1962 on); the 1932-48 batch had the wrong one and was corrected. Not
   placed: the Lafayette School lunette, Maynard Dixon's Presidio High murals
   (no page), the Morgue mural and the Exposition works.)
+- **Verified:** 2026-12-05 (the Civic Design Review Committee's minutes,
+  October 2023 to November 2026, from sf.gov meeting pages: 31 minutes, 47
+  approvals, mostly airport, Hetch Hetchy, Treasure Island and park
+  projects with no building page; 5 approvals at buildings with pages
+  described by hand and published (`civic-design-2024-2026.json`). The
+  1984-2023 minutes on the old sfgov.org/arts meeting archive timed out.)
