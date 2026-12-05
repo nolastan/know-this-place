@@ -1,0 +1,66 @@
+{
+  "address": "461 2nd Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/2nd-street/461/unit-318/",
+  "unit": "318",
+  "apn": "3764152",
+  "block": "3764",
+  "lot": "152",
+  "parcel": {
+    "building_area_sqft": 1337,
+    "bedrooms": 1,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 405522,
+    "assessed_improvement_value": 405522,
+    "last_sale_date": "2003-02-25"
+  },
+  "permits": [
+    {
+      "number": "200912012348",
+      "type": "otc alterations permit",
+      "status": "cancelled",
+      "filed": "2009-12-01",
+      "status_date": "2026-01-27",
+      "estimated_cost": 250,
+      "revised_cost": 250,
+      "description": "shower pan membrane @ bathroom. ref. appl.#2009/0930/7966.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200912012353",
+      "type": "otc alterations permit",
+      "status": "cancelled",
+      "filed": "2009-12-01",
+      "status_date": "2026-01-27",
+      "description": "refer to pa# 2009-0930-7966-shower pan membrane",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200909307966",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2009-09-30",
+      "status_date": "2010-02-08",
+      "estimated_cost": 40000,
+      "revised_cost": 40000,
+      "description": "interior remodel of kitchen & 2 bathrooms. replace cabinets, drywall, plumbing, add lighting.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3764152&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3764&unit=318",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

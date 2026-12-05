@@ -1,0 +1,84 @@
+{
+  "address": "461 2nd Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/2nd-street/461/unit-322c/",
+  "unit": "322C",
+  "apn": "3764154",
+  "block": "3764",
+  "lot": "154",
+  "parcel": {
+    "building_area_sqft": 1387,
+    "bedrooms": 1,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 720000,
+    "assessed_improvement_value": 480000,
+    "last_sale_date": "2017-10-17"
+  },
+  "permits": [
+    {
+      "number": "M390207",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2013-04-30",
+      "status_date": "2013-04-30",
+      "revised_cost": 1,
+      "description": "space permit",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201302250836",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2013-02-25",
+      "status_date": "2015-02-13",
+      "estimated_cost": 3000,
+      "revised_cost": 9000,
+      "description": "1 bathroom remodel, change sink, toilet, repair leaking, shower pan, new tile.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200212093062",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2002-12-09",
+      "status_date": "2003-04-11",
+      "estimated_cost": 500,
+      "revised_cost": 500,
+      "description": "remodel (e) fire sprinklers by remove 1 sprinkler & add 2 new sprinklers",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200211131245",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2002-11-13",
+      "status_date": "2003-04-11",
+      "estimated_cost": 25000,
+      "revised_cost": 25000,
+      "description": "internal remodel of changing an internal stairs to a circular stairs. expand the mezzanine stairs",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 5,
+    "range": "2002–2013",
+    "shown_on_page": 4,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3764154&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3764&unit=322C",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

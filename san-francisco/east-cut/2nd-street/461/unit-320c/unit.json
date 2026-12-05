@@ -1,0 +1,58 @@
+{
+  "address": "461 2nd Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/2nd-street/461/unit-320c/",
+  "unit": "320C",
+  "apn": "3764153",
+  "block": "3764",
+  "lot": "153",
+  "parcel": {
+    "building_area_sqft": 1589,
+    "rooms": 3,
+    "bedrooms": 1,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1026043,
+    "assessed_improvement_value": 684025,
+    "last_sale_date": "2014-06-06"
+  },
+  "permits": [
+    {
+      "number": "201405125471",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-05-12",
+      "status_date": "2014-05-20",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "one unit: to obtain final inspection for work approved under pa#2002.1001.7902. all work is complete.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200210017902",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2002-10-01",
+      "status_date": "2005-09-19",
+      "estimated_cost": 24000,
+      "revised_cost": 24000,
+      "description": "enlarge shower in the master bath by moving out partition wall,add cabinetry",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3764153&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3764&unit=320C",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}
