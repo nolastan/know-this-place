@@ -1,0 +1,106 @@
+{
+  "address": "1965 Al Scoma Way, San Francisco, CA 94133",
+  "path": "/san-francisco/north-beach/al-scoma-way/1965/",
+  "apn": "9900047",
+  "block": "9900",
+  "lot": "047",
+  "eas_baseid": "490283",
+  "coordinates": {
+    "lat": 37.809044,
+    "lng": -122.418916
+  },
+  "also_addressed": [
+    "286 JEFFERSON ST"
+  ],
+  "parcel": {
+    "year_built": 1900,
+    "lot_area_sqft": 15581,
+    "use": "Industrial",
+    "property_class": "Industrial Gov Mixed/Other Use",
+    "construction_type_code": "NA",
+    "zoning": "M1",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "North Waterfront",
+    "analysis_neighborhood": "North Beach",
+    "property_location_raw": "0000 0286 JEFFERSON           ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "last_sale_date": "1969-02-28"
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Resource Evaluation Response",
+    "yearbuilt": "1900",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "M667927",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2016-03-01",
+      "status_date": "2016-03-01",
+      "revised_cost": 248,
+      "description": "to establish the address in pier 47 at block 9900, lot 047 for scoma's restaurant as; 1965 al scomer way",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=AL%20SCOMA&street_type=WAY&address_number=1965",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=9900047&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=9900&lot=047",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=9900047",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-entertainment-commission-minutes-2024-04-16",
+      "name": "San Francisco Entertainment Commission, minutes of the meeting of 16 April 2024",
+      "label": "San Francisco Entertainment Commission minutes, sf.gov",
+      "query": "https://media.api.sf.gov/documents/EC_Meeting_Minutes_Apr_16_2024.pdf",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "legacy-business-registry-1965",
+      "name": "San Francisco Office of Small Business, Legacy Business Registry application and staff report, Scoma's Restaurant (LBR-2017-18-043)",
+      "label": "Legacy Business Registry application, San Francisco Office of Small Business",
+      "query": "https://www.sf.gov/sites/default/files/2024-09/item_3d._lbr-2017-18-043_scomas.pdf",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2024-04-16",
+      "kind": "occupancy",
+      "description": "The Entertainment Commission granted the business here a limited live performance permit, for small-scale live entertainment ending by 10 p.m.",
+      "source": "sf-entertainment-commission-minutes-2024-04-16"
+    },
+    {
+      "date": "1965",
+      "kind": "occupancy",
+      "description": "Scoma's Restaurant has been here since 1965.",
+      "source": "legacy-business-registry-1965"
+    }
+  ]
+}

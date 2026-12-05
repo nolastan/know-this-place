@@ -1,0 +1,46 @@
+{
+  "address": "461 2nd Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/2nd-street/461/unit-552t/",
+  "unit": "552T",
+  "apn": "3764183",
+  "block": "3764",
+  "lot": "183",
+  "parcel": {
+    "building_area_sqft": 1698,
+    "bedrooms": 1,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 926434,
+    "assessed_improvement_value": 617622,
+    "last_sale_date": "2021-08-09"
+  },
+  "permits": [
+    {
+      "number": "201408012810",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-08-01",
+      "status_date": "2014-12-04",
+      "estimated_cost": 20000,
+      "revised_cost": 20000,
+      "description": "replace (e) kitchen cabinets and appliances with new. replace (e) bathroom fixtures with new. modify (e) washer/dryer closet to make room for new shower. no new lighting.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3764183&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3764&unit=552T",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "address": "461 2nd Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/2nd-street/461/unit-660t/",
+  "unit": "660T",
+  "apn": "3764196",
+  "block": "3764",
+  "lot": "196",
+  "parcel": {
+    "building_area_sqft": 1788,
+    "bedrooms": 1,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1242984,
+    "assessed_improvement_value": 828655,
+    "last_sale_date": "2016-05-03"
+  },
+  "permits": [
+    {
+      "number": "200110302103",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2001-10-30",
+      "status_date": "2005-09-19",
+      "estimated_cost": 2450,
+      "revised_cost": 2450,
+      "description": "#660 @ mezz structure-remove 1 of 2 (e) post, replace (e) wd.perimeter beam w/steel channel",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200108145966",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2001-08-14",
+      "status_date": "2002-03-27",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "per electrical inspector's request: unenclosed shower removed from ground lvl rstrm/200106191925",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200108105760",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2001-08-10",
+      "status_date": "2005-09-20",
+      "estimated_cost": 2800,
+      "revised_cost": 2800,
+      "description": "revision to 2001/06/19/1925.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200108085603",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "2001-08-08",
+      "status_date": "2002-03-26",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "rev. to pa#2001/06/19/1925 to alter walls,plumbing fixtures to remain closer to orig. (e) locations",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200106191925",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2001-06-19",
+      "status_date": "2002-03-27",
+      "estimated_cost": 27000,
+      "revised_cost": 27000,
+      "description": "this project is a remodel of a portion of an existing live-work loft unit w/in an existing live-work",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3764196&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3764&unit=660T",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

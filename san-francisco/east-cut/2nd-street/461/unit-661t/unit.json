@@ -1,0 +1,46 @@
+{
+  "address": "461 2nd Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/2nd-street/461/unit-661t/",
+  "unit": "661T",
+  "apn": "3764197",
+  "block": "3764",
+  "lot": "197",
+  "parcel": {
+    "building_area_sqft": 1787,
+    "bedrooms": 1,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 234032,
+    "assessed_improvement_value": 485421,
+    "last_sale_date": "1992-08-07"
+  },
+  "permits": [
+    {
+      "number": "202211227011",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2022-11-22",
+      "status_date": "2023-02-07",
+      "estimated_cost": 64000,
+      "revised_cost": 64000,
+      "description": "mechanical permit - new fan coil unit, new condenser unit - insulation, controls, air balance, duct work, diffuser, refrigerant & condensate piping. no architectural work.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3764197&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3764&unit=661T",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

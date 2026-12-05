@@ -1,0 +1,69 @@
+{
+  "address": "461 2nd Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/2nd-street/461/unit-354t/",
+  "unit": "354T",
+  "apn": "3764170",
+  "block": "3764",
+  "lot": "170",
+  "parcel": {
+    "building_area_sqft": 685,
+    "rooms": 3,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 541352,
+    "assessed_improvement_value": 360900,
+    "last_sale_date": "2020-01-27"
+  },
+  "permits": [
+    {
+      "number": "201805250166",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-05-25",
+      "status_date": "2018-06-25",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "to obtain final inspection for work approved under pa# 201601157265. all work is complete.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201705156615",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-05-15",
+      "status_date": "2018-06-25",
+      "estimated_cost": 25000,
+      "revised_cost": 25000,
+      "description": "remove unpermitted mezzanine, create new mezzanine and access stair. sprinkler and fire alarm revisions under separate application",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201601157265",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2016-01-15",
+      "status_date": "2018-06-25",
+      "estimated_cost": 10000,
+      "revised_cost": 15000,
+      "description": "install new kitchen cabinet & counter - kitchen remodel. install new plumbing fixtures/change tile (floor/wall) at bathroom, one unit",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3764170&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3764&unit=354T",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

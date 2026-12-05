@@ -1,0 +1,58 @@
+{
+  "address": "461 2nd Street, San Francisco, CA 94107",
+  "path": "/san-francisco/east-cut/2nd-street/461/unit-658t/",
+  "unit": "658T",
+  "apn": "3764194",
+  "block": "3764",
+  "lot": "194",
+  "parcel": {
+    "building_area_sqft": 1788,
+    "rooms": 3,
+    "bedrooms": 1,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1058178,
+    "assessed_improvement_value": 705452,
+    "last_sale_date": "2018-05-17"
+  },
+  "permits": [
+    {
+      "number": "202604028737",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2026-04-02",
+      "status_date": "2026-07-16",
+      "estimated_cost": 15000,
+      "revised_cost": 15000,
+      "description": "install new drywall & baseboard. in kind replacement 5/8\" type x gyp bd. at front living area due to water damage.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202012019937",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2020-12-01",
+      "status_date": "2020-12-01",
+      "estimated_cost": 8000,
+      "revised_cost": 25000,
+      "description": "new kitchen",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3764194&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3764&unit=658T",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}
