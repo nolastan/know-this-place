@@ -14,6 +14,7 @@ San Francisco's south-eastern quarter, settled from the 1860s as the industrial 
 - [Boutwell Street](boutwell-street/) — 1 building, built 1924.
 - [Bridgeview Drive](bridgeview-drive/) — 1 building, built 1942.
 - [Brussels Street](brussels-street/) — 1 building, built 1900.
+- [Burke Avenue](burke-avenue/) — 1 building, built 1969.
 - [Carr Street](carr-street/) — 1 building, built 1916.
 - [Carroll Avenue](carroll-avenue/) — 1 building, built 2016.
 - [Cashmere Street](cashmere-street/) — 1 building.
@@ -32,6 +33,7 @@ San Francisco's south-eastern quarter, settled from the 1860s as the industrial 
 - [Fairfax Avenue](fairfax-avenue/) — 1 building, built 1900.
 - [Fitzgerald Avenue](fitzgerald-avenue/) — 1 building, built 1962.
 - [Friedell Street](friedell-street/) — 1 building.
+- [Galvez Avenue](galvez-avenue/) — 1 building.
 - [Gilman Avenue](gilman-avenue/) — 1 building, built 1925.
 - [Goettingen Street](goettingen-street/) — 1 building, built 1907.
 - [Griffith Street](griffith-street/) — 1 building, built 1930; 1 in the India Basin Scow Schooner Boatyard Vernacular Cultural Landscape.
