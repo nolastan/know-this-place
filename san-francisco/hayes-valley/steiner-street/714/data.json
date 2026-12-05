@@ -1,0 +1,146 @@
+{
+  "address": "714 Steiner Street, San Francisco, CA 94117",
+  "path": "/san-francisco/hayes-valley/steiner-street/714/",
+  "apn": "0803019",
+  "block": "0803",
+  "lot": "019",
+  "eas_baseid": "288527",
+  "coordinates": {
+    "lat": 37.776192,
+    "lng": -122.432704
+  },
+  "parcel": {
+    "year_built": 1900,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 3,
+    "lot_area_sqft": 1742,
+    "building_area_sqft": 2588,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 5,
+    "assessor_neighborhood": "Alamo Square",
+    "analysis_neighborhood": "Hayes Valley",
+    "property_location_raw": "0000 0714 STEINER             ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 2329464,
+    "assessed_improvement_value": 1552976,
+    "last_sale_date": "2020-01-29"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A*",
+    "ceqa_status_label": "Historic resource",
+    "reason": "Article 10 Historic District, California Register Historic District, Historic Survey Result",
+    "yearbuilt": "1900",
+    "survey_name": "POSTCARD ROW (PART)",
+    "in_article_10_11_historic_district": true,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Alamo Square Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "Article 10 historic district",
+    "local_landmark_protection": true,
+    "period_of_significance": "1890–1915",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202103237149",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "2021-03-23",
+      "status_date": "2025-09-15",
+      "estimated_cost": 585000,
+      "description": "rehabilitate structure, include seismic upgrades, interior alterations throughout, relocate dwelling unit to ground fl, contsruction of 1-story rear addition @ the ground fl w/ deck, (n) bay window @ rear, install dormer & skylights @ roof, & rebuild front entrance stairs, landing & garage opening",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200807106406",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2008-07-10",
+      "status_date": "2008-09-25",
+      "estimated_cost": 19000,
+      "revised_cost": 19000,
+      "description": "reroofing.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8408824",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1984-06-22",
+      "status_date": "1985-03-26",
+      "estimated_cost": 8000,
+      "description": "replace back stairs",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=STEINER&street_type=ST&address_number=714",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0803019&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0803&lot=019",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0803019",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.4327040689792%2037.77619150675566)%27)",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-hpc-minutes-2021-10-06",
+      "name": "San Francisco Historic Preservation Commission, minutes of the meeting of 6 October 2021",
+      "label": "San Francisco Historic Preservation Commission minutes, SF Planning",
+      "query": "https://commissions.sfplanning.org/hpcpackets/20211006_hpc_min.pdf",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "id": "sf-hpc-packets-2021-004327mls",
+      "name": "San Francisco Planning, Historic Preservation Commission, Record No. 2021-004327MLS: Mills Act historical property contracts, with the Historic Structure Report for 714 Steiner Street (architecture + history, llc, 28 May 2021), October 6, 2021",
+      "label": "Historic Preservation Commission packet, 2021-004327MLS",
+      "query": "https://commissions.sfplanning.org/hpcpackets/2021-004327MLS.pdf",
+      "retrieved": "2026-12-04"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2021-10-06",
+      "kind": "planning decision",
+      "description": "The Historic Preservation Commission approved, 7-0, a certificate of appropriateness to modify an existing three-story over basement, two-family residential building in the Alamo Square Historic District.",
+      "source": "sf-hpc-minutes-2021-10-06"
+    },
+    {
+      "date": "1895-05-18",
+      "kind": "construction",
+      "description": "Built by the builder Matthew Kavanagh, one of the seven houses of Postcard Row; the Spring Valley water tap was issued to him on 18 May 1895.",
+      "source": "sf-hpc-packets-2021-004327mls"
+    }
+  ]
+}

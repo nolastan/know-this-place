@@ -252,7 +252,7 @@ sit in — the three it touched most, and how many in all.
 | `loc-newspapers/sn85066387-1900-building-contracts.json` | 173 | 297 KB | 1900 | 10 | 10 | `mission`, `outer-richmond`, `presidio-heights` +6 |
 | `loc-newspapers/sn85066387-1901-building-contracts.json` | 215 | 373 KB | 1901 | 17 | 17 | `pacific-heights`, `haight-ashbury`, `castro` +6 |
 | `loc-newspapers/sn85066387-1902-building-contracts.json` | 107 | 186 KB | 1902 | 8 | 8 | `pacific-heights`, `hayes-valley`, `mission` +2 |
-| `loc-newspapers/sn85066387-1903-building-contracts.json` | 47 | 84 KB | 1903 | 6 | 4 | `pacific-heights`, `nob-hill`, `mission` +2 |
+| `loc-newspapers/sn85066387-1903-building-contracts.json` | 47 | 85 KB | 1903 | 7 | 5 | `pacific-heights`, `nob-hill`, `western-addition` +3 |
 | `loc-newspapers/sn85066387-1904-building-contracts.json` | 159 | 272 KB | 1904 | 12 | 12 | `mission`, `inner-richmond`, `castro` +1 |
 | `loc-newspapers/sn85066387-1905-building-contracts.json` | 227 | 393 KB | 1905 | 30 | 28 | `mission`, `castro`, `pacific-heights` +9 |
 | `loc-newspapers/sn85066387-1906-03-25-real-estate.json` | 26 | 47 KB | 1906 | 4 | 4 | `tenderloin`, `hayes-valley`, `mission` |
@@ -430,14 +430,14 @@ sit in — the three it touched most, and how many in all.
 | `sf-housing-authority/annual-reports-1940-1947.json` | 2 | 5 KB | 1943 | 2 | 2 | `mission`, `bayview-hunters-point` |
 | `sf-housing-authority/minutes-1974-2005.json` | 19 | 31 KB | 1976–2005 | 19 | 19 | `mission`, `western-addition`, `chinatown` +4 |
 | `sf-housing-authority/reports-1939-1960.json` | 17 | 27 KB | 1938–1960 | 17 | 17 | `bernal-heights`, `potrero-hill`, `mission` +3 |
-| `sf-hpc-minutes/minutes-2009-2018.json` | 266 | 603 KB | 2009–2018 | 233 | 233 | `mission`, `hayes-valley`, `south-of-market` +27 |
-| `sf-hpc-minutes/minutes-2019-2026.json` | 129 | 294 KB | 2019–2026 | 112 | 109 | `mission`, `pacific-heights`, `financial-district` +23 |
-| `sf-hpc-packets/hearings-2019-2026.json` | 11 | 18 KB | 1878–1940 | 9 | 9 | `mission`, `north-beach`, `financial-district` +4 |
+| `sf-hpc-minutes/minutes-2009-2018.json` | 266 | 603 KB | 2009–2018 | 236 | 236 | `mission`, `hayes-valley`, `south-of-market` +27 |
+| `sf-hpc-minutes/minutes-2019-2026.json` | 129 | 294 KB | 2019–2026 | 114 | 111 | `mission`, `pacific-heights`, `financial-district` +23 |
+| `sf-hpc-packets/hearings-2019-2026.json` | 11 | 18 KB | 1878–1940 | 11 | 11 | `mission`, `hayes-valley`, `north-beach` +5 |
 | `sf-library-commission-minutes/branch-libraries-1919-1945.json` | 12 | 18 KB | 1931–1945 | 12 | 12 | `outer-richmond`, `west-of-twin-peaks`, `bernal-heights` +1 |
 | `sf-library-commission-minutes/branch-libraries-1954-1974.json` | 27 | 39 KB | 1954–1973 | 23 | 23 | `japantown`, `sunset-parkside`, `west-of-twin-peaks` +5 |
 | `sf-library-commission-minutes/branch-libraries-1975-1997.json` | 22 | 31 KB | 1976–1997 | 22 | 22 | `bernal-heights`, `chinatown`, `haight-ashbury` +7 |
 | `sf-library-commission-minutes/branch-libraries-2002-2010.json` | 14 | 20 KB | 2002–2010 | 14 | 14 | `inner-richmond`, `outer-mission`, `west-of-twin-peaks` +10 |
-| `sf-lpab-minutes/minutes-2001-2008.json` | 207 | 459 KB | 2001–2008 | 170 | 169 | `mission`, `financial-district`, `north-beach` +22 |
+| `sf-lpab-minutes/minutes-2001-2008.json` | 207 | 459 KB | 2001–2008 | 171 | 170 | `mission`, `financial-district`, `north-beach` +22 |
 | `sf-municipal-record/boilers-oil-tanks-1910-1926.json` | 53 | 75 KB | 1910–1926 | 53 | 53 | `mission`, `south-of-market`, `east-cut` +11 |
 | `sf-municipal-record/permits-1908-1925.json` | 363 | 512 KB | 1910–1926 | 51 | 51 | `tenderloin`, `mission`, `nob-hill` +17 |
 | `sf-municipal-record/public-buildings-1909-1924.json` | 26 | 40 KB | 1909–1924 | 26 | 26 | `mission`, `russian-hill`, `potrero-hill` +11 |
@@ -458,7 +458,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-neighborhood-newspapers/omi-news-1969-1980.json` | 36 | 58 KB | 1872–1980 | 30 | 30 | `oceanview-merced-ingleside`, `ingleside-terraces`, `west-of-twin-peaks` +4 |
 | `sf-neighborhood-newspapers/park-bell-1987-1999.json` | 2 | 4 KB | 1998 | 2 | 2 | `bernal-heights` |
 | `sf-neighborhood-newspapers/potrero-view-1970-2009.json` | 126 | 207 KB | 1863–2009 | 110 | 97 | `potrero-hill`, `mission`, `mission-bay` +13 |
-| `sf-neighborhood-newspapers/richmond-review-1988-2008.json` | 155 | 254 KB | 1901–2008 | 124 | 108 | `inner-richmond`, `outer-richmond`, `presidio-heights` +17 |
+| `sf-neighborhood-newspapers/richmond-review-1988-2008.json` | 155 | 255 KB | 1901–2008 | 125 | 109 | `inner-richmond`, `outer-richmond`, `presidio-heights` +17 |
 | `sf-neighborhood-newspapers/semaphore-1976-1999.json` | 68 | 109 KB | 1853–1999 | 60 | 60 | `north-beach`, `chinatown`, `russian-hill` +2 |
 | `sf-neighborhood-newspapers/semaphore-2000-2026.json` | 110 | 195 KB | 1853–2023 | 105 | 105 | `north-beach`, `chinatown`, `financial-district` +1 |
 | `sf-neighborhood-newspapers/sunnyside-news-1975-1994.json` | 20 | 34 KB | 1898–1994 | 15 | 15 | `west-of-twin-peaks`, `glen-park` |
@@ -495,7 +495,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-planning-commission-minutes/minutes-2003-h2.json` | 263 | 530 KB | 2003 | 242 | 240 | `mission`, `castro`, `outer-richmond` +35 |
 | `sf-planning-commission-minutes/minutes-2004.json` | 557 | 1.1 MB | 2004 | 499 | 488 | `mission`, `south-of-market`, `outer-richmond` +36 |
 | `sf-planning-commission-minutes/minutes-2005.json` | 544 | 1.1 MB | 2005 | 497 | 492 | `mission`, `pacific-heights`, `inner-sunset` +33 |
-| `sf-planning-commission-minutes/minutes-2006-2014.json` | 1,122 | 2.5 MB | 2002–2014 | 656 | 654 | `mission`, `castro`, `south-of-market` +37 |
+| `sf-planning-commission-minutes/minutes-2006-2014.json` | 1,122 | 2.5 MB | 2002–2014 | 658 | 656 | `mission`, `castro`, `south-of-market` +37 |
 | `sf-planning-commission-minutes/minutes-2015-2017.json` | 420 | 884 KB | 2015–2017 | 226 | 225 | `mission`, `south-of-market`, `castro` +36 |
 | `sf-planning-commission-minutes/minutes-2018-2023.json` | 861 | 1.9 MB | 2018–2023 | 515 | 514 | `mission`, `castro`, `marina` +39 |
 | `sf-puc-reports/muni-buildings-1949-1951.json` | 2 | 4 KB | 1950–1951 | 2 | 2 | `mission`, `outer-mission` |
@@ -606,8 +606,8 @@ sit in — the three it touched most, and how many in all.
 | `sfra-minutes/sfra-minutes-2001-11.json` | 19 | 27 KB | 2001–2011 | 19 | 19 | `south-of-market`, `western-addition`, `tenderloin` +6 |
 | `sfra-property-summaries/acquisition-appraisals-1962-1964-held.json` | 115 | 235 KB | 1962–1964 | 50 | 50 | `western-addition`, `pacific-heights`, `japantown` +2 |
 | `sfra-property-summaries/acquisition-appraisals-1962-1964.json` | 91 | 183 KB | 1962–1964 | 89 | 89 | `western-addition`, `pacific-heights`, `japantown` +2 |
-| `sfra-property-summaries/comparable-sales-1966-1970-held.json` | 100 | 189 KB | 1965–1970 | 15 | 15 | `hayes-valley`, `haight-ashbury`, `western-addition` +2 |
-| `sfra-property-summaries/comparable-sales-1966-1970.json` | 53 | 108 KB | 1965–1970 | 47 | 46 | `hayes-valley`, `haight-ashbury`, `pacific-heights` +3 |
+| `sfra-property-summaries/comparable-sales-1966-1970-held.json` | 100 | 189 KB | 1965–1970 | 16 | 16 | `hayes-valley`, `haight-ashbury`, `western-addition` +2 |
+| `sfra-property-summaries/comparable-sales-1966-1970.json` | 53 | 108 KB | 1965–1970 | 48 | 47 | `hayes-valley`, `haight-ashbury`, `pacific-heights` +3 |
 | `sfra-property-summaries/conservation-study-1962.json` | 50 | 96 KB | 1962 | 14 | 14 | `pacific-heights`, `western-addition`, `japantown` |
 | `sfra-property-summaries/house-moves-1974-1979.json` | 6 | 11 KB | 1974–1979 | 2 | 1 | `pacific-heights`, `western-addition` |
 | `sfra-property-summaries/later-appraisals-1975-1978.json` | 21 | 38 KB | 1975–1978 | 21 | 21 | `western-addition`, `pacific-heights`, `tenderloin` +3 |
@@ -970,6 +970,7 @@ are listed so their size is visible before anyone opens one.
 | `seed-held-edwards.json` | 28 | 10 KB | `pacific-heights`, `presidio-heights`, `noe-valley` +5 |
 | `seed-held-mine.json` | 149 | 60 KB | `western-addition`, `sunset-parkside`, `hayes-valley` +28 |
 | `seed-held-mine2.json` | 2 | 1 KB | `marina`, `western-addition` |
+| `seed-held-pairs-2026-12-05.json` | 7 | 3 KB | `hayes-valley`, `western-addition`, `inner-richmond` +1 |
 | `seed-hpc-held.json` | 10 | 5 KB | `western-addition`, `east-cut`, `hayes-valley` +3 |
 | `seed-hpc19-held.json` | 8 | 3 KB | `haight-ashbury`, `north-beach`, `financial-district` +3 |
 | `seed-lpab-held-2001-2008.json` | 7 | 3 KB | `chinatown`, `north-beach`, `financial-district` +3 |
