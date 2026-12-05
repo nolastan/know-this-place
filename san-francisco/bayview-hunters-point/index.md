@@ -83,6 +83,7 @@ San Francisco's south-eastern quarter, settled from the 1860s as the industrial 
 - [Third Street](3rd-street/) — 54 buildings, built 1872–2013.
 - [Thomas Avenue](thomas-avenue/) — 2 buildings, built 1900–1907.
 - [Thornton Avenue](thornton-avenue/) — 1 building, built 1910.
+- [Toland Street](toland-street/) — 1 building, built 1942.
 - [Topeka Avenue](topeka-avenue/) — 1 building, built 1946.
 - [Underwood Avenue](underwood-avenue/) — 5 buildings, built 1900–1939.
 - [Van Dyke Avenue](van-dyke-avenue/) — 1 building, built 1996.
