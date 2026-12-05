@@ -207,8 +207,11 @@
   sections headed in the singular ("Building Contract"): check the OCR's
   headings against the tiles (12 pages were recut by hand). Two scans cut the
   left edge of a column (images 1072 and 1146); doubtful readings carry a `?`.
-  The January to June 1911 issues (images 1-619) are unread: their contracts are
-  the same filings the *Daily Pacific Builder* printed, but their permit lists
-  may be new. Tools: `prep-1911.py`, `publish-1911.py`, `hand-1911.py`,
-  `BRIEF-1911.md` (the readers' brief).
-- **Verified:** 2026-12-05 (1905, 1904, 1900, 1909 and July-December 1911: 11,113 read → 959 published, 1,083 held).
+  Tools: `prep-1911.py`, `publish-1911.py`, `hand-1911.py`, `BRIEF-1911.md`
+  (the readers' brief).
+- **January to June 1911 (2026-12-05):** images 1-619 of the same item, batch
+  `edwards-1911a`, same source ids. 1,009 contracts and 1,124 permits read, 83
+  page entries, 78 held; 500 rows already on their pages from the *Daily Pacific
+  Builder* and the *Call*. Tools: `prep-1911a.py`, `publish-1911a.py`,
+  `hand-1911a.py` (adds a REPL dict of spelling fixes applied to the text).
+- **Verified:** 2026-12-05 (1905, 1904, 1900, 1909 and 1911 volumes: 13,246 read → 1,042 published, 1,161 held).
