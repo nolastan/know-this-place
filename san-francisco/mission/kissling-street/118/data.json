@@ -1,0 +1,133 @@
+{
+  "address": "118–120 Kissling Street, San Francisco, CA 94103",
+  "path": "/san-francisco/mission/kissling-street/118/",
+  "apn": "3516039",
+  "block": "3516",
+  "lot": "039",
+  "eas_baseid": "449799",
+  "coordinates": {
+    "lat": 37.772464,
+    "lng": -122.415505
+  },
+  "address_range": "118–120",
+  "street_numbers_on_parcel": [
+    "118",
+    "120"
+  ],
+  "parcel": {
+    "lot_area_sqft": 2295,
+    "lot_depth_ft": 90,
+    "lot_frontage_ft": 25,
+    "use": "Commercial Misc",
+    "property_class": "Parking Lot",
+    "construction_type_code": "D",
+    "zoning": "SLR",
+    "supervisor_district": 6,
+    "assessor_neighborhood": "South of Market",
+    "analysis_neighborhood": "Mission",
+    "property_location_raw": "0000 0118 KISSLING            ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 945716,
+    "assessed_improvement_value": 74856,
+    "last_sale_date": "2007-10-12"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District, Historic Resource Evaluation Response",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Western SOMA Light Industrial and Residential Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Eligible (not listed)",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1906–1936",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "8500911",
+      "type": "demolitions",
+      "status": "withdrawn",
+      "filed": "1985-01-30",
+      "status_date": "1985-03-13",
+      "description": "demolition",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8411248",
+      "type": "demolitions",
+      "status": "complete",
+      "filed": "1984-10-18",
+      "status_date": "1985-04-16",
+      "description": "demolition",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=KISSLING&street_type=ST&address_number=118",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3516039&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3516&lot=039",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3516039",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.41550503837993%2037.77246446331264)%27)",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-supervisors-journal-2020-08-11",
+      "name": "Board of Supervisors of the City and County of San Francisco, minutes of the meeting of 2020-08-11, File No. 200104",
+      "label": "San Francisco Board of Supervisors minutes, sfbos.org",
+      "query": "https://sfbos.org/sites/default/files/bag081120_minutes.pdf",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning-commission-minutes-2018-10-25",
+      "name": "San Francisco Planning Commission, minutes of the meeting of 25 October 2018",
+      "label": "San Francisco Planning Commission minutes, SF Planning",
+      "query": "https://commissions.sfplanning.org/cpcpackets/20181025_cal_min.pdf",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2018-10-25",
+      "kind": "planning decision",
+      "description": "The Planning Commission approved, 4-0, a conditional use authorization to permit construction of vehicle storage stackers for 96 spaces serving an existing automotive repair use (DBA Royal Automotive Group) with a new screen wall along Kissling Street at 118-134 Kissling Street.",
+      "source": "sf-planning-commission-minutes-2018-10-25"
+    },
+    {
+      "date": "2020-08-11",
+      "kind": "permit appeal",
+      "description": "On appeal, the Board of Supervisors upheld the project's exemption from environmental review by a vote of 11-0 (Motion No. M20-100).",
+      "source": "sf-supervisors-journal-2020-08-11"
+    }
+  ]
+}

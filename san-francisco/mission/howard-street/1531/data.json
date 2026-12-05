@@ -1,0 +1,148 @@
+{
+  "address": "1531 Howard Street, San Francisco, CA 94103",
+  "path": "/san-francisco/mission/howard-street/1531/",
+  "apn": "3516064",
+  "block": "3516",
+  "lot": "064",
+  "eas_baseid": "357977",
+  "coordinates": {
+    "lat": 37.772517,
+    "lng": -122.415839
+  },
+  "parcel": {
+    "lot_area_sqft": 7875,
+    "use": "Miscellaneous/Mixed-Use",
+    "property_class": "Vacant Lot Residential",
+    "construction_type_code": "NA",
+    "zoning": "SLR",
+    "supervisor_district": 6,
+    "assessor_neighborhood": "South of Market",
+    "analysis_neighborhood": "Mission",
+    "property_location_raw": "0000 1531 HOWARD              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 117543
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District, Historic Resource Evaluation Response",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Western SOMA Light Industrial and Residential Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Eligible (not listed)",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1906–1936",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "201702240088",
+      "type": "new construction",
+      "status": "cancelled",
+      "filed": "2017-02-24",
+      "status_date": "2024-02-13",
+      "estimated_cost": 91400,
+      "revised_cost": 290000,
+      "description": "construct (n) car wash",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201401146206",
+      "type": "additions alterations or repairs",
+      "status": "filed",
+      "filed": "2014-01-14",
+      "status_date": "2014-01-14",
+      "estimated_cost": 50000,
+      "description": "construction of (n) vehicle stackers (4-high) on (e) parking lots. structural engineering is a deferred submittal as are any required fire sprinklers. maher ordinance: compliance with ordinance no. 155-13 not required. excavation < 50 cu. yd. interim controls: not apply.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201109094244",
+      "type": "additions alterations or repairs",
+      "status": "issued",
+      "filed": "2011-09-09",
+      "status_date": "2011-10-06",
+      "estimated_cost": 500,
+      "revised_cost": 500,
+      "description": "the owner of general advertising sign located @ 1531 howard street, will remove this sign voluntarily. sign no# 7479.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9013456",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1990-07-10",
+      "status_date": "1990-09-14",
+      "estimated_cost": 5000,
+      "description": "relocate doors, lighting fixtures, add handicapped ramp",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=HOWARD&street_type=ST&address_number=1531",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3516064&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3516&lot=064",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3516064",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.41583854274471%2037.77251685455467)%27)",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-supervisors-journal-2020-08-11",
+      "name": "Board of Supervisors of the City and County of San Francisco, minutes of the meeting of 2020-08-11, File No. 200104",
+      "label": "San Francisco Board of Supervisors minutes, sfbos.org",
+      "query": "https://sfbos.org/sites/default/files/bag081120_minutes.pdf",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning-commission-minutes-2016-03-10",
+      "name": "San Francisco Planning Commission, minutes of the meeting of 10 March 2016",
+      "label": "San Francisco Planning Commission minutes, SF Planning",
+      "query": "https://sfgov.org/sfplanningarchive/meeting/planning-commission-march-10-2016-minutes",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2016-03-10",
+      "kind": "planning decision",
+      "description": "The Planning Commission approved, 6-0, a conditional use authorization to establish 4-level vehicle stacker storage for 132 parking spaces within an enclosed lot, including the construction of a one-story car wash and three architectural metal vehicle screening structures up to 32’-7” tall along Howard Street.",
+      "source": "sf-planning-commission-minutes-2016-03-10"
+    },
+    {
+      "date": "2020-08-11",
+      "kind": "permit appeal",
+      "description": "On appeal, the Board of Supervisors upheld the project's exemption from environmental review by a vote of 11-0 (Motion No. M20-100).",
+      "source": "sf-supervisors-journal-2020-08-11"
+    }
+  ]
+}

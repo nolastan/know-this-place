@@ -28,6 +28,7 @@ Diamond and Chenery and evaluated eight of them in detail.
 - [Chilton Avenue](chilton-avenue/) — 1 building, built 1909.
 - [Church Street](church-street/) — 1 building, built 1910.
 - [Congo Street](congo-street/) — 1 building, built 1917.
+- [Cotter Street](cotter-street/) — 1 building.
 - [Detroit Street](detroit-street/) — 1 building, built 1947.
 - [Diamond Heights Boulevard](diamond-heights-boulevard/) — 1 building, built 1964.
 - [Diamond Street](diamond-street/) — 5 buildings, built 1916–1951; 2 in the Glen Park Center Historic District.

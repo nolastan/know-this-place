@@ -1,0 +1,120 @@
+{
+  "address": "203 Cotter Street, San Francisco, CA 94112",
+  "path": "/san-francisco/glen-park/cotter-street/203/",
+  "apn": "6795A029",
+  "block": "6795A",
+  "lot": "029",
+  "eas_baseid": "407748",
+  "coordinates": {
+    "lat": 37.728982,
+    "lng": -122.436144
+  },
+  "parcel": {
+    "lot_area_sqft": 30744,
+    "use": "Miscellaneous/Mixed-Use",
+    "property_class": "Vacant Lot Residential",
+    "construction_type_code": "NA",
+    "zoning": "RH-1",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Mission Terrace",
+    "analysis_neighborhood": "Outer Mission",
+    "property_location_raw": "0000 0203 COTTER              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1410681,
+    "last_sale_date": "2021-02-02"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201604124524",
+      "type": "new construction wood frame",
+      "status": "cancelled",
+      "filed": "2016-04-12",
+      "status_date": "2022-11-10",
+      "estimated_cost": 1500000,
+      "revised_cost": 2901360,
+      "description": "to erect two stories, no basememnt, private elementary, middle school.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201110186997",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2011-10-18",
+      "status_date": "2012-03-09",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "change of use-vacant lot/neighborhood agriculture per sfbc 106a.1.12",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=COTTER&street_type=ST&address_number=203",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6795A029&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6795A&lot=029",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=6795A029",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-supervisors-journal-2016-12-06",
+      "name": "Board of Supervisors of the City and County of San Francisco, minutes of the meeting of 2016-12-06, File No. 161217",
+      "label": "San Francisco Board of Supervisors minutes, sfbos.org",
+      "query": "https://sfbos.org/sites/default/files/bag120616_minutes.pdf",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning-commission-minutes-2016-09-29",
+      "name": "San Francisco Planning Commission, minutes of the meeting of 29 September 2016",
+      "label": "San Francisco Planning Commission minutes, SF Planning",
+      "query": "https://sfgov.org/sfplanningarchive/meeting/planning-commission-september-29-2016-minutes",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2016-09-29",
+      "kind": "planning decision",
+      "description": "The Planning Commission approved, 7-0, a conditional use authorization to construct a new K-8 school (d.b.a. Golden Bridges School) at 203 Cotter Street, an undeveloped site currently used as neighborhood agricultural.",
+      "source": "sf-planning-commission-minutes-2016-09-29"
+    },
+    {
+      "date": "2016-12-06",
+      "kind": "permit appeal",
+      "description": "On appeal, the Board of Supervisors upheld the project's exemption from environmental review by a vote of 10-0 (Motion No. M16-174).",
+      "source": "sf-supervisors-journal-2016-12-06"
+    },
+    {
+      "date": "2016-12-06",
+      "kind": "permit appeal",
+      "description": "On appeal, the Board of Supervisors upheld the Planning Commission's conditional use authorization for the project by a vote of 10-0 (Motion No. M16-175).",
+      "source": "sf-supervisors-journal-2016-12-06"
+    }
+  ]
+}
