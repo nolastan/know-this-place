@@ -437,7 +437,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-library-commission-minutes/branch-libraries-1954-1974.json` | 27 | 39 KB | 1954–1973 | 23 | 23 | `japantown`, `sunset-parkside`, `west-of-twin-peaks` +5 |
 | `sf-library-commission-minutes/branch-libraries-1975-1997.json` | 22 | 31 KB | 1976–1997 | 22 | 22 | `bernal-heights`, `chinatown`, `haight-ashbury` +7 |
 | `sf-library-commission-minutes/branch-libraries-2002-2010.json` | 14 | 20 KB | 2002–2010 | 14 | 14 | `inner-richmond`, `outer-mission`, `west-of-twin-peaks` +10 |
-| `sf-lpab-minutes/minutes-2001-2008.json` | 207 | 460 KB | 2001–2008 | 170 | 169 | `mission`, `financial-district`, `north-beach` +22 |
+| `sf-lpab-minutes/minutes-2001-2008.json` | 207 | 459 KB | 2001–2008 | 170 | 169 | `mission`, `financial-district`, `north-beach` +22 |
 | `sf-municipal-record/boilers-oil-tanks-1910-1926.json` | 53 | 75 KB | 1910–1926 | 53 | 53 | `mission`, `south-of-market`, `east-cut` +11 |
 | `sf-municipal-record/permits-1908-1925.json` | 363 | 512 KB | 1910–1926 | 51 | 51 | `tenderloin`, `mission`, `nob-hill` +17 |
 | `sf-municipal-record/public-buildings-1909-1924.json` | 26 | 40 KB | 1909–1924 | 26 | 26 | `mission`, `russian-hill`, `potrero-hill` +11 |
