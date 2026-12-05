@@ -1,0 +1,190 @@
+{
+  "address": "68 Pierce Street, San Francisco, CA 94117",
+  "path": "/san-francisco/haight-ashbury/pierce-street/68/",
+  "apn": "0865016",
+  "block": "0865",
+  "lot": "016",
+  "eas_baseid": "289862",
+  "coordinates": {
+    "lat": 37.770213,
+    "lng": -122.433154
+  },
+  "parcel": {
+    "year_built": 1900,
+    "units": 1,
+    "stories": 4,
+    "rooms": 10,
+    "bathrooms": 4,
+    "bedrooms": 4,
+    "lot_area_sqft": 2282.5,
+    "building_area_sqft": 3725,
+    "basement_area_sqft": 669,
+    "lot_depth_ft": 91.3,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 8,
+    "assessor_neighborhood": "Hayes Valley",
+    "analysis_neighborhood": "Haight Ashbury",
+    "property_location_raw": "0000 0068 PIERCE              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 427000,
+    "assessed_improvement_value": 755602,
+    "last_sale_date": "2012-07-19"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A*",
+    "ceqa_status_label": "Historic resource",
+    "reason": "Article 10 Historic District, National Register Historic District, California Register Historic District, Historic Survey Result",
+    "yearbuilt": "1900",
+    "survey_name": "68 Pierce Street",
+    "in_article_10_11_historic_district": true,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Duboce Park Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Eligible (not listed)",
+    "article_10_11_status": "Article 10 historic district",
+    "local_landmark_protection": true,
+    "period_of_significance": "1896–1913",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202010227191",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-10-22",
+      "status_date": "2020-12-01",
+      "estimated_cost": 4000,
+      "revised_cost": 4000,
+      "description": "installation of a new sprinkler monitoring system. ref sprinkler #2019-0613-3296.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201906133296",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-06-13",
+      "status_date": "2020-12-01",
+      "estimated_cost": 24728,
+      "revised_cost": 24728,
+      "description": "install new fire sprinkler system throughout residence per nfpa 13r including 2\" underground dedicated fire service. ref pa #201602028555.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201602028555",
+      "type": "additions alterations or repairs",
+      "status": "issued",
+      "filed": "2016-02-02",
+      "status_date": "2017-12-20",
+      "estimated_cost": 260000,
+      "revised_cost": 300000,
+      "description": "rear addition and house renovation including adding living space in attic with 2 bedrooms & 1 bath.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200503107257",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2005-03-10",
+      "status_date": "2005-03-10",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "front stairs repair. less than 50% being replace.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200501193476",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2005-01-19",
+      "status_date": "2005-01-19",
+      "estimated_cost": 4200,
+      "revised_cost": 4200,
+      "description": "replace 6 windows, size for size, wood to wood composite. visible from street.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9010505",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1990-05-29",
+      "status_date": "1990-08-01",
+      "estimated_cost": 1950,
+      "description": "rebuild steps",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 10,
+    "range": "1990–2020",
+    "shown_on_page": 6,
+    "note": "4 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=PIERCE&street_type=ST&address_number=68",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0865016&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0865&lot=016",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0865016",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.43315367376411%2037.77021323549521)%27)",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "article-10-duboce-park-district",
+      "name": "SF Planning, Duboce Park Landmark District designation report (draft, December 2012), in the Historic Preservation Commission case report, Case No. 2011.0683L",
+      "label": "SF Planning, Duboce Park Landmark District designation report",
+      "query": "https://commissions.sfplanning.org/hpcpackets/2011.0683Lv1.pdf",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-bos-file-141102",
+      "name": "San Francisco Board of Supervisors",
+      "label": "San Francisco Board of Supervisors, Legislative Research Center",
+      "query": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=28689&GUID=8D863EF4-D460-4CEB-9AF1-0DCD3614E8BC",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1899",
+      "kind": "construction",
+      "description": "Built by Isaac Anderson.",
+      "source": "article-10-duboce-park-district"
+    },
+    {
+      "date": "2014-12-05",
+      "kind": "designation",
+      "description": "The Board of Supervisors approved a Mills Act historical property contract for the building (Resolution No. 438-14).",
+      "source": "sf-bos-file-141102"
+    }
+  ]
+}
