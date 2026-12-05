@@ -1,0 +1,113 @@
+{
+  "address": "460 29th Avenue, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/29th-avenue/460/",
+  "apn": "1460010",
+  "block": "1460",
+  "lot": "010",
+  "eas_baseid": "304730",
+  "coordinates": {
+    "lat": 37.780728,
+    "lng": -122.488727
+  },
+  "parcel": {
+    "year_built": 1912,
+    "units": 1,
+    "stories": 1,
+    "rooms": 10,
+    "bathrooms": 2,
+    "bedrooms": 3,
+    "lot_area_sqft": 3330.91,
+    "building_area_sqft": 2250,
+    "basement_area_sqft": 600,
+    "lot_depth_ft": 32.6,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Central Richmond",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0000 0460 29TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 238953,
+    "assessed_improvement_value": 123175
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1912",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201007086180",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2010-07-08",
+      "status_date": "2010-07-08",
+      "estimated_cost": 16800,
+      "revised_cost": 16800,
+      "description": "re-roofing only.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8615132",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1986-11-28",
+      "status_date": "1988-03-07",
+      "estimated_cost": 121400,
+      "description": "horizontal rear extension",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=29TH&street_type=AVE&address_number=460",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1460010&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1460&lot=010",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1460010",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "daily-pacific-builder-1912-05-09-n443",
+      "name": "Daily Pacific Builder, 9 May 1912",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1912fwdo/page/n443/mode/1up",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1912-05-09",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a one-storey frame residence with a basement, at $1,000. A. Whitman was named as architect.",
+      "source": "daily-pacific-builder-1912-05-09-n443"
+    }
+  ],
+  "building": {
+    "architect": "A. Whitman"
+  }
+}
