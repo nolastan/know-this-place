@@ -42,6 +42,6 @@
   a page, 1 declined, 9 unresolved.** Read every action for a second motion:
   a failed motion's tally can come first (918 Minnesota failed 3-4, then
   passed 5-2 with a condition; 704 Tennessee failed 3-2 and was continued,
-  so only its later 4-3 vote is published). 750 2nd Street was not seeded:
+  so only its later 4-3 vote is published). Audit, 2026-12-05: a motion to "accept staff's recommendation and approve" is an approval, not a recommendation; 27 drafts had read it as one and were corrected. 750 2nd Street was not seeded:
   its other fact concerns the building the 2013 one replaced. 461 2nd Street
   (the Clock Tower lofts) is a condominium unit lot and was left held.
