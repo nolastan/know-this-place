@@ -1,0 +1,63 @@
+{
+  "address": "401 Harrison Street, San Francisco, CA 94105",
+  "path": "/san-francisco/east-cut/harrison-street/401/unit-44b/",
+  "unit": "44B",
+  "apn": "3765696",
+  "block": "3765",
+  "lot": "696",
+  "parcel": {
+    "building_area_sqft": 3214,
+    "rooms": 7,
+    "bedrooms": 3,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 3713873,
+    "assessed_improvement_value": 3713873
+  },
+  "permits": [
+    {
+      "number": "201710201864",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-10-20",
+      "status_date": "2017-10-23",
+      "estimated_cost": 4500,
+      "revised_cost": 4500,
+      "description": "revision to pa#201708185244, remove (e) pocket door in office, install new eased opening at office. n/a ordinance #155-13",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201708185244",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2017-08-18",
+      "status_date": "2017-08-18",
+      "estimated_cost": 1,
+      "revised_cost": 10000,
+      "description": "#44b - revision to app#201706220155 to include new framed ceiling in living room/dining room, new wall at kitchen,new hall closet per inspector notes to claryfy scope of work. n/a for maher.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 4,
+    "range": "2017–2018",
+    "shown_on_page": 2,
+    "note": "2 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3765696&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3765&unit=44B",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

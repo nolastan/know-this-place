@@ -1,0 +1,35 @@
+{
+  "address": "815 Tennessee Street, San Francisco, CA 94107",
+  "path": "/san-francisco/dogpatch/tennessee-street/815/unit-512/",
+  "unit": "512",
+  "apn": "4059079",
+  "block": "4059",
+  "lot": "079",
+  "parcel": {
+    "building_area_sqft": 904,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 511000,
+    "assessed_improvement_value": 511000,
+    "last_sale_date": "2018-05-30"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=4059079&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=4059&unit=512",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "address": "1 Steuart Lane, San Francisco, CA 94105",
+  "path": "/san-francisco/south-beach/howard-street/75/unit-601/",
+  "unit": "601",
+  "apn": "3741082",
+  "block": "3741",
+  "lot": "082",
+  "parcel": {
+    "building_area_sqft": 2503,
+    "rooms": 7,
+    "bedrooms": 2,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1544397,
+    "assessed_improvement_value": 3017757
+  },
+  "permits": [
+    {
+      "number": "202611130746",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2026-11-13",
+      "status_date": "2026-11-13",
+      "estimated_cost": 32849,
+      "revised_cost": 32849,
+      "description": "one unit: interior remodel of existing residential condo. work includes selective demo, non structural partition drywall and finish repair built-in millwork, electrical and plumbing work, alteration including relocation of sink piping and install a pocket door in existing opening.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3741082&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3741&unit=601",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}
