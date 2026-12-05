@@ -599,7 +599,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-supervisors-journal/board-legislation-1998-2016.json` | 143 | 239 KB | 1999–2016 | 101 | 92 | `mission`, `pacific-heights`, `south-of-market` +30 |
 | `sf-supervisors-journal/board-legislation-1998-2016b.json` | 22 | 41 KB | 1998–2016 | 18 | 18 | `tenderloin`, `financial-district`, `visitacion-valley` +10 |
 | `sf-supervisors-journal/board-legislation-leases-1998-2016.json` | 47 | 83 KB | 1998–2016 | 39 | 39 | `tenderloin`, `south-of-market`, `mission` +12 |
-| `sf-supervisors-journal/board-legislation-liquor-1998-2016.json` | 136 | 268 KB | 2000–2016 | 111 | 111 | `east-cut`, `mission`, `nob-hill` +25 |
+| `sf-supervisors-journal/board-legislation-liquor-1998-2016.json` | 136 | 267 KB | 2000–2016 | 111 | 111 | `east-cut`, `mission`, `nob-hill` +25 |
 | `sf-supervisors-journal/board-measures-1926-1945.json` | 46 | 76 KB | 1926–1945 | 24 | 23 | `tenderloin`, `financial-district`, `south-of-market` +9 |
 | `sf-supervisors-journal/board-minutes-2009-2013.json` | 124 | 276 KB | 2009–2013 | 95 | 91 | `nob-hill`, `south-of-market`, `mission` +26 |
 | `sf-supervisors-journal/board-minutes-2016-2026.json` | 367 | 832 KB | 2016–2026 | 288 | 249 | `mission`, `south-of-market`, `tenderloin` +34 |
