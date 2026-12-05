@@ -230,4 +230,11 @@
   entries, 198 held; pages that already carry an entry from the *Daily Pacific
   Builder*, the *Call*, *Building and Industrial News* or the 1911 volume are
   skipped. Tools: `prep-1912.py`, `publish-1912.py`, `hand-1912.py`.
-- **Verified:** 2026-12-05 (1905, 1904, 1900, 1909, 1911 and 1912 volumes: 17,878 read → 1,182 published, 1,359 held; plus 198 completions).
+- **1913 volume (2026-12-05):** item
+  `mccords-edwards-abstract-from-records_1914-01-02_no-6528-no-6828` (the 1913
+  issues), batch `edwards-1913`, source ids `edwards-abstract-1913-n<page
+  image>`. Every issue read from the page images: 1,705 contracts and 2,665
+  permits, 151 page entries, 155 held, about 700 already on their pages. From
+  1913 the permits section prints permits of $500 and over. Tools:
+  `prep-1913.py`, `publish-1913.py`, `hand-1913.py`.
+- **Verified:** 2026-12-05 (1905, 1904, 1900, 1909, 1911, 1912 and 1913 volumes: 22,248 read → 1,333 published, 1,514 held; plus 198 completions).
