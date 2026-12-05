@@ -4100,7 +4100,12 @@ def _nearby_index() -> dict:
         return {}
     paths, titles = raw["paths"], raw["titles"]
     icons = raw.get("icons") or [""] * len(paths)
-    return {path: tuple((paths[j], titles[j], icons[j], cls) for j, cls in near)
+    # A neighbor that is wholly a place links to the place, not to its
+    # address page's forwarding stub (`forward_html`).
+    hrefs = list(paths)
+    for j, target in (raw.get("forwards") or {}).items():
+        hrefs[int(j)] = target
+    return {path: tuple((hrefs[j], titles[j], icons[j], cls) for j, cls in near)
             for path, near in zip(paths, raw["near"]) if near}
 
 
@@ -4425,6 +4430,27 @@ def collection_ld(path: str, name: str, desc: str, items: list) -> dict:
     }
 
 
+# Search engines cut a result's title at about 70 characters, and Bing's site
+# scan flags every page over it. The site's name is the first thing to give
+# up: the search result shows the domain anyway.
+TITLE_MAX = 70
+TITLE_SUFFIX = " — Know This Place"
+
+
+def head_title(*options: str) -> str:
+    """The `<title>` text: the first option that fits TITLE_MAX, with the site
+    name after it where that fits too, else the last option bare. `options`
+    run from fullest to shortest, each a complete title, so the site name is
+    always the first thing to go."""
+    options = [o for o in options if o]
+    for o in options:
+        if len(o + TITLE_SUFFIX) <= TITLE_MAX:
+            return o + TITLE_SUFFIX
+        if len(o) <= TITLE_MAX:
+            return o
+    return options[-1]
+
+
 FORWARD_MARK = '<meta name="robots" content="noindex">'
 
 
@@ -4436,11 +4462,14 @@ def forward_html(rec: dict, target: str, name: str) -> str:
     url = esca(target)
     return (f"<!doctype html>\n<html lang=\"en\">\n<head>\n"
             f"  <meta charset=\"utf-8\">\n"
-            f"  <title>{esc(name)} — Know This Place</title>\n"
+            f"  <title>{esc(head_title(name))}</title>\n"
+            f"  <meta name=\"description\" content=\"{esca(page_title(rec))} is "
+            f"{esca(name)}, San Francisco.\">\n"
             f"  <link rel=\"canonical\" href=\"{SITE}{url}\">\n"
             f"  {FORWARD_MARK}\n"
             f"  <meta http-equiv=\"refresh\" content=\"0; url={url}\">\n"
             f"</head>\n<body>\n"
+            f"  <h1>{esc(name)}</h1>\n"
             f"  <p>{esc(page_title(rec))} is <a href=\"{url}\">{esc(name)}</a>.</p>\n"
             f"</body>\n</html>\n")
 
@@ -4515,6 +4544,10 @@ def render_html(rec: dict) -> str:
     # building keeps its name first and adds the address after it.
     search_title = ", ".join([tab_title] + ([title] if building_name(rec) else [])
                              + [city_name])
+    # Too long for a search result, the trading names go first, then the
+    # city; the building's own name and its address always stay (`head_title`).
+    bare = [building_name(rec) or title] + ([title] if building_name(rec) else [])
+    head = head_title(search_title, ", ".join(bare + [city_name]), ", ".join(bare))
 
     # Panels belong beside the main column whenever there is a main column for
     # them to sit beside — the empty column a split risks is the left one, and a
@@ -4594,7 +4627,7 @@ def render_html(rec: dict) -> str:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{esc(search_title)} — Know This Place</title>
+  <title>{esc(head)}</title>
   <meta name="description" content="{esca(desc)}">
   <link rel="canonical" href="{SITE}{rec['path']}">
 {data_link(rec['path'], 'data.json')}
@@ -5044,7 +5077,7 @@ def render_place_html(rec: dict) -> str:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{esc(name)}, {esc(city_name)} — Know This Place</title>
+  <title>{esc(head_title(f"{name}, {city_name}"))}</title>
   <meta name="description" content="{esca(desc)}">
   <link rel="canonical" href="{SITE}{rec['path']}">
 {data_link(rec['path'], 'place.json')}
@@ -5426,7 +5459,7 @@ def render_unit_html(rec: dict) -> str:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{esc(title_full)}, {esc(city_name)} — Know This Place</title>
+  <title>{esc(head_title(f"{title_full}, {city_name}", f"{heading}, {city_name}"))}</title>
   <meta name="description" content="{esca(desc)}">
   <link rel="canonical" href="{SITE}{rec['path']}">
   {UNIT_ROBOTS}
@@ -6244,7 +6277,7 @@ def write_street_hub(street_dir: Path, ctx: dict, skipped: dict = None) -> bool:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{esc(disp)}, {esc(city_name)} — Know This Place</title>
+  <title>{esc(head_title(f"{disp}, {city_name}"))}</title>
   <meta name="description" content="{esca(desc)}">
   <link rel="canonical" href="{SITE}{path}">
 {ICON_LINKS}
@@ -7691,9 +7724,13 @@ def district_members(pages: list) -> list:
     rows = []
     for page_dir, rec, d in pages:
         street_dir = page_dir.parent
+        # A parcel that is wholly a park or plaza is listed as the place and
+        # links to its page: the address page is only a stub forwarding there.
+        place = parcel_place(rec)
         rows.append({
-            "path": "/" + page_dir.relative_to(ROOT).as_posix() + "/",
-            "title": page_title(rec),
+            "path": place[0] if place else
+                    "/" + page_dir.relative_to(ROOT).as_posix() + "/",
+            "title": place[1] if place else page_title(rec),
             # The district is the whole page here, so the hook doesn't repeat
             # it — and a building in two districts would otherwise name the
             # other one on this hub's list.
@@ -7782,7 +7819,7 @@ def hub_shell(path: str, title: str, desc: str, crumbs: str, main_html: str,
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{esc(title)} — Know This Place</title>
+  <title>{esc(head_title(title))}</title>
   <meta name="description" content="{esca(desc)}">
   <link rel="canonical" href="{SITE}{path}">
 {ICON_LINKS}
