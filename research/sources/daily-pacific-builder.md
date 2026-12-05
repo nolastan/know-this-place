@@ -527,3 +527,15 @@
 - **Verified:** 2026-12-05 (2 January – 1 March 1912: every issue's index
   checked against its paragraphs by the readers; `corner.py --retest` 114
   of 114 ok.)
+- **Coverage, 2 March – 1 May 1912** (`dailypacificbuil1912fwdo`, leaves
+  210–415, 52 issues). Contracts 789–1771, none missing, no issue lacking.
+  Every leaf here is a single page; lists run on into columns under the
+  advertisements. Paragraphs misnumbered (1363) and (12255) are cited as
+  the index's 1364 and 1255. `parse.py` now also turns diagonal
+  side-first lines ("SE Market 325 SW 6th") round and reads Berlin Street
+  as today's Brussels Street. 983 contracts after corrections merged; 144
+  resolved, 24 declined as repeats, 5 kept only for the architect credit;
+  120 facts on 103 pages, 24 seeded; 78 held.
+- **Verified:** 2026-12-05 (2 March – 1 May 1912: every issue's index
+  checked against its paragraphs by the readers; `corner.py --retest` 123
+  of 123 ok.)
