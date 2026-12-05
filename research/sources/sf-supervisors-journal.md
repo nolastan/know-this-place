@@ -170,3 +170,21 @@ batch, 2232 Webster's 1967 rezoning, was taken up on a page seeded here.)
   published, 4 pages seeded from held Planning Commission pairs, 26 held,
   4 declined as designations already on the page.
   `board-minutes-2009-2013.json`.)
+- **Verified:** 2026-12-05 (the years with no minutes PDF, 1998 to
+  September 2009 and 2014 to June 2016, from the City's Legislative
+  Research Center through its public Legistar web API:
+  `https://webapi.legistar.com/v1/sfgov/matters?$filter=MatterIntroDate ge datetime'YYYY-MM-DD' ...`
+  pages of 1,000, with file number, title, status, passed date and
+  enactment number; each finding cites the record's
+  `sfgov.legistar.com/LegislationDetail.aspx?ID=<id>&GUID=<guid>` page.
+  The matter's `MatterBodyName` is its last committee, not the Board, so
+  do not filter on it. The `/histories` endpoint answers 500, so votes are
+  not available; appeal outcomes come from the motion's verb. 31,403
+  matters fetched, 17,089 passed in the gap; 143 findings (appeal motions
+  on conditional uses and environmental review, landmark and landmark-tree
+  designations, landmark initiations, Mills Act contracts, rezonings and
+  SUDs naming one street address): 86 published on 81 pages, 9 declined as
+  designations already on the page, 33 held, 6 pages seeded from held
+  pairs. `board-legislation-1998-2016.json`; scripts
+  `/mnt/project-files/bos-legistar/` (fetch_matters.py, classify.py,
+  build.py, publish.py).)
