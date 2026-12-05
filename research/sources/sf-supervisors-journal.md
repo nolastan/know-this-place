@@ -198,4 +198,9 @@ batch, 2232 Webster's 1967 rezoning, was taken up on a page seeded here.)
   Redevelopment/Successor Agency ground leases for affordable housing, Port
   and SFMTA leases); 34 published, 5 pages seeded from held pairs (255
   Fremont, 280 Beale, 730 Eddy, 365 Fulton, 1 Newhall). Office-suite
-  leases and renewals left.)
+  leases and renewals left. Liquor-licence PCN resolutions,
+  `board-legislation-liquor-1998-2016.json` (build4.py, publish4.py):
+  templated from the titles as in board-minutes-2016-2026, d.b.a. only and
+  only when not a person's name; licensee names are scrubbed from the raw
+  text too. 136 findings, 106 published on 100 pages, 5 seeded from held
+  pairs, 20 held.)
