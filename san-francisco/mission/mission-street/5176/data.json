@@ -1,0 +1,139 @@
+{
+  "address": "5176 Mission Street, San Francisco, CA 94112",
+  "path": "/san-francisco/mission/mission-street/5176/",
+  "apn": "7030007",
+  "block": "7030",
+  "lot": "007",
+  "eas_baseid": "412622",
+  "coordinates": {
+    "lat": 37.715903,
+    "lng": -122.441632
+  },
+  "parcel": {
+    "year_built": 1911,
+    "units": 4,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "lot_area_sqft": 2488,
+    "building_area_sqft": 4160,
+    "use": "Multi-Family Residential",
+    "property_class": "Flat & Store 4 units or less",
+    "construction_type_code": "D",
+    "zoning": "NC-3",
+    "supervisor_district": 11,
+    "assessor_neighborhood": "Outer Mission",
+    "analysis_neighborhood": "Outer Mission",
+    "property_location_raw": "5180 5176 MISSION             ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 162476,
+    "assessed_improvement_value": 351392
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1911",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201404163401",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2014-04-16",
+      "status_date": "2016-08-03",
+      "estimated_cost": 1000,
+      "revised_cost": 1000,
+      "description": "repair ceiling trade corridor & repair stair, rear bldg. not visible from street. work in residential area only.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201207064196",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2012-07-06",
+      "status_date": "2012-07-11",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "to obtain final inspection for work approved under pa#200904247087 all work is complete.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201206132532",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2012-06-13",
+      "status_date": "2012-07-11",
+      "estimated_cost": 1100,
+      "revised_cost": 1100,
+      "description": "replace windows. not visible from street. comply with 200902701 & 200904373.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200904247087",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2009-04-24",
+      "status_date": "2013-01-25",
+      "estimated_cost": 2500,
+      "revised_cost": 2500,
+      "description": "repair & paint all the requirment of complaint#200902701. dated 04/22/09 this permit does not include#15 on the report.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 6,
+    "range": "2009–2014",
+    "shown_on_page": 4,
+    "note": "2 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=MISSION&street_type=ST&address_number=5176",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=7030007&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=7030&lot=007",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=7030007",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "daily-pacific-builder-1911-05-03-n407",
+      "name": "Daily Pacific Builder, 3 May 1911",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1911fwdo/page/n407/mode/1up",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1911-05-02",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a two-storey frame building of store and flats, at $3,340. Einar Petersen was named as contractor.",
+      "source": "daily-pacific-builder-1911-05-03-n407"
+    }
+  ],
+  "building": {
+    "builder": "Einar Petersen"
+  }
+}
