@@ -21,8 +21,8 @@
   (`https://data.sf.gov/resource/yitu-d5am.json?$limit=5000`; the old
   `data.sfgov.org` host now answers with a redirect, so use `curl -L`).
 - **How to get at it:** `/mnt/project-files/film-locations/`: `build.py`
-  (rows with a street number to findings), then `resolve_eas.py fetch` and
-  `apply`, then `publish.py [--write]` (env `FILM_PR`).
+  (rows with a street number, or naming a landmark in its `LM` table, to findings), then `resolve_eas.py fetch` and
+  `apply`, `landmarks.py`, then `publish.py [--write]` (env `FILM_PR`).
 - **What is usable:** a location text with a street number ("Fairmont Hotel
   (950 Mason Street)", "2104 Broadway"). About 1,400 rows name only a
   landmark, street, park or intersection and are not read.
@@ -37,8 +37,11 @@
   - The title column mixes films and series seasons ("Looking Season 2 ep
     205"); the season text is cut and the year kept.
   - Actors are never named; directors only when one is credited.
-- **Coverage, 2026-12-05:** 791 film-and-address findings; 412 entries on
-  358 pages (pages with more than four films get one grouped entry), 138
-  declined or grouped, 154 held for a page, 87 unresolved.
+- **Coverage, 2026-12-05:** 858 film-and-address findings (106 placed
+  by landmark name with `landmarks.py`: City Hall, Coit Tower, the Ferry
+  Building and nine more); 415 entries on 361 pages (pages with more than
+  four films get one grouped entry), 203 declined or grouped, 154 held for
+  a page, 86 unresolved. Parks and plazas (Dolores Park, Washington
+  Square, Alamo Square) have place pages (`place.json`) and are not done.
 - **Verified:** 2026-12-05 (address resolution compared with the dataset's
   own points: 547 of 550 within 300 m).
