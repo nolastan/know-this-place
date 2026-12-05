@@ -6,9 +6,9 @@
 >
 > - **Kind:** newspaper page images · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 30 December 1908 (the end of the reel): 345 facts on 322 pages (87 seeded), 110 held. Read from 3 to 22 June 1910 (the start of the 1910 reel): 49 facts on 46 pages (14 seeded), 16 held; from 23 June to 3 August 1910: 86 facts on 83 pages (19 seeded), 48 held; from 5 August to 30 September 1910 (the end of the reel): 94 facts on 75 pages (19 seeded), 53 held. Read from 4 January to 28 February 1911 (the start of the 1911 reel): 62 facts on 53 pages (11 seeded), 63 held; from 1 March to 1 May 1911: 111 facts on 94 pages (24 seeded), 96 held. Unread: 2 May – 30 June 1911 (leaves 401–605 of the 1911 reel) and 1912 (the 1 September 1910 issue is not on the reel). See the `Verified:` lines.
+> - **Coverage:** read from 23 May 1945 to 18 July 1947 (four volumes, 350 issues): 1,009 facts on 903 pages (377 seeded), 2,046 held for a page. Read from 2 January to 30 April 1907 (one volume, 100 issues): 345 facts on 322 pages (101 seeded), 74 held. Read from 7 January to 27 August 1908 (two volumes): 546 facts on 502 pages (189 seeded), 211 held; from 1 September to 30 December 1908 (the end of the reel): 345 facts on 322 pages (87 seeded), 110 held. Read from 3 to 22 June 1910 (the start of the 1910 reel): 49 facts on 46 pages (14 seeded), 16 held; from 23 June to 3 August 1910: 86 facts on 83 pages (19 seeded), 48 held; from 5 August to 30 September 1910 (the end of the reel): 94 facts on 75 pages (19 seeded), 53 held. Read from 4 January to 28 February 1911 (the start of the 1911 reel): 62 facts on 53 pages (11 seeded), 63 held; from 1 March to 1 May 1911: 111 facts on 94 pages (24 seeded), 96 held; from 2 May to 30 June 1911 (the end of the reel): 124 facts on 102 pages (19 seeded), 75 held. Unread: 1912 (the 1 September 1910 issue is not on the reel). See the `Verified:` lines.
 > - **Local corpus:** `research/corpora/daily-pacific-builder/`
-> - **Claimed:** nothing at present; May–June 1911 and the 1912 volumes are unclaimed (Opus took March–April 1911 on 2026-12-05 and means to go on to May–June). The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
+> - **Claimed:** nothing at present; the 1912 volumes are unclaimed (Opus read March–June 1911 on 2026-12-05). The placed-and-held rows are **not** claimed: they stay logged and unpublished until another fact gives the parcel a page, and whoever seeds that page takes them up (`check.py --held <manifest>`; [AGENTS.md](../AGENTS.md#facts-held-for-a-page)).
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
 > coverage note, and anything the pass learned about getting at the source.
@@ -493,3 +493,21 @@
   checked against its paragraphs by the readers; `corner.py --retest` 119
   of 120 ok, the one disagreement, 1239 on Leavenworth south of
   Francisco, retracted and its page not seeded.)
+- **Coverage, 2 May – 30 June 1911** (`dailypacificbuil1911fwdo`, leaves
+  401–604, contracts 1556–2501, the end of the reel; 605–611 are a burnt
+  Oakland page and end cards). From about leaf 430 the leaves are single
+  pages, not spreads, and a list may continue in columns 4–6 under the
+  advertisements. No issue is missing. 1977 is printed twice (27 and 29
+  May, two contracts); paragraph numbers misprinted 1612, 1800, 2202 and
+  2310 are cited by the index's 1613, 1880, 2003 and 2309. Unnumbered
+  "Additional contracts" notes were left for their numbered reprints the
+  next day (those of 29 June fall in the 1 July issue, not on the reel).
+  947 contracts after corrections merged; 168 resolved, 44 declined as
+  repeats of the Call's contract column or *Building and Industrial
+  News*, 9 kept only for the architect credit the page lacked; 124 facts
+  on 102 pages, 19 seeded; 75 held. The Native Sons' hall at 414 Mason,
+  the nickelodeon at 1660 Haight and the apartments at 1254 Taylor each
+  carry a day's trade contracts as one entry.
+- **Verified:** 2026-12-05 (2 May – 30 June 1911: every issue's index
+  checked against its paragraphs by the readers; `corner.py --retest` 144
+  of 144 ok.)
