@@ -196,4 +196,45 @@
   (that part is still Central Avenue); those rows are set right in
   `overrides-1909b.json`. Tools: `prep-1909b.py`, `publish-1909b.py` and
   `hand-1909b.py`.
-- **Verified:** 2026-12-04 (1905, 1904, 1900 and 1909 volumes: 9,169 read → 863 published, 990 held).
+- **July to December 1911 (2026-12-05):** IA item
+  `mccords-edwards-abstract-from-records_1911-12-30_no-5925-no-6225` (the whole
+  year in one item), images 620-1208, source ids `edwards-abstract-1911-n<page
+  image>`, batch `edwards-1911`. Every issue from 1 July to 30 December was read:
+  957 contracts and 987 building permits, 96 page entries, 93 held. 318 rows are
+  not entered because the page already has the same filing from the *Daily
+  Pacific Builder*, the *Call* or *Building and Industrial News*, which all
+  printed the Recorder's 1911 contracts. The automatic column cutter missed
+  sections headed in the singular ("Building Contract"): check the OCR's
+  headings against the tiles (12 pages were recut by hand). Two scans cut the
+  left edge of a column (images 1072 and 1146); doubtful readings carry a `?`.
+  Tools: `prep-1911.py`, `publish-1911.py`, `hand-1911.py`, `BRIEF-1911.md`
+  (the readers' brief).
+- **January to June 1911 (2026-12-05):** images 1-619 of the same item, batch
+  `edwards-1911a`, same source ids. 1,009 contracts and 1,124 permits read, 83
+  page entries, 78 held; 500 rows already on their pages from the *Daily Pacific
+  Builder* and the *Call*. Tools: `prep-1911a.py`, `publish-1911a.py`,
+  `hand-1911a.py` (adds a REPL dict of spelling fixes applied to the text).
+- **1911 Acceptances (2026-12-05):** the owners' notices that a contractor's
+  work was accepted as completed, every issue of 1911 (288 issue pages):
+  1,789 notices read, batch `edwards-1911-acceptances`, cited as
+  `edwards-abstract-1911-n<page image>`. A completion is entered only where the
+  page already carries the same contractor's 1909-11 contract for its building
+  (198 entries); the rest are kept unresolved with the reason (no contractor
+  printed, no page, no matching contract). Tools: `acc-1911.py prep|publish`,
+  `BRIEF-ACC-1911.md`. Acceptances of the other volumes are unread.
+- **1912 volume (2026-12-05):** item
+  `mccords-edwards-abstract-from-records_1913-01-02_no-6226-no-6527` (the 1912
+  issues; the volumes for 1913-1930 follow as one or two items a year), batch
+  `edwards-1912`, source ids `edwards-abstract-1912-n<page image>`. Every issue
+  of 1912 read from the page images: 2,088 contracts and 2,544 permits, 140 page
+  entries, 198 held; pages that already carry an entry from the *Daily Pacific
+  Builder*, the *Call*, *Building and Industrial News* or the 1911 volume are
+  skipped. Tools: `prep-1912.py`, `publish-1912.py`, `hand-1912.py`.
+- **1913 volume (2026-12-05):** item
+  `mccords-edwards-abstract-from-records_1914-01-02_no-6528-no-6828` (the 1913
+  issues), batch `edwards-1913`, source ids `edwards-abstract-1913-n<page
+  image>`. Every issue read from the page images: 1,705 contracts and 2,665
+  permits, 151 page entries, 155 held, about 700 already on their pages. From
+  1913 the permits section prints permits of $500 and over. Tools:
+  `prep-1913.py`, `publish-1913.py`, `hand-1913.py`.
+- **Verified:** 2026-12-05 (1905, 1904, 1900, 1909, 1911, 1912 and 1913 volumes: 22,248 read → 1,333 published, 1,514 held; plus 198 completions).

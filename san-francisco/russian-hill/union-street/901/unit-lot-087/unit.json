@@ -1,0 +1,30 @@
+{
+  "address": "901 Union Street, San Francisco, CA 94133",
+  "path": "/san-francisco/russian-hill/union-street/901/unit-lot-087/",
+  "apn": "0120087",
+  "block": "0120",
+  "lot": "087",
+  "parcel": {
+    "building_area_sqft": 1584
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1216545,
+    "assessed_improvement_value": 827960
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0120087&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0120&street_number=901",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

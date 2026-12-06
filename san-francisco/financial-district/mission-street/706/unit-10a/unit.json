@@ -1,0 +1,46 @@
+{
+  "address": "706 Mission Street, San Francisco, CA 94103",
+  "path": "/san-francisco/financial-district/mission-street/706/unit-10a/",
+  "unit": "10A",
+  "apn": "3706336",
+  "block": "3706",
+  "lot": "336",
+  "parcel": {
+    "building_area_sqft": 3146,
+    "rooms": 6,
+    "bedrooms": 3,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 326991,
+    "assessed_improvement_value": 5207736
+  },
+  "permits": [
+    {
+      "number": "202109027713",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2021-09-02",
+      "status_date": "2021-09-08",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "admin permit to correct number of dwelling units as approved in site permit 201312204747s drawing go.o3.02 and ach and mep addendum 5. correct number of units is 146.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3706336&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3706&unit=10A",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

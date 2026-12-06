@@ -11,6 +11,7 @@ The blocks between Market and Folsom around First, Second and Fremont Streets �
 - [Bryant Street](bryant-street/) — 28 buildings, built 1906–2015.
 - [Drumm Street](drumm-street/) — 1 building, built 1923.
 - [Ellis Street](ellis-street/) — 1 building, built 1910; 1 in the Kearny-Market-Mason-Sutter Conservation District.
+- [Essex Street](essex-street/) — 1 building, built 2013.
 - [Federal Street](federal-street/) — 2 buildings, built 1912–1923; 2 in the South End Historic District.
 - [Folsom Street](folsom-street/) — 1 building.
 - [Fremont Street](fremont-street/) — 3 buildings, built 1928–2018.

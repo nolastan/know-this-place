@@ -1,0 +1,47 @@
+{
+  "address": "401 Harrison Street, San Francisco, CA 94105",
+  "path": "/san-francisco/east-cut/harrison-street/401/unit-30e/",
+  "unit": "30E",
+  "apn": "3765609",
+  "block": "3765",
+  "lot": "609",
+  "parcel": {
+    "building_area_sqft": 1241,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1342636,
+    "assessed_improvement_value": 1342636,
+    "last_sale_date": "2017-09-29"
+  },
+  "permits": [
+    {
+      "number": "201712146518",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-12-14",
+      "status_date": "2017-12-20",
+      "estimated_cost": 3000,
+      "revised_cost": 3000,
+      "description": "one unit: convert closet - add wine cooler with electrical outlet and lights. no wall moving. maher na",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3765609&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3765&unit=30E",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

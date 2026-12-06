@@ -1,0 +1,56 @@
+{
+  "address": "1490 Ocean Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/ingleside-terraces/ocean-avenue/1490/unit-1/",
+  "unit": "1",
+  "apn": "3197021",
+  "block": "3197",
+  "lot": "021",
+  "parcel": {
+    "building_area_sqft": 897,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 567772,
+    "assessed_improvement_value": 723940,
+    "last_sale_date": "2017-10-27"
+  },
+  "permits": [
+    {
+      "number": "202309186755",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-09-18",
+      "status_date": "2025-01-30",
+      "estimated_cost": 950000,
+      "revised_cost": 950000,
+      "description": "stucco repairs, waterproof repairs at privacy decks, elevated walkway and guardrail, window and door repairs, roof tune-up, gutter and downspout repairs, elevator enclosure exterior repairs.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202202248661",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2022-02-24",
+      "status_date": "2022-02-28",
+      "estimated_cost": 5500,
+      "revised_cost": 5500,
+      "description": "to comply with nov 202185594: temporary stabilization of wall tiles -engineer plans & calcs to address nov.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3197021&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3197&unit=1",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

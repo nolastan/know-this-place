@@ -1,0 +1,32 @@
+{
+  "address": "821 Taraval Street, San Francisco, CA 94116",
+  "path": "/san-francisco/west-of-twin-peaks/taraval-street/821/unit-d/",
+  "unit": "D",
+  "apn": "2407044",
+  "block": "2407",
+  "lot": "044",
+  "parcel": {
+    "building_area_sqft": 1413
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 554530,
+    "assessed_improvement_value": 369684,
+    "last_sale_date": "2014-09-10"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2407044&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2407&unit=D",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

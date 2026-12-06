@@ -1,0 +1,146 @@
+{
+  "address": "956 Pierce Street, San Francisco, CA 94115",
+  "path": "/san-francisco/pacific-heights/pierce-street/956/",
+  "apn": "0775019A",
+  "block": "0775",
+  "lot": "019A",
+  "eas_baseid": "288277",
+  "coordinates": {
+    "lat": 37.778907,
+    "lng": -122.435041
+  },
+  "parcel": {
+    "year_built": 1927,
+    "units": 11,
+    "stories": 3,
+    "rooms": 30,
+    "bathrooms": 11,
+    "lot_area_sqft": 3406.8,
+    "building_area_sqft": 7575,
+    "lot_depth_ft": 85,
+    "use": "Multi-Family Residential",
+    "property_class": "Apartment 5 to 14 Units",
+    "construction_type_code": "D",
+    "zoning": "RH-3",
+    "supervisor_district": 5,
+    "assessor_neighborhood": "Alamo Square",
+    "analysis_neighborhood": "Western Addition",
+    "property_location_raw": "0000 0956 PIERCE              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 103938,
+    "assessed_improvement_value": 208492
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A*",
+    "ceqa_status_label": "Historic resource",
+    "reason": "Article 10 Historic District, California Register Historic District",
+    "yearbuilt": "1927",
+    "in_article_10_11_historic_district": true,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Alamo Square Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "Article 10 historic district",
+    "local_landmark_protection": true,
+    "period_of_significance": "1890–1915",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "201501054935",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2015-01-05",
+      "status_date": "2016-05-05",
+      "estimated_cost": 10000,
+      "revised_cost": 25000,
+      "description": "soft story retrofit per sfbc chapter 34b, 2012 iebc appendix a-4. maher ordinance is not required.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200002242678",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2000-02-24",
+      "status_date": "2001-04-27",
+      "revised_cost": 2000,
+      "description": "repair back stairs and deck dry rot, pressure treated wood",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9703225",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1997-02-24",
+      "status_date": "1997-03-27",
+      "estimated_cost": 17750,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=PIERCE&street_type=ST&address_number=956",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0775019A&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0775&lot=019A",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0775019A",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.43504060713839%2037.77890741131729)%27)",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sfra-property-summaries-1966-12-19",
+      "name": "San Francisco Redevelopment Agency, Western Addition A-2 Market Data Study, Volume IV: 4 plus Units (SFH 371-5023), PDF pages 322-323",
+      "label": "Redevelopment Agency Records (SFH 371), San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/SFH371-5023/page/n321/mode/1up",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-film-locations",
+      "name": "San Francisco Film Commission, Film Locations in San Francisco (DataSF dataset yitu-d5am)",
+      "label": "Film Locations in San Francisco, DataSF",
+      "query": "https://data.sfgov.org/resource/yitu-d5am.json",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1966-12-19",
+      "kind": "sale",
+      "description": "Sold for $35,402, deed recorded December 19, 1966. The Redevelopment Agency's appraisers, filing it in their Western Addition market data, described a three-story wood-frame dwelling with 30 rooms, built 1927, 7,575 sq ft.",
+      "source": "sfra-property-summaries-1966-12-19"
+    },
+    {
+      "date": "2019",
+      "kind": "event",
+      "description": "Scenes for “The Phone/Jexi”, released in 2019, were filmed here.",
+      "source": "sf-film-locations"
+    }
+  ]
+}

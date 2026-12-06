@@ -1,0 +1,53 @@
+{
+  "address": "401 Harrison Street, San Francisco, CA 94105",
+  "path": "/san-francisco/east-cut/harrison-street/401/unit-47b/",
+  "unit": "47B",
+  "apn": "3765705",
+  "block": "3765",
+  "lot": "705",
+  "parcel": {
+    "building_area_sqft": 3214,
+    "rooms": 4,
+    "bedrooms": 3,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 4352190,
+    "assessed_improvement_value": 4352190,
+    "last_sale_date": "2016-12-02"
+  },
+  "permits": [
+    {
+      "number": "201710181535",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2017-10-18",
+      "status_date": "2017-10-18",
+      "estimated_cost": 8500,
+      "revised_cost": 8600,
+      "description": "#47b- revision to pa#201706149341, frame new ceiling at living & dining room areas, lower by 6.5 inches. sprinkler work under seperate permit. n/a ordinance #155-13",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 3,
+    "range": "2017–2018",
+    "shown_on_page": 1,
+    "note": "2 nominal $1 street-space or sidewalk permits are omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3765705&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3765&unit=47B",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

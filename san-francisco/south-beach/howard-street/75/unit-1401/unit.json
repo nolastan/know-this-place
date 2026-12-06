@@ -1,0 +1,47 @@
+{
+  "address": "1 Steuart Lane, San Francisco, CA 94105",
+  "path": "/san-francisco/south-beach/howard-street/75/unit-1401/",
+  "unit": "1401",
+  "apn": "3741128",
+  "block": "3741",
+  "lot": "128",
+  "parcel": {
+    "building_area_sqft": 2556,
+    "rooms": 7,
+    "bedrooms": 3,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 4260000,
+    "assessed_improvement_value": 2840000,
+    "last_sale_date": "2024-10-16"
+  },
+  "permits": [
+    {
+      "number": "202603248201",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2026-03-24",
+      "status_date": "2026-03-25",
+      "estimated_cost": 1,
+      "revised_cost": 12000,
+      "description": "one unit: - revision to bpa: 202508183260. remove 2 (e) walls in bedroom, 3 closets, build 2 new walls for longer closet, reframe walls in living room for mechanical art lift. new millwork for closet interiors.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3741128&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3741&unit=1401",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

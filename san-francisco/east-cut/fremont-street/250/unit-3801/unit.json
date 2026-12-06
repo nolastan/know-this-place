@@ -1,0 +1,58 @@
+{
+  "address": "488 Folsom Street, San Francisco, CA 94105",
+  "path": "/san-francisco/east-cut/fremont-street/250/unit-3801/",
+  "unit": "3801",
+  "apn": "3737085",
+  "block": "3737",
+  "lot": "085",
+  "parcel": {
+    "building_area_sqft": 2195,
+    "rooms": 9,
+    "bedrooms": 3,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 2515385,
+    "assessed_improvement_value": 2515385,
+    "last_sale_date": "2019-08-15"
+  },
+  "permits": [
+    {
+      "number": "202002073808",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-02-07",
+      "status_date": "2020-08-10",
+      "estimated_cost": 2000,
+      "revised_cost": 2000,
+      "description": "relocate 6 horizontal sidewall spriniklers to new lowered celing in (e) bedrooms & (e) living room as part of t.i. in area of work. ref pa. 201912109125. maher n/a.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201912109125",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-12-10",
+      "status_date": "2020-10-21",
+      "estimated_cost": 75000,
+      "revised_cost": 75000,
+      "description": "one unit: remodel master bath in-kind. drop ceilings in bedrooms & living room to add lighting, min. 8'-0\" ceiling height",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3737085&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3737&unit=3801",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

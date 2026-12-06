@@ -1,0 +1,146 @@
+{
+  "address": "346 15th Avenue, San Francisco, CA 94118",
+  "path": "/san-francisco/outer-richmond/15th-avenue/346/",
+  "apn": "1446039",
+  "block": "1446",
+  "lot": "039",
+  "eas_baseid": "304151",
+  "coordinates": {
+    "lat": 37.781619,
+    "lng": -122.473707
+  },
+  "parcel": {
+    "year_built": 1912,
+    "units": 1,
+    "stories": 2,
+    "rooms": 6,
+    "bathrooms": 2,
+    "lot_area_sqft": 3184,
+    "building_area_sqft": 1816,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Central Richmond",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0000 0346 15TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 614776,
+    "assessed_improvement_value": 409848,
+    "last_sale_date": "2001-01-22"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1912",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201604134705",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2016-04-13",
+      "status_date": "2016-12-21",
+      "estimated_cost": 12000,
+      "revised_cost": 12000,
+      "description": "underpinning work related to pa 2014 1230 4716",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200401224647",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2004-01-22",
+      "status_date": "2004-04-07",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "renew app #200204032956s for final inspection",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200401204336",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2004-01-20",
+      "status_date": "2004-11-08",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "as built drawings as per plan/revision to app# 200204032956",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200305285595",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "2003-05-28",
+      "status_date": "2004-07-22",
+      "estimated_cost": 14118,
+      "revised_cost": 14118,
+      "description": "provide & install new fire sprinklers system nfpa 13, bldg. under appl#200204032956",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200204032956",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "2002-04-03",
+      "status_date": "2004-07-26",
+      "estimated_cost": 134550,
+      "revised_cost": 200000,
+      "description": "remodel (e) single fam resdence to provide for 2 unit bldg structural upgrades & new sprinkler sym",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=15TH&street_type=AVE&address_number=346",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1446039&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1446&lot=039",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1446039",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "daily-pacific-builder-1912-11-27-n504",
+      "name": "Daily Pacific Builder, 27 November 1912",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbui71912fwdo/page/n504/mode/1up",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1912-11-26",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a two-storey frame residence with a basement, at $3,100. O. E. Evans was named as architect and Jas. Welsh as contractor.",
+      "source": "daily-pacific-builder-1912-11-27-n504"
+    }
+  ],
+  "building": {
+    "architect": "O. E. Evans",
+    "builder": "Jas. Welsh"
+  }
+}

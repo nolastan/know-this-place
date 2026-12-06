@@ -306,6 +306,20 @@
       "supports": "Current occupant",
       "query": "https://withbites.com/merchants",
       "retrieved": "2026-09-11"
+    },
+    {
+      "id": "sf-permit-architects-201012166843",
+      "name": "Department of Building Inspection, building permit 201012166843 (DataSF dataset cw8k-gwb7, Building Permits with Contractor, Subcontractor, Architect, Designer, or Engineer)",
+      "label": "Building permit 201012166843, DBI",
+      "query": "https://dbiweb02.sfgov.org/dbipts/default.aspx?page=Permit&PermitNumber=201012166843",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-tall-building-inventory",
+      "name": "San Francisco Department of Building Inspection and ORCEM, Tall Building Inventory, as of October 1, 2018 (DataSF dataset 5kya-mfst)",
+      "label": "Tall Building Inventory, DataSF",
+      "query": "https://data.sfgov.org/resource/5kya-mfst.json?mapblocklot=3702308",
+      "retrieved": "2026-12-05"
     }
   ],
   "occupants": [
@@ -323,5 +337,19 @@
   ],
   "unknowns": [
     "The city's address registry files 1190 and 1198 Mission Street under parcel 3702308, which the city has retired; its successors are this parcel and condominium map 3702392, whose 420 parcels are not yet on the assessor roll."
+  ],
+  "historical_record": [
+    {
+      "date": "2013",
+      "kind": "structure",
+      "description": "The 22-story building, 215 feet tall with one story below grade, was completed in 2013. Its structure is reinforced-concrete shear walls on a concrete mat over piles, clad in concrete and glass.",
+      "source": "sf-tall-building-inventory"
+    },
+    {
+      "date": "2013-10",
+      "kind": "construction",
+      "description": "A new 22-story apartment building was built here from 2011 to October 2013, designed by Arquitectonica, with Swinerton Builders as general contractor.",
+      "source": "sf-permit-architects-201012166843"
+    }
   ]
 }

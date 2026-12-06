@@ -1,0 +1,47 @@
+{
+  "address": "83 Brady Street, San Francisco, CA 94103",
+  "path": "/san-francisco/mission/brady-street/83/unit-5/",
+  "unit": "5",
+  "apn": "3505045",
+  "block": "3505",
+  "lot": "045",
+  "parcel": {
+    "building_area_sqft": 1278,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 564600,
+    "assessed_improvement_value": 376400,
+    "last_sale_date": "2018-06-05"
+  },
+  "permits": [
+    {
+      "number": "202412187057",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-12-18",
+      "status_date": "2025-04-02",
+      "estimated_cost": 20000,
+      "revised_cost": 28196,
+      "description": "one unit: one complete bathroom remodel like for like, no walls or layout changes, shower pan",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3505045&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3505&unit=5",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

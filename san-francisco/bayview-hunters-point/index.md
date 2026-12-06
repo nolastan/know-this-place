@@ -14,6 +14,7 @@ San Francisco's south-eastern quarter, settled from the 1860s as the industrial 
 - [Boutwell Street](boutwell-street/) — 1 building, built 1924.
 - [Bridgeview Drive](bridgeview-drive/) — 1 building, built 1942.
 - [Brussels Street](brussels-street/) — 1 building, built 1900.
+- [Burke Avenue](burke-avenue/) — 1 building, built 1969.
 - [Carr Street](carr-street/) — 1 building, built 1916.
 - [Carroll Avenue](carroll-avenue/) — 1 building, built 2016.
 - [Cashmere Street](cashmere-street/) — 1 building.
@@ -32,9 +33,11 @@ San Francisco's south-eastern quarter, settled from the 1860s as the industrial 
 - [Fairfax Avenue](fairfax-avenue/) — 1 building, built 1900.
 - [Fitzgerald Avenue](fitzgerald-avenue/) — 1 building, built 1962.
 - [Friedell Street](friedell-street/) — 1 building.
+- [Galvez Avenue](galvez-avenue/) — 1 building.
 - [Gilman Avenue](gilman-avenue/) — 1 building, built 1925.
 - [Goettingen Street](goettingen-street/) — 1 building, built 1907.
 - [Griffith Street](griffith-street/) — 1 building, built 1930; 1 in the India Basin Scow Schooner Boatyard Vernacular Cultural Landscape.
+- [Harbor Road](harbor-road/) — 1 building.
 - [Harkness Avenue](harkness-avenue/) — 1 building, built 2006.
 - [Hawes Street](hawes-street/) — 2 buildings, built 1942–1972.
 - [Holladay Avenue](holladay-avenue/) — 4 buildings, built 1981.
@@ -87,6 +90,7 @@ San Francisco's south-eastern quarter, settled from the 1860s as the industrial 
 - [Thomas Avenue](thomas-avenue/) — 2 buildings, built 1900–1907.
 - [Thornton Avenue](thornton-avenue/) — 1 building, built 1910.
 - [Toland Street](toland-street/) — 1 building, built 1942.
+- [Tompkins Avenue](tompkins-avenue/) — 1 building, built 1950.
 - [Topeka Avenue](topeka-avenue/) — 1 building, built 1946.
 - [Underwood Avenue](underwood-avenue/) — 5 buildings, built 1900–1939.
 - [Van Dyke Avenue](van-dyke-avenue/) — 1 building, built 1996.

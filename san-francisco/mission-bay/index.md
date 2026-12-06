@@ -21,6 +21,7 @@ Northeast Mission Historic Resource Survey, adopted in 2011.
 - [Arkansas Street](arkansas-street/) — 2 buildings, built 1922–2018.
 - [Berry Street](berry-street/) — 2 buildings, built 1974.
 - [Carolina Street](carolina-street/) — 1 building, built 1984.
+- [Channel Street](channel-street/) — 1 building.
 - [Connecticut Street](connecticut-street/) — 2 buildings, built 1919–1922.
 - [De Haro Street](de-haro-street/) — 3 buildings, built 1946–1984.
 - [Division Street](division-street/) — 1 building, built 1950.

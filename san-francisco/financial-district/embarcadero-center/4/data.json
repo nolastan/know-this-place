@@ -356,6 +356,34 @@
       "supports": "Current occupant",
       "query": "https://ritual.co/order",
       "retrieved": "2026-09-11"
+    },
+    {
+      "id": "sf-tall-building-inventory",
+      "name": "San Francisco Department of Building Inspection and ORCEM, Tall Building Inventory, as of October 1, 2018 (DataSF dataset 5kya-mfst)",
+      "label": "Tall Building Inventory, DataSF",
+      "query": "https://data.sfgov.org/resource/5kya-mfst.json?mapblocklot=0233044",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "edwards-abstract-1911-n1159",
+      "name": "McCord's Edwards Abstract from Records, July-December 1911 volume, building contracts (San Francisco Public Library scan, page image n1159)",
+      "title": "Building contracts, page image n1159",
+      "query": "https://archive.org/details/mccords-edwards-abstract-from-records_1911-12-30_no-5925-no-6225/page/n1159/mode/1up",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "edwards-abstract-1911-n1191",
+      "name": "McCord's Edwards Abstract from Records, July-December 1911 volume, building contracts (San Francisco Public Library scan, page image n1191)",
+      "title": "Building contracts, page image n1191",
+      "query": "https://archive.org/details/mccords-edwards-abstract-from-records_1911-12-30_no-5925-no-6225/page/n1191/mode/1up",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "edwards-abstract-1913-n853",
+      "name": "McCord's Edwards Abstract from Records, 1913 volume, building contracts (San Francisco Public Library scan, page image n853)",
+      "title": "Building contracts, page image n853",
+      "query": "https://archive.org/details/mccords-edwards-abstract-from-records_1914-01-02_no-6528-no-6828/page/n853/mode/1up",
+      "retrieved": "2026-12-05"
     }
   ],
   "occupants": [
@@ -389,5 +417,28 @@
   ],
   "unknowns": [
     "The city's address registry holds no record of 4 Embarcadero Center; the assessor's roll files this parcel as 4 The Embarcadero."
+  ],
+  "historical_record": [
+    {
+      "date": "1979",
+      "kind": "structure",
+      "description": "The 44-story building, 565 feet tall with two stories below grade, was completed in 1979. Its structure is a steel moment frame on piles, clad in concrete.",
+      "source": "sf-tall-building-inventory"
+    },
+    {
+      "date": "1911-12-27",
+      "kind": "site history",
+      "description": "An earlier building on part of this site: Wygant & Collins contracted to put up a two-storey and basement brick stable building with concrete floor, at $16,540. The architects were O'Brien Brothers. Further contracts: American Construction Company for general conditions, pumping, pile-driving and cutting, at $1,595.",
+      "source": [
+        "edwards-abstract-1911-n1159",
+        "edwards-abstract-1911-n1191"
+      ]
+    },
+    {
+      "date": "1913-09-13",
+      "kind": "site history",
+      "description": "An earlier building on part of this site: E. F. Burke contracted for excavating, pile foundation, steel and other work on a three-storey and basement steel frame class C building, for the Maritime Hall Association, at $57,750. The architects were Charles Paff & Company.",
+      "source": "edwards-abstract-1913-n853"
+    }
   ]
 }

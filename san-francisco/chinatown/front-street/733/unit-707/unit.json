@@ -1,0 +1,47 @@
+{
+  "address": "733 Front Street, San Francisco, CA 94111",
+  "path": "/san-francisco/chinatown/front-street/733/unit-707/",
+  "unit": "707",
+  "apn": "0166079",
+  "block": "0166",
+  "lot": "079",
+  "parcel": {
+    "building_area_sqft": 1378,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1512221,
+    "assessed_improvement_value": 1008147,
+    "last_sale_date": "2022-06-23"
+  },
+  "permits": [
+    {
+      "number": "202303103490",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-03-10",
+      "status_date": "2025-07-30",
+      "estimated_cost": 70000,
+      "revised_cost": 70000,
+      "description": "one unit - demo of (e) flooring and kitchen cabinets. install new cabinets, new appliances and redo plumbing. install new flooring and baseboard. approx 1400 sf. the unit will remain same sf. existing floor plan to stay the same",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0166079&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0166&unit=707",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "address": "2020 Ellis Street, San Francisco, CA 94115",
+  "path": "/san-francisco/western-addition/ellis-street/2020/",
+  "block": "1101",
+  "eas_baseid": "475538",
+  "coordinates": {
+    "lat": 37.781692,
+    "lng": -122.439639
+  },
+  "parcel": {
+    "year_built": 2012,
+    "use": "Single Family Residential",
+    "property_class": "Condominium",
+    "construction_type_code": "NA",
+    "supervisor_district": 5,
+    "assessor_neighborhood": "Anza Vista",
+    "analysis_neighborhood": "Western Addition",
+    "units": 12
+  },
+  "condominium": {
+    "lots": [
+      "051",
+      "052",
+      "053",
+      "054",
+      "055",
+      "056",
+      "057",
+      "058",
+      "059",
+      "060",
+      "061",
+      "062"
+    ],
+    "method": "Proposed from the 2025 roll for block 1101: every condominium parcel the roll files under 2020 ELLIS ST, and the unbroken run of lots beside parcel 1101051 on the same street with the same year built (2012). 12 lots, 051–062."
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Not 45 years or older",
+    "yearbuilt": "2012",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201202033484",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2012-02-03",
+      "status_date": "2012-10-11",
+      "estimated_cost": 6800,
+      "revised_cost": 6800,
+      "description": "install fire alarm system to new apartment building 24 horns, 14 strobe/horn, 9 smoke/heat detectors, 1 bell.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201112291465",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2011-12-29",
+      "status_date": "2012-10-10",
+      "estimated_cost": 28000,
+      "revised_cost": 28000,
+      "description": "install fire sprinkler system to new building. 162 new heads. (building app 200807247569)",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200807247569",
+      "type": "new construction wood frame",
+      "status": "complete",
+      "filed": "2008-07-24",
+      "status_date": "2012-10-10",
+      "estimated_cost": 2900000,
+      "revised_cost": 2900000,
+      "description": "to erect 4 stories, 12 residential condominiums.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 4,
+    "range": "2008–2012",
+    "shown_on_page": 3,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=ELLIS&street_type=ST&address_number=2020",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll, every parcel on block 1101)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?block=1101&closed_roll_year=2025",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1101",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1101051",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-permit-architects-200807247569",
+      "name": "Department of Building Inspection, building permit 200807247569 (DataSF dataset cw8k-gwb7, Building Permits with Contractor, Subcontractor, Architect, Designer, or Engineer)",
+      "label": "Building permit 200807247569, DBI",
+      "query": "https://dbiweb02.sfgov.org/dbipts/default.aspx?page=Permit&PermitNumber=200807247569",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-supervisors-journal-2011-11-01",
+      "name": "San Francisco Board of Supervisors",
+      "label": "Board of Supervisors Journal of Proceedings, San Francisco Public Library (Internet Archive)",
+      "query": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=24915&GUID=859AD536-C00A-45FC-94F8-AB5B39451196",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2011-11-01",
+      "kind": "planning decision",
+      "description": "The Board of Supervisors approved the final map making the property a 12-unit residential condominium project (Final Map 6374, Motion No. M11-160).",
+      "source": "sf-supervisors-journal-2011-11-01"
+    },
+    {
+      "date": "2012-10",
+      "kind": "construction",
+      "description": "A new 4-story apartment building was built here from 2008 to October 2012, designed by Natoma Architect.",
+      "source": "sf-permit-architects-200807247569"
+    }
+  ]
+}

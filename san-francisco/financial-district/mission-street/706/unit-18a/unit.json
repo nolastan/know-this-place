@@ -1,0 +1,80 @@
+{
+  "address": "706 Mission Street, San Francisco, CA 94103",
+  "path": "/san-francisco/financial-district/mission-street/706/unit-18a/",
+  "unit": "18A",
+  "apn": "3706369",
+  "block": "3706",
+  "lot": "369",
+  "parcel": {
+    "building_area_sqft": 3205,
+    "rooms": 6,
+    "bedrooms": 3,
+    "bathrooms": 3
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 3979530,
+    "assessed_improvement_value": 3979530,
+    "last_sale_date": "2021-07-12"
+  },
+  "permits": [
+    {
+      "number": "202407237075",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-07-23",
+      "status_date": "2024-12-06",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "revision to pa# 2023-0823-5060 provide drawings that show new partition walls",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202401164028",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2024-01-16",
+      "status_date": "2024-01-16",
+      "estimated_cost": 5000,
+      "revised_cost": 21291,
+      "description": "relocation of (20) sprinkler heads.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202308235060",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2023-08-23",
+      "status_date": "2024-12-06",
+      "estimated_cost": 250000,
+      "revised_cost": 250000,
+      "description": "remodel to update finishes in (2) bathrooms, (1) powder room, plumbing, miscellaneous electrical work, contractor shall maintain all existing adaptabl features. new work shall comply with the 2022 cbc requirements of chapter 11a. all fire ratings and separations shall be maintained.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202205033481",
+      "type": "otc alterations permit",
+      "status": "withdrawn",
+      "filed": "2022-05-03",
+      "status_date": "2022-06-21",
+      "estimated_cost": 400000,
+      "revised_cost": 400000,
+      "description": "throughout to include new lighting & controls, new finishes throughout adjust hvac dust location to accomodate revised layout remodel kitchen.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3706369&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3706&unit=18A",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "address": "2020 Ellis Street, San Francisco, CA 94115",
+  "path": "/san-francisco/western-addition/ellis-street/2020/unit-404/",
+  "unit": "404",
+  "apn": "1101062",
+  "block": "1101",
+  "lot": "062",
+  "parcel": {
+    "building_area_sqft": 634,
+    "rooms": 3,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 362648,
+    "assessed_improvement_value": 362648,
+    "last_sale_date": "2013-03-29"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1101062&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1101&unit=404",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}
