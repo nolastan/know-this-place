@@ -457,6 +457,21 @@ def check_rules(rel: Path, data: dict) -> None:
                           f"never says where the fact came from; the Sources "
                           f"footer is the attribution. State the fact instead.")
 
+        # A fact placed on a parcel that has no page is *held*, and held means
+        # unresolved with extra.placed_apn: `--held` looks for nothing else.
+        # 97 Planning Commission decisions of 2023-26 were left resolved and
+        # pending instead, so they sat in --stats' open column looking like
+        # unpublished work and were invisible to the seeder meant to take them
+        # up (one parcel got a page in the meantime and nobody noticed).
+        if pub_status == "pending" and status == "resolved":
+            why = missing_page(res)
+            if why:
+                err(str(rel), f"{fid}: resolved and pending, {why}. If the fact "
+                              f"does not earn a page on its own it is held: set "
+                              f"resolution.status to 'unresolved' and keep the "
+                              f"parcel in extra.placed_apn (research/AGENTS.md, "
+                              f"Facts held for a page)")
+
         if pub_status == "published":
             any_published = True
             if status != "resolved":
