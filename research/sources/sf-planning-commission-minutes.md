@@ -570,6 +570,13 @@
   description. Recorded actions are cut of commissioners'
   names; a business named for a person (a dentist's practice) is described
   by its use instead.
+- **Verified:** **2026-12-06** (books closed on the 2023 – 2026 batch: its 97
+  held decisions had been left `resolved` and `pending`, so `--held` could not
+  see them. 96 are now in the held form, `unresolved` with
+  `extra.placed_apn`; the 97th, 249 Texas Street's 13 June 2024 approval, was
+  published on the page parcel 4001017A had since got at 247 Texas. Four
+  2006 – 2014 decisions held for want of a page were taken up where the
+  parcel now has one (1515 Third, 723 Taraval, 545 Irving, 2200B Market).)
 - **Verified:** **2026-12-05** (November 2023 – November 2026: SF Planning
   posts no minutes page for these years, but each meeting's draft minutes
   ride in a later hearing's packet, at

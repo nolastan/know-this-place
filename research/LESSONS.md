@@ -3769,3 +3769,15 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   third of those on one parcel. One in five of the placed rows was already
   on the page from a trade paper: read the page before publishing.
   (2026-12-04, loc-newspapers)
+- **A held fact is `unresolved` with `extra.placed_apn`, never `resolved` and
+  `pending`.** The 2023–26 Planning Commission batch left 97 decisions on
+  parcels with no page as resolved and pending. They filled `--stats`' open
+  column as if they were unpublished work, and `--held` — which reads only
+  unresolved entries — could not see them, so a parcel that got a page from
+  another source did not get its Commission decision. `check.py` now fails a
+  resolved, pending finding whose page does not exist. *A run's last step
+  for anything placed but not published is the held form, with the reason in
+  `resolution.note`.* The same take-up found 7 of 24 overdue held facts from
+  other sources were repeats of entries already on the page (the trade paper
+  had the same contract): read the page before publishing a held fact, not
+  only the source. (2026-12-06)

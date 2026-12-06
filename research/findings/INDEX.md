@@ -266,25 +266,25 @@ sit in — the three it touched most, and how many in all.
 | `loc-newspapers/sn85066387-1902-building-contracts.json` | 107 | 186 KB | 1902 | 8 | 8 | `pacific-heights`, `hayes-valley`, `mission` +2 |
 | `loc-newspapers/sn85066387-1903-building-contracts.json` | 47 | 85 KB | 1903 | 7 | 5 | `pacific-heights`, `nob-hill`, `western-addition` +3 |
 | `loc-newspapers/sn85066387-1904-building-contracts.json` | 159 | 272 KB | 1904 | 12 | 12 | `mission`, `inner-richmond`, `castro` +1 |
-| `loc-newspapers/sn85066387-1905-building-contracts.json` | 227 | 393 KB | 1905 | 30 | 28 | `mission`, `castro`, `pacific-heights` +9 |
+| `loc-newspapers/sn85066387-1905-building-contracts.json` | 227 | 393 KB | 1905 | 31 | 28 | `mission`, `castro`, `pacific-heights` +9 |
 | `loc-newspapers/sn85066387-1906-03-25-real-estate.json` | 26 | 47 KB | 1906 | 4 | 4 | `tenderloin`, `hayes-valley`, `mission` |
 | `loc-newspapers/sn85066387-1906-building-contracts.json` | 1,259 | 2.5 MB | 1906 | 263 | 217 | `mission`, `financial-district`, `south-of-market` +17 |
 | `loc-newspapers/sn85066387-1907-1908-real-estate.json` | 12 | 24 KB | 1907–1908 | 5 | 5 | `south-of-market`, `tenderloin`, `nob-hill` +2 |
-| `loc-newspapers/sn85066387-1907-building-contracts.json` | 1,957 | 3.8 MB | 1907 | 428 | 347 | `mission`, `financial-district`, `tenderloin` +21 |
+| `loc-newspapers/sn85066387-1907-building-contracts.json` | 1,957 | 3.8 MB | 1907 | 429 | 348 | `mission`, `financial-district`, `tenderloin` +21 |
 | `loc-newspapers/sn85066387-1908-building-contracts.json` | 2,204 | 4.5 MB | 1908 | 610 | 474 | `mission`, `financial-district`, `nob-hill` +23 |
-| `loc-newspapers/sn85066387-1909-building-contracts.json` | 1,244 | 2.6 MB | 1909 | 333 | 278 | `nob-hill`, `mission`, `south-of-market` +22 |
+| `loc-newspapers/sn85066387-1909-building-contracts.json` | 1,244 | 2.6 MB | 1909 | 334 | 278 | `nob-hill`, `mission`, `south-of-market` +22 |
 | `loc-newspapers/sn85066387-1909-real-estate.json` | 39 | 79 KB | 1909 | 24 | 24 | `financial-district`, `tenderloin`, `south-of-market` +7 |
 | `loc-newspapers/sn85066387-1910-building-contracts.json` | 1,315 | 3.0 MB | 1910 | 317 | 253 | `nob-hill`, `tenderloin`, `mission` +24 |
 | `loc-newspapers/sn85066387-1910-h2-real-estate.json` | 450 | 755 KB | 1910 | 132 | 128 | `nob-hill`, `inner-richmond`, `financial-district` +20 |
 | `loc-newspapers/sn85066387-1910-offsets.json` | 120 | 192 KB | 1910 | 17 | 13 | `nob-hill`, `financial-district`, `castro` +6 |
 | `loc-newspapers/sn85066387-1910-permits.json` | 178 | 355 KB | 1910 | 47 | 44 | `nob-hill`, `inner-richmond`, `financial-district` +16 |
 | `loc-newspapers/sn85066387-1910-real-estate.json` | 172 | 305 KB | 1909–1910 | 76 | 73 | `nob-hill`, `mission`, `financial-district` +16 |
-| `loc-newspapers/sn85066387-1911-building-contracts.json` | 1,341 | 2.6 MB | 1911 | 252 | 229 | `tenderloin`, `nob-hill`, `mission` +27 |
+| `loc-newspapers/sn85066387-1911-building-contracts.json` | 1,341 | 2.6 MB | 1911 | 253 | 229 | `tenderloin`, `nob-hill`, `mission` +27 |
 | `loc-newspapers/sn85066387-1911-real-estate.json` | 135 | 221 KB | 1911 | 63 | 54 | `east-cut`, `south-of-market`, `pacific-heights` +20 |
-| `loc-newspapers/sn85066387-1912-building-contracts.json` | 1,302 | 2.6 MB | 1912 | 285 | 237 | `mission`, `nob-hill`, `south-of-market` +26 |
+| `loc-newspapers/sn85066387-1912-building-contracts.json` | 1,302 | 2.7 MB | 1912 | 286 | 237 | `mission`, `nob-hill`, `south-of-market` +26 |
 | `loc-newspapers/sn85066387-1912-real-estate.json` | 126 | 201 KB | 1906–1912 | 71 | 58 | `south-of-market`, `nob-hill`, `financial-district` +19 |
 | `loc-newspapers/sn85066387-1913-building-contracts.json` | 369 | 752 KB | 1913 | 115 | 95 | `nob-hill`, `outer-richmond`, `tenderloin` +22 |
-| `loc-newspapers/sn85066387-1913-jan-jul-building-contracts.json` | 731 | 1.4 MB | 1912–1913 | 208 | 167 | `tenderloin`, `mission`, `south-of-market` +24 |
+| `loc-newspapers/sn85066387-1913-jan-jul-building-contracts.json` | 731 | 1.4 MB | 1912–1913 | 209 | 167 | `tenderloin`, `mission`, `south-of-market` +24 |
 | `loc-newspapers/sn85066387-1913-real-estate.json` | 59 | 101 KB | 1913 | 25 | 21 | `east-cut`, `tenderloin`, `inner-richmond` +11 |
 | `loc-newspapers/sn94052989-1892-building-contracts.json` | 29 | 49 KB | 1890–1895 | 7 | 7 | `tenderloin`, `mission`, `pacific-heights` +2 |
 | `loc-newspapers/sn94052989-1893-building-contracts.json` | 108 | 161 KB | 1891–1894 | 17 | 17 | `western-addition`, `hayes-valley`, `mission` +5 |
@@ -383,7 +383,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-context-statements/biographies-s-u.json` | 152 | 290 KB | 1897–2020 | 120 | 85 | `sunset-parkside`, `pacific-heights`, `mission` +23 |
 | `sf-context-statements/biographies-v-z.json` | 96 | 186 KB | 1875–1982 | 83 | 44 | `pacific-heights`, `nob-hill`, `south-of-market` +24 |
 | `sf-context-statements/carnegie-libraries.json` | 2 | 6 KB | 1890–1908 | 1 | 1 | `mission` |
-| `sf-context-statements/central-waterfront-survey-2001.json` | 50 | 151 KB | 1881–1963 | 40 | 40 | `dogpatch`, `potrero-hill`, `bayview-hunters-point` |
+| `sf-context-statements/central-waterfront-survey-2001.json` | 50 | 153 KB | 1881–1963 | 44 | 44 | `dogpatch`, `potrero-hill`, `bayview-hunters-point` +1 |
 | `sf-context-statements/clubs-social-halls.json` | 53 | 103 KB | 1877–1984 | 45 | 38 | `nob-hill`, `chinatown`, `mission` +19 |
 | `sf-context-statements/counterculture-hcs.json` | 111 | 209 KB | 1959–1981 | 81 | 72 | `haight-ashbury`, `hayes-valley`, `pacific-heights` +14 |
 | `sf-context-statements/early-residential-development.json` | 26 | 57 KB | 1852–1913 | 26 | 18 | `mission`, `noe-valley`, `portola` +8 |
@@ -445,7 +445,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-environmental-review/st-peters-technical-memo-2007.json` | 3 | 5 KB | 1913–1989 | 3 | 3 | `outer-richmond` |
 | `sf-environmental-review/unread-docs.json` | 1,100 | 2.2 MB | 1849–2012 | 579 | 413 | `east-cut`, `financial-district`, `south-of-market` +22 |
 | `sf-film-locations/film-landmarks-2026.json` | 60 | 103 KB | 1974–2024 | 51 | 41 | `north-beach`, `chinatown`, `nob-hill` +13 |
-| `sf-film-locations/film-locations-2026.json` | 858 | 1.4 MB | 1924–2025 | 636 | 433 | `mission`, `nob-hill`, `north-beach` +35 |
+| `sf-film-locations/film-locations-2026.json` | 858 | 1.4 MB | 1924–2025 | 638 | 435 | `mission`, `nob-hill`, `north-beach` +35 |
 | `sf-film-locations/film-places-2026.json` | 107 | 157 KB | 1947–2025 | 107 | 52 | `golden-gate-park`, `castro`, `north-beach` +14 |
 | `sf-housing-authority/annual-reports-1940-1947.json` | 2 | 5 KB | 1943 | 2 | 2 | `mission`, `bayview-hunters-point` |
 | `sf-housing-authority/minutes-1974-2005.json` | 19 | 31 KB | 1976–2005 | 19 | 19 | `mission`, `western-addition`, `chinatown` +4 |
@@ -465,7 +465,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-mohcd-affordable-portfolio/bond-issuances.json` | 50 | 82 KB | 1988–2014 | 44 | 41 | `tenderloin`, `south-of-market`, `hayes-valley` +14 |
 | `sf-municipal-green-buildings/leed-municipal-2026.json` | 57 | 91 KB | 2007–2024 | 51 | 51 | `bayview-hunters-point`, `south-of-market`, `mission` +16 |
 | `sf-municipal-record/boilers-oil-tanks-1910-1926.json` | 53 | 75 KB | 1910–1926 | 53 | 53 | `mission`, `south-of-market`, `east-cut` +11 |
-| `sf-municipal-record/permits-1908-1925.json` | 363 | 512 KB | 1910–1926 | 52 | 52 | `tenderloin`, `mission`, `nob-hill` +17 |
+| `sf-municipal-record/permits-1908-1925.json` | 363 | 512 KB | 1910–1926 | 54 | 54 | `tenderloin`, `nob-hill`, `mission` +17 |
 | `sf-municipal-record/public-buildings-1909-1924.json` | 26 | 40 KB | 1909–1924 | 26 | 26 | `mission`, `russian-hill`, `potrero-hill` +11 |
 | `sf-municipal-record/public-buildings-1929-1937.json` | 10 | 18 KB | 1914–1932 | 10 | 10 | `tenderloin`, `portola`, `marina` +3 |
 | `sf-municipal-record/stables-laundries-1908-1925.json` | 204 | 278 KB | 1908–1925 | 113 | 113 | `mission`, `castro`, `inner-richmond` +19 |
@@ -493,7 +493,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-neighborhood-newspapers/tenderloin-times-1977-1994.json` | 163 | 254 KB | 1906–1993 | 149 | 146 | `tenderloin`, `south-of-market`, `nob-hill` +5 |
 | `sf-news-letter/business-news-1906-1927.json` | 36 | 59 KB | 1906–1927 | 13 | 13 | `financial-district`, `tenderloin`, `south-of-market` +3 |
 | `sf-permit-architects/major-alterations-2001-2026.json` | 49 | 104 KB | 2007–2026 | 43 | 42 | `south-of-market`, `east-cut`, `mission` +16 |
-| `sf-permit-architects/new-buildings-2001-2026.json` | 278 | 597 KB | 2006–2026 | 174 | 145 | `south-of-market`, `mission`, `mission-bay` +27 |
+| `sf-permit-architects/new-buildings-2001-2026.json` | 278 | 599 KB | 2006–2026 | 179 | 148 | `south-of-market`, `mission`, `mission-bay` +27 |
 | `sf-permit-architects/new-wood-buildings-2001-2026.json` | 817 | 1.7 MB | 2005–2026 | 337 | 145 | `bayview-hunters-point`, `lakeshore`, `mission` +37 |
 | `sf-planning-commission-minutes/minutes-1968-1969.json` | 372 | 692 KB | 1968–1969 | 176 | 168 | `chinatown`, `bayview-hunters-point`, `pacific-heights` +26 |
 | `sf-planning-commission-minutes/minutes-1970.json` | 455 | 847 KB | 1854–1970 | 270 | 240 | `mission`, `pacific-heights`, `outer-richmond` +30 |
@@ -524,10 +524,10 @@ sit in — the three it touched most, and how many in all.
 | `sf-planning-commission-minutes/minutes-2003-h2.json` | 263 | 530 KB | 2003 | 242 | 240 | `mission`, `castro`, `outer-richmond` +35 |
 | `sf-planning-commission-minutes/minutes-2004.json` | 557 | 1.1 MB | 2004 | 499 | 488 | `mission`, `south-of-market`, `outer-richmond` +36 |
 | `sf-planning-commission-minutes/minutes-2005.json` | 544 | 1.1 MB | 2005 | 497 | 492 | `mission`, `pacific-heights`, `inner-sunset` +33 |
-| `sf-planning-commission-minutes/minutes-2006-2014.json` | 1,122 | 2.5 MB | 2002–2014 | 747 | 745 | `mission`, `castro`, `south-of-market` +37 |
+| `sf-planning-commission-minutes/minutes-2006-2014.json` | 1,122 | 2.5 MB | 2002–2014 | 751 | 749 | `mission`, `castro`, `south-of-market` +37 |
 | `sf-planning-commission-minutes/minutes-2015-2017.json` | 420 | 891 KB | 2015–2017 | 289 | 288 | `mission`, `south-of-market`, `castro` +36 |
 | `sf-planning-commission-minutes/minutes-2018-2023.json` | 861 | 1.9 MB | 2018–2023 | 561 | 560 | `mission`, `castro`, `marina` +39 |
-| `sf-planning-commission-minutes/minutes-2023-2026.json` | 283 | 605 KB | 2023–2026 | 271 | 172 | `mission`, `castro`, `marina` +33 |
+| `sf-planning-commission-minutes/minutes-2023-2026.json` | 283 | 617 KB | 2023–2026 | 175 | 173 | `mission`, `castro`, `marina` +33 |
 | `sf-puc-reports/muni-buildings-1949-1951.json` | 2 | 4 KB | 1950–1951 | 2 | 2 | `mission`, `outer-mission` |
 | `sf-recreation-park-minutes/annual-report-1889.json` | 2 | 3 KB | 1889 | 2 | 1 | `golden-gate-park` |
 | `sf-recreation-park-minutes/annual-report-1892.json` | 4 | 7 KB | 1892 | 4 | 1 | `golden-gate-park` |
@@ -630,7 +630,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-supervisors-journal/board-measures-1926-1945.json` | 46 | 76 KB | 1926–1945 | 24 | 23 | `tenderloin`, `financial-district`, `south-of-market` +9 |
 | `sf-supervisors-journal/board-minutes-2009-2013.json` | 124 | 277 KB | 2009–2013 | 99 | 95 | `nob-hill`, `south-of-market`, `mission` +26 |
 | `sf-supervisors-journal/board-minutes-2016-2026.json` | 367 | 835 KB | 2016–2026 | 314 | 275 | `mission`, `south-of-market`, `tenderloin` +34 |
-| `sf-supervisors-journal/board-permits-1926-1931.json` | 315 | 459 KB | 1926–1931 | 84 | 84 | `tenderloin`, `mission`, `south-of-market` +19 |
+| `sf-supervisors-journal/board-permits-1926-1931.json` | 315 | 459 KB | 1926–1931 | 85 | 85 | `tenderloin`, `mission`, `south-of-market` +19 |
 | `sf-supervisors-journal/laundry-permits-1926-1931.json` | 28 | 39 KB | 1926–1931 | 19 | 19 | `mission`, `castro`, `nob-hill` +10 |
 | `sf-tall-building-inventory/tall-buildings-2018.json` | 174 | 341 KB | 1915–2018 | 153 | 128 | `east-cut`, `financial-district`, `south-beach` +10 |
 | `sf-theatre-research/little-theatres-1940.json` | 2 | 4 KB | 1925–1937 | 2 | 2 | `nob-hill` |
