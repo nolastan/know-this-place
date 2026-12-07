@@ -619,6 +619,20 @@ procedure is in [RUNBOOK.md](RUNBOOK.md).
   dropped window only when the event word is within 150 characters of the
   address — at the full window width, half of what the Noe Valley Voice's
   rescue returned was the next display ad's "grand opening".
+- **A model on the machine can do the first read of newspaper passages, and
+  only the first read.** `research/tools/local_sift.py` asks a local model
+  (Ollama) KEEP or DROP for each passage `ocr_mentions.py` cuts, so a run reads
+  the KEEPs. Measured on the Bernal Heights papers with qwen3.8:27b
+  (2026-12-07): of the 446 passages a run had read by hand it kept the passage
+  behind 57 of the 61 findings and dropped 206; the four lost were
+  advertisements read as evidence that a shop was there. Its use is the
+  windows the advertisement and advertiser rules throw away unread: extract
+  with `--keep-ads --advertiser 100000`, pass the windows already read as
+  `--already`, and leave it running. It decides what gets read, never what
+  gets published: the same model reading a legal abstract from page images got
+  about one row in eight wrong, and vetting news stories it would have
+  published a third of what was declined. Re-measure before trusting another
+  model or a changed prompt.
 - **A neighborhood paper prints its own streets with no type word.** "690
   Chenery", "1350 Ocean": `ocr_mentions.py` only counted an untyped name for
   the downtown streets in its built-in list, so the Glen Park and OMI papers'
