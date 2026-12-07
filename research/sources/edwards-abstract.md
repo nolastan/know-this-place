@@ -237,4 +237,12 @@
   permits, 151 page entries, 155 held, about 700 already on their pages. From
   1913 the permits section prints permits of $500 and over. Tools:
   `prep-1913.py`, `publish-1913.py`, `hand-1913.py`.
-- **Verified:** 2026-12-05 (1905, 1904, 1900, 1909, 1911, 1912 and 1913 volumes: 22,248 read → 1,333 published, 1,514 held; plus 198 completions).
+- **1910 volume (2026-12-07):** item
+  `mccords-edwards-abstract-from-records_1911-01-04_no-5624-no-5926` (the 1910
+  issues, 3 January 1910 to 3 January 1911), batch `edwards-1910`, source ids
+  `edwards-abstract-1910-n<page image>`. 2,020 contracts and 2,077 permits read
+  from the page images; 200 page entries, 195 held for a page, 786 rows left
+  off because the page already has the contract from the Call, the Daily
+  Pacific Builder or another run. Tools: `prep-1910.py`, `publish-1910.py`,
+  `hand-1910.py`.
+- **Verified:** 2026-12-07 (1905, 1904, 1900, 1909, 1910, 1911, 1912 and 1913 volumes: 26,345 read → 1,533 published, 1,709 held; plus 198 completions).
