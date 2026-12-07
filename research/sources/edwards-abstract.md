@@ -254,4 +254,13 @@
   entries, 129 held; 844 rows were left out because the page already has the
   contract from the Call or another run. Tools: `prep-1908b.py` (keeps Central
   av south of Geary, the former Lott), `publish-1908b.py`, `hand-1908b.py`.
-- **Verified:** 2026-12-07 (1905, 1904, 1900, July to December 1908, 1909, 1910, 1911, 1912 and 1913 volumes: 29,447 read → 1,650 published, 1,838 held; plus 198 completions).
+- **January to June 1908 volume (2026-12-07):** item
+  `mccords-edwards-abstract-from-records_1908-07-01_no-5017-no-5169` (issues of
+  2 January to 30 June 1908), batch `edwards-1908a`, source ids
+  `edwards-abstract-1908a-n<page image>`. 1,336 contracts read, every issue; the
+  Board of Works permit lists begin only in the last issues and were not read.
+  58 page entries, 124 held; 441 rows were left out because the page already
+  has the contract from the Call or another run. The Hibernia Bank
+  reconstruction and the Banca Popolare (Fugazi) building are placed by name.
+  Tools: `prep-1908a.py`, `publish-1908a.py`, `hand-1908a.py`.
+- **Verified:** 2026-12-07 (1905, 1904, 1900, 1908, 1909, 1910, 1911, 1912 and 1913 volumes: 30,783 read → 1,708 published, 1,962 held; plus 198 completions).
