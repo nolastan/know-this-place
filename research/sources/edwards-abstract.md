@@ -245,4 +245,13 @@
   off because the page already has the contract from the Call, the Daily
   Pacific Builder or another run. Tools: `prep-1910.py`, `publish-1910.py`,
   `hand-1910.py`.
-- **Verified:** 2026-12-07 (1905, 1904, 1900, 1909, 1910, 1911, 1912 and 1913 volumes: 26,345 read → 1,533 published, 1,709 held; plus 198 completions).
+- **July to December 1908 volume (2026-12-07):** item
+  `mccords-edwards-abstract-from-records_1908-12-31_no-5169-no-5320` (issues of
+  1 July to 30 December 1908), batch `edwards-1908b`, source ids
+  `edwards-abstract-1908b-n<page image>`. 1,622 contracts and 1,480 permits read
+  from the page images; the permit list starts in this volume (a bare list in
+  July, the full "owner, site, work, cost" form from September). 117 page
+  entries, 129 held; 844 rows were left out because the page already has the
+  contract from the Call or another run. Tools: `prep-1908b.py` (keeps Central
+  av south of Geary, the former Lott), `publish-1908b.py`, `hand-1908b.py`.
+- **Verified:** 2026-12-07 (1905, 1904, 1900, July to December 1908, 1909, 1910, 1911, 1912 and 1913 volumes: 29,447 read → 1,650 published, 1,838 held; plus 198 completions).
