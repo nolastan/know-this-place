@@ -249,10 +249,12 @@ def write_redirects(dest: Path) -> int:
             "<!doctype html>\n<html lang=\"en\">\n<head>\n"
             "  <meta charset=\"utf-8\">\n"
             "  <title>Moved — Know This Place</title>\n"
+            f"  <meta name=\"description\" content=\"This page has moved to {url}.\">\n"
             f"  <link rel=\"canonical\" href=\"https://knowthis.place{url}\">\n"
             "  <meta name=\"robots\" content=\"noindex\">\n"
             f"  <meta http-equiv=\"refresh\" content=\"0; url={url}\">\n"
             "</head>\n<body>\n"
+            "  <h1>This page has moved</h1>\n"
             f"  <p>This page has moved to <a href=\"{url}\">{url}</a>.</p>\n"
             "</body>\n</html>\n", encoding="utf-8")
     return len(moves)
