@@ -1,0 +1,45 @@
+{
+  "source_id": "sf-chronicle",
+  "batch": "2026-12-06",
+  "read_on": "2026-12-06",
+  "notes": "Run of 2026-12-06. Four Chronicle posts queued. Declined with a finding: Boulevard reopening at 1 Mission after the 4 December fire. Declined without one: an oven fire in Chinatown (no address in the story), a memorial at 24th and Capp (an intersection, and about a person), SFUSD blocking AI tools (no building).",
+  "coverage": {
+    "unit": "articles",
+    "examined": 4,
+    "mentions": 1,
+    "remaining": "none"
+  },
+  "findings": [
+    {
+      "id": "2026-12-06-sc-0001",
+      "date": "2026-12-05",
+      "date_precision": "day",
+      "kind": "occupancy",
+      "address_as_written": "Audiffred Building",
+      "street_number": "1",
+      "street_name": "MISSION",
+      "street_type": "ST",
+      "description": "Boulevard reopened in the Audiffred Building after the fire of 4 December 2026.",
+      "citation": {
+        "label": "San Francisco Chronicle, “Boulevard reopens after fire at San Francisco building that survived 1906 earthquake,” December 2026",
+        "url": "https://www.sfchronicle.com/food/restaurants/article/boulevard-audiffred-building-fire-22565788.php"
+      },
+      "raw": {
+        "text": "Boulevard ... has reopened after temporarily closing due to a fire that damaged the historic waterfront building"
+      },
+      "confidence": "high",
+      "publish": {
+        "status": "declined",
+        "note": "Declined: the fire is the building's event and is already on /san-francisco/south-beach/mission-street/1/ from Hoodline (2026-12-04); a restaurant reopening within days of it is the tail of the same event and would not be worth reading on the timeline in ten years."
+      },
+      "resolution": {
+        "status": "resolved",
+        "apn": "3715001",
+        "path": "/san-francisco/south-beach/mission-street/1/",
+        "eas_address": "1 MISSION ST",
+        "method": "EAS exact match on 1 MISSION ST → parcel 3715001; sf-parcels has blklot 3715001 active, 1–1 MISSION; the 2025 roll records it as commercial office, built 1889. The assessor files the parcel as 100 THE EMBARCADERO.",
+        "checked_on": "2026-12-06"
+      }
+    }
+  ]
+}
