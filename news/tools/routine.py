@@ -108,6 +108,13 @@ def open_news_pr() -> dict | None:
     return None
 
 
+def fetch(branch: str) -> None:
+    """Fetch one branch into its remote-tracking ref. A plain `git fetch origin
+    <branch>` only fills FETCH_HEAD in a single-branch clone (whose refspec
+    names main alone), and the merge of origin/<branch> after it then fails."""
+    sh("git", "fetch", "origin", f"+refs/heads/{branch}:refs/remotes/origin/{branch}")
+
+
 def merge_main() -> None:
     """Merge origin/main in. The two generated files that can conflict are
     rebuilt, never hand-merged: take main's side; the build rewrites them."""
@@ -125,11 +132,11 @@ def merge_main() -> None:
 
 
 def take_branch(today: str, push: bool, base: str = "origin/main") -> tuple[str, dict | None]:
-    sh("git", "fetch", "origin", "main")
+    fetch("main")
     pr = open_news_pr() if push else None
     if pr:
         head = pr["headRefName"]
-        sh("git", "fetch", "origin", head)
+        fetch(head)
         if sh("git", "rev-parse", "--verify", "--quiet", f"refs/heads/{head}",
               check=False, capture=True).returncode == 0:
             sh("git", "checkout", head)
@@ -463,11 +470,15 @@ def run(args) -> int:
                    "not carry someone's work across a branch switch. Commit or stash "
                    "them, then run again.")
     start_branch = git("rev-parse", "--abbrev-ref", "HEAD")
-    branch, pr = take_branch(today, push, args.base)
+    branch, pr = start_branch, None
     batches: list[str] = []
     leftover: dict[Path, list[dict]] = {}
-    considered0, queued0 = cursor_totals()
     try:
+        # Inside the try, so a run stopped here still returns the checkout to
+        # the branch it found: a checkout left on an old news branch runs that
+        # branch's older routine.py at the next launch.
+        branch, pr = take_branch(today, push, args.base)
+        considered0, queued0 = cursor_totals()
         # 2. A queue on disk is work a previous run did not finish.
         for q in queues():
             if not queue_items(q):
@@ -574,7 +585,8 @@ def run(args) -> int:
                        f"{branch} for a human to look at")
         return 0
     finally:
-        if not dirty() and start_branch not in ("HEAD", branch):
+        if not dirty() and start_branch != "HEAD" and \
+                git("rev-parse", "--abbrev-ref", "HEAD", check=False) != start_branch:
             sh("git", "checkout", start_branch, check=False)
 
 
