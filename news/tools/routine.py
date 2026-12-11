@@ -188,6 +188,34 @@ def queue_items(q: Path) -> list[dict]:
     return json.loads(q.read_text(encoding="utf-8")).get("items", [])
 
 
+MAX_ATTEMPTS = 3
+
+
+def requeue(q: Path, failed: list[dict]) -> list[dict]:
+    """Keep the items whose extraction failed queued, and give up on one after
+    MAX_ATTEMPTS: it moves to the queue's `skipped` with the reason, which is
+    the module's record that a story was considered, so no run pays for it
+    again. Returns what is still queued; the file is deleted if nothing is."""
+    data = json.loads(q.read_text(encoding="utf-8"))
+    keep = []
+    for item in failed:
+        item["extract_attempts"] = (item.get("extract_attempts") or 0) + 1
+        if item["extract_attempts"] >= MAX_ATTEMPTS:
+            data.setdefault("skipped", []).append(
+                {k: item[k] for k in ("feed", "title", "url") if k in item}
+                | {"reason": f"extraction failed {MAX_ATTEMPTS} times (the local model "
+                             "timed out or erred on every read)"})
+            log(f"{q.name}: giving up on {item.get('title', item.get('url'))!r} "
+                f"after {MAX_ATTEMPTS} failed reads")
+        else:
+            keep.append(item)
+    data["items"] = keep
+    q.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    if not keep:
+        q.unlink()
+    return keep
+
+
 def free_batch(today: str) -> str:  # noqa: D401 — `today` may be any base name
     """Today's batch name, suffixed if a batch of that name already exists —
     extract_ollama.py writes items/<feed>/<batch>.json and would overwrite it."""
@@ -437,14 +465,7 @@ def backlog(args, today: str, branch: str, push: bool, batches: list[str],
             commit_push(f"news: backfill {fid} {since[:7]} read into {batch}", branch, push)
             py("news/tools/publish.py", "all", batch, "--on", today, "--model", args.model,
                "--host", args.host)
-            if failed:
-                data = json.loads(q.read_text(encoding="utf-8"))
-                data["items"] = failed
-                q.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n",
-                             encoding="utf-8")
-                leftover[q] = failed
-            else:
-                q.unlink()
+            failed = requeue(q, failed)     # handled here, so not in `leftover`
             commit_push(f"news: backfill {fid} {since[:7]} published", branch, push)
             if failed:
                 log(f"{q.name}: {len(failed)} item(s) failed extraction; the next window "
@@ -534,14 +555,9 @@ def run(args) -> int:
         for q, failed in leftover.items():
             if not q.exists():
                 continue
-            if failed:
-                data = json.loads(q.read_text(encoding="utf-8"))
-                data["items"] = failed
-                q.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n",
-                             encoding="utf-8")
-                log(f"{q.name}: {len(failed)} item(s) failed extraction and stay queued")
+            if requeue(q, failed):
+                log(f"{q.name}: item(s) failed extraction and stay queued")
             else:
-                q.unlink()
                 log(f"{q.name}: drained, deleted")
 
         found = batch_findings(batches)
