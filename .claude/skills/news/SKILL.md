@@ -120,6 +120,12 @@ order is by what it costs to redo, cheapest-to-lose last:
 
 ## A full run
 
+On a Mac with Ollama the whole of this runs unattended as
+`python3 news/tools/routine.py run` (or on a schedule, `routine.py install`) —
+see [news/PIPELINE.md → Running it unattended](../../../news/PIPELINE.md#running-it-unattended).
+A `pending` finding it leaves names what it is waiting on; clearing those is
+rung 1 of the ladder above.
+
 ```bash
 python3 news/tools/poll.py poll          # fetch, screen, queue, advance cursors
 python3 news/tools/read.py news/queue/<date>.json
