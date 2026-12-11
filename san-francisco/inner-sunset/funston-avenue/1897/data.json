@@ -1,0 +1,89 @@
+{
+  "address": "1897 Funston Avenue, San Francisco, CA 94122",
+  "path": "/san-francisco/inner-sunset/funston-avenue/1897/",
+  "apn": "2050A052",
+  "block": "2050A",
+  "lot": "052",
+  "eas_baseid": "490532",
+  "coordinates": {
+    "lat": 37.752765,
+    "lng": -122.470061
+  },
+  "parcel": {
+    "lot_area_sqft": 2667,
+    "use": "Miscellaneous/Mixed-Use",
+    "property_class": "Vacant Lot",
+    "construction_type_code": "NA",
+    "supervisor_district": 7,
+    "assessor_neighborhood": "Golden Gate Heights",
+    "analysis_neighborhood": "Inner Sunset",
+    "property_location_raw": "0000 1897 FUNSTON             AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 109118
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201607122094",
+      "type": "new construction wood frame",
+      "status": "cancelled",
+      "filed": "2016-07-12",
+      "status_date": "2024-11-08",
+      "estimated_cost": 623000,
+      "revised_cost": 1137000,
+      "description": "erect 4 story, type v, single family dwelling building.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=FUNSTON&street_type=AVE&address_number=1897",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=2050A052&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=2050A&lot=052",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=2050A052",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "id": "sfyimby-2026-12-11",
+      "name": "San Francisco YIMBY, “Plans Filed For 1897 Funston Avenue on Golden Gate Heights, San Francisco,” 11 December 2026",
+      "query": "https://sfyimby.com/2026/12/plans-filed-for-1897-funston-avenue-on-golden-gate-heights-san-francisco.html",
+      "retrieved": "2026-12-11"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2026-12-11",
+      "kind": "development",
+      "headline": "Plans Filed For 1897 Funston Avenue on Golden Gate Heights, San Francisco",
+      "outlet": "San Francisco YIMBY",
+      "url": "https://sfyimby.com/2026/12/plans-filed-for-1897-funston-avenue-on-golden-gate-heights-san-francisco.html",
+      "source": "sfyimby-2026-12-11"
+    }
+  ]
+}

@@ -30,14 +30,16 @@
    },
    "confidence": "high",
    "resolution": {
-    "status": "unresolved",
-    "checked_on": "2026-11-08",
-    "method": "sf-eas-addresses has 300 JEFFERSON ST but it does not join to one parcel. 300 JEFFERSON ST's coordinates fall in 2 active parcels (9900047, 0006001) that are not one condominium's units, so none of them is the building by rule.",
-    "note": "The address exists but cannot be joined to a parcel, so there is no page to put it on. EAS leaves addresses unparcelled for rear units, vacated lots and addresses in flux; a later pass may find one."
+    "status": "resolved",
+    "apn": "9900047",
+    "path": "/san-francisco/north-beach/al-scoma-way/1965/",
+    "eas_address": "286 JEFFERSON ST",
+    "method": "EAS exact match on 300 JEFFERSON ST → parcel 9900047; sf-parcels has blklot 9900047 active, 1965–1965 AL SCOMA; the 2025 roll records it as industrial, built 1900. EAS puts 286, 300 JEFFERSON ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 286. 300 JEFFERSON ST's coordinates fall in 2 active parcels; 9900047 is the one with a page.",
+    "checked_on": "2026-12-11"
    },
    "publish": {
-    "status": "pending",
-    "note": "Blocked: resolver cannot join 300 Jefferson St to one parcel (coordinates fall in two active parcels, 9900047 and 0006001). Revisit when EAS parcels the address."
+    "status": "published",
+    "note": "Re-checked 2026-12-11: EAS now puts 286 and 300 Jefferson St on Port parcel 9900047, which has a page. Published on /san-francisco/north-beach/al-scoma-way/1965/ as sf-chronicle-2026-11-07; no building-block fields (nothing the article states about the standing building that the page lacks)."
    }
   },
   {
@@ -69,7 +71,7 @@
     "path": "/san-francisco/marina/marina-boulevard/2/",
     "eas_address": "2 MARINA BLVD",
     "method": "EAS exact match on 2 MARINA BLVD → parcel 0409002; sf-parcels has blklot 0409002 active, 2–239 FRANKLIN; the 2025 roll records it as industrial, built 1900. The address carries no parcel number in EAS; the active parcel its coordinates fall in is 0409002.",
-    "checked_on": "2026-11-08"
+    "checked_on": "2026-12-11"
    }
   }
  ]
