@@ -160,7 +160,7 @@ with no block has no reachable archive; the note says what was tried.
 
 | route | feeds | how |
 |---|---|---|
-| `paged` | mission-local, the-registry, sfyimby, the-voice-sf | `?paged=N` on the feed, newest-first, until the window is passed |
+| `paged` | mission-local, the-registry, sfyimby, the-voice-sf, and (2026-12-11) potrero-view, new-fillmore, secret-sf, kron4, thd-semaphore, gazetteer-sf, sf-heritage, local-news-matters | `?paged=N` on the feed, newest-first, until the window is passed |
 | `sitemap` | sf-standard (monthly), sf-examiner (per-day) | an index of date-named children; only the ones the window touches are fetched |
 | `bluesky` | sf-chronicle, sf-examiner-social | `app.bsky.feed.getAuthorFeed`, 100 posts a call, paged by `cursor` |
 

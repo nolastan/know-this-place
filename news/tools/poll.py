@@ -253,32 +253,75 @@ class Links(HTMLParser):
             self._href, self._text = None, []
 
 
+# Anchor text that is a button, not a headline. The Westside Observer links
+# every story as "More..." and "Read More" and never puts the headline inside
+# an <a>; The Infatuation's card link wraps an inline <style>, so its "text"
+# opens with a CSS rule.
+GENERIC_LINK_TEXT = {"more", "read more", "continue reading", "full story"}
+
+
+def usable_link_text(text: str) -> bool:
+    return bool(text) and "{" not in text and \
+        text.lower().strip(" .…»>") not in GENERIC_LINK_TEXT
+
+
+def html_slug_title(url: str) -> str:
+    """slug_title() for a section page's links, which end in .php as often as not.
+
+    The Westside Observer files a story at `/26/12-rogers-gashouse-cove.php`:
+    year, then month-dash-slug. Left in, the month reads to the screen as a
+    street number ("12 Rogers Gashouse Cove"), so a leading number directly
+    after a numeric path segment is dropped.
+    """
+    path = urllib.parse.urlsplit(url).path
+    segs = [p for p in path.split("/") if p]
+    title = slug_title(re.sub(r"\.(php|html?|aspx?)$", "", url.split("?")[0]))
+    if len(segs) >= 2 and segs[-2].isdigit():
+        title = re.sub(r"^\d{1,2} ", "", title)
+    return title
+
+
 def parse_html(body: bytes, feed: dict) -> list[dict]:
     """A section page: the article links on it, in the order they appear.
 
     No dates and no summaries — a listing page states neither — so an item here
     carries only its headline and its URL, and the cursor is the set of URLs
     already seen rather than a date.
+
+    `max_links` in the feed's row keeps only the first N matching links. A
+    homepage that is also the archive — the Westside Observer's lists every
+    story back to 2023, 300-odd links — would otherwise outrun the cursor's
+    memory (SEEN_KEPT) and hand its oldest stories back as new on every run.
     """
     parser = Links()
     parser.feed(body.decode("utf-8", "replace"))
     pattern = re.compile(feed["link_pattern"])
-    seen, out = set(), []
+    texts: dict[str, list[str]] = {}
+    order: list[str] = []
     for href, text in parser.found:
         path = urllib.parse.urlsplit(href).path
         if not pattern.match(path):
             continue
         url = clean_url(urllib.parse.urljoin(feed["url"], href))
-        if url in seen:
-            continue
-        seen.add(url)
-        # A listing links each story twice — once from the image, once from the
-        # headline — and the image link's anchor text is empty. Take the text
-        # from whichever of the two has it.
-        title = text or next((t for h, t in parser.found
-                              if urllib.parse.urljoin(feed["url"], h) == url and t), "")
-        out.append({"id": url, "title": title, "url": url,
-                    "published": None, "summary": "", "categories": []})
+        if url not in texts:
+            texts[url] = []
+            order.append(url)
+        texts[url].append(text)
+    if feed.get("max_links"):
+        order = order[:int(feed["max_links"])]
+    out = []
+    for url in order:
+        # A listing links each story twice or three times — the image (empty
+        # text), the headline, a "More..." button. Take the first that reads
+        # as a headline; failing that, the slug, flagged as the sitemap route
+        # flags it, so the reader takes the real headline off the article.
+        title = next((t for t in texts[url] if usable_link_text(t)), "")
+        item = {"id": url, "title": title, "url": url,
+                "published": None, "summary": "", "categories": []}
+        if not title:
+            item["title"] = html_slug_title(url)
+            item["title_from"] = "slug"
+        out.append(item)
     return out
 
 

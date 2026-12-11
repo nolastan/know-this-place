@@ -194,23 +194,69 @@ third of everything listed, and most of it national wire, sport and weather.
 
 ## Why the feeds are what they are
 
-Eighteen sources are registered; fourteen are polled. They divide into three
-shapes, and [feeds.json](feeds.json) records what each one does wrong:
+Forty-one sources are registered; thirty-four are polled. They divide into
+three shapes, and [feeds.json](feeds.json) records what each one does wrong:
 
 - **Ordinary RSS** — Mission Local, Hoodline, SFist, The Registry, The
-  Standard, What Now, SF YIMBY, The Voice, the Richmond Review/Sunset Beacon.
+  Standard, What Now, SF YIMBY, The Voice, the Richmond Review/Sunset Beacon,
+  and the nineteen added on 2026-12-11 from a research agent's survey:
+  neighborhood papers (Potrero View, The New Fillmore, The Semaphore, Ingleside
+  Light), food and openings (Eater SF, Tablehopper, Secret San Francisco),
+  broadcast and wire (KRON4, KPIX, SFGate, Local News Matters, Gazetteer SF),
+  development and preservation (ArchDaily, Urbanize, Bisnow, SF Heritage,
+  Docomomo NoCA) and the Bay Area Reporter's news section.
   Hoodline and SFist syndicate the whole article in the feed, which is how we read Hoodline at all: its article
   pages answer a fetcher with 403.
 - **Bluesky accounts** — the Chronicle and the Examiner. These are posts, not
   articles: no title element at all, and the article link is the last URL in
   the post text, often a bit.ly.
 - **A section page** — the Examiner's `/news/`, LocalJobPage's "New Business
-  Openings" category (and, until it moved to research, Corcoran Icon's blog). No dates, no summaries, so the
-  cursor is the set of article URLs seen.
+  Openings" category, The Infatuation's SF reviews, the Westside Observer's
+  homepage and the Western Neighborhoods Project's podcast list (and, until it
+  moved to research, Corcoran Icon's blog). No dates, no summaries, so the
+  cursor is the set of article URLs seen. A page that is also its outlet's
+  whole archive sets `max_links`, so it never lists more than the cursor
+  remembers; a page whose links read "More..." gets its title from the slug,
+  flagged `title_from: "slug"` as a sitemap's are.
 
 The San Francisco Business Times is registered but **not polled**: its feed
 host's robots.txt ends in a blanket disallow. That is a conversation with a
 publisher, not a flag to flip — see `access` in feeds.json. The Real Deal,
 CommercialSearch and Multi-Housing News (added for issue #408) are registered
 the same way: all three answer our fetcher with 403 before robots.txt can even
-be read.
+be read. So, since 2026-12-11, do The Architect's Newspaper and GlobeSt.
+
+Several outlets block ClaudeBot, GPTBot or CCBot by name in robots.txt (KRON4,
+Bisnow, the Bay Area Reporter, The Infatuation, the Westside Observer, the
+Examiner). poll.py does not identify as any of them; it falls under their `*`
+group, which allows the feed, so they are polled. A blanket `*` disallow, or a
+403 to our own user agent, is what makes a feed `needs-human`.
+
+### Considered and not registered
+
+Checked on 2026-12-11 (a research agent's survey, re-checked where it said so
+with poll.py's user agent) and turned down, so the next search need not repeat
+them:
+
+- **Dormant or gone:** SocketSite (last post Jul 2024), The Frisc (stopped Oct
+  2026), Bernalwood, Richmond District Blog and Burrito Justice (2020), Glen
+  Park News (no feed, newest Mar 2022), Noe Valley SF blog (Jul 2023), Noe
+  Valley Voice (redirect stub; issues on Issuu), Wind Newspaper (Jun 2025), Nob
+  Hill Association (2023), KQED Bay Area Bites (2021), ENR California (Aug
+  2025), Marina Times (feed serves spam; newest real issue Aug 2025), West
+  Portal Monthly (no website), OpenSFHistory (behind sign-in), Noehill and
+  FoundSF (static, no feed).
+- **Works, but no addresses:** 48hills, SF Bay View, BeyondChron, SF Public
+  Press, KQED News, NBC Bay Area, ABC7, KTVU, Patch, SPUR, Bay Area Council,
+  REBusinessOnline, Commercial Observer, BD+C, AIA SF, SF Apartment
+  Association, Resy, Archinect (mostly job posts).
+- **Weak, could be revisited:** El Tecolote (`/content/en/feed/`, 3 of 10 named
+  sites), Tenderloin Voice (`tlvoice.org/latest/rss`, ~1 a week, the only
+  Tenderloin coverage), 7x7, MrEricSir.com, Axios SF (no feed).
+- **Relays other outlets:** My Town News (`buttondown.com/backus/rss`), whose
+  news links outlets already polled and whose 14 SF editions share a feed
+  with six out-of-state towns. Cite the reporting, not the relay.
+- **Not allowed or not found:** Reddit (robots.txt disallows our user agent),
+  Hungry Onion (robots.txt disallows its thread RSS), Connect CRE (feed 404s,
+  and robots.txt disallows /feed for `*`), Curbed (feed works but is national,
+  New York-led: 0 of 20 items mention San Francisco).
