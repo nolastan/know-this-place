@@ -28,11 +28,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-11",
+        "method": "sf-eas-addresses holds no street named MANSEAU ST, under that spelling or any spelling of it, so the address cannot be looked up.",
+        "note": "The street the record names is not a street in the city's address registry today; the record may name a private way, a renamed street or a spelling this pass could not match."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-11-01-to-2026-11-26.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The street the record names is not a street in the city's address registry today; the record may name a private way, a renamed street or a spelling this pass could not match."
       },
       "street_number": "500",
       "street_name": "MANSEAU",
@@ -61,11 +64,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "6515001",
+        "path": "/san-francisco/mission/bartlett-street/300/",
+        "eas_address": "3359 24TH ST",
+        "method": "EAS exact match on 3359 24TH ST → parcel 6515001; sf-parcels has blklot 6515001 active, 3359–3359 24TH; the 2025 roll records it as commercial office, built 1900. The assessor files the parcel as 300 BARTLETT ST.",
+        "checked_on": "2026-12-11"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-11-01-to-2026-11-26.json; run resolve_eas.py + seed-list + publish."
+        "status": "declined",
+        "note": "One event, one entry: /san-francisco/mission/bartlett-street/300/ already carries it as 2026-10-09 Mission Local — “After 6 years and $37 million, historic Mission Branch Library to reopen”."
       },
       "street_number": "3359",
       "street_name": "24TH",
@@ -100,11 +108,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "5284A004",
+        "path": "/san-francisco/bayview-hunters-point/jerrold-avenue/2095/",
+        "eas_address": "2095 JERROLD AVE",
+        "method": "EAS exact match on 2095 JERROLD AVE → parcel 5284A004; sf-parcels has blklot 5284A004 active, 2095–2095 JERROLD; the 2025 roll records it as industrial.",
+        "checked_on": "2026-12-11"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-11-01-to-2026-11-26.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/bayview-hunters-point/jerrold-avenue/2095/ as local-news-matters-2026-11-02."
       },
       "street_number": "2095",
       "street_name": "JERROLD",
