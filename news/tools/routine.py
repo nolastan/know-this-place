@@ -146,14 +146,26 @@ def take_branch(today: str, push: bool, base: str = "origin/main") -> tuple[str,
         log(f"continuing on PR #{pr['number']} ({head})")
     else:
         head, n = f"news/{today}", 1
-        while sh("git", "ls-remote", "--exit-code", "--heads", "origin", head,
-                 check=False, capture=True).returncode == 0 or \
-                sh("git", "rev-parse", "--verify", "--quiet", f"refs/heads/{head}",
-                   check=False, capture=True).returncode == 0:
+        while True:
+            on_remote = sh("git", "ls-remote", "--exit-code", "--heads", "origin", head,
+                           check=False, capture=True).returncode == 0
+            if on_remote and push:
+                # A run that stopped before opening its PR left this branch with
+                # read work on it. Carry on there rather than strand it.
+                fetch(head)
+                if sh("git", "merge-base", "--is-ancestor", f"origin/{head}", "origin/main",
+                      check=False).returncode != 0:
+                    sh("git", "checkout", "-B", head, f"origin/{head}")
+                    log(f"continuing on {head}, which a stopped run left without a PR")
+                    break
+            elif not on_remote and sh("git", "rev-parse", "--verify", "--quiet",
+                                      f"refs/heads/{head}", check=False,
+                                      capture=True).returncode != 0:
+                sh("git", "checkout", "--no-track", "-b", head, base)
+                log(f"no news PR open; new branch {head}")
+                break
             n += 1
             head = f"news/{today}-{n}"
-        sh("git", "checkout", "--no-track", "-b", head, base)
-        log(f"no news PR open; new branch {head}")
     merge_main()
     return head, pr
 
@@ -186,6 +198,34 @@ def queues() -> list[Path]:
 
 def queue_items(q: Path) -> list[dict]:
     return json.loads(q.read_text(encoding="utf-8")).get("items", [])
+
+
+MAX_ATTEMPTS = 3
+
+
+def requeue(q: Path, failed: list[dict]) -> list[dict]:
+    """Keep the items whose extraction failed queued, and give up on one after
+    MAX_ATTEMPTS: it moves to the queue's `skipped` with the reason, which is
+    the module's record that a story was considered, so no run pays for it
+    again. Returns what is still queued; the file is deleted if nothing is."""
+    data = json.loads(q.read_text(encoding="utf-8"))
+    keep = []
+    for item in failed:
+        item["extract_attempts"] = (item.get("extract_attempts") or 0) + 1
+        if item["extract_attempts"] >= MAX_ATTEMPTS:
+            data.setdefault("skipped", []).append(
+                {k: item[k] for k in ("feed", "title", "url") if k in item}
+                | {"reason": f"extraction failed {MAX_ATTEMPTS} times (the local model "
+                             "timed out or erred on every read)"})
+            log(f"{q.name}: giving up on {item.get('title', item.get('url'))!r} "
+                f"after {MAX_ATTEMPTS} failed reads")
+        else:
+            keep.append(item)
+    data["items"] = keep
+    q.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    if not keep:
+        q.unlink()
+    return keep
 
 
 def free_batch(today: str) -> str:  # noqa: D401 — `today` may be any base name
@@ -437,14 +477,7 @@ def backlog(args, today: str, branch: str, push: bool, batches: list[str],
             commit_push(f"news: backfill {fid} {since[:7]} read into {batch}", branch, push)
             py("news/tools/publish.py", "all", batch, "--on", today, "--model", args.model,
                "--host", args.host)
-            if failed:
-                data = json.loads(q.read_text(encoding="utf-8"))
-                data["items"] = failed
-                q.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n",
-                             encoding="utf-8")
-                leftover[q] = failed
-            else:
-                q.unlink()
+            failed = requeue(q, failed)     # handled here, so not in `leftover`
             commit_push(f"news: backfill {fid} {since[:7]} published", branch, push)
             if failed:
                 log(f"{q.name}: {len(failed)} item(s) failed extraction; the next window "
@@ -480,13 +513,21 @@ def run(args) -> int:
         branch, pr = take_branch(today, push, args.base)
         considered0, queued0 = cursor_totals()
         # 2. A queue on disk is work a previous run did not finish.
+        # It is finished here — read, published, and drained — before anything
+        # else, because poll.py refuses a new backfill window while a backfill
+        # queue still has items, and publishing reads the queue's titles.
+        drained: list[str] = []
         for q in queues():
             if not queue_items(q):
                 continue
             batch, failed = extract(q, today, args)
             batches.append(batch)
-            leftover[q] = failed
+            drained.append(batch)
             commit_push(f"news: read {q.name} into batch {batch}", branch, push)
+            py("news/tools/publish.py", "all", batch, "--on", today, "--model", args.model,
+               "--host", args.host)
+            requeue(q, failed)
+            commit_push(f"news: {q.name} published and drained", branch, push)
         # 3. Poll, and keep the stories before anything else can lose them.
         if args.command == "backfill":
             backlog(args, today, branch, push, batches, leftover)
@@ -514,7 +555,10 @@ def run(args) -> int:
 
         # 5. Resolve, seed, publish, grid — pending findings anywhere included.
         work = batches or [free_batch(today)]
-        for i, b in enumerate(work if args.command == "run" else []):
+        todo = [b for b in work if b not in drained] if args.command == "run" else []
+        if args.command == "run" and not todo:
+            todo = [free_batch(today)]       # still clears pending findings anywhere
+        for i, b in enumerate(todo):
             cmd = ["news/tools/publish.py", "all", b, "--on", today, "--model", args.model,
                    "--host", args.host]
             if i == 0:
@@ -534,14 +578,9 @@ def run(args) -> int:
         for q, failed in leftover.items():
             if not q.exists():
                 continue
-            if failed:
-                data = json.loads(q.read_text(encoding="utf-8"))
-                data["items"] = failed
-                q.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n",
-                             encoding="utf-8")
-                log(f"{q.name}: {len(failed)} item(s) failed extraction and stay queued")
+            if requeue(q, failed):
+                log(f"{q.name}: item(s) failed extraction and stay queued")
             else:
-                q.unlink()
                 log(f"{q.name}: drained, deleted")
 
         found = batch_findings(batches)
