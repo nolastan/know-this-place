@@ -78,7 +78,7 @@ class Batch:
                 if p in self.docs:
                     continue
                 doc = json.loads(p.read_text(encoding="utf-8"))
-                if any(pending(f) for f in doc.get("findings", [])):
+                if any(retryable(f) for f in doc.get("findings", [])):
                     self.docs[p] = doc
 
     def batch_files(self) -> list[Path]:
@@ -105,6 +105,23 @@ class Batch:
 def pending(f: dict) -> bool:
     """Pending, or no verdict at all (a run that died mid-decision)."""
     return (f.get("publish") or {}).get("status") in (None, "pending")
+
+
+# The pending notes a script may retry: none at all, the extractor's own, or a
+# blocker this script recorded that changes with time (the resolver, the
+# seeder, the model being down). Anything else is a person's or an agent's
+# judgement — "a complex, not a building", "the range spans three parcels" —
+# and the finding stays where they left it. A script that re-decided those
+# would publish exactly what someone had already declined to publish.
+RETRYABLE = ("Queued from ", "The resolver did not place this address",
+             "No page at ", "The local model could not judge")
+
+
+def retryable(f: dict) -> bool:
+    if not pending(f):
+        return False
+    note = (f.get("publish") or {}).get("note") or ""
+    return not note or note.startswith(RETRYABLE)
 
 
 def set_publish(f: dict, status: str, note: str) -> None:
@@ -149,7 +166,7 @@ def split_street(name: str, stype: str | None) -> tuple[str, str | None]:
 
 def normalise_streets(b: Batch) -> None:
     for p, _doc, f in b.findings():
-        if not pending(f) or not f.get("street_name"):
+        if not retryable(f) or not f.get("street_name"):
             continue
         name, stype = split_street(f["street_name"], f.get("street_type"))
         if (name, stype) != (f.get("street_name"), f.get("street_type")):
@@ -175,8 +192,26 @@ def cmd_resolve(b: Batch, today: str) -> None:
         subprocess.run([sys.executable, str(REPO / "research/tools/resolve_eas.py"),
                         "apply", str(p), "--on", today], check=True, cwd=REPO)
         b.reload(p)
+    # A finding held by a person's note is not this script's to publish, but the
+    # resolver's half of a "could not join" blocker changes over time: say so
+    # when it now resolves, and leave the decision with whoever wrote the note.
+    held = []
+    for p in sorted(ITEMS.glob("*/*.json")):
+        for f in json.loads(p.read_text(encoding="utf-8")).get("findings", []):
+            if pending(f) and not retryable(f) and \
+                    (f.get("resolution") or {}).get("status") != "resolved":
+                held.append(f)
+    if held:
+        import resolve_eas  # noqa: E402
+        city = resolve_eas.load_city({"findings": held})
+        for f in held:
+            res = resolve_eas.decide(city, f, today)
+            if res.get("status") == "resolved":
+                log(f"resolve: HELD {f['id']} ({f['address_as_written']}) now resolves to "
+                    f"{res.get('path')} — its pending note is a person's judgement; "
+                    "re-read it before publishing")
     older = [(p, f) for p, _d, f in b.findings()
-             if p not in b.batch_files() and pending(f)
+             if p not in b.batch_files() and retryable(f)
              and (f.get("resolution") or {}).get("status") == "unresolved"
              and not (f.get("resolution") or {}).get("by_hand")]
     if not older:
@@ -206,7 +241,7 @@ def cmd_manifest(b: Batch) -> Path | None:
     EAS, never from the number the story printed, and a condominium or an
     airspace building is written the way the seeder expects."""
     import resolve_eas  # noqa: E402
-    live = [f for _p, _d, f in b.findings() if pending(f)
+    live = [f for _p, _d, f in b.findings() if retryable(f)
             and (f.get("resolution") or {}).get("status") == "resolved"]
     out = manifest_path(b.batch)
     if not live:
@@ -623,7 +658,11 @@ def cmd_publish(b: Batch, args, today: str) -> dict:
               else {"created": [], "refused": {}})
     accepted: dict[str, list] = {}
     tally = {"published": 0, "declined": 0, "pending": 0}
-    todo = [(p, d, f) for p, d, f in b.findings() if pending(f)]
+    todo = [(p, d, f) for p, d, f in b.findings() if retryable(f)]
+    held = sum(1 for _p, _d, f in b.findings() if pending(f) and not retryable(f))
+    if held:
+        log(f"publish: leaving {held} pending finding(s) whose note is a judgement, "
+            "not a blocker this script can re-check")
     todo.sort(key=lambda t: t[2].get("date") or "")       # older first: it is the original
     for p, doc, f in todo:
         status, note = publish_one(f, doc, reg, titles, seeded, accepted, args, today)

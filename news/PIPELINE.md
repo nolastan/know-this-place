@@ -657,6 +657,14 @@ the branch it found, and needs a Python of 3.10 or newer (it finds one through
   card's `location` and label read from `data.json`, the page's photo where it
   has one. A card kept is kept byte for byte.
 
+**A pending note somebody wrote is theirs.** The scripts retry only a finding
+whose note is empty, the extractor's own, or one of their own mechanical
+blockers (the resolver, the seeder, the model being down). A note like
+"Blocked: the story names a complex, not a building" is a judgement, and a
+script that re-decided it would publish exactly what someone declined to
+publish. The resolver is still re-run on those findings, and a run's log says
+when one now resolves, so a person can re-read the note and decide.
+
 A finding the scripts leave `pending` is a question for a person, and the PR
 says what each one is waiting on.
 
