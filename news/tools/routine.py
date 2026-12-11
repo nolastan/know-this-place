@@ -530,7 +530,16 @@ def run(args) -> int:
             commit_push(f"news: {q.name} published and drained", branch, push)
         # 3. Poll, and keep the stories before anything else can lose them.
         if args.command == "backfill":
-            backlog(args, today, branch, push, batches, leftover)
+            # A drained queue can keep an item whose read failed (it gets
+            # MAX_ATTEMPTS runs). poll.py refuses a new window while it waits,
+            # so wait with it and finish this run normally rather than stop.
+            waiting = [q.name for q in queues()
+                       if q.name.startswith("backfill-") and queue_items(q)]
+            if waiting:
+                log(f"backlog: {', '.join(waiting)} still has item(s) a read failed "
+                    "on; no new window until a later run reads or gives up on them")
+            else:
+                backlog(args, today, branch, push, batches, leftover)
         elif not args.no_poll:
             fresh = NEWS / "queue" / f"{today}.json"
             had = {i["url"] for i in queue_items(fresh)} if fresh.exists() else set()
