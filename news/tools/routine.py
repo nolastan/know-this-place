@@ -5,7 +5,7 @@
     python3 news/tools/routine.py run --no-push    # everything but the push and the PR
     python3 news/tools/routine.py install --hour 7 # a daily launchd agent (macOS)
     python3 news/tools/routine.py backfill --stop-at 06:30   # the archive backlog
-    python3 news/tools/routine.py install --backlog          # ...nightly, 22:00 to 06:30
+    python3 news/tools/routine.py install --backlog          # ...nightly, 01:00 to 06:30
     python3 news/tools/routine.py uninstall [--backlog]
 
 A run is the /news skill's ladder done by scripts, each stage its own process
@@ -709,7 +709,7 @@ def main() -> int:
                        help="the nightly backlog run rather than the daily one")
         if name == "install":
             p.add_argument("--hour", type=int, default=None,
-                           help="default 7 for the daily run, 22 for the backlog")
+                           help="default 7 for the daily run, 1 for the backlog")
             p.add_argument("--minute", type=int, default=0)
             p.add_argument("--stop-at", default="06:30",
                            help="backlog only: start no window after this time")
@@ -717,7 +717,7 @@ def main() -> int:
     args = ap.parse_args()
 
     if args.command == "install" and args.hour is None:
-        args.hour = 22 if args.backlog else 7
+        args.hour = 1 if args.backlog else 7
     working = args.command in ("run", "backfill")
     if working:
         trust_store()

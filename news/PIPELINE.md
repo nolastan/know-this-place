@@ -633,7 +633,7 @@ Each window is listed, committed, read, published, committed and drained before
 the next is listed, so the batching rule above holds by construction, and every
 window is on the one open news PR. It stops at `--stop-at`, when a window's
 extraction leaves items queued, or when a feed's archive lists nothing. `install
---backlog` schedules it nightly (22:00 to 06:30); the daily run waits for its
+--backlog` schedules it nightly (01:00 to 06:30, after the evening hours the Mac is in use); the daily run waits for its
 lock rather than racing it.
 
 **`publish.py`** is stages 4–5, one subcommand each:
