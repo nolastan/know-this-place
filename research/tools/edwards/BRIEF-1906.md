@@ -92,4 +92,4 @@ N+1 is also on your list: read it once, under the leaf it is printed on).
 When all your leaves are done, append one final line:
 {"_summary":true,"leaves":[...],"items_read":N,"issue_dates":[...],"notes":"leaves with no contracts, faint areas, missed sections found"}
 
-Then reply briefly: leaves done, issue dates, count, problems.
+Then reply briefly: leaves done, issue dates, count, problems. A private owner's name appears nowhere — not in the output, the notes, the summary or your reply; refer to one as "a private owner".

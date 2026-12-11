@@ -30,7 +30,8 @@ for f in data["findings"]:
     r = f["resolution"]
     if r.get("status") != "resolved" or (f.get("publish") or {}).get("status"):
         continue
-    groups.setdefault((r["path"], f["date"]), []).append(f)
+    # a trade contract folded into its building's main contract (edwards/fold.py) files under that entry's date
+    groups.setdefault((r["path"], f["extra"].get("_group_date") or f["date"]), []).append(f)
 
 pages_touched = set()
 for (path, date), fs in sorted(groups.items()):

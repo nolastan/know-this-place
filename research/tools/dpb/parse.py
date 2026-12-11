@@ -34,7 +34,7 @@ RENAME = {"DUPONT": "GRANT", "BERLIN": "BRUSSELS", "H": "LINCOLN", "I": "IRVING"
           "D": "FULTON", "POINT LOBOS": "GEARY", "CLARA": "ORD", "HAYES": "HAYES",
           "DOUGLAS": "DOUGLASS", "DEVISADERO": "DIVISADERO", "ARMY": "CESAR CHAVEZ",
           "GRENWICH": "GREENWICH", "LEGUNA": "LAGUNA", "VARRENNES": "VARENNES", "FAIR OAK": "FAIR OAKS", "PT LOBOS": "GEARY", "PT. LOBOS": "GEARY", "LYONS": "LYON",
-          "ELSWORTH": "ELLSWORTH", "BORDMAN": "BOARDMAN", "WEST MISSION": "OTIS", "CENTRAL": "CENTRAL", "TREMONT": "DOWNEY", "DEETH": "CORNWALL", "LILLY": "LILY", "HARDY": "HARDIE", "RIDLEY": "DUBOCE", "COURTLAND": "CORTLAND", "MIRIMAR": "MIRAMAR",
+          "ELSWORTH": "ELLSWORTH", "SACTO": "SACRAMENTO", "BORDMAN": "BOARDMAN", "WEST MISSION": "OTIS", "CENTRAL": "CENTRAL", "TREMONT": "DOWNEY", "DEETH": "CORNWALL", "LILLY": "LILY", "HARDY": "HARDIE", "RIDLEY": "DUBOCE", "COURTLAND": "CORTLAND", "MIRIMAR": "MIRAMAR",
           "CHAPUTAPEC": "CHAPULTEPEC", "UNION SQUARE": "MAIDEN", "UNION SQ": "MAIDEN", "OFARRELL": "OFARRELL", "SAN JOSE": "SAN JOSE",
           "DE HARO": "DE HARO", "SOUTH PARK": "SOUTH PARK", "TWIN PEAKS": "TWIN PEAKS",
           "VAN NESS": "VAN NESS", "GOLDEN GATE": "GOLDEN GATE"}
@@ -58,7 +58,7 @@ def street(raw):
     name = " ".join(toks).strip(".")
     low = name.lower()
     num = None
-    m = re.match(r"^(\d+)(ST|ND|RD|TH)?$", name)
+    m = re.match(r"^(\d+)(ST|ND|RD|TH|D)?$", name)     # 1906 prints "3d", "22d"
     if m:
         num = int(m.group(1))
     elif low in ORD_WORDS:
@@ -128,6 +128,13 @@ def parse(loc):
     s = re.sub(r"\s+", " ", loc.strip().rstrip("."))
     s = s.replace('"', "").replace("½", " 1/2").replace("¼", " 1/4").replace("¾", " 3/4").replace("⅛", " 1/8").replace("⅜", " 3/8").replace("⅝", " 5/8").replace("⅞", " 7/8")
     s = re.sub(r"\s+", " ", s)
+    # 1906 wordings: "lot on W Valencia ...", "at 1314 Harrison", "— Lexington ...",
+    # "S E cor Clay and Tay sts", "southwest 4th and Mission"
+    s = re.sub(r"^(?:[—-]+ ?|lots? on |at |bldg on )", "", s, flags=re.I)
+    s = re.sub(r"^([NS]) ?([EW]) cor(?:ner)?\.? (?:of )?", r"\1\2 ", s)
+    s = re.sub(r"^(north|south)(east|west) (?:cor(?:ner)? (?:of )?)?",
+               lambda m: m.group(1)[0].upper() + m.group(2)[0].upper() + " ", s, flags=re.I)
+    s = re.sub(r"(?<= and )(.+?) sts\b", r"\1", s)
     s = re.sub(r"\s+\((?:[A-Z]|So|rear)\)", "", s)          # "Lincoln Way (H)", "Page No. 820 (rear)"
     s = re.sub(r"(\d|[NSEW])\s*[xX]\s*(?=[NSEW]? ?\d)", r"\1x", s)  # "30 xN 137" -> "30xN 137"
     s = re.sub(r",? (?:W ?A|O ?L|M ?B|P ?V)\.? ?\d+\s*$", "", s)  # trailing block references

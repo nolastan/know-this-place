@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+"""Decline contracts a page already carries from another list (the Call's
+1906 contract column, mostly). usage: repeats.py FINDINGS
+
+A repeat: an entry on the page dated within 30 days that states the same
+cost or names the same contractor. Where the page has no architect and the contract names one, the
+finding is kept for the credit only (no timeline entry)."""
+import json, re, sys, datetime
+sys.path.insert(0, "research/tools")
+FP = sys.argv[1]
+d = json.load(open(FP))
+def dt(s):
+    try:
+        return datetime.date.fromisoformat((s or "")[:10])
+    except ValueError:
+        return None
+n = c = 0
+for f in d["findings"]:
+    r = f["resolution"]
+    if r["status"] != "resolved" or not r.get("path") or (f.get("publish") or {}).get("status"):
+        continue
+    try:
+        page = json.load(open(r["path"].strip("/") + "/data.json"))
+    except FileNotFoundError:
+        continue
+    cost = f["extra"].get("cost_usd")
+    money = f"${cost:,}" if cost else None
+    con = f["extra"].get("contractor") or ""
+    words = [w for w in re.findall(r"[A-Z][a-z]{3,}", con) if w not in ("Bros", "Company", "Construction", "Building", "Sons")]
+    key = max(words, key=len) if words else None
+    d0 = dt(f["date"])
+    for e in page.get("historical_record", []):
+        de = dt(e.get("date"))
+        desc = e.get("description") or ""
+        if de and d0 and abs((de - d0).days) <= 30 and ((money and money in desc) or (key and key in desc)):
+            src = e.get("source")
+            src = src if isinstance(src, str) else ", ".join(src or [])
+            arch = f["extra"].get("architect")
+            if arch and not (page.get("building") or {}).get("architect") and f["extra"].get("_credit"):
+                f["extra"]["_credit_only"] = True
+                c += 1
+            else:
+                f["publish"] = {"status": "declined",
+                                "note": f"The page already dates this contract ({e['date']}, {money or key}) from {src}; not entered twice."}
+                n += 1
+            break
+json.dump(d, open(FP, "w"), indent=1, ensure_ascii=False)
+print(n, "declined as repeats;", c, "kept for the architect credit only")

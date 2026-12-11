@@ -7,7 +7,7 @@
 >
 > - **Kind:** daily legal abstract (scanned volumes, read from page images) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one 800-leaf scan per year whose OCR is unusable; nothing indexes a building in it.
-> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) and January to December 1900 (the whole 1900 volume). No 1901–1903 or 1906 volume is scanned.
+> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) January to December 1900 (the whole 1900 volume), 1908 to 1913, and 5 June to 31 December 1906 (the first part of the 1906–07 item). No 1901–1903 volume, nor any issue of January to 4 June 1906, is scanned; the 1907 issues are unread.
 > - **Local corpus:** none committed (page images are fetched on demand)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -30,7 +30,7 @@
   (the date in the id is the volume's END). 1905 is
   `mccords-edwards-abstract-from-records_1905-12-30_no-4130-no-4433` (800
   leaves); 1904 is `…_1904-12-31_no-3825-no-4129` (706 leaves).
-- **How to get at it:** the tools are in `/mnt/project-files/edwards-abstract/`.
+- **How to get at it:** the 1900–1913 runs' tools are in `/mnt/project-files/edwards-abstract/`, which is not in the repository and was not mounted for the 1906 run. **The 1906 run's tools are committed:** [`tools/edwards/`](../tools/edwards/) (reader brief, merge, repeats, folding) on top of [`tools/dpb/`](../tools/dpb/README.md), which now takes another source's id and title. Start there.
   `words.py` turns the item's `_chocr.html.gz` into one row of OCR lines per
   leaf. The OCR cannot be read for content, but it finds the entries:
   `crops2.py` looks for "owner with … contractor architect" lines, groups
@@ -58,7 +58,7 @@
   building on the lot), 70 held for parcels with no page, 135 set aside as
   burned, the rest unmeasurable (no offset printed, a re-cut block, an
   irregular lot) or in conflict with the roll.
-- **Open:** the Notices of Acceptance; the 1907–1930 volumes (they overlap the newspaper and trade-weekly runs); issues whose contract column the OCR
+- **Open:** the Notices of Acceptance; the 1907 issues of the 1906–07 item and the 1914–1930 volumes (they overlap the newspaper and trade-weekly runs); issues whose contract column the OCR
   missed entirely. `crops2.py` also misses a column's first entry when its
   "contractor" and "architect" fall on different lines; check each tile's
   top against the heading and recut with `crop1.py`.
@@ -263,4 +263,42 @@
   has the contract from the Call or another run. The Hibernia Bank
   reconstruction and the Banca Popolare (Fugazi) building are placed by name.
   Tools: `prep-1908a.py`, `publish-1908a.py`, `hand-1908a.py`.
+- **The 1906 issues (2026-12-11):** item
+  `mccords-edwards-abstract-from-records_1907-12-30_no-4539-no-5015`, whose IA
+  `year` field reads "1906-06-05 -- 1907-12-30": the dossier had said no 1906
+  volume was scanned, and the item's name (its last issue) hid it. Image leaves
+  0–584 are 5 June – 31 December 1906 (issues 4539–4712); 4713 (2 January 1907)
+  is on leaf 584. Batch `edwards-1906`, source ids
+  `edwards-abstract-1906-n<page image>`. This is the post-fire rebuilding:
+  the burned-district rule no longer applies, and the contracts are for the
+  buildings that stand there now. **This scan's OCR is readable** (a 2025
+  camera scan at 360 ppi, unlike the older items): names and most words come
+  out, digits and lot sizes do not. It was used as a per-leaf hint for the
+  readers and to find the sections; every field was read from the image. The
+  heading is "BUILDERS CONTRACTS" in June 1906 and "BUILDING CONTRACTS" after,
+  misprinted "BUILING"/"BUILLING" in places, so a heading search missed six
+  issues the readers found by checking gaps between leaves. In June–July each
+  paragraph carries a payment schedule and a Total. A few paragraphs are
+  reprinted in a later issue (leaf 44 reprints 34 and 36), cancelled (leaf 434
+  cancels 415's 12th) or withdrawn by a correction (488 replaces 484's 14th):
+  `tools/edwards/clean1906.py` drops them. 1,783 paragraphs → 1,777 contracts →
+  1,773 location lines placed with `corner.py` at `DPB_YEAR=1906` → 358
+  resolved (319 by geometry, 2 retracted by `corner.py --retest`, 34 by name
+  on three pages, 5 declined by name), 306 published on 197 pages (16 seeded),
+  of which 79 add only the architect to a page that already dates the contract
+  from the *Call*; 52 declined as repeats of the *Call*'s 1906 contract list
+  (`loc-newspapers` batch `sn85066387-1906-building-contracts`) or a
+  reprint; 22 held for a page. Most of the rest fit no parcel with a roll
+  year of 1905–1909: the lot was rebuilt later. Placed by name: the Flood
+  Building's restoration (Southern Pacific Co., eleven contracts, July –
+  December), the Merchants' Exchange's rebuilding (D. H. Burnham & Co.,
+  fifteen contracts not in the *Call*) and the French Savings Bank at 108
+  Sutter (E. A. Bozio, eight). Left by name for a later run: the Chronicle
+  Building (its page is a condominium with no single parcel), the Crocker
+  Building's reconstruction (demolished), Hale Bros. on Market near Sixth,
+  the Union Trust and Wells Fargo buildings, the Italian-American Bank, the
+  Mutual Savings Bank and the Call (Spreckels) Building, none of which has a
+  page under the number tried. Taken up: the *Call*'s held contract at 2665
+  Lombard is the same filing and is declined there.
+- **Verified:** 2026-12-11 (5 June – 31 December 1906: read 1,777 contracts, resolved 358, published 306 on 197 pages; `corner.py --retest` 317 of 319 ok, the two that disagreed — 16th and Albion, Market and Third — retracted before merge; nine readers each checked the gaps between their leaves against the mastheads).
 - **Verified:** 2026-12-07 (1905, 1904, 1900, 1908, 1909, 1910, 1911, 1912 and 1913 volumes: 30,783 read → 1,708 published, 1,962 held; plus 198 completions).

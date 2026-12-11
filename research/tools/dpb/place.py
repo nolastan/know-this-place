@@ -61,11 +61,15 @@ def work_phrase(w):
     s = re.sub(r"\bstor(y|ies)\b", lambda m: "storey" if m.group(1) == "y" else "storeys", s, flags=re.I)
     s = re.sub(r"\b(\w+-storey) and (?:rough )?basement (.*?)(,|$)", r"\1 \2 with a basement\3", s)
     s = re.sub(r"\band basement\b", "with a basement", s)
-    s = re.sub(r"^erect ", "", s, flags=re.I)
+    s = re.sub(r"\b\w+ \[(\w+)\]", r"\1", s)          # a reader's "[correction]" of the word before it
+    s = re.sub(r"\s*\[[^\]]*\]", "", s)
+    s = re.sub(r"^to (alter|repair|raise|move|remodel|reconstruct|rebuild|complete) ", r"\1 ", s, flags=re.I)
+    s = re.sub(r"^(?:to )?(?:erect|build|construct)(?: and complete)? ", "", s, flags=re.I)
     s = re.sub(r"^repair ", "repairs to ", s, flags=re.I)
     s = re.sub(r",? etc\.?", "", s)
     s = s.replace('Class "C"', "Class C").replace('Class "A"', "Class A").replace('Class "B"', "Class B")
     s = re.sub(r"\s+(on|for) (the )?above( building)?$", "", s, flags=re.I)
+    s = re.sub(r",?\s+(?:on|for|in) (?:the )?(?:same|building|bldg)$", "", s, flags=re.I)   # 1906: "brick work for same"
     low = s[0].lower() + s[1:]
     m = re.match(r"^all work except .*? (?:for|on) (.*)$", low, re.I)
     if m:
@@ -105,13 +109,14 @@ def credit_sentence(d):
     if con in ("(owner)", "Day's work", None) or (con and d.get("contractor_at_owner_address") and not firm(con)):
         con = None
     parts = []
-    many = bool(con and re.search(r" and ", con) and not firm(con))
+    many = bool(con and re.search(r" and | & ", con) and not firm(con))
+    amany = bool(arch and re.search(r" and | & ", arch) and not firm(arch))
     if arch and con and arch == con:
         parts.append(f"{arch} was named as architect and contractor.")
     elif arch and con:
-        parts.append(f"{arch} was named as architect and {the(con)} as contractor{'s' if many else ''}.")
+        parts.append(f"{arch} {'were' if amany else 'was'} named as architect{'s' if amany else ''} and {the(con)} as contractor{'s' if many else ''}.")
     elif arch:
-        parts.append(f"{arch} was named as architect.")
+        parts.append(f"{arch} {'were' if amany else 'was'} named as architect{'s' if amany else ''}.")
     elif con:
         parts.append(f"{cap(the(con))} {'were' if many else 'was'} named as contractor{'s' if many else ''}.")
     own = d.get("owner")
@@ -121,6 +126,8 @@ def credit_sentence(d):
 
 
 def firm(n):
+    if re.search(r"&\s*Sons?\b", n or ""):
+        return True
     return bool(re.search(r"\b(Co\.?|Company|Inc\.?|Bros\.?|Brothers|& Son|& Sons|Corporation|Works|Mill)\b", n or ""))
 
 
