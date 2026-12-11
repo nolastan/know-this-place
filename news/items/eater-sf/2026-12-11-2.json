@@ -1,0 +1,50 @@
+{
+  "source_id": "eater-sf",
+  "batch": "2026-12-11-2",
+  "read_on": "2026-12-11",
+  "notes": "4 queued item(s) read; 1 finding(s) kept.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 4,
+    "mentions": 23,
+    "remaining": "Nothing outstanding on this batch.",
+    "note": "Extracted from news/queue/2026-12-11.json. Declined: The 15 Best Chinese Restaurants in San Francisco: Extraction error: timed out | All the New Restaurant Openings to Know in San Francisco: Roundup not focused on a single building/business. The article is a multi-entry listicle covering five separate new openings (Lady Falcon Coffee Club, Bare Bones, T&T Supermarket, Yabani, Nori Mori). Three of the five addresses (3620 Wawona St, 2675 Geary Blvd, 1 California St) are duplicates of entries already on the page. The remaining two (2325 Taraval St, 1779 Folsom St) are new-opening facts but are extracted from a roundup that is not focused on any single building, and the information provided is generic menu/concept description rather than a dated, sourced event (e.g., a specific opening date, a sale, a landmark designation) that would stand as a building-level fact in ten years. | Jerry's Roast Pork Cuts Off the Downtown Hoagie Supply: Roundup not focused on a single building. The article is a multi-location Bay Area restaurant-closure roundup (Jerry's Roast Pork, Popeyes, Oenotri). Although the headline names Jerry's Roast Pork, the piece is structured as a weekly curated list of several unrelated closures rather than a report focused on the 2 Embarcadero Center site. The Jerry's entry is a brief paragraph within that list, not a standalone building-level story. Additionally, the establishment existed for roughly one year (opened Nov 2025, closed Dec 2026), making it a very short-lived tenant fact of limited 10-year value on a building page. The Popeyes entry at 599 Divisadero is already on the page, and the Oenotri entry is in Napa, outside San Francisco."
+  },
+  "findings": [
+    {
+      "id": "2026-12-11-2-0001",
+      "date": "2026-12-07",
+      "date_precision": "day",
+      "kind": "opened",
+      "address_as_written": "140 New Montgomery, San Francisco",
+      "description": "Sutro Hall, a restaurant serving Eastern Mediterranean and California-produce–driven cuisine, opened in the former Mourad fine-dining space at 140 New Montgomery in SoMa on December 7, 2026. The interior was substantially reworked from Mourad's industrial-modern aesthetic to a warmer design emphasizing exposed brick, dark wood, and botanical elements. The venue operates Monday through Saturday from 5 p.m. and offers a shared, family-style menu with tableside dessert service.",
+      "citation": {
+        "label": "Eater SF, “An SF Culinary Dream Team Ushers in a New Era in the Former Mourad Space,” 2026-12-07",
+        "url": "https://sf.eater.com/restaurant-news/214222/sutro-hall-san-francisco-restaurant-opening-soma",
+        "locator": "140 New Montgomery, San Francisco, CA"
+      },
+      "raw": {
+        "text": "Sutro Hall (140 New Montgomery, San Francisco) debuts on Monday, December 7, and is open Monday through Saturday, starting at 5 p.m."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/2026-12-11.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "140",
+      "street_name": "NEW MONTGOMRY",
+      "street_type": "ST",
+      "extra": {
+        "former_tenant": "Mourad (fine-dining restaurant)",
+        "neighborhood": "SoMa",
+        "cuisine": "Eastern Mediterranean / California produce, vegetable-driven, seafood-forward",
+        "interior_change": "Renovated from Mourad's industrial-modern look to brick-and-dark-wood aesthetic with art and plants",
+        "hours": "Monday–Saturday, from 5 p.m.",
+        "note": "Article names several restaurant operators and a consulting pastry chef by name; per privacy rules these individuals are omitted from output fields. The restaurant name (Sutro Hall) and building address are retained as building-level facts."
+      }
+    }
+  ]
+}

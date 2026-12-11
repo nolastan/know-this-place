@@ -1,0 +1,83 @@
+{
+  "source_id": "gazetteer-sf",
+  "batch": "2026-12-11-2",
+  "read_on": "2026-12-11",
+  "notes": "5 queued item(s) read; 2 finding(s) kept.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 5,
+    "mentions": 2,
+    "remaining": "Nothing outstanding on this batch.",
+    "note": "Extracted from news/queue/2026-12-11.json. Declined: First Year Free, a pandemic relief program for new and expanding retailers, continues to save businesses tens of thousands of dollars on permitting: The article is a city-wide program feature about 'First Year Free' (a pandemic-era permitting-fee waiver), using 3821 Noriega St. only as one illustrative example among many. It is a roundup not focused on this building or business. The address is a passing mention; the narrative centers on the program's mechanics and on two named private individuals (co-owners Tommy Hester and Wilson Barr), whom the privacy rule bars from output fields. Additionally, the 2026-09-27 entry already on the page already references Two Pitchers at this location, making any 'opened' fact a duplicate. | Let's Glow SF is shadowed by allegations of AI-generated art: Passing mention of the Ferry Building and Pacific Exchange as temporary venues for a 10-day holiday light projection (Dec. 4–13, 2026). The article's substance is a controversy over alleged AI-generated art in the projections, not a building-level event (sale, opening, closing, landmarking, demolition, etc.) that would be worth reading on a building's page in 10 years. No address-level facts about the buildings themselves are established. | Miracle on New Montgomery Street: Passing seasonal event coverage (Christmas tree-lighting ceremony) at the Palace Hotel. No address-level building fact (sale, opening, closing, landmarking, demolition, etc.) is established. Not worth reading on the building's page in 10 years."
+  },
+  "findings": [
+    {
+      "id": "2026-12-11-2-0001",
+      "date": "2026-11-27",
+      "date_precision": "day",
+      "kind": "damage",
+      "address_as_written": "2140 Mission St.",
+      "description": "The Sycamore, a bar and restaurant at 2140 Mission St. in the Mission district that opened in 2010, was struck by a police cruiser on November 27, 2026. The vehicle smashed through a large glass window and crushed structural beams of the facade, causing what witnesses described as catastrophic damage. The entrance was subsequently boarded up and the business closed while structural assessments were ongoing. The article, published December 4, 2026, reports that the building's future remained uncertain at that time.",
+      "citation": {
+        "label": "Gazetteer SF, “After a police cruiser crash, the Sycamore has a long road back,” 2026-11-27",
+        "url": "https://sf.gazetteer.co/after-a-police-cruiser-crash-the-sycamore-has-a-long-road-back",
+        "locator": "Mission"
+      },
+      "raw": {
+        "text": "a police cruiser careened into on Nov. 27. The Sycamore's homepage features a photo of the cruiser after it smashed through a large glass window, crushing beams of the restaurant's facade. The entrance has since been neatly boarded up, but at the time of the accident, the damage caused by the cruiser appeared catastrophic. The structural problems the building suffered are still being evaluated."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/2026-12-11.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "2140",
+      "street_name": "MISSION",
+      "street_type": "ST",
+      "extra": {
+        "business_name": "The Sycamore",
+        "business_type": "bar and restaurant",
+        "opened_year": 2010,
+        "damage_type": "police cruiser impact through glass window and facade beams",
+        "status_at_article_date": "boarded up, closed, structural assessment ongoing",
+        "future_uncertain": true,
+        "note": "Article quotes co-owners and a customer by name; those individuals are excluded from output per privacy rule."
+      }
+    },
+    {
+      "id": "2026-12-11-2-0002",
+      "date": "2025-12",
+      "date_precision": "month",
+      "kind": "sold",
+      "address_as_written": "Valencia Street by 16th Street",
+      "description": "Muddy Waters Cafe & Lounge, a 36-year-old Mission District coffee house at Valencia Street by 16th Street, changed hands in December 2025. Under the new ownership the venue expanded its hours, refreshed its menu, and obtained its first live-events permit. The business traces its roots to a now-shuttered location at Valencia and 24th Streets, where it operated for more than three decades before relocating to the current storefront.",
+      "citation": {
+        "label": "Gazetteer SF, “Muddy Waters' second act,” 2025-12",
+        "url": "https://sf.gazetteer.co/muddy-waters-second-act",
+        "locator": "Mission District"
+      },
+      "raw": {
+        "text": "Muddy Waters has a new owner, a new menu and, for the first time, a live events permit. Marco Senghor, the person behind the resuscitation of Muddy Waters' waning reputation, took over ownership of the coffee house in December 2025."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/2026-12-11.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_name": "VALENCIA",
+      "street_type": "ST",
+      "extra": {
+        "previous_location": "Valencia and 24th Streets (shuttered)",
+        "established_approx": "1990",
+        "live_events_permit": "first obtained under new ownership, 2025",
+        "note": "Article names the new owner and the original owners by name; per privacy rules those names are excluded from output fields. The photo caption spells the new owner's first name 'Marcos' while the body text uses 'Marco'."
+      }
+    }
+  ]
+}
