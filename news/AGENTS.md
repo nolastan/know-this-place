@@ -73,6 +73,15 @@ python3 research/tools/resolve_eas.py apply news/items/<feed>/<batch>.json
 python3 scripts/seed_pages.py seed-list --manifest research/manifests/news-<batch>.json
 ```
 
+**The same stages also run without an agent.** `tools/extract_ollama.py` does
+stages 2–3 with a local model, `tools/publish.py` does 4–5, and
+`tools/routine.py run` is a whole run — branch, poll, extract, resolve, seed,
+publish, grid, checks, queue cleanup, PR — on a schedule. Every rule in this
+file binds them unchanged, and where a rule needs judgement they hold the
+finding `pending` rather than guess. [PIPELINE.md → Running it
+unattended](PIPELINE.md#running-it-unattended) has what each stage decides and
+how.
+
 **A feed is not an archive, and the module has two ways of listing stories.**
 The open feeds carry between one and sixteen days, so the daily poll sees about
 two days of news whatever floor it is given — which means everything published

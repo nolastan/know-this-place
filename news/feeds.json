@@ -201,6 +201,250 @@
       "scope": "bay-area",
       "access": "needs-human",
       "note": "NOT POLLED (registered for issue #408, 2026-11-24). Cloudflare answers every request — robots.txt included — with a JavaScript challenge (403 'Just a moment…'); the feed URL is unverified. Same publisher and same wall as commercialsearch. Needs a human before it is set to 'open'."
+    },
+    {
+      "id": "potrero-view",
+      "outlet": "Potrero View",
+      "url": "https://potreroview.net/feed/",
+      "kind": "rss",
+      "scope": "sf",
+      "access": "open",
+      "note": "Monthly Potrero Hill / Dogpatch / Mission Bay paper (added 2026-12-11 from a research agent's survey). Each issue lands as one batch, and the feed is unusually deep: 99 items back to Feb 2026 on page 1 (measured with poll.py's user agent 2026-12-11). The survey found 3 of 13 recent items naming a street number and 10 of 13 a named site. robots.txt allows '*' except wp-admin and WooCommerce paths.",
+      "backfill": {
+        "route": "paged",
+        "note": "?paged=N on the feed. measured with poll.py's user agent 2026-12-11: page 2 holds 99 more, May 2025 to Feb 2026."
+      }
+    },
+    {
+      "id": "new-fillmore",
+      "outlet": "The New Fillmore",
+      "url": "https://newfillmore.com/feed/",
+      "kind": "rss",
+      "scope": "sf",
+      "access": "open",
+      "note": "Fillmore / Pacific Heights / Japantown paper, about four posts a month (added 2026-12-11). The survey found 3 of 10 items naming a street number (2515 Fillmore, 2500 Steiner) and 8 of 10 a named building or business. robots.txt blocks only wp-admin.",
+      "backfill": {
+        "route": "paged",
+        "note": "?paged=N, ten a page. measured with poll.py's user agent 2026-12-11: page 2 is Sep 7 to Oct 8 2026."
+      }
+    },
+    {
+      "id": "secret-sf",
+      "outlet": "Secret San Francisco",
+      "url": "https://secretsanfrancisco.com/feed/",
+      "kind": "rss",
+      "scope": "sf",
+      "access": "open",
+      "note": "Events and things-to-do, several posts a day (added 2026-12-11); mostly venues, some named SF buildings. Refreshed evergreen guides keep their 2021-22 pubDates, so the newest page mixes 2022 and today: the cursor's id memory handles that, but do not read a page's oldest date as its age. robots.txt disallows /*/feed/ (category feeds), not the root feed.",
+      "backfill": {
+        "route": "paged",
+        "note": "?paged=N, ten a page. measured with poll.py's user agent 2026-12-11: page 2 answers with distinct items, evergreen 2021 dates among them, so a walk may stop a page early on an old-dated guide."
+      }
+    },
+    {
+      "id": "tablehopper",
+      "outlet": "Tablehopper",
+      "url": "https://www.tablehopper.com/feed/",
+      "kind": "rss",
+      "scope": "sf",
+      "access": "open",
+      "note": "Weekly SF restaurant-news newsletter on Ghost (added 2026-12-11); each issue appears twice (free and paid). Titles never name a venue but the bodies are dense with named openings and closings, so the screen will rarely queue it on the title alone. 15 items, Sep 21 to Dec 4 (measured with poll.py's user agent 2026-12-11). No archive route wired: ?paged=N returns page 1; a Ghost sitemap.xml exists but is not date-named."
+    },
+    {
+      "id": "archdaily-sf",
+      "outlet": "ArchDaily – San Francisco",
+      "url": "https://www.archdaily.com/city/san-francisco.xml",
+      "kind": "rss",
+      "scope": "sf",
+      "access": "open",
+      "note": "Completed-project features, about five a year (added 2026-12-11): 18 items Jun 2023 to Nov 2026 (measured with poll.py's user agent 2026-12-11), and the survey found 12 of 18 naming an SF building or project. Slow, so a missed day costs nothing. The archive is HTML (/city/san-francisco/page/N), not a feed page, so no route is wired; the feed already reaches back three years."
+    },
+    {
+      "id": "kron4",
+      "outlet": "KRON4",
+      "url": "https://www.kron4.com/feed/",
+      "kind": "rss",
+      "scope": "bay-area",
+      "access": "open",
+      "note": "Bay Area TV news, ~25 items a day, 50 a page, national wire mixed in (added 2026-12-11). The survey found 13 of 50 in SF and 5 naming an SF site or block. The SF category feed is empty, so the main feed is polled and the screen does the geography. robots.txt allows '*' (disallowing /page/) and blocks ClaudeBot, GPTBot and CCBot by name; our user agent falls under '*'.",
+      "backfill": {
+        "route": "paged",
+        "note": "?paged=N on the feed. measured with poll.py's user agent 2026-12-11: page 2 holds 38 new items, Dec 9 to 10, about a day a page, so a month is roughly thirty pages. robots.txt's /page/ disallow is a path, not this query."
+      }
+    },
+    {
+      "id": "thd-semaphore",
+      "outlet": "The Semaphore (Telegraph Hill Dwellers)",
+      "url": "https://semaphore.thd.org/feed/",
+      "kind": "rss",
+      "scope": "sf",
+      "access": "open",
+      "note": "Telegraph Hill / North Beach neighborhood association publication, about three posts a month, some ballot advocacy (added 2026-12-11). The survey found 6 of 10 naming a site (Julius' Castle, Pier 23, Savoy Tivoli). robots.txt Allow: /.",
+      "backfill": {
+        "route": "paged",
+        "note": "?paged=N, ten a page. measured with poll.py's user agent 2026-12-11: page 2 is Aug 14 to 24 2026."
+      }
+    },
+    {
+      "id": "infatuation-sf",
+      "outlet": "The Infatuation – San Francisco",
+      "url": "https://www.theinfatuation.com/san-francisco/reviews",
+      "kind": "html",
+      "scope": "sf",
+      "access": "open",
+      "link_pattern": "^/san-francisco/reviews/[a-z0-9-]+$",
+      "note": "Restaurant reviews, each one named restaurant (added 2026-12-11). No RSS, so the SF reviews listing is polled as a section page; the survey's suggestion, sitemap-latest.xml, holds no titles and the html parser reads <a> links, not <loc>. 30 review links on the page (measured with poll.py's user agent 2026-12-11). A review is not an opening: the reading stage decides whether it earns anything. robots.txt allows '*' and blocks ClaudeBot, GPTBot and CCBot by name."
+    },
+    {
+      "id": "cbs-bay-area-local",
+      "outlet": "CBS News Bay Area (KPIX)",
+      "url": "https://www.cbsnews.com/sanfrancisco/latest/rss/local-news",
+      "kind": "rss",
+      "scope": "bay-area",
+      "access": "open",
+      "note": "KPIX local-news feed (added 2026-12-11). Live: 30 items, Nov 4 to Dec 11 (measured with poll.py's user agent 2026-12-11). robots.txt allows '*' and blocks only GPTBot. No archive route: ?paged=N returns page 1."
+    },
+    {
+      "id": "gazetteer-sf",
+      "outlet": "Gazetteer SF",
+      "url": "https://sf.gazetteer.co/feed",
+      "kind": "rss",
+      "scope": "sf",
+      "access": "open",
+      "note": "Newer independent SF outlet, ~10 posts a week across culture, business and food (added 2026-12-11). The survey found 3 of 10 naming a business or building, none with a street number. robots.txt open.",
+      "backfill": {
+        "route": "paged",
+        "note": "?paged=N, ten a page. measured with poll.py's user agent 2026-12-11: page 2 is Nov 25 to Dec 3."
+      }
+    },
+    {
+      "id": "westside-observer",
+      "outlet": "Westside Observer",
+      "url": "https://westsideobserver.net/",
+      "kind": "html",
+      "scope": "sf",
+      "access": "open",
+      "link_pattern": "^/\\d{2}/\\d{1,2}-[a-z0-9-]+\\.php$",
+      "max_links": 40,
+      "note": "Monthly West of Twin Peaks / City Hall paper (added 2026-12-11); .com redirects here. No feed (/feed/ errors), so the homepage is a section page. It is also the whole archive: 330-odd story links back to 2023, newest issue first, so max_links keeps the first 40 — more would outrun the cursor's 300-id memory. Headlines are not inside any link (every one reads 'More...'), so the title is the slug and the reader takes the headline off the article. robots.txt allows '*' with Content-Signal ai-train=no, use=reference, and blocks named AI crawlers."
+    },
+    {
+      "id": "sf-heritage",
+      "outlet": "San Francisco Heritage",
+      "url": "https://sfheritage.org/feed/",
+      "kind": "rss",
+      "scope": "sf",
+      "access": "open",
+      "note": "Preservation nonprofit, about one post a month (added 2026-12-11 as a weaker source). The survey found 3 of 10 naming a building, none with a street number. robots.txt open.",
+      "backfill": {
+        "route": "paged",
+        "note": "?paged=N, ten a page. measured with poll.py's user agent 2026-12-11: page 2 is Oct 2025 to Feb 2026."
+      }
+    },
+    {
+      "id": "docomomo-noca",
+      "outlet": "Docomomo US / Northern California",
+      "url": "https://www.docomomo-noca.org/more-news?format=rss",
+      "kind": "rss",
+      "scope": "bay-area",
+      "access": "open",
+      "note": "Modernist preservation news, about two posts a month (added 2026-12-11 as a weaker source); 20 items Nov 2025 to Oct 2026 (measured with poll.py's user agent 2026-12-11). The survey found 3 of 13 naming an SF site (536 Mission St, 319 Grant Ave). Squarespace robots.txt gives named AI bots the same rules as '*'. No paged route (Squarespace ignores ?paged)."
+    },
+    {
+      "id": "urbanize-sf",
+      "outlet": "Urbanize SF",
+      "url": "https://sf.urbanize.city/rss.xml",
+      "kind": "rss",
+      "scope": "bay-area",
+      "access": "open",
+      "note": "Bay Area development news, titles often lead with a street address (added 2026-12-11 as a weaker source), but the survey found only 2 of 10 in SF; the screen's geography does the work. Ten deep, ~1.5 a week. robots.txt blocks GPTBot and ChatGPT-User; '*' open. No archive route: ?page=N repeats page 1."
+    },
+    {
+      "id": "bisnow-sf",
+      "outlet": "Bisnow San Francisco",
+      "url": "https://www.bisnow.com/rss-feed/san-francisco",
+      "kind": "rss",
+      "scope": "bay-area",
+      "access": "open",
+      "note": "Commercial real-estate deals and development, ~3 a week, many outside SF (added 2026-12-11 as a weaker source). Titles and descriptions rarely carry the address; SF stories have it in the URL slug or body. 23 items Oct 9 to Dec 10 (measured with poll.py's user agent 2026-12-11). robots.txt blocks ClaudeBot, GPTBot, CCBot by name, '*' open; Content-Signal ai-train=no, ai-input=yes."
+    },
+    {
+      "id": "ebar-news",
+      "outlet": "Bay Area Reporter – News",
+      "url": "https://www.ebar.com/rss/23/News",
+      "kind": "rss",
+      "scope": "bay-area",
+      "access": "open",
+      "note": "LGBTQ weekly's news section, ~3 a day, Castro business and civic items (added 2026-12-11 as a weaker source). The homepage feed is stale since Mar 2025; this one is live (20 items, Dec 3 to 11, measured with poll.py's user agent 2026-12-11). robots.txt allows '*' and blocks ClaudeBot, GPTBot and CCBot by name. The paper's 1971-2005 archive was mined by the research module; this is the going-forward side."
+    },
+    {
+      "id": "ingleside-light",
+      "outlet": "Ingleside Light",
+      "url": "https://inglesidelight.com/feed/",
+      "kind": "rss",
+      "scope": "sf",
+      "access": "open",
+      "note": "Ghost site, the only outlet covering Ingleside / OMI / Ocean Avenue, 3-4 posts a week including 'New Ocean Avenue Businesses' (added 2026-12-11 as a weaker source). 15 items Nov 20 to Dec 10 (measured with poll.py's user agent 2026-12-11). Ghost-default robots.txt. No paged route."
+    },
+    {
+      "id": "eater-sf",
+      "outlet": "Eater SF",
+      "url": "https://sf.eater.com/rss/index.xml",
+      "kind": "rss",
+      "scope": "bay-area",
+      "access": "open",
+      "note": "Openings and closings (added 2026-12-11). The research agent's fetcher was refused; poll.py's user agent is not: 10 items, Nov 24 to Dec 10, and robots.txt's '*' group disallows only admin and login paths. ?paged=N answers 404."
+    },
+    {
+      "id": "sfgate",
+      "outlet": "SFGate – Bay Area News",
+      "url": "https://www.sfgate.com/bayarea/feed/Bay-Area-News-429.php",
+      "kind": "rss",
+      "scope": "bay-area",
+      "access": "open",
+      "note": "Hearst's free site (added 2026-12-11). The research agent's fetcher reported robots-disallowed; poll.py's user agent reads robots.txt, whose '*' group disallows only API, press-release and syndicated-magazine paths, and the feed serves 15 items, Dec 9 to 11. No paged route."
+    },
+    {
+      "id": "local-news-matters",
+      "outlet": "Local News Matters (Bay City News)",
+      "url": "https://localnewsmatters.org/feed/",
+      "kind": "rss",
+      "scope": "bay-area",
+      "access": "open",
+      "note": "Bay City News's nonprofit site, regional wire (added 2026-12-11). The research agent's fetcher reported robots-disallowed; robots.txt's '*' group blocks only WooCommerce and wp-admin paths (ChatGPT-User and Perplexity-User are disallowed by name), and the feed serves ten items a day.",
+      "backfill": {
+        "route": "paged",
+        "note": "?paged=N, ten a page. measured with poll.py's user agent 2026-12-11: page 2 holds ten more from the same day, so a month is ~100 pages; walk it a week at a time."
+      }
+    },
+    {
+      "id": "wnp-podcast",
+      "outlet": "Western Neighborhoods Project – Podcast",
+      "url": "https://www.outsidelands.org/podcast/",
+      "kind": "html",
+      "scope": "sf",
+      "access": "open",
+      "link_pattern": "^/podcast/WNP[0-9A-Za-z_]+$",
+      "max_links": 30,
+      "note": "Weekly history podcast; episode titles often name a place and sometimes an address ('Beeps Burgers (1051 Ocean Avenue)'). Added 2026-12-11: /feed and /rss/latestposts.php are empty and no podcast RSS was found, so the episode list is a section page. It lists all 640-odd episodes, so max_links keeps the newest 30. History, not news: most earn their keep as research leads, and the Outside Lands magazine was already mined by the research module. robots.txt '*' blocks only message-board admin and /tools/."
+    },
+    {
+      "id": "archpaper",
+      "outlet": "The Architect's Newspaper – San Francisco",
+      "url": "https://www.archpaper.com/tag/san-francisco/feed/",
+      "kind": "rss",
+      "scope": "bay-area",
+      "access": "needs-human",
+      "note": "NOT POLLED (registered 2026-12-11). robots.txt, the tag page and the feed all answer 403 to our user agent, so neither the rules nor the feed could be verified. A stale copy the research agent found (Mar 2024) named 8 buildings in 18 stories. Needs a human before it is set to 'open'."
+    },
+    {
+      "id": "globest",
+      "outlet": "GlobeSt – San Francisco",
+      "url": "https://www.globest.com/markets/san-francisco/",
+      "kind": "rss",
+      "scope": "bay-area",
+      "access": "needs-human",
+      "note": "NOT POLLED (registered 2026-12-11). Commercial real estate. The research agent read a robots.txt that explicitly allows ClaudeBot (crawl-delay 1), but robots.txt and /feed/ both answer 403 to our user agent, and no SF feed URL is known: the url is the markets page, not a feed. Needs a human to find the feed and confirm access."
     }
   ]
 }

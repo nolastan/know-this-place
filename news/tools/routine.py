@@ -1,0 +1,573 @@
+#!/usr/bin/env python3
+"""The whole news run, unattended, on this machine. Stdlib only (plus git and gh).
+
+    python3 news/tools/routine.py run              # one full run, now
+    python3 news/tools/routine.py run --no-push    # everything but the push and the PR
+    python3 news/tools/routine.py install --hour 7 # a daily launchd agent (macOS)
+    python3 news/tools/routine.py uninstall
+
+A run is the /news skill's ladder done by scripts, each stage its own process
+and each model call its own request:
+
+  1. branch   continue on the open news PR (branch `news/…` or title
+              `news: <date>`), merging main in; else `news/<today>` off main
+  2. drain    extract any queue file a previous run left on disk
+  3. poll     poll.py poll; commit + push the queue and cursors at once
+  4. extract  extract_ollama.py on today's queue; commit + push the items
+  5. publish  publish.py all: resolve, manifest, seed, entries, grid
+  6. check    build_site.py, research check --index, research check,
+              news check, validate.py
+  7. clean    delete each drained queue (a queue keeps only items whose
+              extraction failed), commit, push, open or update the PR
+
+It refuses to start on a dirty working tree, never pushes to main, and returns
+the checkout to the branch it found.
+"""
+from __future__ import annotations
+
+import argparse
+import fcntl
+import json
+import os
+import plistlib
+import re
+import subprocess
+import sys
+import time
+from datetime import date, datetime
+from pathlib import Path
+
+TOOLS = Path(__file__).resolve().parent
+NEWS = TOOLS.parent
+REPO = NEWS.parent
+STATE = REPO / ".cache" / "news-routine"
+LABEL = "place.knowthis.news"
+PREVIEW = "https://deploy-preview-{n}--knowthisplace.netlify.app{path}"
+MERGEABLE_CONFLICTS = re.compile(r"^(corpus\.jsonl|.*/index\.md)$")
+
+sys.path.insert(0, str(TOOLS))
+
+
+class Stop(Exception):
+    """A reason to end the run, said plainly."""
+
+
+def log(msg: str) -> None:
+    print(f"[{datetime.now().strftime('%H:%M:%S')}] {msg}", flush=True)
+
+
+def sh(*cmd: str, check: bool = True, capture: bool = False) -> subprocess.CompletedProcess:
+    log("$ " + " ".join(cmd))
+    proc = subprocess.run(cmd, cwd=REPO, text=True,
+                          capture_output=capture)
+    if check and proc.returncode != 0:
+        raise Stop(f"`{' '.join(cmd)}` failed ({proc.returncode})"
+                   + (f": {proc.stderr.strip()[-400:]}" if capture and proc.stderr else ""))
+    return proc
+
+
+def git(*a: str, **k) -> str:
+    return sh("git", *a, capture=True, **k).stdout.strip()
+
+
+def py(*a: str, check: bool = True) -> subprocess.CompletedProcess:
+    return sh(sys.executable, *a, check=check)
+
+
+# The paths a run writes and commits. Anything else in the tree (a tool's own
+# settings directory, say) is not a run's business and does not stop one.
+OWNED = ("news/", "research/", "san-francisco/", "corpus.jsonl", "index.html")
+
+
+def dirty() -> list[str]:
+    """Changes that would stop a run: anything tracked, or untracked under a
+    path the run itself writes."""
+    out = []
+    for line in git("status", "--porcelain").splitlines():
+        code, path = line[:2], line[3:]
+        if code == "??" and not path.startswith(OWNED):
+            continue
+        out.append(line)
+    return out
+
+
+# --------------------------------------------------------------------------- #
+# Branch and PR
+# --------------------------------------------------------------------------- #
+
+def open_news_pr() -> dict | None:
+    """The open news PR, recognised by branch or title as the skill says."""
+    out = sh("gh", "pr", "list", "--state", "open", "--base", "main", "--limit", "50",
+             "--json", "number,title,headRefName,url,body", capture=True).stdout
+    for pr in json.loads(out or "[]"):
+        if pr["headRefName"].startswith("news/") or \
+                re.match(r"^news: \d{4}-\d{2}-\d{2}", pr["title"]):
+            return pr
+    return None
+
+
+def merge_main() -> None:
+    """Merge origin/main in. The two generated files that can conflict are
+    rebuilt, never hand-merged: take main's side; the build rewrites them."""
+    if sh("git", "merge", "--no-edit", "origin/main", check=False).returncode == 0:
+        return
+    conflicted = git("diff", "--name-only", "--diff-filter=U").splitlines()
+    other = [f for f in conflicted if not MERGEABLE_CONFLICTS.match(f)]
+    if other:
+        sh("git", "merge", "--abort", check=False)
+        raise Stop("merging main conflicts in files a script should not resolve: "
+                   + ", ".join(other))
+    sh("git", "checkout", "--theirs", "--", *conflicted)
+    sh("git", "add", "--", *conflicted)
+    sh("git", "commit", "--no-edit")
+
+
+def take_branch(today: str, push: bool, base: str = "origin/main") -> tuple[str, dict | None]:
+    sh("git", "fetch", "origin", "main")
+    pr = open_news_pr() if push else None
+    if pr:
+        head = pr["headRefName"]
+        sh("git", "fetch", "origin", head)
+        if sh("git", "rev-parse", "--verify", "--quiet", f"refs/heads/{head}",
+              check=False, capture=True).returncode == 0:
+            sh("git", "checkout", head)
+            sh("git", "merge", "--no-edit", f"origin/{head}")
+        else:
+            sh("git", "checkout", "-b", head, f"origin/{head}")
+        log(f"continuing on PR #{pr['number']} ({head})")
+    else:
+        head, n = f"news/{today}", 1
+        while sh("git", "ls-remote", "--exit-code", "--heads", "origin", head,
+                 check=False, capture=True).returncode == 0 or \
+                sh("git", "rev-parse", "--verify", "--quiet", f"refs/heads/{head}",
+                   check=False, capture=True).returncode == 0:
+            n += 1
+            head = f"news/{today}-{n}"
+        sh("git", "checkout", "--no-track", "-b", head, base)
+        log(f"no news PR open; new branch {head}")
+    merge_main()
+    return head, pr
+
+
+def commit_push(msg: str, branch: str, push: bool) -> bool:
+    sh("git", "add", "-A", "--", "news", "research", "san-francisco", "corpus.jsonl",
+       "index.html", check=False)
+    if sh("git", "diff", "--cached", "--quiet", check=False).returncode == 0:
+        return False
+    sh("git", "commit", "-m", msg)
+    if push:
+        if branch in ("main", "master"):
+            raise Stop("refusing to push to main")
+        for attempt in range(4):
+            if sh("git", "push", "-u", "origin", branch, check=False).returncode == 0:
+                break
+            time.sleep(2 ** (attempt + 1))
+        else:
+            raise Stop(f"push to {branch} failed four times")
+    return True
+
+
+# --------------------------------------------------------------------------- #
+# Queues, extraction, counts
+# --------------------------------------------------------------------------- #
+
+def queues() -> list[Path]:
+    return sorted((NEWS / "queue").glob("*.json"))
+
+
+def queue_items(q: Path) -> list[dict]:
+    return json.loads(q.read_text(encoding="utf-8")).get("items", [])
+
+
+def free_batch(today: str) -> str:
+    """Today's batch name, suffixed if a batch of that name already exists —
+    extract_ollama.py writes items/<feed>/<batch>.json and would overwrite it."""
+    batch, n = today, 1
+    while list((NEWS / "items").glob(f"*/{batch}.json")):
+        n += 1
+        batch = f"{today}-{n}"
+    return batch
+
+
+def extract(q: Path, today: str, args) -> tuple[str, list[dict]]:
+    batch = free_batch(today)
+    failed_out = STATE / f"failed-{batch}.json"
+    STATE.mkdir(parents=True, exist_ok=True)
+    py("news/tools/extract_ollama.py", str(q.relative_to(REPO)), "--model", args.model,
+       "--batch", batch, "--read-on", today, "--quiet", "--skip-check",
+       "--failed-out", str(failed_out))
+    failed = json.loads(failed_out.read_text(encoding="utf-8")) if failed_out.exists() else []
+    return batch, failed
+
+
+def cursor_totals() -> tuple[int, int]:
+    path = NEWS / "state" / "cursors.json"
+    if not path.exists():
+        return 0, 0
+    feeds = json.loads(path.read_text(encoding="utf-8")).get("feeds", {})
+    return (sum(c.get("considered") or 0 for c in feeds.values()),
+            sum(c.get("queued") or 0 for c in feeds.values()))
+
+
+def batch_findings(batches: list[str]) -> list[tuple[Path, dict]]:
+    out = []
+    for b in batches:
+        for p in sorted((NEWS / "items").glob(f"*/{b}.json")):
+            for f in json.loads(p.read_text(encoding="utf-8")).get("findings", []):
+                out.append((p, f))
+    return out
+
+
+def examined(batches: list[str]) -> int:
+    n = 0
+    for b in batches:
+        for p in (NEWS / "items").glob(f"*/{b}.json"):
+            n += (json.loads(p.read_text(encoding="utf-8")).get("coverage") or {}) \
+                .get("examined") or 0
+    return n
+
+
+# --------------------------------------------------------------------------- #
+# The PR's words
+# --------------------------------------------------------------------------- #
+
+def page_label(path: str) -> str:
+    try:
+        rec = json.loads((REPO / path.strip("/") / "data.json").read_text(encoding="utf-8"))
+        return rec["address"].split(",")[0]
+    except (OSError, ValueError, KeyError):
+        return path
+
+
+def run_report(today: str, args, counts: dict, published: list[dict],
+               held: list[dict], checks: dict, pr_number: int | None) -> str:
+    lines = [f"<!-- news-routine {today} -->",
+             f"## Local run, {today}",
+             "",
+             f"Run by `news/tools/routine.py` on this Mac with `{args.model}`.",
+             "",
+             "| considered | queued | read | found | seeded | published | pending |",
+             "|---:|---:|---:|---:|---:|---:|---:|",
+             "| " + " | ".join(str(counts[k]) for k in
+                              ("considered", "queued", "read", "found", "seeded",
+                               "published", "pending")) + " |",
+             ""]
+    if published:
+        lines.append("**Published**")
+        for f in published:
+            lines.append(f"- {page_label(f['resolution']['path'])}: "
+                         f"[{f['citation']['label']}]({f['citation']['url']})")
+        lines.append("")
+    if held:
+        lines.append("**Pending, and what blocks each**")
+        for f in held:
+            lines.append(f"- {f['address_as_written']} — {f['publish']['note']}")
+        lines.append("")
+    if pr_number and published:
+        lines.append("**On the deploy preview**")
+        seen = []
+        for f in published:
+            path = f["resolution"]["path"]
+            if path not in seen:
+                seen.append(path)
+        for path in seen[:6]:
+            lines.append(f"- [{page_label(path)}]({PREVIEW.format(n=pr_number, path=path)})")
+        lines.append("")
+    lines.append("Checks: " + ", ".join(f"{k} {'✓' if ok else '✗'}" for k, ok in checks.items()))
+    return "\n".join(lines) + "\n"
+
+
+def title_for(today: str, published: list[dict], existing: str | None) -> str:
+    labels = []
+    for f in published:
+        lab = page_label(f["resolution"]["path"])
+        if lab not in labels:
+            labels.append(lab)
+    if existing:
+        new = [x for x in labels if x not in existing]
+        title = existing + (", " + ", ".join(new) if new else "")
+    else:
+        title = f"news: {today} — " + (", ".join(labels) if labels else "queue drained, nothing published")
+    return title if len(title) <= 160 else title[:157].rstrip(", ") + "…"
+
+
+def stamp_pr(url: str, batches: list[str]) -> None:
+    """publish.pr on every finding this run published."""
+    for b in batches:
+        for p in sorted((NEWS / "items").glob(f"*/{b}.json")):
+            doc = json.loads(p.read_text(encoding="utf-8"))
+            changed = False
+            for f in doc.get("findings", []):
+                pub = f.get("publish") or {}
+                if pub.get("status") == "published" and not pub.get("pr"):
+                    pub["pr"] = url
+                    changed = True
+            if changed:
+                p.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n",
+                             encoding="utf-8")
+
+
+# --------------------------------------------------------------------------- #
+# The run
+# --------------------------------------------------------------------------- #
+
+def run(args) -> int:
+    today = args.on or date.today().isoformat()
+    push = not args.no_push
+    STATE.mkdir(parents=True, exist_ok=True)
+    lock = open(STATE / "lock", "w")
+    try:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError:
+        raise Stop("another routine run holds the lock")
+
+    from llm import reachable  # noqa: E402
+    why = reachable(args.host, args.model)
+    if why:
+        raise Stop(why)
+    if dirty():
+        raise Stop("the working tree has uncommitted changes; a scheduled run will "
+                   "not carry someone's work across a branch switch. Commit or stash "
+                   "them, then run again.")
+    start_branch = git("rev-parse", "--abbrev-ref", "HEAD")
+    branch, pr = take_branch(today, push, args.base)
+    batches: list[str] = []
+    leftover: dict[Path, list[dict]] = {}
+    considered0, queued0 = cursor_totals()
+    try:
+        # 2. A queue on disk is work a previous run did not finish.
+        for q in queues():
+            if not queue_items(q):
+                continue
+            batch, failed = extract(q, today, args)
+            batches.append(batch)
+            leftover[q] = failed
+            commit_push(f"news: read {q.name} into batch {batch}", branch, push)
+        # 3. Poll, and keep the stories before anything else can lose them.
+        if not args.no_poll:
+            fresh = NEWS / "queue" / f"{today}.json"
+            had = {i["url"] for i in queue_items(fresh)} if fresh.exists() else set()
+            py("news/tools/poll.py", "poll")
+            commit_push(f"news: queue and cursors for {today}", branch, push)
+            if fresh.exists():
+                new = [i for i in queue_items(fresh) if i["url"] not in had]
+                if new:
+                    if had:   # appended to a queue already read above: read only the new
+                        data = json.loads(fresh.read_text(encoding="utf-8"))
+                        part = STATE / f"queue-{today}-new.json"
+                        part.write_text(json.dumps({**data, "items": new}, indent=2,
+                                                   ensure_ascii=False) + "\n", encoding="utf-8")
+                        batch, failed = extract(part, today, args)
+                        leftover[fresh] = leftover.get(fresh, []) + failed
+                    else:
+                        batch, failed = extract(fresh, today, args)
+                        leftover[fresh] = failed
+                    batches.append(batch)
+                    commit_push(f"news: read {fresh.name} into batch {batch}", branch, push)
+        considered1, queued1 = cursor_totals()
+
+        # 5. Resolve, seed, publish, grid — pending findings anywhere included.
+        work = batches or [free_batch(today)]
+        for i, b in enumerate(work):
+            cmd = ["news/tools/publish.py", "all", b, "--on", today, "--model", args.model,
+                   "--host", args.host]
+            if i == 0:
+                cmd.append("--all-pending")
+            py(*cmd)
+
+        # 6. Rebuild after the last edit, then every check CI runs.
+        checks = {}
+        checks["build"] = py("scripts/build_site.py", check=False).returncode == 0
+        checks["research index"] = py("research/tools/check.py", "--index",
+                                      check=False).returncode == 0
+        checks["research"] = py("research/tools/check.py", check=False).returncode == 0
+        checks["news"] = py("news/tools/check.py", check=False).returncode == 0
+        checks["validate"] = py("scripts/validate.py", check=False).returncode == 0
+
+        # 7. A drained queue is deleted; one with failures keeps only those.
+        for q, failed in leftover.items():
+            if not q.exists():
+                continue
+            if failed:
+                data = json.loads(q.read_text(encoding="utf-8"))
+                data["items"] = failed
+                q.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n",
+                             encoding="utf-8")
+                log(f"{q.name}: {len(failed)} item(s) failed extraction and stay queued")
+            else:
+                q.unlink()
+                log(f"{q.name}: drained, deleted")
+
+        found = batch_findings(batches)
+        allf = [f for _p, f in found]
+        published = [f for f in allf if (f.get("publish") or {}).get("status") == "published"]
+        held = [f for f in allf if (f.get("publish") or {}).get("status") in (None, "pending")]
+        seeded = 0
+        for b in work:
+            sp = STATE / f"seed-{b}.json"
+            if sp.exists():
+                seeded += len(json.loads(sp.read_text(encoding="utf-8")).get("created", []))
+        counts = {"considered": considered1 - considered0, "queued": queued1 - queued0,
+                  "read": examined(batches), "found": len(allf), "seeded": seeded,
+                  "published": len(published), "pending": len(held)}
+        log("counts: " + ", ".join(f"{k} {v}" for k, v in counts.items()))
+        failing = [k for k, ok in checks.items() if not ok]
+        commit_push(f"news: {today} — publish {len(published)}, pending {len(held)}"
+                    + (f" (checks failing: {', '.join(failing)})" if failing else ""),
+                    branch, push)
+
+        if push and (published or held or counts["read"] or pr):
+            if pr:
+                number, url = pr["number"], pr["url"]
+            else:
+                body = run_report(today, args, counts, published, held, checks, None)
+                url = sh("gh", "pr", "create", "--base", "main", "--head", branch,
+                         "--title", title_for(today, published, None), "--body", body,
+                         capture=True).stdout.strip().splitlines()[-1]
+                number = int(url.rstrip("/").rsplit("/", 1)[-1])
+                pr = {"number": number, "url": url, "body": "", "title": None}
+            report = run_report(today, args, counts, published, held, checks, number)
+            body = (pr.get("body") or "").rstrip()
+            body = (body + "\n\n" + report) if body else report
+            sh("gh", "pr", "edit", str(number), "--body", body,
+               "--title", title_for(today, published, pr.get("title")))
+            stamp_pr(url, batches)
+            commit_push("news: link this run's findings to their PR", branch, push)
+            log(f"PR: {url}")
+        if failing:
+            raise Stop(f"checks failing: {', '.join(failing)} — the work is committed on "
+                       f"{branch} for a human to look at")
+        return 0
+    finally:
+        if not dirty() and start_branch not in ("HEAD", branch):
+            sh("git", "checkout", start_branch, check=False)
+
+
+# --------------------------------------------------------------------------- #
+# Scheduling (macOS launchd)
+# --------------------------------------------------------------------------- #
+
+def modern_python() -> str:
+    """A Python ≥ 3.10 — validate.py needs one, and macOS ships 3.9."""
+    if sys.version_info >= (3, 10):
+        return sys.executable
+    for cmd in (["uv", "python", "find", ">=3.10"],
+                [str(Path.home() / ".local/bin/uv"), "python", "find", ">=3.10"]):
+        try:
+            out = subprocess.run(cmd, capture_output=True, text=True).stdout.strip()
+        except OSError:
+            continue
+        if out:
+            return out
+    for name in ("python3.13", "python3.12", "python3.11", "python3.10"):
+        for d in ("/opt/homebrew/bin", "/usr/local/bin"):
+            if Path(d, name).exists():
+                return str(Path(d, name))
+    raise Stop("no Python 3.10 or newer found; install one (e.g. `uv python install 3.13`)")
+
+
+def trust_store() -> None:
+    """Give a Python from uv or python.org the Mac's own trust store.
+
+    Those builds carry OpenSSL 3 and no CA bundle; even pointed at
+    /etc/ssl/cert.pem they fail DataSF's chain, while the system's LibreSSL
+    passes. The keychains' roots, exported once a run, verify it."""
+    if os.environ.get("SSL_CERT_FILE") or sys.platform != "darwin":
+        return
+    bundle = STATE / "ca-bundle.pem"
+    STATE.mkdir(parents=True, exist_ok=True)
+    pem = ""
+    for kc in ("/System/Library/Keychains/SystemRootCertificates.keychain",
+               "/Library/Keychains/System.keychain"):
+        pem += subprocess.run(["security", "find-certificate", "-a", "-p", kc],
+                              capture_output=True, text=True).stdout
+    if "BEGIN CERTIFICATE" in pem:
+        bundle.write_text(pem, encoding="utf-8")
+        os.environ["SSL_CERT_FILE"] = str(bundle)
+
+
+def plist_path() -> Path:
+    return Path.home() / "Library" / "LaunchAgents" / f"{LABEL}.plist"
+
+
+def install(args) -> int:
+    logs = Path.home() / "Library" / "Logs" / "know-this-place-news.log"
+    plist = {
+        "Label": LABEL,
+        "ProgramArguments": [modern_python(), str(Path(__file__).resolve()), "run",
+                             "--model", args.model, "--notify"],
+        "WorkingDirectory": str(REPO),
+        "StartCalendarInterval": {"Hour": args.hour, "Minute": args.minute},
+        "StandardOutPath": str(logs),
+        "StandardErrorPath": str(logs),
+        "EnvironmentVariables": {
+            "PATH": "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:"
+                    + str(Path.home() / ".local/bin")},
+    }
+    path = plist_path()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "wb") as fh:
+        plistlib.dump(plist, fh)
+    uid = os.getuid()
+    subprocess.run(["launchctl", "bootout", f"gui/{uid}", str(path)], capture_output=True)
+    subprocess.run(["launchctl", "bootstrap", f"gui/{uid}", str(path)], check=True)
+    print(f"installed {path}: daily at {args.hour:02d}:{args.minute:02d}, log {logs}")
+    print(f"run it now with: launchctl kickstart gui/{uid}/{LABEL}")
+    return 0
+
+
+def uninstall(_args) -> int:
+    path = plist_path()
+    subprocess.run(["launchctl", "bootout", f"gui/{os.getuid()}", str(path)],
+                   capture_output=True)
+    if path.exists():
+        path.unlink()
+    print(f"removed {path}")
+    return 0
+
+
+def notify(title: str, msg: str) -> None:
+    subprocess.run(["osascript", "-e",
+                    f"display notification {json.dumps(msg)} with title {json.dumps(title)}"],
+                   capture_output=True)
+
+
+def main() -> int:
+    from llm import DEFAULT_HOST, DEFAULT_MODEL  # noqa: E402
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    sub = ap.add_subparsers(dest="command", required=True)
+    p = sub.add_parser("run", help="one full run")
+    p.add_argument("--model", default=DEFAULT_MODEL)
+    p.add_argument("--host", default=DEFAULT_HOST)
+    p.add_argument("--on", default=None, help="the run's date (default today)")
+    p.add_argument("--no-push", action="store_true",
+                   help="commit locally; no push, no PR (and no open-PR lookup)")
+    p.add_argument("--no-poll", action="store_true", help="skip polling the feeds")
+    p.add_argument("--notify", action="store_true", help="macOS notification at the end")
+    p.add_argument("--base", default="origin/main",
+                   help="where a new news branch starts when no news PR is open")
+    p = sub.add_parser("install", help="schedule a daily run with launchd")
+    p.add_argument("--hour", type=int, default=7)
+    p.add_argument("--minute", type=int, default=0)
+    p.add_argument("--model", default=DEFAULT_MODEL)
+    sub.add_parser("uninstall", help="remove the launchd schedule")
+    args = ap.parse_args()
+
+    if args.command == "run":
+        trust_store()
+    if args.command == "run" and sys.version_info < (3, 10):
+        os.execv(modern_python(), [modern_python(), *sys.argv])
+    try:
+        code = {"run": run, "install": install, "uninstall": uninstall}[args.command](args)
+        if args.command == "run" and args.notify:
+            notify("Know This Place news", "Run finished.")
+        return code
+    except Stop as exc:
+        log(f"STOPPED: {exc}")
+        if getattr(args, "notify", False):
+            notify("Know This Place news — stopped", str(exc)[:200])
+        return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
