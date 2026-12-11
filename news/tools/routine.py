@@ -74,6 +74,23 @@ def py(*a: str, check: bool = True) -> subprocess.CompletedProcess:
     return sh(sys.executable, *a, check=check)
 
 
+# The paths a run writes and commits. Anything else in the tree (a tool's own
+# settings directory, say) is not a run's business and does not stop one.
+OWNED = ("news/", "research/", "san-francisco/", "corpus.jsonl", "index.html")
+
+
+def dirty() -> list[str]:
+    """Changes that would stop a run: anything tracked, or untracked under a
+    path the run itself writes."""
+    out = []
+    for line in git("status", "--porcelain").splitlines():
+        code, path = line[:2], line[3:]
+        if code == "??" and not path.startswith(OWNED):
+            continue
+        out.append(line)
+    return out
+
+
 # --------------------------------------------------------------------------- #
 # Branch and PR
 # --------------------------------------------------------------------------- #
@@ -308,7 +325,7 @@ def run(args) -> int:
     why = reachable(args.host, args.model)
     if why:
         raise Stop(why)
-    if git("status", "--porcelain"):
+    if dirty():
         raise Stop("the working tree has uncommitted changes; a scheduled run will "
                    "not carry someone's work across a branch switch. Commit or stash "
                    "them, then run again.")
@@ -422,7 +439,7 @@ def run(args) -> int:
                        f"{branch} for a human to look at")
         return 0
     finally:
-        if not git("status", "--porcelain") and start_branch not in ("HEAD", branch):
+        if not dirty() and start_branch not in ("HEAD", branch):
             sh("git", "checkout", start_branch, check=False)
 
 
