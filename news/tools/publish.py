@@ -285,6 +285,14 @@ def cmd_seed(b: Batch, today: str) -> dict:
         return state
     entries = json.loads(out.read_text(encoding="utf-8"))
     before = {e["apn"]: page_exists_for(b, e["apn"]) for e in entries}
+    # seed-list caches its roll, historic and permit fetches under the
+    # manifest's name, not its contents, and reuses them whole: a second pass
+    # on a batch whose manifest grew would read the first pass's rows and
+    # refuse every new parcel as "no roll row". Start those three fresh.
+    tag = re.sub(r"[^a-z0-9]+", "-", out.stem.lower()).strip("-")
+    for stale in (REPO / ".cache").glob(f"*__{tag}.json*"):
+        if stale.name.split("__", 1)[0].startswith(("roll", "historic", "permits")):
+            stale.unlink()
     proc = subprocess.run(
         [sys.executable, "scripts/seed_pages.py", "seed-list", "--manifest",
          str(out.relative_to(REPO)), "--retrieved", today],
