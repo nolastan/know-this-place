@@ -651,7 +651,9 @@ lock rather than racing it.
   leaves its finding `pending` with the seeder's own line as the note.
 - `publish` writes the entry and its citation, and holds or declines on any
   doubt: the article already on the page (declined, naming the entry); a date
-  in the future; a site with no registered feed to name as the outlet; a
+  in the future; a site with no registered feed to name as the outlet; an
+  event day the article does not print (the entry takes the article's own
+  publication date instead, since a model will turn "in 2025" into 2025-01-01); a
   headline that is not, character for character, the article's own `<h1>`,
   share title or feed title (pending — it goes up verbatim or not at all). Then
   one model call answers what a rule cannot: does the headline name a private
