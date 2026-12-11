@@ -41,6 +41,10 @@ news/
   tools/read.py       Read queued articles; report the addresses in them
   tools/check.py      Register ↔ cursors ↔ items ↔ schema
   tools/test_screen.py  Every case the screen got wrong once, kept as a test
+  tools/extract_ollama.py  Read + extract a queue with a local Ollama model
+  tools/publish.py    Resolve, manifest, seed, publish, homepage grid — by rule
+  tools/llm.py        One structured request to the local model
+  tools/routine.py    A whole unattended run, with branch, queue and PR hygiene
 ```
 
 `queue/` is empty between passes by design: a queue file is deleted once it has
@@ -48,6 +52,16 @@ been drained, and anything still in one is still work. `poll.py status` lists
 them.
 
 ## Running it
+
+Unattended, on a Mac with Ollama (see [PIPELINE.md → Running it
+unattended](PIPELINE.md#running-it-unattended)):
+
+```bash
+python3 news/tools/routine.py run                # one whole run: poll to PR
+python3 news/tools/routine.py install --hour 7   # the same, daily, via launchd
+```
+
+By hand:
 
 ```bash
 python3 news/tools/poll.py poll                          # every open feed

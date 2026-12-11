@@ -10,6 +10,7 @@ section for the stage you are on, not the file.
 | read | [Reading an article](#reading-an-article) |
 | extract | [Items files](#items-files) |
 | publish | [The entry and its markup](#the-entry-and-its-markup) · [Rules that catch publishers out](#rules-that-catch-publishers-out) · [The homepage grid](#the-homepage-grid) |
+| all of it, unattended | [Running it unattended](#running-it-unattended) |
 
 ---
 
@@ -592,6 +593,72 @@ entry's `url` exactly, and the grid change has to be followed by a render —
 
 `python3 scripts/validate.py` covers the homepage like any other page, so run it
 after editing the grid.
+
+## Running it unattended
+
+Stages 3–5 also run as scripts, with no agent session in the loop: a local
+model answers one short, structured question per article, and everything a rule
+can decide is decided by code. That is how the pipeline runs on a schedule on a
+machine with [Ollama](https://ollama.com); the model is `qwen3.8:27b` unless
+`--model` or `NEWS_MODEL` says otherwise. Every rule in this file and in
+[AGENTS.md](AGENTS.md) binds the scripts exactly as it binds an agent.
+
+```bash
+python3 news/tools/routine.py run                # one whole run, now
+python3 news/tools/routine.py run --no-push      # all of it, but no push and no PR
+python3 news/tools/routine.py install --hour 7   # a daily launchd agent (macOS)
+python3 news/tools/publish.py all <batch> --all-pending   # stages 4–5 alone
+```
+
+**`routine.py`** is the skill's "Where a run starts" and its ladder, in order:
+continue on the open news PR (merging `main` in, taking `main`'s side of
+`corpus.jsonl` or a hub `index.md` and rebuilding; any other conflict stops the
+run) or branch `news/<date>` off `main`; extract any queue a previous run left;
+poll, then commit and push the queue and cursors before anything else; extract
+today's queue with `extract_ollama.py`, commit and push; `publish.py all`, with
+every pending finding anywhere included; rebuild and run every check CI runs;
+then delete each drained queue — a queue whose extraction failed for some items
+keeps exactly those — commit, push, and open or extend the PR with the run's
+counts, what it published, what is pending and why, and deploy-preview links.
+It refuses a dirty working tree, never pushes to `main`, returns the checkout to
+the branch it found, and needs a Python of 3.10 or newer (it finds one through
+`uv` when `python3` is the system's 3.9).
+
+**`publish.py`** is stages 4–5, one subcommand each:
+
+- `resolve` runs `resolve_eas.py apply` on the batch's items files. An older
+  file with a pending finding is never re-applied whole — `apply` recomputes the
+  published findings in it too — so its unresolved findings are re-decided one
+  at a time through the resolver's own `decide`.
+- `manifest` writes `research/manifests/news-<batch>.json` with the resolver's
+  `build_manifest`: numbers, lead, APN, area and street slug come from the
+  resolution and EAS, condominium and airspace buildings are written the way
+  the seeder expects, and an entry whose directory disagrees with the
+  resolution's path stops the run.
+- `seed` runs `seed-list` and records each parcel's outcome. A parcel it refuses
+  leaves its finding `pending` with the seeder's own line as the note.
+- `publish` writes the entry and its citation, and holds or declines on any
+  doubt: the article already on the page (declined, naming the entry); a date
+  in the future; a site with no registered feed to name as the outlet; a
+  headline that is not, character for character, the article's own `<h1>`,
+  share title or feed title (pending — it goes up verbatim or not at all). Then
+  one model call answers what a rule cannot: does the headline name a private
+  individual (declined), is the outlet relaying another's reporting (pending —
+  cite the reporting, not the relay), does a page entry already report the same
+  event (declined, naming it), and what the article plainly states about a
+  standing building. Those fields are checked before they are written: only for
+  a standing building and never for a permit or proposal kind, only a value the
+  article prints, a firm or person only where the article gives it that role in
+  words beside the name (an owner is not a developer), only into an empty field (a disagreement becomes an
+  `unknowns` sentence), and a completion year that differs from the roll's is
+  recorded in `completed_conflict` with the roll left alone.
+- `grid` rebuilds the twelve cards from the cards already there and the entries
+  just published: newest first by the entry's date, one card per page, the
+  card's `location` and label read from `data.json`, the page's photo where it
+  has one. A card kept is kept byte for byte.
+
+A finding the scripts leave `pending` is a question for a person, and the PR
+says what each one is waiting on.
 
 ## Items files
 
