@@ -59,6 +59,7 @@ unattended](PIPELINE.md#running-it-unattended)):
 ```bash
 python3 news/tools/routine.py run                # one whole run: poll to PR
 python3 news/tools/routine.py install --hour 7   # the same, daily, via launchd
+python3 news/tools/routine.py install --backlog   # the archive backlog, nightly
 ```
 
 By hand:
