@@ -5,6 +5,16 @@ sys.path.insert(0, "research/tools")
 import pagejson
 
 FP, PR = sys.argv[1], sys.argv[2]
+# DPB_SID formats a page's source id from the locator's issue date and leaf;
+# the Edwards Abstract cites by volume and page image: "edwards-abstract-1906-n{leaf}"
+SID = os.environ.get("DPB_SID", "daily-pacific-builder-{date}-n{leaf}")
+TITLE = os.environ.get("DPB_TITLE", "Daily Pacific Builder")
+COLL = os.environ.get("DPB_COLL", "Daily Pacific Builder, San Francisco Public Library (Internet Archive)")
+
+
+def sid_of(f):
+    loc = f["citation"]["locator"].split(" : ")[0]
+    return SID.format(date=loc[:10], leaf=loc.split("-n")[1])
 data = json.load(open(FP))
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
           "September", "October", "November", "December"]
@@ -12,7 +22,7 @@ MONTHS = ["January", "February", "March", "April", "May", "June", "July", "Augus
 
 def label(iso):
     y, m, d = iso.split("-")
-    return f"Daily Pacific Builder, {int(d)} {MONTHS[int(m) - 1]} {y}"
+    return f"{TITLE}, {int(d)} {MONTHS[int(m) - 1]} {y}"
 
 
 groups = {}
@@ -34,12 +44,12 @@ for (path, date), fs in sorted(groups.items()):
     ids = []
     for f in fs:
         loc = f["citation"]["locator"].split(" : ")[0]
-        sid = f"daily-pacific-builder-{loc}"
+        sid = sid_of(f)
         if sid not in ids:
             ids.append(sid)
         if not any(s.get("id") == sid for s in srcs):
             srcs.append({"id": sid, "name": label(loc[:10]),
-                         "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+                         "label": COLL,
                          "query": f["citation"]["url"], "retrieved": datetime.date.today().isoformat()})
     if len(fs) == 1:
         desc = fs[0]["description"]
@@ -52,7 +62,7 @@ for (path, date), fs in sorted(groups.items()):
              "description": desc}
     tids = []
     for f in tl:
-        sid = "daily-pacific-builder-" + f["citation"]["locator"].split(" : ")[0]
+        sid = sid_of(f)
         if sid not in tids:
             tids.append(sid)
     entry["source"] = tids[0] if len(tids) == 1 else tids

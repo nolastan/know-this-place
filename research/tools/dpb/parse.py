@@ -34,7 +34,7 @@ RENAME = {"DUPONT": "GRANT", "BERLIN": "BRUSSELS", "H": "LINCOLN", "I": "IRVING"
           "D": "FULTON", "POINT LOBOS": "GEARY", "CLARA": "ORD", "HAYES": "HAYES",
           "DOUGLAS": "DOUGLASS", "DEVISADERO": "DIVISADERO", "ARMY": "CESAR CHAVEZ",
           "GRENWICH": "GREENWICH", "LEGUNA": "LAGUNA", "VARRENNES": "VARENNES", "FAIR OAK": "FAIR OAKS", "PT LOBOS": "GEARY", "PT. LOBOS": "GEARY", "LYONS": "LYON",
-          "ELSWORTH": "ELLSWORTH", "COURTLAND": "CORTLAND", "MIRIMAR": "MIRAMAR",
+          "ELSWORTH": "ELLSWORTH", "BORDMAN": "BOARDMAN", "WEST MISSION": "OTIS", "CENTRAL": "CENTRAL", "TREMONT": "DOWNEY", "DEETH": "CORNWALL", "LILLY": "LILY", "HARDY": "HARDIE", "RIDLEY": "DUBOCE", "COURTLAND": "CORTLAND", "MIRIMAR": "MIRAMAR",
           "CHAPUTAPEC": "CHAPULTEPEC", "UNION SQUARE": "MAIDEN", "UNION SQ": "MAIDEN", "OFARRELL": "OFARRELL", "SAN JOSE": "SAN JOSE",
           "DE HARO": "DE HARO", "SOUTH PARK": "SOUTH PARK", "TWIN PEAKS": "TWIN PEAKS",
           "VAN NESS": "VAN NESS", "GOLDEN GATE": "GOLDEN GATE"}
@@ -134,6 +134,9 @@ def parse(loc):
     # feet and inches printed with a dash ("157-6", "25-1 1/2") -> the dotted form
     s = re.sub(r"(?<![\d.])(\d+)-(\d{1,2})(?=( \d/\d)?(?:[^\d/]|$))",
                lambda m: f"{m.group(1)}.{m.group(2)}" if int(m.group(2)) < 12 else m.group(0), s)
+    # 1906 forms: "68-9 by 77-6", "112-6 on Mission by 125 on 22nd"
+    s = re.sub(r"(\d) on [A-Za-z0-9 ]+? by (\d[\d. /]*?)(?: on [A-Za-z0-9 ]+)?$", r"\1x\2", s)
+    s = re.sub(r"(\d) by (?=[NSEW]? ?\d)", r"\1x", s)
     s = s.replace(" x ", "x").replace(" X ", "x")
     # 1912 prints the side first: "E Folsom 225 N Ripley", "SE Nineteenth and Noe E 105xS 57",
     # "No. 3249 Folsom" -> the street-first forms below
@@ -183,12 +186,26 @@ def parse(loc):
     return {"mode": None, "why": "location form not parsed"}
 
 
+def svn(p):
+    """Howard Street south of 13th (the numbered streets 14th-26th, or a line
+    measured south of 13th) is South Van Ness Avenue: renamed and renumbered in
+    1909. Only the geometry carries over, never the number."""
+    a, b = p["a"], p["b"]
+    def south(bname):
+        m = re.match(r"^(\d+)", bname or "")
+        return bool(m) and int(m.group(1)) >= 14
+    if a[0] == "HOWARD" and (south(b[0]) or (b[0] == "13TH" and p.get("dir") == "S")):
+        p["a"] = ("SOUTH VAN NESS", "AVE", a[2], "Howard Street south of 13th is South Van Ness Avenue today")
+    if b[0] == "HOWARD" and south(a[0]):
+        p["b"] = ("SOUTH VAN NESS", "AVE", b[2], "Howard Street south of 13th is South Van Ness Avenue today")
+
+
 def lotdims(t):
     t = (t or "").strip().rstrip(".")
     t = re.sub(r"\s+(WA|MB|PV|OL|SB|HB|O L|W A|M B)\.? ?\d+\s*$", "", t).strip()
     if not t:
         return None
-    m = re.match(rf"^(?:([NSEW]) )?({FT}) ?x ?(?:([NSEW]) )?({FT})$", t, re.I)
+    m = re.match(rf"^(?:([NSEW]{{1,2}}) )?({FT}) ?x ?(?:([NSEW]{{1,2}}) )?({FT})$", t, re.I)
     if not m:
         return None
     a, b = feet(m.group(2)), feet(m.group(4))
@@ -249,6 +266,8 @@ def main():
         d["parse"] = p
         alt = is_alteration(d.get("work") or "")
         d["alteration"] = alt
+        if p["mode"] in ("line", "corner"):
+            svn(p)
         if p["mode"] in ("line", "corner"):
             types_a = [p["a"][1]] if p["a"][1] else (["ST", "AVE"] if re.match(r"^\d", p["a"][0]) else [None])
             types_b = [p["b"][1]] if p["b"][1] else (["ST", "AVE"] if re.match(r"^\d", p["b"][0]) else [None])

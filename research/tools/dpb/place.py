@@ -17,6 +17,10 @@ import datetime
 TODAY = datetime.date.today().isoformat()
 YEAR = int(os.environ.get("DPB_YEAR", "1908"))
 VOL = os.environ.get("DPB_VOL", "dailypacificbui91908fwdo")
+# Another source read with the same brief and engine (the Edwards Abstract's
+# 1906 contracts): its source id and the title its citations carry.
+SOURCE = os.environ.get("DPB_SOURCE", "daily-pacific-builder")
+TITLE = os.environ.get("DPB_TITLE", "Daily Pacific Builder")
 # Numbers printed after the 1909 renumbering are today's numbers unless the
 # street was renumbered later; before it, a number is only taken for a new
 # building the roll dates to the contract (the lot carries what was built).
@@ -282,8 +286,8 @@ def main():
                 apn, x = None, None
         # From 1910 everything under "Building Contracts" is a recorded contract;
         # the small ones print no filing date and are dated by the issue.
-        contracted = bool(d.get("filed")) or YEAR >= 1910
-        date = d.get("filed") or d["issue_date"]
+        contracted = bool(d.get("filed") or d.get("dated")) or YEAR >= 1910
+        date = d.get("filed") or d.get("dated") or d["issue_date"]
         desc = o.get("description") or describe(d, contracted)
         cs, arch, con = credit_sentence(d)
         p = d["parse"]
@@ -301,6 +305,8 @@ def main():
             raw += f" ${d['cost']}."
         if d.get("filed"):
             raw += f" Filed {human_date(d['filed'])}"
+        elif d.get("dated"):
+            raw += f" Dated {human_date(d['dated'])}"
         f = {
             "id": f"{BATCH}-{n:04d}",
             "date": date,
@@ -312,9 +318,9 @@ def main():
                       "record": "recorded contract" if contracted else "reported contract",
                       "item": pit},
             "citation": {
-                "label": f"Daily Pacific Builder, {human_date(d['issue_date'])}",
+                "label": f"{TITLE}, {human_date(d['issue_date'])}",
                 "url": f"https://archive.org/details/{VOL}/page/n{d['leaf']}/mode/1up",
-                "corpus_path": f"research/corpora/daily-pacific-builder/{VOL}/page/n{d['leaf']}.jpg",
+                "corpus_path": f"research/corpora/{SOURCE}/{VOL}/page/n{d['leaf']}.jpg",
                 "locator": f"{d['issue_date']}-n{d['leaf']} : item ({pit}), Building Contracts",
             },
             "raw": {"text": raw.strip(),
@@ -365,7 +371,7 @@ def main():
             f["resolution"] = {"status": "unresolved", "checked_on": TODAY, "note": note}
         stats[status] = stats.get(status, 0) + 1
         findings.append(f)
-    json.dump({"source_id": "daily-pacific-builder", "batch": BATCH, "read_on": TODAY, "notes": "",
+    json.dump({"source_id": SOURCE, "batch": BATCH, "read_on": TODAY, "notes": "",
                "coverage": {"unit": "contracts", "examined": n}, "findings": findings},
               open(OUT, "w"), indent=1, ensure_ascii=False)
     print(stats)
