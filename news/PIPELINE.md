@@ -624,6 +624,18 @@ It refuses a dirty working tree, never pushes to `main`, returns the checkout to
 the branch it found, and needs a Python of 3.10 or newer (it finds one through
 `uv` when `python3` is the system's 3.9).
 
+**`routine.py backfill`** works through the archive backlog with the same
+stages, one window at a time: the month just behind what a feed has been read
+to (its earliest walked window, or two weeks before its first daily items
+file), newest month first across every routed feed and, within a month, the
+higher-yield feed first (SF YIMBY, The Registry, Mission Local, the Standard…).
+Each window is listed, committed, read, published, committed and drained before
+the next is listed, so the batching rule above holds by construction, and every
+window is on the one open news PR. It stops at `--stop-at`, when a window's
+extraction leaves items queued, or when a feed's archive lists nothing. `install
+--backlog` schedules it nightly (01:00 to 06:30, after the evening hours the Mac is in use); the daily run waits for its
+lock rather than racing it.
+
 **`publish.py`** is stages 4–5, one subcommand each:
 
 - `resolve` runs `resolve_eas.py apply` on the batch's items files. An older
