@@ -285,6 +285,14 @@ def cmd_seed(b: Batch, today: str) -> dict:
         return state
     entries = json.loads(out.read_text(encoding="utf-8"))
     before = {e["apn"]: page_exists_for(b, e["apn"]) for e in entries}
+    # seed-list caches its roll, historic and permit fetches under the
+    # manifest's name, not its contents, and reuses them whole: a second pass
+    # on a batch whose manifest grew would read the first pass's rows and
+    # refuse every new parcel as "no roll row". Start those three fresh.
+    tag = re.sub(r"[^a-z0-9]+", "-", out.stem.lower()).strip("-")
+    for stale in (REPO / ".cache").glob(f"*__{tag}.json*"):
+        if stale.name.split("__", 1)[0].startswith(("roll", "historic", "permits")):
+            stale.unlink()
     proc = subprocess.run(
         [sys.executable, "scripts/seed_pages.py", "seed-list", "--manifest",
          str(out.relative_to(REPO)), "--retrieved", today],
@@ -432,6 +440,59 @@ def queue_titles() -> dict[str, str]:
         except (OSError, ValueError):
             continue
     return out
+
+
+def page_published(url: str) -> str | None:
+    """The article's own publication date, from its page's metadata."""
+    from read import fetch_landed  # noqa: E402
+    try:
+        body, _landed = fetch_landed(url, tries=2)
+    except Exception:  # noqa: BLE001 — no date is an answer, not a crash
+        return None
+    page = body.decode("utf-8", "replace")
+    for pat in (r'"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})',
+                r'property="article:published_time"\s+content="(\d{4}-\d{2}-\d{2})',
+                r'content="(\d{4}-\d{2}-\d{2})[^"]*"\s+property="article:published_time"',
+                r'<time[^>]+datetime="(\d{4}-\d{2}-\d{2})'):
+        m = re.search(pat, page)
+        if m:
+            return m[1]
+    return None
+
+
+def day_stated(text: str, when: str) -> bool:
+    """Does the article print this day? "December 4", "Dec. 4", "4 December",
+    "12/4" or the ISO date. A weekday alone ("on Thursday") does not count."""
+    try:
+        d = date.fromisoformat(when)
+    except ValueError:
+        return False
+    month, mon = d.strftime("%B"), d.strftime("%b")
+    pats = [rf"\b{month}\.?\s+{d.day}\b", rf"\b{mon}\.?\s+{d.day}\b",
+            rf"\b{d.day}\s+{month}\b", rf"\b{d.month}/{d.day}\b", re.escape(when)]
+    return any(re.search(p, text, re.I) for p in pats)
+
+
+def entry_date(f: dict, text: str, published: str | None) -> tuple[str | None, str]:
+    """(the entry's date, a note on how it was chosen).
+
+    PIPELINE.md: the event's date where the story gives one, the publication
+    date otherwise. A model will fill a day it was never given (a "2025" move
+    written as 2025-01-01), so a day other than publication must be printed in
+    the article; otherwise the entry takes the publication date."""
+    when = (f.get("date") or "").strip()
+    precision = f.get("date_precision") or "day"
+    if precision == "day" and (when == published or day_stated(text, when)):
+        return when, ""
+    if published:
+        return published, (f" Dated to the article's publication ({published}); "
+                           f"the extractor's {when or 'missing date'} is not a day the "
+                           "article prints.")
+    if precision == "year" and re.match(r"\d{4}", when):
+        return when[:4], ""
+    if precision == "month" and re.match(r"\d{4}-\d{2}", when):
+        return when[:7], ""
+    return None, ""
 
 
 def norm_url(u: str) -> str:
@@ -582,9 +643,6 @@ def publish_one(f: dict, doc: dict, reg: dict, titles: dict, seeded: dict,
     headline = headline_of(f)
     if not headline:
         return "pending", "citation.label is not in the `Outlet, “Headline,” date` shape."
-    when = (f.get("date") or "").strip()
-    if not when or when > today:
-        return "pending", f"The entry's date ({when or 'none'}) is missing or in the future."
     # The feed may live on another host than the articles (the Chronicle is read
     # through Bluesky), so the items file's own feed counts when its outlet is
     # the one the label already names.
@@ -598,6 +656,11 @@ def publish_one(f: dict, doc: dict, reg: dict, titles: dict, seeded: dict,
                            "not a registered feed, so there is no outlet name to credit.")
     outlet = reg[fid]["outlet"]
     text, how, h1, canonical, shared = article_text(url, fid)
+    when, date_note = entry_date(f, text, page_published(url))
+    if not when or when > today:
+        return "pending", (f"No usable date: the extractor gave {f.get('date') or 'none'} "
+                           f"({f.get('date_precision')}) and the article's publication "
+                           "date could not be read.")
     exact = confirm_headline(headline, [h1, shared, titles.get(url, "")])
     if not exact:
         return "pending", (f"The headline “{headline}” matches neither the article's "
@@ -641,6 +704,7 @@ def publish_one(f: dict, doc: dict, reg: dict, titles: dict, seeded: dict,
     if res.get("apn") in seeded["created"]:
         note += (f" The parcel was seeded from research/manifests/news-{args.batch}.json "
                  "in the same PR.")
+    note += date_note
     if filled:
         note += f" Building fields from the article: {', '.join(filled)}."
     return "published", note

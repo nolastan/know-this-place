@@ -4,7 +4,9 @@
     python3 news/tools/routine.py run              # one full run, now
     python3 news/tools/routine.py run --no-push    # everything but the push and the PR
     python3 news/tools/routine.py install --hour 7 # a daily launchd agent (macOS)
-    python3 news/tools/routine.py uninstall
+    python3 news/tools/routine.py backfill --stop-at 06:30   # the archive backlog
+    python3 news/tools/routine.py install --backlog          # ...nightly, 01:00 to 06:30
+    python3 news/tools/routine.py uninstall [--backlog]
 
 A run is the /news skill's ladder done by scripts, each stage its own process
 and each model call its own request:
@@ -106,6 +108,13 @@ def open_news_pr() -> dict | None:
     return None
 
 
+def fetch(branch: str) -> None:
+    """Fetch one branch into its remote-tracking ref. A plain `git fetch origin
+    <branch>` only fills FETCH_HEAD in a single-branch clone (whose refspec
+    names main alone), and the merge of origin/<branch> after it then fails."""
+    sh("git", "fetch", "origin", f"+refs/heads/{branch}:refs/remotes/origin/{branch}")
+
+
 def merge_main() -> None:
     """Merge origin/main in. The two generated files that can conflict are
     rebuilt, never hand-merged: take main's side; the build rewrites them."""
@@ -123,11 +132,11 @@ def merge_main() -> None:
 
 
 def take_branch(today: str, push: bool, base: str = "origin/main") -> tuple[str, dict | None]:
-    sh("git", "fetch", "origin", "main")
+    fetch("main")
     pr = open_news_pr() if push else None
     if pr:
         head = pr["headRefName"]
-        sh("git", "fetch", "origin", head)
+        fetch(head)
         if sh("git", "rev-parse", "--verify", "--quiet", f"refs/heads/{head}",
               check=False, capture=True).returncode == 0:
             sh("git", "checkout", head)
@@ -179,7 +188,7 @@ def queue_items(q: Path) -> list[dict]:
     return json.loads(q.read_text(encoding="utf-8")).get("items", [])
 
 
-def free_batch(today: str) -> str:
+def free_batch(today: str) -> str:  # noqa: D401 — `today` may be any base name
     """Today's batch name, suffixed if a batch of that name already exists —
     extract_ollama.py writes items/<feed>/<batch>.json and would overwrite it."""
     batch, n = today, 1
@@ -189,8 +198,8 @@ def free_batch(today: str) -> str:
     return batch
 
 
-def extract(q: Path, today: str, args) -> tuple[str, list[dict]]:
-    batch = free_batch(today)
+def extract(q: Path, today: str, args, base: str | None = None) -> tuple[str, list[dict]]:
+    batch = free_batch(base or today)
     failed_out = STATE / f"failed-{batch}.json"
     STATE.mkdir(parents=True, exist_ok=True)
     py("news/tools/extract_ollama.py", str(q.relative_to(REPO)), "--model", args.model,
@@ -311,15 +320,146 @@ def stamp_pr(url: str, batches: list[str]) -> None:
 # The run
 # --------------------------------------------------------------------------- #
 
+def take_lock(wait_minutes: int):
+    """One run at a time. The daily run waits for a backlog run to reach its
+    stopping point rather than giving up on the day."""
+    STATE.mkdir(parents=True, exist_ok=True)
+    lock = open(STATE / "lock", "w")
+    deadline = time.time() + wait_minutes * 60
+    while True:
+        try:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            return lock
+        except OSError:
+            if time.time() >= deadline:
+                raise Stop("another routine run holds the lock")
+            log("another run holds the lock; waiting")
+            time.sleep(60)
+
+
+# --------------------------------------------------------------------------- #
+# The backlog: one archive window at a time, newest first
+# --------------------------------------------------------------------------- #
+
+# Where the addresses are, best first (PIPELINE.md → Backfill). A feed not named
+# here comes after these, in register order.
+YIELD = ["sfyimby", "the-registry", "mission-local", "sf-standard", "the-voice-sf",
+         "sf-examiner", "sf-examiner-social", "sf-chronicle"]
+
+
+def first_polled(fid: str) -> date | None:
+    """The first day the daily run read this feed: its earliest dated items file.
+    (The checkout may be shallow, so git history cannot say.) The daily poll's
+    first run reached two weeks behind that; the backlog is everything before."""
+    days = sorted(p.stem for p in (NEWS / "items" / fid).glob("*.json")
+                  if re.fullmatch(r"\d{4}-\d{2}-\d{2}", p.stem))
+    return date.fromisoformat(days[0]) if days else None
+
+
+def next_window(fid: str, cursor: dict, floor: date, today: date) -> tuple[str, str] | None:
+    """The calendar month just behind everything this feed has been read to."""
+    from datetime import timedelta
+    wins = (cursor.get("backfill") or {}).get("windows") or []
+    if wins:
+        earliest = min(wins, key=lambda w: w["from"])
+        if earliest.get("listed") == 0:
+            return None                     # the archive ran out there
+        end = date.fromisoformat(earliest["from"]) - timedelta(days=1)
+    else:
+        end = (first_polled(fid) or today) - timedelta(days=15)
+    since = end.replace(day=1)
+    if (end - since).days < 7:              # a stub of a month: take the 31 days instead
+        since = end - timedelta(days=30)
+    if end < floor:
+        return None
+    return since.isoformat(), end.isoformat()
+
+
+def pick_window(only: list[str], floor: date, today: date) -> tuple[str, str, str] | None:
+    feeds = json.loads((NEWS / "feeds.json").read_text(encoding="utf-8"))["feeds"]
+    path = NEWS / "state" / "cursors.json"
+    cursors = json.loads(path.read_text(encoding="utf-8")).get("feeds", {}) \
+        if path.exists() else {}
+    order = {fid: i for i, fid in enumerate(YIELD)}
+    best = None
+    for i, feed in enumerate(feeds):
+        fid = feed["id"]
+        if not feed.get("backfill") or feed.get("access") != "open" or \
+                (only and fid not in only):
+            continue
+        w = next_window(fid, cursors.get(fid) or {}, floor, today)
+        if not w:
+            continue
+        # Newest window first, so the timeline fills backwards evenly; between
+        # feeds at the same month, the higher-yield one.
+        key = (w[1][:7], -order.get(fid, len(YIELD) + i))
+        if best is None or key > best[0]:
+            best = (key, fid, *w)
+    return best[1:] if best else None
+
+
+def stop_time(hhmm: str | None) -> datetime | None:
+    if not hhmm:
+        return None
+    from datetime import timedelta
+    h, m = (int(x) for x in hhmm.split(":"))
+    now = datetime.now()
+    t = now.replace(hour=h, minute=m, second=0, microsecond=0)
+    return t if t > now else t + timedelta(days=1)
+
+
+def backlog(args, today: str, branch: str, push: bool, batches: list[str],
+            leftover: dict) -> None:
+    """Window after window: list, screen, commit, read, publish, commit, drain —
+    the whole of one before the next is listed, as PIPELINE.md → "Batch it" asks."""
+    stop = stop_time(args.stop_at)
+    floor = date.fromisoformat(args.floor)
+    done = 0
+    while done < args.windows:
+        if stop and datetime.now() >= stop:
+            log(f"stopping: it is past {args.stop_at}")
+            break
+        w = pick_window(args.feed, floor, date.fromisoformat(today))
+        if not w:
+            log("backlog: no window left to walk for these feeds")
+            break
+        fid, since, until = w
+        rc = py("news/tools/poll.py", "backfill", "--since", since, "--until", until,
+                "--feed", fid, check=False).returncode
+        if rc != 0:
+            raise Stop(f"poll.py backfill refused {fid} {since}..{until} ({rc})")
+        commit_push(f"news: backfill {fid} {since}..{until} — queue and cursor",
+                    branch, push)
+        q = NEWS / "queue" / f"backfill-{since}-to-{until}.json"
+        if q.exists() and queue_items(q):
+            batch, failed = extract(q, today, args, base=f"backfill-{since[:7]}")
+            batches.append(batch)
+            commit_push(f"news: backfill {fid} {since[:7]} read into {batch}", branch, push)
+            py("news/tools/publish.py", "all", batch, "--on", today, "--model", args.model,
+               "--host", args.host)
+            if failed:
+                data = json.loads(q.read_text(encoding="utf-8"))
+                data["items"] = failed
+                q.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n",
+                             encoding="utf-8")
+                leftover[q] = failed
+            else:
+                q.unlink()
+            commit_push(f"news: backfill {fid} {since[:7]} published", branch, push)
+            if failed:
+                log(f"{q.name}: {len(failed)} item(s) failed extraction; the next window "
+                    "waits until they are read")
+                break
+        elif q.exists():
+            q.unlink()
+            commit_push(f"news: backfill {fid} {since[:7]} — nothing queued", branch, push)
+        done += 1
+
+
 def run(args) -> int:
     today = args.on or date.today().isoformat()
     push = not args.no_push
-    STATE.mkdir(parents=True, exist_ok=True)
-    lock = open(STATE / "lock", "w")
-    try:
-        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-    except OSError:
-        raise Stop("another routine run holds the lock")
+    lock = take_lock(args.lock_wait)  # noqa: F841 — held until the process ends
 
     from llm import reachable  # noqa: E402
     why = reachable(args.host, args.model)
@@ -330,11 +470,15 @@ def run(args) -> int:
                    "not carry someone's work across a branch switch. Commit or stash "
                    "them, then run again.")
     start_branch = git("rev-parse", "--abbrev-ref", "HEAD")
-    branch, pr = take_branch(today, push, args.base)
+    branch, pr = start_branch, None
     batches: list[str] = []
     leftover: dict[Path, list[dict]] = {}
-    considered0, queued0 = cursor_totals()
     try:
+        # Inside the try, so a run stopped here still returns the checkout to
+        # the branch it found: a checkout left on an old news branch runs that
+        # branch's older routine.py at the next launch.
+        branch, pr = take_branch(today, push, args.base)
+        considered0, queued0 = cursor_totals()
         # 2. A queue on disk is work a previous run did not finish.
         for q in queues():
             if not queue_items(q):
@@ -344,7 +488,9 @@ def run(args) -> int:
             leftover[q] = failed
             commit_push(f"news: read {q.name} into batch {batch}", branch, push)
         # 3. Poll, and keep the stories before anything else can lose them.
-        if not args.no_poll:
+        if args.command == "backfill":
+            backlog(args, today, branch, push, batches, leftover)
+        elif not args.no_poll:
             fresh = NEWS / "queue" / f"{today}.json"
             had = {i["url"] for i in queue_items(fresh)} if fresh.exists() else set()
             py("news/tools/poll.py", "poll")
@@ -368,7 +514,7 @@ def run(args) -> int:
 
         # 5. Resolve, seed, publish, grid — pending findings anywhere included.
         work = batches or [free_batch(today)]
-        for i, b in enumerate(work):
+        for i, b in enumerate(work if args.command == "run" else []):
             cmd = ["news/tools/publish.py", "all", b, "--on", today, "--model", args.model,
                    "--host", args.host]
             if i == 0:
@@ -439,7 +585,8 @@ def run(args) -> int:
                        f"{branch} for a human to look at")
         return 0
     finally:
-        if not dirty() and start_branch not in ("HEAD", branch):
+        if not dirty() and start_branch != "HEAD" and \
+                git("rev-parse", "--abbrev-ref", "HEAD", check=False) != start_branch:
             sh("git", "checkout", start_branch, check=False)
 
 
@@ -486,15 +633,21 @@ def trust_store() -> None:
         os.environ["SSL_CERT_FILE"] = str(bundle)
 
 
-def plist_path() -> Path:
-    return Path.home() / "Library" / "LaunchAgents" / f"{LABEL}.plist"
+def plist_for(backlog: bool) -> Path:
+    label = LABEL + ("-backlog" if backlog else "")
+    return Path.home() / "Library" / "LaunchAgents" / f"{label}.plist"
 
 
 def install(args) -> int:
-    logs = Path.home() / "Library" / "Logs" / "know-this-place-news.log"
+    """A daily run at --hour, or with --backlog a nightly backlog run that stops
+    at --stop-at so the daily run finds the lock free."""
+    label = LABEL + ("-backlog" if args.backlog else "")
+    logs = Path.home() / "Library" / "Logs" / (
+        "know-this-place-news" + ("-backlog" if args.backlog else "") + ".log")
+    cmd = ["backfill", "--stop-at", args.stop_at] if args.backlog else ["run"]
     plist = {
-        "Label": LABEL,
-        "ProgramArguments": [modern_python(), str(Path(__file__).resolve()), "run",
+        "Label": label,
+        "ProgramArguments": [modern_python(), str(Path(__file__).resolve()), *cmd,
                              "--model", args.model, "--notify"],
         "WorkingDirectory": str(REPO),
         "StartCalendarInterval": {"Hour": args.hour, "Minute": args.minute},
@@ -504,20 +657,21 @@ def install(args) -> int:
             "PATH": "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:"
                     + str(Path.home() / ".local/bin")},
     }
-    path = plist_path()
+    path = plist_for(args.backlog)
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "wb") as fh:
         plistlib.dump(plist, fh)
     uid = os.getuid()
     subprocess.run(["launchctl", "bootout", f"gui/{uid}", str(path)], capture_output=True)
     subprocess.run(["launchctl", "bootstrap", f"gui/{uid}", str(path)], check=True)
-    print(f"installed {path}: daily at {args.hour:02d}:{args.minute:02d}, log {logs}")
-    print(f"run it now with: launchctl kickstart gui/{uid}/{LABEL}")
+    print(f"installed {path}: daily at {args.hour:02d}:{args.minute:02d}"
+          + (f", stopping by {args.stop_at}" if args.backlog else "") + f", log {logs}")
+    print(f"run it now with: launchctl kickstart gui/{uid}/{label}")
     return 0
 
 
-def uninstall(_args) -> int:
-    path = plist_path()
+def uninstall(args) -> int:
+    path = plist_for(args.backlog)
     subprocess.run(["launchctl", "bootout", f"gui/{os.getuid()}", str(path)],
                    capture_output=True)
     if path.exists():
@@ -536,30 +690,55 @@ def main() -> int:
     from llm import DEFAULT_HOST, DEFAULT_MODEL  # noqa: E402
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     sub = ap.add_subparsers(dest="command", required=True)
-    p = sub.add_parser("run", help="one full run")
-    p.add_argument("--model", default=DEFAULT_MODEL)
-    p.add_argument("--host", default=DEFAULT_HOST)
-    p.add_argument("--on", default=None, help="the run's date (default today)")
-    p.add_argument("--no-push", action="store_true",
-                   help="commit locally; no push, no PR (and no open-PR lookup)")
-    p.add_argument("--no-poll", action="store_true", help="skip polling the feeds")
-    p.add_argument("--notify", action="store_true", help="macOS notification at the end")
-    p.add_argument("--base", default="origin/main",
-                   help="where a new news branch starts when no news PR is open")
-    p = sub.add_parser("install", help="schedule a daily run with launchd")
-    p.add_argument("--hour", type=int, default=7)
-    p.add_argument("--minute", type=int, default=0)
-    p.add_argument("--model", default=DEFAULT_MODEL)
-    sub.add_parser("uninstall", help="remove the launchd schedule")
+    for name, desc in (("run", "one full daily run"),
+                       ("backfill", "walk the archive backlog, one month of one feed "
+                                    "at a time, newest first")):
+        p = sub.add_parser(name, help=desc)
+        p.add_argument("--model", default=DEFAULT_MODEL)
+        p.add_argument("--host", default=DEFAULT_HOST)
+        p.add_argument("--on", default=None, help="the run's date (default today)")
+        p.add_argument("--no-push", action="store_true",
+                       help="commit locally; no push, no PR (and no open-PR lookup)")
+        p.add_argument("--notify", action="store_true", help="macOS notification at the end")
+        p.add_argument("--base", default="origin/main",
+                       help="where a new news branch starts when no news PR is open")
+        p.add_argument("--lock-wait", type=int, default=180 if name == "run" else 0,
+                       help="minutes to wait for another run to finish")
+        if name == "run":
+            p.add_argument("--no-poll", action="store_true", help="skip polling the feeds")
+        else:
+            p.add_argument("--feed", action="append", default=[],
+                           help="only this feed (repeatable); default every routed feed")
+            p.add_argument("--windows", type=int, default=1000,
+                           help="stop after this many windows")
+            p.add_argument("--stop-at", default=None, metavar="HH:MM",
+                           help="start no new window after this local time")
+            p.add_argument("--floor", default="2021-01-01",
+                           help="walk no window ending before this date")
+    for name in ("install", "uninstall"):
+        p = sub.add_parser(name, help=f"{name} the launchd schedule")
+        p.add_argument("--backlog", action="store_true",
+                       help="the nightly backlog run rather than the daily one")
+        if name == "install":
+            p.add_argument("--hour", type=int, default=None,
+                           help="default 7 for the daily run, 1 for the backlog")
+            p.add_argument("--minute", type=int, default=0)
+            p.add_argument("--stop-at", default="06:30",
+                           help="backlog only: start no window after this time")
+            p.add_argument("--model", default=DEFAULT_MODEL)
     args = ap.parse_args()
 
-    if args.command == "run":
+    if args.command == "install" and args.hour is None:
+        args.hour = 1 if args.backlog else 7
+    working = args.command in ("run", "backfill")
+    if working:
         trust_store()
-    if args.command == "run" and sys.version_info < (3, 10):
+    if working and sys.version_info < (3, 10):
         os.execv(modern_python(), [modern_python(), *sys.argv])
     try:
-        code = {"run": run, "install": install, "uninstall": uninstall}[args.command](args)
-        if args.command == "run" and args.notify:
+        code = {"run": run, "backfill": run, "install": install,
+                "uninstall": uninstall}[args.command](args)
+        if working and args.notify:
             notify("Know This Place news", "Run finished.")
         return code
     except Stop as exc:

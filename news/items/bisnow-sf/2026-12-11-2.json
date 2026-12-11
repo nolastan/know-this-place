@@ -1,0 +1,111 @@
+{
+  "source_id": "bisnow-sf",
+  "batch": "2026-12-11-2",
+  "read_on": "2026-12-11",
+  "notes": "5 queued item(s) read; 2 finding(s) kept.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 5,
+    "mentions": 25,
+    "remaining": "Nothing outstanding on this batch.",
+    "note": "Extracted from news/queue/2026-12-11.json. Declined: OpenAI, Anthropic Launch $240M Fund For San Francisco Affordable Housing: No address-level building fact. The article is a press announcement about a city-wide $240M housing fund (a financing mechanism), not an event tied to a specific standing building at a specific address. No addresses are detected. The only building reference—a 100-unit senior affordable housing community on Treasure Island—is a proposed first investment, not an established fact about a standing structure. This is a fund-launch press release, not a building-level event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) that would survive the 10-year test on a building's page. | Nashville Company To Pitch 45-Story Apartment Tower In San Francisco's Financial District: The article is a proposal/pitch story: Winhall 'plans to file an application' to build a 45-story tower and 'plans to demolish' existing structures. No definitive event (demolition, sale, opening, closing) has occurred at the cited addresses. The 2023 parcel acquisition by Winhall at 82-84 First St., 88 First St., and 512 Mission St. is a single-sentence background detail in service of the proposal narrative, not the article's focus, and reads as a passing mention rather than a standalone address-level fact worth a building page in 10 years. The quoted individual (Jake Agajanian, Winhall VP) is a firm representative, so the privacy rule is not triggered, but the proposal-centric nature of the piece and the lack of an established, completed event at any of the listed addresses make this unsuitable for a standing-building entry. | Historic San Francisco Office Tower Changes Hands For $15M: duplicate"
+  },
+  "findings": [
+    {
+      "id": "2026-12-11-2-0001",
+      "date": "2026-12-04",
+      "date_precision": "day",
+      "kind": "sold",
+      "address_as_written": "1699 Market St.",
+      "description": "Rubicon Partners purchased The Ansel, a nine-story, 179-unit apartment community in the Hayes Valley neighborhood, from Barings for $98.3M. At the time of sale the building was 96% occupied and included 3,600 SF of ground-floor retail and 82 parking spaces. Newmark represented the seller in the disposition.",
+      "citation": {
+        "label": "Bisnow San Francisco, “Rubicon Partners Acquires 179 Units In Hayes Valley: The San Francisco Deal Sheet,” 2026-12-04",
+        "url": "https://www.bisnow.com/news/san-francisco/deal-sheet/rubicon-partners-acquires-179-units-in-hayes-valley-neighnborhood-san-francisco-deal-sheet",
+        "locator": "Hayes Valley"
+      },
+      "raw": {
+        "text": "Rubicon Partners acquired Ansel, a nine-story, 179-unit apartment community at 1699 Market St. in the Hayes Valley neighborhood, for $98.3M. The property, formerly owned by Barings, was 96% occupied and includes 3,600 SF of ground-floor retail and 82 parking spaces."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "resolved",
+        "apn": "3504030",
+        "path": "/san-francisco/mission/market-street/1699/",
+        "eas_address": "1699 MARKET ST",
+        "method": "EAS exact match on 1699 MARKET ST → parcel 3504030; sf-parcels has blklot 3504030 active, 1699–1699 MARKET; the 2025 roll records it as miscellaneous/mixed-use, built 2019.",
+        "checked_on": "2026-12-11"
+      },
+      "publish": {
+        "status": "published",
+        "note": "Published on /san-francisco/mission/market-street/1699/ as bisnow-sf-2026-12-04. Building fields from the article: name.",
+        "pr": "https://github.com/nolastan/know-this-place/pull/952"
+      },
+      "street_number": "1699",
+      "street_name": "MARKET",
+      "street_type": "ST",
+      "extra": {
+        "buyer": "Rubicon Partners",
+        "seller": "Barings",
+        "price_usd": 98300000,
+        "price_per_unit_usd": 549162,
+        "unit_count": 179,
+        "stories": 9,
+        "occupancy_pct": 96,
+        "retail_sf": 3600,
+        "parking_spaces": 82,
+        "broker_firm": "Newmark",
+        "building_name": "The Ansel",
+        "source_format": "Deal Sheet (roundup); headline and lead story focus on this transaction"
+      }
+    },
+    {
+      "id": "2026-12-11-2-0002",
+      "date": "2026-11-30",
+      "date_precision": "day",
+      "kind": "renovation",
+      "address_as_written": "123 Mission St.",
+      "description": "Madison Capital, together with PGIM, began a full-building renovation of the 28-story, 362,000-square-foot Class-A office tower at 123 Mission Street in San Francisco's South Financial District. The pair acquired the largely vacant property in March 2026 through a lender-facilitated short sale at roughly $90 million, a steep discount to the near-$400 million price paid in 2019. The repositioning reworks the street-level entry and adds a dedicated amenity floor; CBRE is marketing the tower for lease.",
+      "citation": {
+        "label": "Bisnow San Francisco, “Madison Capital Launches Full-Building Renovation At Financial District Office Tower,” 2026-11-30",
+        "url": "https://www.bisnow.com/news/san-francisco/office/madision-capital-launches-full-building-renovation-financial-district-office-tower",
+        "locator": "123 Mission St, San Francisco, CA"
+      },
+      "raw": {
+        "text": "Madison Capital started a full-building renovation of a 28-story, 362K SF Class-A office tower at 123 Mission St. in San Francisco's South Financial District after acquiring the building in March for about one-quarter of the property's previous price."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "resolved",
+        "apn": "3717023",
+        "path": "/san-francisco/south-beach/mission-street/123/",
+        "eas_address": "123 MISSION ST",
+        "method": "EAS exact match on 123 MISSION ST → parcel 3717023; sf-parcels has blklot 3717023 active, 123–123 MISSION; the 2025 roll records it as commercial misc, built 1987.",
+        "checked_on": "2026-12-11",
+        "note": "No page at this path yet; the parcel is the publisher's to seed."
+      },
+      "publish": {
+        "status": "published",
+        "note": "Published on /san-francisco/south-beach/mission-street/123/ as bisnow-sf-2026-11-30.",
+        "pr": "https://github.com/nolastan/know-this-place/pull/952"
+      },
+      "street_number": "123",
+      "street_name": "MISSION",
+      "street_type": "ST",
+      "extra": {
+        "building_type": "Class-A office tower, 28 stories, 362,000 SF",
+        "acquirer": "Madison Capital and PGIM",
+        "acquisition_date": "March 2026",
+        "acquisition_price_approx_usd": 90000000,
+        "acquisition_mechanism": "lender-facilitated short sale of nonperforming debt",
+        "prior_sale_year": 2019,
+        "prior_sale_price_approx_usd": 400000000,
+        "vacancy_note": "property largely vacant since the pandemic",
+        "renovation_scope": "dedicated amenity floor (fitness center, town hall seating 70, executive boardroom, focus rooms); street-level upgrades including indoor/outdoor lobby opening to a landscaped plaza, partially enclosed front porch, coffee bar, high-end lounge, flexible workspaces",
+        "projected_completion": "summer 2027 (per source; not yet established)",
+        "leasing_agent": "CBRE (Conor Famulener, Luke Ogelsby, Ryan Lowe)",
+        "market_context": "Class-A office vacancy 27.2% in Q3 2026 per CBRE; large-block supply (>100K SF) down 30% from 2023 highs of 58 spaces; 26 tenants seeking that size, 9 deals pending; six tech-sector tenants signed >100K SF deals in Q3, part of 4.5M SF YTD net absorption",
+        "source_note": "San Francisco Chronicle cited for acquisition price; CBRE cited for market data"
+      }
+    }
+  ]
+}
