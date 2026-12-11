@@ -146,14 +146,26 @@ def take_branch(today: str, push: bool, base: str = "origin/main") -> tuple[str,
         log(f"continuing on PR #{pr['number']} ({head})")
     else:
         head, n = f"news/{today}", 1
-        while sh("git", "ls-remote", "--exit-code", "--heads", "origin", head,
-                 check=False, capture=True).returncode == 0 or \
-                sh("git", "rev-parse", "--verify", "--quiet", f"refs/heads/{head}",
-                   check=False, capture=True).returncode == 0:
+        while True:
+            on_remote = sh("git", "ls-remote", "--exit-code", "--heads", "origin", head,
+                           check=False, capture=True).returncode == 0
+            if on_remote and push:
+                # A run that stopped before opening its PR left this branch with
+                # read work on it. Carry on there rather than strand it.
+                fetch(head)
+                if sh("git", "merge-base", "--is-ancestor", f"origin/{head}", "origin/main",
+                      check=False).returncode != 0:
+                    sh("git", "checkout", "-B", head, f"origin/{head}")
+                    log(f"continuing on {head}, which a stopped run left without a PR")
+                    break
+            elif not on_remote and sh("git", "rev-parse", "--verify", "--quiet",
+                                      f"refs/heads/{head}", check=False,
+                                      capture=True).returncode != 0:
+                sh("git", "checkout", "--no-track", "-b", head, base)
+                log(f"no news PR open; new branch {head}")
+                break
             n += 1
             head = f"news/{today}-{n}"
-        sh("git", "checkout", "--no-track", "-b", head, base)
-        log(f"no news PR open; new branch {head}")
     merge_main()
     return head, pr
 
@@ -501,13 +513,21 @@ def run(args) -> int:
         branch, pr = take_branch(today, push, args.base)
         considered0, queued0 = cursor_totals()
         # 2. A queue on disk is work a previous run did not finish.
+        # It is finished here — read, published, and drained — before anything
+        # else, because poll.py refuses a new backfill window while a backfill
+        # queue still has items, and publishing reads the queue's titles.
+        drained: list[str] = []
         for q in queues():
             if not queue_items(q):
                 continue
             batch, failed = extract(q, today, args)
             batches.append(batch)
-            leftover[q] = failed
+            drained.append(batch)
             commit_push(f"news: read {q.name} into batch {batch}", branch, push)
+            py("news/tools/publish.py", "all", batch, "--on", today, "--model", args.model,
+               "--host", args.host)
+            requeue(q, failed)
+            commit_push(f"news: {q.name} published and drained", branch, push)
         # 3. Poll, and keep the stories before anything else can lose them.
         if args.command == "backfill":
             backlog(args, today, branch, push, batches, leftover)
@@ -535,7 +555,10 @@ def run(args) -> int:
 
         # 5. Resolve, seed, publish, grid — pending findings anywhere included.
         work = batches or [free_batch(today)]
-        for i, b in enumerate(work if args.command == "run" else []):
+        todo = [b for b in work if b not in drained] if args.command == "run" else []
+        if args.command == "run" and not todo:
+            todo = [free_batch(today)]       # still clears pending findings anywhere
+        for i, b in enumerate(todo):
             cmd = ["news/tools/publish.py", "all", b, "--on", today, "--model", args.model,
                    "--host", args.host]
             if i == 0:
