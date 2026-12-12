@@ -55,7 +55,7 @@ details label{display:block;margin:8px 0 4px}
 <main id="app" hidden>
   <section id="state">
     <h1>News routine</h1>
-    <p class="big"><span class="dot"></span><span id="headline">Looking…</span></p>
+    <p class="big"><span class="dot"></span><span id="headline">Checking…</span></p>
     <p class="sub" id="detail"></p>
     <div class="btns">
       <button id="start">Start the backlog</button>
@@ -224,7 +224,12 @@ if (!desktop?.childProcess) {
       }
       render();
     } catch (e) {
-      say(`Can't read the routine's status in ${repo}: ${e.message}`);
+      const old = /invalid choice: 'status'|No such file/.test(e.message);
+      $("headline").textContent = "No status";
+      $("detail").textContent = old
+        ? `The checkout at ${repo} doesn't have routine.py status yet. Pull main once PR 963 is merged (or change the path in Settings).`
+        : `Can't read the routine's status in ${repo}: ${e.message}`;
+      $("state").classList.add("warn");
     }
   }
 
