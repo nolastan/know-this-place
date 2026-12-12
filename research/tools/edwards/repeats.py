@@ -2,8 +2,8 @@
 """Decline contracts a page already carries from another list (the Call's
 1906 contract column, mostly). usage: repeats.py FINDINGS
 
-A repeat: an entry on the page dated within 30 days that states the same
-cost or names the same contractor. Where the page has no architect and the contract names one, the
+A repeat: an entry on the page dated within 60 days that states the same
+cost, or within 30 days that names the same contractor. Where the page has no architect and the contract names one, the
 finding is kept for the credit only (no timeline entry)."""
 import json, re, sys, datetime
 sys.path.insert(0, "research/tools")
@@ -32,7 +32,10 @@ for f in d["findings"]:
     for e in page.get("historical_record", []):
         de = dt(e.get("date"))
         desc = e.get("description") or ""
-        if de and d0 and abs((de - d0).days) <= 30 and ((money and money in desc) or (key and key in desc)):
+        gap = abs((de - d0).days) if de and d0 else None
+        # the same cost within 60 days (the Call printed some 1907 contracts seven weeks
+        # after Edwards dated them), or the contractor's name within 30
+        if gap is not None and ((money and money in desc and gap <= 60) or (key and key in desc and gap <= 30)):
             src = e.get("source")
             src = src if isinstance(src, str) else ", ".join(src or [])
             arch = f["extra"].get("architect")

@@ -1,13 +1,13 @@
-# Edwards Abstract, 1906 issues
+# Edwards Abstract, the 1906-07 item
 
-The steps of the 1906 run (batch `edwards-1906`), on top of
+The steps of the 1906 and 1907 runs (batches `edwards-1906`, `edwards-1907`), on top of
 [`../dpb/`](../dpb/README.md). RUN is a scratch directory.
 
 1. Find the contract leaves: the item's `hocr_searchtext.txt.gz` and
    `hocr_pageindex.json.gz`; hOCR page i is image n(i-1). Write each leaf's OCR
    from the heading on as a hint file for the readers.
-2. Read with [BRIEF-1906.md](BRIEF-1906.md), one reader per ~15 leaves.
-3. `clean1906.py RUN/all.jsonl out/*.jsonl` — owners kept only for firms and
+2. Read with [BRIEF-1906.md](BRIEF-1906.md) (and [BRIEF-1907.md](BRIEF-1907.md) for 1907), one reader per ~15–20 leaves; `mkdir` each reader's directory first. Image n is the hOCR page index − 1.
+3. `clean.py RUN/all.jsonl out/*.jsonl` — owners kept only for firms and
    institutions, reprints/cancellations/withdrawals dropped (edit `DROP`).
 4. `DPB_YEAR=1906 ../dpb/parse.py RUN RUN/all.jsonl`, `corner.py --batch` in
    chunks with `--json` into `RUN/corner.json`, `../dpb/numbers.py RUN`.

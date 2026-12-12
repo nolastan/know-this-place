@@ -3806,6 +3806,28 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   *Call*'s 1906 contract list against the Edwards Abstract by cost alone
   missed the same filing where the *Call* printed no cost, or a different one
   (the Call's "M. Hohn & Son … $43,910" for Edwards' Holm & Son $41,330 at
-  1390 Larkin). *Match a repeat on cost or the contractor's surname within 30
-  days* (`tools/edwards/repeats.py`), and expect a residue the match can't
+  1390 Larkin). *Match a repeat on cost within 60 days or the contractor's
+  surname within 30* (`tools/edwards/repeats.py`), and expect a residue the match can't
   see.
+- **A corner with an offset after it is not the corner lot.** "NE Sacramento &
+  Leavenworth 137-6 therefrom N 70 x E 20" parsed as the NE corner with no lot,
+  and the corner rule put a 1907 contract on the corner parcel, whose building
+  is a 1909 contract's flats. `parse.py` now refuses "therefrom". *Before
+  publishing, list every corner placement with no lot and read its printed
+  location: anything after the two streets that is not a lot size is a
+  measurement the placement ignored.* (2026-12-12,
+  [sources/edwards-abstract.md](sources/edwards-abstract.md))
+- **A parcel `corner.py` places on may have been retired since.** Three 1907
+  placements were on parcels whose roll ends in 2016–2024 (181 Fremont, now a
+  2018 tower's parcel; 700 Kearny; 1900 Polk); `resolve_eas.py apply` on the
+  parcel's address returned a *different* APN. *When seeding, compare the APN
+  the resolver returns with the one placed; a mismatch means the lot was
+  redrawn and the building of the record is probably gone.*
+- **Create a reader's working directory before you launch it.** Four of ten
+  readers whose directory did not exist yet downloaded their first images into
+  the repository root, and one swept up another reader's files there before
+  putting them back. *`mkdir -p` every reader's directory first.*
+- **A newspaper's copy of a recorded contract can trail the record by seven
+  weeks.** The *Call*'s 1907 list printed contracts up to 48 days after Edwards
+  dated them, past `repeats.py`'s 30-day window; it now matches the same cost
+  within 60 days.

@@ -153,7 +153,11 @@ def parse(loc):
     m = re.match(rf"^(N|S|E|W|NE|NW|SE|SW) (.+?),? ({FT}) (N|S|E|W|NE|NW|SE|SW) (.+)$", s)
     if m and not re.search(r"(?:^| )(?:and|&) ", m.group(2)):
         s = f"{m.group(2)} {m.group(1)} {m.group(3)} {m.group(4)} {m.group(5)}"
-    m = re.match(r"^(NE|NW|SE|SW) (.+?) (?:and|&) (.+?)(?:,? ((?:[NSEW]{1,2} )?\d.*))?$", s)
+    # South of Market's diagonal grid names a corner by one point: "N Mission & 2d NE 112 x NW 160",
+    # "N cor Mission & 2d", "E 3d & Sherwood pl SE 70 x NE 80" (corner.py tests a one-letter quad)
+    m = re.match(r"^(N|S|E|W) (?:cor(?:ner)?\.? (?:of )?)?(.+?) (?:and|&) (.+?)(?:,? ((?:[NSEW]{1,2} )?\d.*))?$", s)
+    if not m:
+        m = re.match(r"^(NE|NW|SE|SW) (.+?) (?:and|&) (.+?)(?:,? ((?:[NSEW]{1,2} )?\d.*))?$", s)
     if m:
         s = f"{m.group(2)} and {m.group(3)} {m.group(1)}" + (f" {m.group(4)}" if m.group(4) else "")
     # a range of numbers: "Mission Nos. 1873-83" -> the first number
@@ -171,11 +175,15 @@ def parse(loc):
         st = street(m.group(2))
         return {"mode": "number", "number": m.group(1), "street": st, "printed_street": m.group(2)} if st else {"mode": None, "why": "street not in EAS: " + m.group(2)}
     # corner: "Hyde and Jackson NE 68.6x40" / "Hyde and Jackson, NE corner"
-    m = re.match(r"^(.+?) (?:and|&) (.+?),? (NE|NW|SE|SW)(?: cor(?:ner)?\.?)?,?(?: (.*))?$", s, re.I)
+    m = re.match(r"^(.+?) (?:and|&) (.+?),? (NE|NW|SE|SW|N|S|E|W)(?: cor(?:ner)?\.?)?,?(?: (.*))?$", s, re.I)
     if m:
         a, b = street(m.group(1)), street(m.group(2))
         if not a or not b:
             return {"mode": None, "why": "street not in EAS: " + (m.group(1) if not a else m.group(2))}
+        if re.search(r"\btherefrom\b|\bfrom (?:said )?cor", m.group(4) or "", re.I):
+            # "NE Sacramento & Leavenworth 137-6 therefrom N 70 x E 20": a lot measured
+            # along from the corner, not the corner lot (1907: 1202 Leavenworth)
+            return {"mode": None, "why": "a lot measured from the corner; the direction of the offset is not printed"}
         lot = lotdims(m.group(4) or "")
         return {"mode": "corner", "a": a, "b": b, "quad": m.group(3).upper(), "lot": lot,
                 "lot_printed": m.group(4)}
