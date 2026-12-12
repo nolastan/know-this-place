@@ -6,6 +6,8 @@
     python3 news/tools/routine.py install --hour 7 # a daily launchd agent (macOS)
     python3 news/tools/routine.py backfill --stop-at 06:30   # the archive backlog
     python3 news/tools/routine.py install --backlog          # ...nightly, 01:00 to 06:30
+    python3 news/tools/routine.py backfill --continuous      # ...until you stop it
+    python3 news/tools/routine.py stop                       # stop it after this window
     python3 news/tools/routine.py uninstall [--backlog]
 
 A run is the /news skill's ladder done by scripts, each stage its own process
@@ -360,21 +362,32 @@ def stamp_pr(url: str, batches: list[str]) -> None:
 # The run
 # --------------------------------------------------------------------------- #
 
-def take_lock(wait_minutes: int):
+STOP_FILE = STATE / "stop"          # `routine.py stop` asks a backlog run to stop
+WAITING_FILE = STATE / "daily-waiting"  # a daily run waiting asks the backlog to yield
+
+
+def take_lock(wait_minutes: int, daily: bool = False):
     """One run at a time. The daily run waits for a backlog run to reach its
-    stopping point rather than giving up on the day."""
+    stopping point rather than giving up on the day; while it waits it leaves
+    WAITING_FILE, and a backlog run starts no new window while that is there."""
     STATE.mkdir(parents=True, exist_ok=True)
     lock = open(STATE / "lock", "w")
     deadline = time.time() + wait_minutes * 60
-    while True:
-        try:
-            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-            return lock
-        except OSError:
-            if time.time() >= deadline:
-                raise Stop("another routine run holds the lock")
-            log("another run holds the lock; waiting")
-            time.sleep(60)
+    try:
+        while True:
+            try:
+                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                return lock
+            except OSError:
+                if time.time() >= deadline:
+                    raise Stop("another routine run holds the lock")
+                if daily:
+                    WAITING_FILE.touch()
+                log("another run holds the lock; waiting")
+                time.sleep(60)
+    finally:
+        if daily:
+            WAITING_FILE.unlink(missing_ok=True)
 
 
 # --------------------------------------------------------------------------- #
@@ -459,6 +472,12 @@ def backlog(args, today: str, branch: str, push: bool, batches: list[str],
         if stop and datetime.now() >= stop:
             log(f"stopping: it is past {args.stop_at}")
             break
+        if STOP_FILE.exists():
+            log("stopping: asked to by `routine.py stop`")
+            break
+        if WAITING_FILE.exists():
+            log("stopping this pass: the daily run is waiting for the lock")
+            break
         w = pick_window(args.feed, floor, date.fromisoformat(today))
         if not w:
             log("backlog: no window left to walk for these feeds")
@@ -492,7 +511,7 @@ def backlog(args, today: str, branch: str, push: bool, batches: list[str],
 def run(args) -> int:
     today = args.on or date.today().isoformat()
     push = not args.no_push
-    lock = take_lock(args.lock_wait)  # noqa: F841 — held until the process ends
+    lock = take_lock(args.lock_wait, daily=args.command == "run")  # noqa: F841 — held until run() returns
 
     from llm import reachable  # noqa: E402
     why = reachable(args.host, args.model)
@@ -642,6 +661,50 @@ def run(args) -> int:
 # Scheduling (macOS launchd)
 # --------------------------------------------------------------------------- #
 
+def continuous(args) -> int:
+    """Backlog passes, one after another, until `routine.py stop` or Ctrl-C.
+
+    Each pass is a whole `backfill` run (so every window lands on the one open
+    news PR), and the lock is let go between passes so a daily run that is
+    waiting gets in. A pass that stops (Ollama down, a conflict, a failing
+    check) is logged and retried after a pause rather than ending the loop;
+    when no window is left the loop sleeps and looks again."""
+    args.lock_wait = 24 * 60            # wait out a daily run instead of giving up
+    log("continuous backlog: `python3 news/tools/routine.py stop` (or Ctrl-C) ends it")
+    passes = 0
+    while not STOP_FILE.exists():
+        passes += 1
+        log(f"--- pass {passes} ---")
+        try:
+            run(args)
+            idle = not any(q.name.startswith("backfill-") and queue_items(q)
+                           for q in queues()) and \
+                pick_window(args.feed, date.fromisoformat(args.floor), date.today()) is None
+            pause = 30 * 60 if idle else 90
+            if idle:
+                log("no window left to walk; looking again in 30 minutes")
+        except Stop as exc:
+            log(f"pass {passes} STOPPED: {exc}; trying again in 10 minutes")
+            if args.notify:
+                notify("Know This Place news — pass stopped", str(exc)[:200])
+            pause = 10 * 60
+        # Longer than a waiting daily run's 60-second retry, so it gets the lock.
+        deadline = time.time() + pause
+        while time.time() < deadline and not STOP_FILE.exists():
+            time.sleep(5)
+    STOP_FILE.unlink(missing_ok=True)
+    log(f"continuous backlog stopped after {passes} pass(es)")
+    return 0
+
+
+def stop_cmd(args) -> int:
+    STATE.mkdir(parents=True, exist_ok=True)
+    STOP_FILE.touch()
+    print("asked the backlog run to stop: it finishes the window it is on, "
+          "opens or updates its PR, and exits")
+    return 0
+
+
 def modern_python() -> str:
     """A Python ≥ 3.10 — validate.py needs one, and macOS ships 3.9."""
     if sys.version_info >= (3, 10):
@@ -763,6 +826,10 @@ def main() -> int:
                            help="start no new window after this local time")
             p.add_argument("--floor", default="2021-01-01",
                            help="walk no window ending before this date")
+            p.add_argument("--continuous", action="store_true",
+                           help="keep going, pass after pass, until `routine.py stop` "
+                                "or Ctrl-C; a waiting daily run gets in between windows")
+    sub.add_parser("stop", help="ask a running backlog run to stop after its window")
     for name in ("install", "uninstall"):
         p = sub.add_parser(name, help=f"{name} the launchd schedule")
         p.add_argument("--backlog", action="store_true",
@@ -784,11 +851,19 @@ def main() -> int:
     if working and sys.version_info < (3, 10):
         os.execv(modern_python(), [modern_python(), *sys.argv])
     try:
-        code = {"run": run, "backfill": run, "install": install,
-                "uninstall": uninstall}[args.command](args)
+        if args.command == "backfill":
+            STOP_FILE.unlink(missing_ok=True)   # an old stop request is not for this run
+        if args.command == "backfill" and args.continuous:
+            code = continuous(args)
+        else:
+            code = {"run": run, "backfill": run, "install": install, "uninstall": uninstall,
+                    "stop": stop_cmd}[args.command](args)
         if working and args.notify:
             notify("Know This Place news", "Run finished.")
         return code
+    except KeyboardInterrupt:
+        log("interrupted")
+        return 130
     except Stop as exc:
         log(f"STOPPED: {exc}")
         if getattr(args, "notify", False):
