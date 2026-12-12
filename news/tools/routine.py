@@ -8,6 +8,8 @@
     python3 news/tools/routine.py install --backlog          # ...nightly, 01:00 to 06:30
     python3 news/tools/routine.py backfill --continuous      # ...until you stop it
     python3 news/tools/routine.py stop                       # stop it after this window
+    python3 news/tools/routine.py start [--daily]            # either, in the background
+    python3 news/tools/routine.py status [--json] [--pr]     # what is running, and where
     python3 news/tools/routine.py uninstall [--backlog]
 
 A run is the /news skill's ladder done by scripts, each stage its own process
@@ -56,8 +58,24 @@ class Stop(Exception):
     """A reason to end the run, said plainly."""
 
 
+RUN_LOG = STATE / "routine.log"     # every run's own lines, whoever started it
+RUN_LOG_MAX = 2_000_000
+
+
 def log(msg: str) -> None:
-    print(f"[{datetime.now().strftime('%H:%M:%S')}] {msg}", flush=True)
+    now = datetime.now()
+    print(f"[{now.strftime('%H:%M:%S')}] {msg}", flush=True)
+    # The same line, dated, in one file every run shares, so a status view
+    # (`routine.py status`, the desktop app) can show what is happening
+    # whether the run was started by launchd, by `start` or in a Terminal.
+    try:
+        STATE.mkdir(parents=True, exist_ok=True)
+        if RUN_LOG.exists() and RUN_LOG.stat().st_size > RUN_LOG_MAX:
+            RUN_LOG.replace(RUN_LOG.with_suffix(".log.1"))
+        with open(RUN_LOG, "a", encoding="utf-8") as fh:
+            fh.write(f"{now.strftime('%Y-%m-%d %H:%M:%S')} [{os.getpid()}] {msg}\n")
+    except OSError:
+        pass
 
 
 def sh(*cmd: str, check: bool = True, capture: bool = False) -> subprocess.CompletedProcess:
@@ -364,6 +382,8 @@ def stamp_pr(url: str, batches: list[str]) -> None:
 
 STOP_FILE = STATE / "stop"          # `routine.py stop` asks a backlog run to stop
 WAITING_FILE = STATE / "daily-waiting"  # a daily run waiting asks the backlog to yield
+WINDOW_FILE = STATE / "window.json"     # the backlog window being walked, for `status`
+PROCS = STATE / "procs"                 # <pid>.json for each live run, for `status`
 
 
 def take_lock(wait_minutes: int, daily: bool = False):
@@ -483,6 +503,9 @@ def backlog(args, today: str, branch: str, push: bool, batches: list[str],
             log("backlog: no window left to walk for these feeds")
             break
         fid, since, until = w
+        WINDOW_FILE.write_text(json.dumps({
+            "feed": fid, "since": since, "until": until, "pid": os.getpid(),
+            "started": datetime.now().isoformat(timespec="seconds")}), encoding="utf-8")
         rc = py("news/tools/poll.py", "backfill", "--since", since, "--until", until,
                 "--feed", fid, check=False).returncode
         if rc != 0:
@@ -699,9 +722,201 @@ def continuous(args) -> int:
 
 def stop_cmd(args) -> int:
     STATE.mkdir(parents=True, exist_ok=True)
+    if args.cancel:
+        STOP_FILE.unlink(missing_ok=True)
+        print("stop request withdrawn: the backlog run keeps going")
+        return 0
     STOP_FILE.touch()
     print("asked the backlog run to stop: it finishes the window it is on, "
           "opens or updates its PR, and exits")
+    return 0
+
+
+# --------------------------------------------------------------------------- #
+# Background start and status (for people, and for the desktop app, news/app/runner.html)
+# --------------------------------------------------------------------------- #
+
+def alive(pid: int) -> bool:
+    try:
+        os.kill(pid, 0)
+    except ProcessLookupError:
+        return False
+    except PermissionError:
+        return True
+    return True
+
+
+def register_proc(args) -> None:
+    """Note this run in PROCS so `status` can name it, and drop the note at exit."""
+    import atexit
+    PROCS.mkdir(parents=True, exist_ok=True)
+    mode = "run" if args.command == "run" else \
+        ("continuous" if getattr(args, "continuous", False) else "backfill")
+    me = PROCS / f"{os.getpid()}.json"
+    me.write_text(json.dumps({
+        "pid": os.getpid(), "mode": mode, "argv": sys.argv[1:],
+        "started": datetime.now().isoformat(timespec="seconds")}), encoding="utf-8")
+    atexit.register(lambda: me.unlink(missing_ok=True))
+
+
+def live_procs() -> list[dict]:
+    out = []
+    for p in sorted(PROCS.glob("*.json")) if PROCS.exists() else []:
+        try:
+            rec = json.loads(p.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if alive(int(rec.get("pid", 0))):
+            out.append(rec)
+        else:
+            p.unlink(missing_ok=True)       # a run killed before its atexit ran
+    return out
+
+
+def start_cmd(args) -> int:
+    """Start the continuous backlog (or, with --daily, one daily run) as a
+    process of its own, detached from whatever started it, so it outlives the
+    Terminal or app window. Its output goes to a log file in ~/Library/Logs."""
+    mode = "run" if args.daily else "continuous"
+    for rec in live_procs():
+        if rec["mode"] == mode or (mode == "continuous" and rec["mode"] == "backfill"):
+            print(f"already running: {rec['mode']} (pid {rec['pid']}, since {rec['started']})")
+            return 0
+    if mode == "continuous":
+        STOP_FILE.unlink(missing_ok=True)
+    cmd = [modern_python(), str(Path(__file__).resolve())]
+    cmd += ["run"] if args.daily else ["backfill", "--continuous"]
+    cmd += ["--notify"]
+    logs = Path.home() / "Library" / "Logs" / (
+        "know-this-place-news" + ("" if args.daily else "-continuous") + ".log")
+    logs.parent.mkdir(parents=True, exist_ok=True)
+    env = dict(os.environ)
+    env["PATH"] = ":".join(["/opt/homebrew/bin", "/usr/local/bin",
+                            str(Path.home() / ".local/bin"), env.get("PATH", "/usr/bin:/bin")])
+    with open(logs, "a", encoding="utf-8") as out:
+        proc = subprocess.Popen(cmd, cwd=REPO, env=env, stdin=subprocess.DEVNULL,
+                                stdout=out, stderr=subprocess.STDOUT,
+                                start_new_session=True)
+    print(f"started {'the daily run' if args.daily else 'the continuous backlog'} "
+          f"(pid {proc.pid}); log {logs}")
+    return 0
+
+
+def schedule(backlog: bool) -> dict | None:
+    path = plist_for(backlog)
+    if not path.exists():
+        return None
+    try:
+        with open(path, "rb") as fh:
+            pl = plistlib.load(fh)
+    except Exception:  # noqa: BLE001 — a broken plist is just "unknown"
+        return {"installed": True}
+    at = pl.get("StartCalendarInterval") or {}
+    return {"installed": True, "hour": at.get("Hour"), "minute": at.get("Minute", 0),
+            "log": pl.get("StandardOutPath")}
+
+
+def tail(path: Path, n: int) -> list[str]:
+    if not path.exists():
+        return []
+    with open(path, "rb") as fh:
+        fh.seek(0, 2)
+        size = fh.tell()
+        fh.seek(max(0, size - 64 * 1024))
+        lines = fh.read().decode("utf-8", "replace").splitlines()
+    return lines[-n:]
+
+
+def status_info(with_pr: bool, lines: int) -> dict:
+    procs = live_procs()
+    window = None
+    if WINDOW_FILE.exists():
+        try:
+            window = json.loads(WINDOW_FILE.read_text(encoding="utf-8"))
+        except ValueError:
+            window = None
+    if window and not any(p["pid"] == window.get("pid") for p in procs):
+        window["current"] = False
+    elif window:
+        window["current"] = True
+    lock_held = False
+    lock_path = STATE / "lock"
+    if lock_path.exists():
+        with open(lock_path) as fh:
+            try:
+                fcntl.flock(fh, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                fcntl.flock(fh, fcntl.LOCK_UN)
+            except OSError:
+                lock_held = True
+    info = {
+        "repo": str(REPO),
+        "running": bool(procs),
+        "working": lock_held,           # a pass is under way (not between passes)
+        "procs": procs,
+        "window": window,
+        "stop_requested": STOP_FILE.exists(),
+        "daily_waiting": WAITING_FILE.exists(),
+        "branch": subprocess.run(["git", "rev-parse", "--abbrev-ref", "HEAD"], cwd=REPO,
+                                 capture_output=True, text=True).stdout.strip(),
+        "schedule": {"daily": schedule(False), "backlog": schedule(True)},
+        "log": str(RUN_LOG),
+        "tail": tail(RUN_LOG, lines),
+    }
+    from llm import reachable  # noqa: E402
+    info["ollama"] = reachable()        # None when it answers and has the model
+    if with_pr:
+        try:
+            pr = open_news_pr_quiet()
+        except Exception as exc:  # noqa: BLE001 — gh missing, offline, signed out
+            pr = {"error": str(exc)[:200]}
+        info["pr"] = pr
+    return info
+
+
+def open_news_pr_quiet() -> dict | None:
+    """open_news_pr() without the log line (status is read every few seconds)."""
+    proc = subprocess.run(["gh", "pr", "list", "--state", "open", "--base", "main",
+                           "--limit", "50", "--json", "number,title,headRefName,url"],
+                          cwd=REPO, capture_output=True, text=True, timeout=20)
+    if proc.returncode != 0:
+        raise RuntimeError(proc.stderr.strip() or f"gh exited {proc.returncode}")
+    for pr in json.loads(proc.stdout or "[]"):
+        if pr["headRefName"].startswith("news/") or \
+                re.match(r"^news: \d{4}-\d{2}-\d{2}", pr["title"]):
+            n = pr["number"]
+            return {**pr, "preview": PREVIEW.format(n=n, path="/")}
+    return None
+
+
+def status_cmd(args) -> int:
+    info = status_info(args.pr, args.lines)
+    if args.json:
+        print(json.dumps(info, indent=1))
+        return 0
+    if not info["procs"]:
+        print("not running")
+    for p in info["procs"]:
+        print(f"running: {p['mode']} (pid {p['pid']}, since {p['started']})"
+              + ("" if info["working"] else " — between passes"))
+    w = info["window"]
+    if w and w.get("current"):
+        print(f"window: {w['feed']} {w['since']}..{w['until']} (since {w['started']})")
+    if info["stop_requested"]:
+        print("stop requested: it ends after this window")
+    if info["ollama"]:
+        print(f"ollama: {info['ollama']}")
+    if info["daily_waiting"]:
+        print("the daily run is waiting for the backlog to yield")
+    for k, s in info["schedule"].items():
+        if s:
+            print(f"schedule: {k} at {s.get('hour', '?'):02}:{s.get('minute', 0):02}"
+                  if isinstance(s.get("hour"), int) else f"schedule: {k} installed")
+    if "pr" in info:
+        pr = info["pr"]
+        print(f"news PR: #{pr['number']} {pr['title']} {pr['url']}" if pr and "number" in pr
+              else f"news PR: {pr['error']}" if pr else "news PR: none open")
+    for line in info["tail"]:
+        print("  " + line)
     return 0
 
 
@@ -792,9 +1007,12 @@ def uninstall(args) -> int:
 
 
 def notify(title: str, msg: str) -> None:
-    subprocess.run(["osascript", "-e",
-                    f"display notification {json.dumps(msg)} with title {json.dumps(title)}"],
-                   capture_output=True)
+    try:
+        subprocess.run(["osascript", "-e",
+                        f"display notification {json.dumps(msg)} with title {json.dumps(title)}"],
+                       capture_output=True)
+    except OSError:
+        pass                                # not a Mac: no notifications
 
 
 def main() -> int:
@@ -829,7 +1047,15 @@ def main() -> int:
             p.add_argument("--continuous", action="store_true",
                            help="keep going, pass after pass, until `routine.py stop` "
                                 "or Ctrl-C; a waiting daily run gets in between windows")
-    sub.add_parser("stop", help="ask a running backlog run to stop after its window")
+    p = sub.add_parser("stop", help="ask a running backlog run to stop after its window")
+    p.add_argument("--cancel", action="store_true", help="withdraw a stop request")
+    p = sub.add_parser("start", help="start the continuous backlog in the background")
+    p.add_argument("--daily", action="store_true",
+                   help="start one daily run in the background instead")
+    p = sub.add_parser("status", help="what is running, its window, the log's last lines")
+    p.add_argument("--json", action="store_true")
+    p.add_argument("--pr", action="store_true", help="also look up the open news PR (gh)")
+    p.add_argument("--lines", type=int, default=15, help="log lines to show")
     for name in ("install", "uninstall"):
         p = sub.add_parser(name, help=f"{name} the launchd schedule")
         p.add_argument("--backlog", action="store_true",
@@ -850,6 +1076,8 @@ def main() -> int:
         trust_store()
     if working and sys.version_info < (3, 10):
         os.execv(modern_python(), [modern_python(), *sys.argv])
+    if working:
+        register_proc(args)
     try:
         if args.command == "backfill":
             STOP_FILE.unlink(missing_ok=True)   # an old stop request is not for this run
@@ -857,7 +1085,8 @@ def main() -> int:
             code = continuous(args)
         else:
             code = {"run": run, "backfill": run, "install": install, "uninstall": uninstall,
-                    "stop": stop_cmd}[args.command](args)
+                    "stop": stop_cmd, "start": start_cmd,
+                    "status": status_cmd}[args.command](args)
         if working and args.notify:
             notify("Know This Place news", "Run finished.")
         return code

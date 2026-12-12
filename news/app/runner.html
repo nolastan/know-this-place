@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KTP News Runner</title>
+<meta name="claude:search" content="A small desktop control panel for a local news pipeline: start and stop the archive backlog, start the daily run, and watch status, the current window, the open pull request and the run log. Steel panels with one large status readout and a red stop button. Works as an installed desktop app with a menu bar item.">
+<script type="application/json" id="claude-artifacts-manifest">{"permissions": ["full-access", "menu-bar"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#d5dbe0,#16191c);--panel:light-dark(#fff,#20252a);--ink:light-dark(#0b0c0d,#f2f4f5);--mute:light-dark(#56606a,#97a1ab);--line:light-dark(#b9c2ca,#2e353c);--red:#e8251a;--go:light-dark(#0b0c0d,#f2f4f5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+header{app-region:drag;height:36px}
+main{max-width:1240px;margin:0 auto;padding:0 18px 24px;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:14px}
+@media(max-width:720px){main{grid-template-columns:minmax(0,1fr)}}
+section{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+h1,h2,.big{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;margin:0}
+h1{font-size:15px;color:var(--mute);font-weight:600}
+.big{font-size:clamp(30px,4.6vw,46px);line-height:1.05;margin:10px 0 6px}
+.sub{color:var(--mute);margin:0 0 16px}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--mute);margin-right:8px;vertical-align:1px}
+.on .dot{background:#18a957}.warn .dot{background:var(--red)}
+.btns{display:grid;gap:8px}
+button{app-region:no-drag;font:600 15px "Inter Tight",Inter,sans-serif;min-height:44px;border-radius:8px;border:1px solid var(--ink);background:var(--go);color:var(--panel);cursor:pointer;padding:0 14px;text-align:left}
+button.ghost{background:transparent;color:var(--ink)}
+button.stop{background:var(--red);border-color:var(--red);color:#fff}
+button:disabled{opacity:.4;cursor:default}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.strips{display:grid;gap:0}
+.row{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}.row b{font-weight:500;color:var(--mute)}
+a{color:inherit}
+pre{margin:0;max-height:46vh;overflow:auto;font:12.5px/1.5 ui-monospace,Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--ink)}
+.log{grid-column:1/-1}
+.log h2{font-size:15px;margin-bottom:8px;display:flex;justify-content:space-between;gap:10px}
+.log h2 span{font:400 13px Inter,sans-serif;color:var(--mute)}
+#msg{min-height:1.5em;color:var(--mute);font-size:13px;margin:8px 0 0}
+#gate{max-width:560px;margin:12vh auto;padding:24px;text-align:center}
+#gate p{color:var(--mute)}
+input{font:16px Inter,sans-serif;width:100%;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+details{margin-top:12px;color:var(--mute);font-size:13px}
+details label{display:block;margin:8px 0 4px}
+</style>
+</head>
+<body>
+<header></header>
+<div id="gate" hidden>
+  <h2 class="big">KTP News Runner</h2>
+  <p id="gatemsg">Starts and stops the news routine on your Mac. It works only as an installed desktop app.</p>
+  <button id="install" hidden>Install as app</button>
+</div>
+<main id="app" hidden>
+  <section id="state">
+    <h1>News routine</h1>
+    <p class="big"><span class="dot"></span><span id="headline">Looking…</span></p>
+    <p class="sub" id="detail"></p>
+    <div class="btns">
+      <button id="start">Start the backlog</button>
+      <button id="stop" class="stop">Stop after this window</button>
+      <button id="daily" class="ghost">Run today's daily run now</button>
+    </div>
+    <p id="msg" role="status"></p>
+    <details>
+      <summary>Settings</summary>
+      <label for="repo">Checkout the routine runs in</label>
+      <input id="repo" spellcheck="false">
+    </details>
+  </section>
+  <section class="strips">
+    <div class="row"><b>Window</b><span id="window">—</span></div>
+    <div class="row"><b>Ollama</b><span id="ollama">—</span></div>
+    <div class="row"><b>News PR</b><span id="pr">—</span></div>
+    <div class="row"><b>Branch</b><span id="branch">—</span></div>
+    <div class="row"><b>Schedule</b><span id="schedule">—</span></div>
+    <div class="row"><b>Processes</b><span id="procs">—</span></div>
+  </section>
+  <section class="log">
+    <h2>Log <span id="logpath"></span></h2>
+    <pre id="tail"></pre>
+  </section>
+</main>
+<script type="module">
+{
+const $ = (id) => document.getElementById(id);
+const desktop = await claude.use("desktop");
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const month = (d) => d ? `${MONTHS[+d.slice(5,7)-1]} ${d.slice(0,4)}` : "";
+const hhmm = (s) => s ? s.slice(11,16) : "";
+const pad = (n) => String(n).padStart(2,"0");
+
+function icon(size, tray) {
+  const c = document.createElement("canvas"); c.width = c.height = size;
+  const g = c.getContext("2d"), u = size / 16;
+  if (!tray) { g.fillStyle = "#16191c"; g.fillRect(0, 0, size, size); }
+  g.fillStyle = tray ? "#000" : "#d5dbe0";
+  // a folded newspaper: a page with column rules
+  g.fillRect(3*u, 3*u, 10*u, 10*u);
+  g.fillStyle = tray ? "rgba(0,0,0,0)" : "#16191c";
+  g.globalCompositeOperation = tray ? "destination-out" : "source-over";
+  g.fillRect(4.5*u, 4.5*u, 7*u, 2*u);
+  for (const y of [8, 9.8, 11.4]) { g.fillRect(4.5*u, y*u, 3*u, .9*u); g.fillRect(8.5*u, y*u, 3*u, .9*u); }
+  g.globalCompositeOperation = "source-over";
+  if (!tray) { g.fillStyle = "#e8251a"; g.beginPath(); g.arc(12.6*u, 3.4*u, 2.1*u, 0, 7); g.fill(); }
+  return c.toDataURL("image/png");
+}
+
+if (!desktop?.childProcess) {
+  $("gate").hidden = false;
+  const st = await desktop?.install.state().catch(() => "unavailable");
+  const b = $("install");
+  if (st === "available" || (st === "installed" && desktop.install.open)) {
+    b.hidden = false; b.textContent = st === "installed" ? "Open the app" : "Install as app";
+    b.onclick = () => desktop.install[st === "installed" ? "open" : "request"]().catch(console.error);
+  } else {
+    $("gatemsg").textContent = "This works only as a desktop app: open this page in the Claude desktop app on your Mac and choose Install as app.";
+  }
+} else {
+  $("app").hidden = false;
+  desktop.app.dock.setIcon(icon(256, false)).catch(() => {});
+  desktop.window.setOptions({ titleBarStyle: "hiddenInset", dragHeight: 36, width: 980, height: 720, minWidth: 420, minHeight: 480 }).catch(() => {});
+
+  let home = "";
+  let repo = "";
+  try { repo = localStorage.getItem("repo") || ""; } catch {}
+  let status = null, pr = undefined, prAt = 0, busy = false;
+
+  const env = () => ({ PATH: ["/opt/homebrew/bin","/usr/local/bin",`${home}/.local/bin`,"/usr/bin","/bin","/usr/sbin","/sbin"].join(":"), HOME: home });
+
+  async function routine(args, timeout = 30000) {
+    const r = await desktop.childProcess.exec(`python3 news/tools/routine.py ${args}`, { cwd: repo, env: env(), timeout });
+    if (r.code !== 0) throw new Error((r.stderr || r.stdout || `exit ${r.code}`).trim().split("\n").slice(-2).join(" "));
+    return r.stdout;
+  }
+
+  function say(t) { $("msg").textContent = t; }
+
+  function render() {
+    const s = status;
+    const st = $("state");
+    st.classList.remove("on", "warn");
+    if (!s) return;
+    const run = s.procs.find((p) => p.mode === "run");
+    const back = s.procs.find((p) => p.mode !== "run");
+    const w = s.window && s.window.current ? s.window : null;
+    let head = "Idle", detail = "Nothing is running.";
+    if (back) {
+      head = s.stop_requested ? "Stopping" : "Backlog";
+      detail = s.stop_requested ? "It ends after the window it is on." :
+        (s.working ? `Walking the archive since ${hhmm(back.started)}.` : "Between passes; the next starts shortly.");
+      st.classList.add(s.stop_requested ? "warn" : "on");
+    }
+    if (run) {
+      head = back ? head + " + daily" : "Daily run";
+      detail = (back ? detail + " " : "") + (s.daily_waiting ? "The daily run is waiting for the backlog to finish its window." : `Daily run since ${hhmm(run.started)}.`);
+      st.classList.add("on");
+    }
+    if (s.ollama && s.running) st.classList.replace("on", "warn");
+    $("headline").textContent = head;
+    $("detail").textContent = detail;
+    $("window").textContent = w ? `${w.feed} · ${month(w.since)} (${w.since} to ${w.until}), since ${hhmm(w.started)}` :
+      (s.window ? `Last: ${s.window.feed} · ${month(s.window.since)}` : "—");
+    $("ollama").textContent = s.ollama ? s.ollama : "Answering, with the model";
+    $("branch").textContent = s.branch || "—";
+    const sc = [];
+    for (const [k, v] of Object.entries(s.schedule)) if (v) sc.push(`${k === "daily" ? "Daily run" : "Backlog"} at ${typeof v.hour === "number" ? `${pad(v.hour)}:${pad(v.minute || 0)}` : "?"}`);
+    $("schedule").textContent = sc.join(", ") || "None installed";
+    $("procs").textContent = s.procs.map((p) => `${p.mode} (pid ${p.pid})`).join(", ") || "None";
+    $("logpath").textContent = s.log;
+    const pre = $("tail"), stick = pre.scrollTop + pre.clientHeight >= pre.scrollHeight - 8;
+    pre.textContent = s.tail.join("\n") || "No log yet.";
+    if (stick) pre.scrollTop = pre.scrollHeight;
+
+    const prEl = $("pr"); prEl.textContent = "";
+    if (pr === undefined) prEl.textContent = "Looking…";
+    else if (pr === null) prEl.textContent = "None open";
+    else if (pr.error) prEl.textContent = `Can't ask GitHub: ${pr.error}`;
+    else {
+      const a = document.createElement("a"); a.href = String(pr.url).startsWith("https://") ? pr.url : "#";
+      a.textContent = `#${pr.number} ${pr.title}`; prEl.append(a);
+      if (String(pr.preview || "").startsWith("https://")) {
+        const p = document.createElement("a"); p.href = pr.preview; p.textContent = "preview";
+        prEl.append(" · ", p);
+      }
+    }
+    $("start").disabled = busy || !!back;
+    $("stop").disabled = busy || !back;
+    $("stop").textContent = s.stop_requested ? "Keep going (cancel the stop)" : "Stop after this window";
+    $("stop").className = s.stop_requested ? "ghost" : "stop";
+    $("daily").disabled = busy || !!run;
+    tray();
+  }
+
+  let trayOk = true;
+  function tray() {
+    if (!trayOk || !status) return;
+    const s = status, back = s.procs.find((p) => p.mode !== "run"), run = s.procs.find((p) => p.mode === "run");
+    const w = s.window && s.window.current ? s.window : null;
+    const title = s.stop_requested && back ? "stopping" : back ? (w ? `${w.feed} ${month(w.since)}`.slice(0, 30) : "backlog") : run ? "daily" : "";
+    const menu = [
+      { label: `${$("headline").textContent}${w ? ` · ${w.feed} ${month(w.since)}` : ""}`, enabled: false },
+      { type: "separator" },
+      { label: "Start the backlog", enabled: !back && !busy, click: () => act("start") },
+      s.stop_requested && back
+        ? { label: "Keep going (cancel the stop)", enabled: !busy, click: () => act("stop --cancel") }
+        : { label: "Stop after this window", enabled: !!back && !busy, click: () => act("stop") },
+      { label: "Run today's daily run now", enabled: !run && !busy, click: () => act("start --daily") },
+      { type: "separator" },
+    ];
+    if (pr && pr.url && String(pr.url).startsWith("https://")) menu.push({ label: `Open news PR #${pr.number}`, href: pr.url });
+    menu.push({ label: "Show window", click: () => desktop.window.show() });
+    desktop.tray.set({ icon: icon(36, true), title, toolTip: $("detail").textContent.slice(0, 100), menu }).catch(() => { trayOk = false; });
+  }
+
+  async function refresh() {
+    if (!repo) return;
+    try {
+      status = JSON.parse(await routine("status --json --lines 60"));
+      if (Date.now() - prAt > 60000) {
+        prAt = Date.now();
+        routine("status --json --pr --lines 0").then((o) => { pr = JSON.parse(o).pr; render(); }).catch((e) => { pr = { error: e.message }; render(); });
+      }
+      render();
+    } catch (e) {
+      say(`Can't read the routine's status in ${repo}: ${e.message}`);
+    }
+  }
+
+  async function act(args) {
+    busy = true; render(); say("…");
+    try { say((await routine(args)).trim()); }
+    catch (e) { say(`That didn't work: ${e.message}`); }
+    busy = false; await refresh();
+  }
+
+  $("start").onclick = () => act("start");
+  $("stop").onclick = () => act(status && status.stop_requested ? "stop --cancel" : "stop");
+  $("daily").onclick = () => act("start --daily");
+  $("repo").onchange = () => { repo = $("repo").value.trim(); try { localStorage.setItem("repo", repo); } catch {} ; prAt = 0; refresh(); };
+
+  async function boot() {
+    try { home = await desktop.os.homedir(); }
+    catch (e) {
+      say("This app needs full access to run the news routine. Click to allow it.");
+      $("start").disabled = $("stop").disabled = $("daily").disabled = true;
+      const b = document.createElement("button"); b.textContent = "Allow full access"; b.className = "ghost";
+      b.onclick = async () => { await desktop.permissions.request(["full-access", "menu-bar"]).catch(() => {}); b.remove(); boot(); };
+      $("msg").after(b); return;
+    }
+    if (!repo) repo = `${home}/Repos/know-this-place`;
+    $("repo").value = repo;
+    say("");
+    await refresh();
+    setInterval(refresh, 5000);
+  }
+  const perms = await desktop.permissions.state().catch(() => ({}));
+  if (perms["full-access"] === "granted") boot();
+  else {
+    say("This app runs the news routine on this Mac, so it needs full access.");
+    const b = document.createElement("button"); b.textContent = "Allow full access";
+    b.onclick = async () => { await desktop.permissions.request(["full-access", "menu-bar"]).catch(() => {}); b.remove(); boot(); };
+    $("msg").after(b);
+  }
+}
+}
+</script>
+</body>
+</html>
