@@ -28,11 +28,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3954005",
+        "path": "/san-francisco/mission-bay/17th-street/1600/",
+        "eas_address": "1600 17TH ST",
+        "method": "EAS exact match on 1600 17TH ST → parcel 3954005; sf-parcels has blklot 3954005 active, 1600–1602 17TH; the 2025 roll records it as multi-family residential, built 1907. EAS puts 1600, 1602 17TH ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 1600.",
+        "checked_on": "2026-12-11"
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-07-02-to-2026-08-01.json; run resolve_eas.py + seed-list + publish."
+        "note": "No usable date: the extractor gave 2025-07-05 (day) and the article's publication date could not be read."
       },
       "street_number": "1600",
       "street_name": "17TH",
@@ -70,11 +75,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-11",
+        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
+        "note": "The record locates it only as \"Mason Street, Chinatown\" — the street (MASON ST). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-07-02-to-2026-08-01.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The record locates it only as \"Mason Street, Chinatown\" — the street (MASON ST). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "street_name": "MASON",
       "street_type": "ST",
