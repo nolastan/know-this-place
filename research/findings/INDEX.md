@@ -994,6 +994,7 @@ are listed so their size is visible before anyone opens one.
 | `news-2026-12-05.json` | 1 | 1 KB | `western-addition` |
 | `news-2026-12-11-2.json` | 1 | 1 KB | `outer-richmond` |
 | `news-2026-12-11.json` | 1 | 1 KB | `inner-sunset` |
+| `news-backfill-2026-07-2.json` | 1 | 1 KB | `tenderloin` |
 | `news-backfill-2026-07-sf-standard.json` | 1 | 1 KB | `north-beach` |
 | `news-backfill-2026-07.json` | 7 | 3 KB | `sunset-parkside`, `marina`, `noe-valley` +3 |
 | `news-condo-446.json` | 2 | 1 KB | `castro`, `east-cut` |
