@@ -999,6 +999,7 @@ are listed so their size is visible before anyone opens one.
 | `news-backfill-2026-07-6.json` | 2 | 1 KB | `bayview-hunters-point` |
 | `news-backfill-2026-07-sf-standard.json` | 1 | 1 KB | `north-beach` |
 | `news-backfill-2026-07.json` | 7 | 3 KB | `sunset-parkside`, `marina`, `noe-valley` +3 |
+| `news-backfill-2026-08-3.json` | 1 | 1 KB | `bayview-hunters-point` |
 | `news-condo-446.json` | 2 | 1 KB | `castro`, `east-cut` |
 | `noe-valley-voice-1977-2011.json` | 112 | 41 KB | `noe-valley`, `mission`, `castro` +5 |
 | `north-beach-draft-2025.json` | 250 | 93 KB | `north-beach`, `chinatown`, `russian-hill` |
