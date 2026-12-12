@@ -994,12 +994,15 @@ are listed so their size is visible before anyone opens one.
 | `news-2026-12-05.json` | 1 | 1 KB | `western-addition` |
 | `news-2026-12-11-2.json` | 1 | 1 KB | `outer-richmond` |
 | `news-2026-12-11.json` | 1 | 1 KB | `inner-sunset` |
+| `news-backfill-2026-06-2.json` | 2 | 1 KB | `hayes-valley`, `mission` |
+| `news-backfill-2026-06-3.json` | 1 | 1 KB | `north-beach` |
 | `news-backfill-2026-07-2.json` | 1 | 1 KB | `tenderloin` |
 | `news-backfill-2026-07-4.json` | 1 | 1 KB | `western-addition` |
 | `news-backfill-2026-07-6.json` | 2 | 1 KB | `bayview-hunters-point` |
 | `news-backfill-2026-07-sf-standard.json` | 1 | 1 KB | `north-beach` |
 | `news-backfill-2026-07.json` | 7 | 3 KB | `sunset-parkside`, `marina`, `noe-valley` +3 |
 | `news-backfill-2026-08-3.json` | 1 | 1 KB | `bayview-hunters-point` |
+| `news-backfill-2026-08-7.json` | 1 | 1 KB | `mission-bay` |
 | `news-condo-446.json` | 2 | 1 KB | `castro`, `east-cut` |
 | `noe-valley-voice-1977-2011.json` | 112 | 41 KB | `noe-valley`, `mission`, `castro` +5 |
 | `north-beach-draft-2025.json` | 250 | 93 KB | `north-beach`, `chinatown`, `russian-hill` |
