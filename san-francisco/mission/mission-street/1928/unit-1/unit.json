@@ -1,0 +1,97 @@
+{
+  "address": "1930 Mission Street, San Francisco, CA 94103",
+  "path": "/san-francisco/mission/mission-street/1928/unit-1/",
+  "unit": "1",
+  "apn": "3554059",
+  "block": "3554",
+  "lot": "059",
+  "parcel": {
+    "building_area_sqft": 1434,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 435217,
+    "assessed_improvement_value": 435217,
+    "last_sale_date": "2017-02-09"
+  },
+  "permits": [
+    {
+      "number": "201310078674",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2013-10-07",
+      "status_date": "2013-10-07",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "remove and replace siding in order ot investicate and correct water leak. approx. 100 sq ft.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201301097605",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2013-01-09",
+      "status_date": "2013-05-09",
+      "estimated_cost": 38000,
+      "revised_cost": 38000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201207275965",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "2012-07-27",
+      "status_date": "2018-07-09",
+      "estimated_cost": 50000,
+      "revised_cost": 161130,
+      "description": "change of use. remodel (e) commercial space for restaurant use at 1st level. to establish a (n) restaurant use.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9207643",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1992-05-11",
+      "status_date": "1992-08-28",
+      "estimated_cost": 30000,
+      "description": "firr sprinkler system",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9114209",
+      "type": "new construction wood frame",
+      "status": "withdrawn",
+      "filed": "1991-08-14",
+      "status_date": "1991-10-30",
+      "estimated_cost": 1080000,
+      "description": "erect a four story fifteen unit residential bldg with coml",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8918038",
+      "type": "new construction wood frame",
+      "status": "complete",
+      "filed": "1989-09-26",
+      "status_date": "1992-09-02",
+      "estimated_cost": 1000000,
+      "description": "erect a four story fifteen unit residential bldg with coml",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3554059&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3554&unit=1",
+      "retrieved": "2026-12-12"
+    }
+  ]
+}

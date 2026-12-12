@@ -1,0 +1,122 @@
+{
+  "address": "1011–1023 3rd Street, San Francisco, CA 94158",
+  "path": "/san-francisco/mission-bay/3rd-street/1011/",
+  "apn": "8719B002",
+  "block": "8719B",
+  "lot": "002",
+  "eas_baseid": "505008",
+  "coordinates": {
+    "lat": 37.775744,
+    "lng": -122.389765
+  },
+  "address_range": "1011–1023",
+  "street_numbers_on_parcel": [
+    "1011",
+    "1023"
+  ],
+  "parcel": {
+    "year_built": 2023,
+    "units": 283,
+    "stories": 23,
+    "lot_area_sqft": 41986,
+    "building_area_sqft": 375030,
+    "use": "Government",
+    "property_class": "Possessory Interest",
+    "construction_type_code": "A",
+    "supervisor_district": 6,
+    "assessor_neighborhood": "Mission Bay",
+    "analysis_neighborhood": "Mission Bay",
+    "property_location_raw": "1023 1011 03RD                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 24506263,
+    "assessed_improvement_value": 260100000
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "2023",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202505075927",
+      "type": "otc alterations permit",
+      "status": "filed",
+      "filed": "2025-05-07",
+      "status_date": "2025-05-07",
+      "estimated_cost": 5500,
+      "revised_cost": 0,
+      "description": "suite c: add ssp's for new ti in existing shell",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202409090347",
+      "type": "additions alterations or repairs",
+      "status": "approved",
+      "filed": "2024-09-27",
+      "status_date": "2024-11-05",
+      "estimated_cost": 1,
+      "revised_cost": 3000,
+      "description": "proj-24-0596: mayor ed 17-02 priority. add control dampers on levels 2 and 3. revise smoke control matrix and fire fighter smoke control panel. port app #b-2020-0147 (arch+mep) & b-2023-0045 (revision). reference applications: pa# 201910073782/s-3 (arch+mep) & pa# 202306160303 (arch+mep revision).",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201910073782",
+      "type": "new construction",
+      "status": "approved",
+      "filed": "2019-10-07",
+      "status_date": "2020-10-26",
+      "estimated_cost": 121921920,
+      "revised_cost": 121921920,
+      "description": "to erect a 24 story, type 1a , 283 residential building with common amenities, vacant ground floor retail spaces.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=03RD&street_type=ST&address_number=1011",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=8719B002&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=8719B&lot=002",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=8719B002",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "id": "sf-chronicle-2026-11-23",
+      "name": "San Francisco Chronicle, “Acclaimed spinoff of one of S.F.’s best bars appears to close permanently after all,” 23 November 2026",
+      "query": "https://www.sfchronicle.com/food/restaurants/article/quik-dog-closure-sf-22576949.php",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2026-11-23",
+      "kind": "closed",
+      "headline": "Acclaimed spinoff of one of S.F.’s best bars appears to close permanently after all",
+      "outlet": "San Francisco Chronicle",
+      "url": "https://www.sfchronicle.com/food/restaurants/article/quik-dog-closure-sf-22576949.php",
+      "source": "sf-chronicle-2026-11-23"
+    }
+  ]
+}
