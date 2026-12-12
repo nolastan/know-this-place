@@ -22,7 +22,7 @@ DROP = {"415:12": "cancelled (leaf 434)", "484:14": "withdrawn (correction, leaf
         "44:1": "reprint of 34:1", "44:2": "reprint of 34:2", "44:3": "reprint of 36:1",
         "44:4": "reprint of 36:2", "24:2": "reprint of 16:1", "537:3": "reprint of 533:5",
         # 1907
-        "1293:1": "reprint of 1289:4", "1607:4": "filed in duplicate with 1607:1",
+        "1293:1": "reprint of 1289:4", "1607:4": "filed in duplicate with 1607:1", "1225:7": "printed twice (1225:3)",
         "1489:3": "cancelled (leaf 1489)", "1533:2": "cancelled (leaf 1534)"}
 NOT_CORRECTION = {"488:15"}
 # a printed correction -> (the row it corrects, the corrected location); None: nothing to apply here
