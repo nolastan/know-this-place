@@ -997,6 +997,7 @@ are listed so their size is visible before anyone opens one.
 | `news-backfill-2026-06-2.json` | 2 | 1 KB | `hayes-valley`, `mission` |
 | `news-backfill-2026-06-3.json` | 1 | 1 KB | `north-beach` |
 | `news-backfill-2026-06-4.json` | 3 | 1 KB | `chinatown`, `pacific-heights`, `castro` |
+| `news-backfill-2026-06-6.json` | 5 | 2 KB | `mission`, `pacific-heights`, `haight-ashbury` |
 | `news-backfill-2026-07-2.json` | 1 | 1 KB | `tenderloin` |
 | `news-backfill-2026-07-4.json` | 1 | 1 KB | `western-addition` |
 | `news-backfill-2026-07-6.json` | 2 | 1 KB | `bayview-hunters-point` |
