@@ -39,3 +39,14 @@ trade contract.
    then `resolve_eas.py manifest`, `check.py --held`, `seed-list`,
    `check.py --overlap` (decline repeats by hand), `publish.py`, `render`,
    `--landed`, `corner.py --retest`.
+
+**Another source on the same engine.** The Edwards Abstract's 1906
+contracts run on these tools (`research/tools/edwards/`): `place.py` takes
+`DPB_SOURCE` and `DPB_TITLE`, `publish.py` takes `DPB_SID` (a format string
+over `{date}` and `{leaf}`, e.g. `edwards-abstract-1906-n{leaf}`), `DPB_TITLE`
+and `DPB_COLL`. A reader may give `dated` (the contract's own date) in place
+of `filed`. `parse.py` reads the 1906 forms ("68-9 by 77-6", "112-6 on
+Mission by 125 on 22nd", "3d", diagonal lot letters, "S E cor", "lot on",
+"at 1314 Harrison") and turns Howard south of 13th into South Van Ness by
+geometry only. `publish.py` groups a finding under `extra._group_date` where
+set, so `edwards/fold.py` can fold a building's trade contracts into one entry.
