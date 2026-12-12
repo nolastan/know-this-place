@@ -1,0 +1,62 @@
+{
+  "source_id": "the-registry",
+  "batch": "2026-12-12-7",
+  "read_on": "2026-12-12",
+  "notes": "6 queued item(s) read; 1 finding(s) kept.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 6,
+    "mentions": 15,
+    "remaining": "Nothing outstanding on this batch.",
+    "note": "Extracted from news/queue/2026-12-12.json. Declined: Bryant Ventures Files Formal Plans for 270-Unit, 42-Story Condo Tower at 329 Bryant Street in San Francisco's South Beach: Duplicate of the 2026-11-24 San Francisco YIMBY entry already on the page (42-story tower at 329 Bryant Street). Additionally, the article is a paywall cutoff (only the first paragraph is accessible) and the core event is a formal permit filing for a proposed development, not a standing-building milestone (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). | Mandelman Shelves Plan to Double San Francisco's Landmarks After Housing Advocates Warn It Would Undercut Rezoning: City-wide policy story (shelving of a landmark-designation acceleration proposal by the Board of Supervisors) with no address-level building event. The only address in the page (817 West Capitol Ave.) belongs to an unrelated 'Related Articles' link about a West Sacramento Rodeway Inn demolition. The visible text is a single-paragraph paywall cutoff describing a legislative/policy decision, not a fact about a specific standing building (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). No building-level fact survives the 10-year test. | United Secures Up to $7.2MM Rent Abatement for 21,000 SQFT SFO Club, Lines Up Two More Lounge Floors: Not a San Francisco building. The subject is a United Club at SFO (San Francisco International Airport), which is in San Mateo County, not San Francisco. The 'San Francisco' connection is only through the governing body (SF Airport Commission / Board of Supervisors). No San Francisco street address is present; the detected '1 Maple' is a false positive from the 'Maple Leaf Lounge' tag, and '150 Hegenberger Road' belongs to a separate Oakland article. Additionally, the article is paywalled, yielding only a single paragraph of content. | Papa Johns Franchisee Bankruptcy Puts Bay Area's 22-Store Footprint in Focus: No address-level building fact. The article reports a Chapter 11 filing by a 15-unit Papa Johns operator in Pennsylvania and Ohio and notes the franchise system runs ~22 Bay Area restaurants in aggregate, but identifies no specific location, address, or building event (closure, sale, demolition, etc.) at any of those 22 sites. The addresses detected on the page (329 Bryant St, 150 Hegenberger Rd, 817 West Capitol Ave) belong to unrelated sidebar/related-post links, not to this article. This is an industry-roundup / passing mention that fails the 10-year building test. | 1031 Buyer Pays $8.08MM for 25-Unit Foothill Terrace Apartments in Castro Valley: Not a San Francisco property. Foothill Terrace at 16424 Foothill Blvd. is in Castro Valley, Alameda County (East Bay). The task is limited to address-level San Francisco building facts. Additionally, the article is paywalled, so only the first sentence is available."
+  },
+  "findings": [
+    {
+      "id": "2026-12-12-7-0001",
+      "date": "2026-12-12",
+      "date_precision": "day",
+      "kind": "lease",
+      "address_as_written": "55 New Montgomery St.",
+      "description": "AI compute platform Modal signed a 41,467-square-foot direct lease at the historic Sharon Building at 55 New Montgomery Street in the South Financial District, occupying roughly 40 percent of the structure. StartupHQ had acquired the building out of distress for $20 million earlier in 2026. Newmark is tagged as the brokerage on the deal.",
+      "citation": {
+        "label": "The Registry, “AI Infrastructure Firm Modal Leases 41,000 SQFT at StartupHQ's 55 New Montgomery in San Francisco,” 2026-12-12",
+        "url": "https://news.theregistrysf.com/ai-infrastructure-firm-modal-leases-41000-sqft-at-startuphqs-55-new-montgomery-in-san-francisco/",
+        "locator": "South Financial District"
+      },
+      "raw": {
+        "text": "Modal, the AI compute platform that has raised over $1 billion this year, has signed a 41,467-square-foot direct lease at the historic Sharon Building at 55 New Montgomery St., filling roughly 40 percent of a building StartupHQ bought out of distress for $20 million earlier this year."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "resolved",
+        "apn": "3707035",
+        "path": "/san-francisco/east-cut/new-montgomery-street/39/",
+        "eas_address": "39 NEW MONTGOMERY ST",
+        "method": "EAS exact match on 55 NEW MONTGOMERY ST → parcel 3707035; sf-parcels has blklot 3707035 active, 39–61 NEW MONTGOMERY; the 2025 roll records it as commercial office, built 1912. EAS puts 39, 55, 59, 61 NEW MONTGOMERY ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 39.",
+        "checked_on": "2026-12-12"
+      },
+      "publish": {
+        "status": "published",
+        "note": "Published on /san-francisco/east-cut/new-montgomery-street/39/ as the-registry-2026-12-12.",
+        "pr": "https://github.com/nolastan/know-this-place/pull/965"
+      },
+      "street_number": "55",
+      "street_name": "NEW MONTGOMERY",
+      "street_type": "ST",
+      "extra": {
+        "building_name": "Sharon Building",
+        "building_descriptor": "historic",
+        "lease_sqft": 41467,
+        "lease_type": "direct",
+        "pct_of_building": "~40%",
+        "landlord_firm": "StartupHQ",
+        "landlord_acquisition_price_usd": 20000000,
+        "landlord_acquisition_context": "bought out of distress, 2026",
+        "tenant_firm": "Modal",
+        "tenant_description": "AI compute platform; raised over $1 billion in 2026",
+        "brokerage_firm": "Newmark",
+        "paywall_note": "Article is paywalled after the first paragraph; core lease facts are fully stated before the cutoff."
+      }
+    }
+  ]
+}

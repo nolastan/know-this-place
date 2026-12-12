@@ -1,0 +1,69 @@
+{
+  "address": "2800 California Street, San Francisco, CA 94115",
+  "path": "/san-francisco/pacific-heights/california-street/2800/unit-303/",
+  "unit": "303",
+  "apn": "1025047",
+  "block": "1025",
+  "lot": "047",
+  "parcel": {
+    "building_area_sqft": 1288,
+    "rooms": 5,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1089269,
+    "assessed_improvement_value": 726178,
+    "last_sale_date": "2019-07-12"
+  },
+  "permits": [
+    {
+      "number": "202103297433",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2021-03-29",
+      "status_date": "2021-07-29",
+      "estimated_cost": 6259,
+      "revised_cost": 6259,
+      "description": "one unit remove and replace deck coatings and flashings. remove perimeter lap siding. westcoat rcx deck coating. paint to match existing. like in kind",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200711087673",
+      "type": "otc alterations permit",
+      "status": "cancelled",
+      "filed": "2007-11-08",
+      "status_date": "2026-01-27",
+      "estimated_cost": 4000,
+      "revised_cost": 0,
+      "description": "one unit extend existing 10' x 14' roof deck 14' additional feet over roof space. include existing 42\" high pipe railing the additional 14'. no other nodifications to the building",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200602084119",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2006-02-08",
+      "status_date": "2006-04-10",
+      "estimated_cost": 14500,
+      "revised_cost": 14500,
+      "description": "install new gas line & duct work for kitchen hood. more electrical panel. we had a sheet metal contractor install a kitchen hood where there was nor one before. he said that the plumbing inspector would inspect but the plumbing inspector said weneeded a bldg permit inspection.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1025047&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1025&unit=303",
+      "retrieved": "2026-12-12"
+    }
+  ]
+}
