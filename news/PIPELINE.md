@@ -636,7 +636,7 @@ extraction leaves items queued, or when a feed's archive lists nothing. `install
 --backlog` schedules it nightly (01:00 to 06:30, after the evening hours the Mac is in use); the daily run waits for its
 lock rather than racing it.
 
-`backfill --continuous` is the same walk started by hand and left going: pass
+`backfill --continuous` (`make news-start`; `make news-stop` ends it) is the same walk started by hand and left going: pass
 after pass on the one PR, until `routine.py stop` (it finishes the window it is
 on, updates the PR and exits) or Ctrl-C. A pass that stops — Ollama down, a
 conflict, a failing check — is logged and retried ten minutes later; a queue
