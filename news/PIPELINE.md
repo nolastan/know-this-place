@@ -636,6 +636,14 @@ extraction leaves items queued, or when a feed's archive lists nothing. `install
 --backlog` schedules it nightly (01:00 to 06:30, after the evening hours the Mac is in use); the daily run waits for its
 lock rather than racing it.
 
+`backfill --continuous` is the same walk started by hand and left going: pass
+after pass on the one PR, until `routine.py stop` (it finishes the window it is
+on, updates the PR and exits) or Ctrl-C. A pass that stops — Ollama down, a
+conflict, a failing check — is logged and retried ten minutes later; a queue
+whose read failed is retried by the next pass; with no window left it looks
+again every 30 minutes. It lets go of the lock between passes, and a waiting
+daily run marks itself so the backlog starts no new window until it is done.
+
 **`publish.py`** is stages 4–5, one subcommand each:
 
 - `resolve` runs `resolve_eas.py apply` on the batch's items files. An older
