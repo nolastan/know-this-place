@@ -1,0 +1,118 @@
+{
+  "address": "470–472 5th Avenue, San Francisco, CA 94118",
+  "path": "/san-francisco/inner-richmond/5th-avenue/470/",
+  "apn": "1540029",
+  "block": "1540",
+  "lot": "029",
+  "eas_baseid": "307379",
+  "coordinates": {
+    "lat": 37.779712,
+    "lng": -122.462787
+  },
+  "address_range": "470–472",
+  "street_numbers_on_parcel": [
+    "470",
+    "472"
+  ],
+  "parcel": {
+    "year_built": 1906,
+    "units": 2,
+    "stories": 2,
+    "rooms": 10,
+    "bathrooms": 2,
+    "bedrooms": 4,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 3150,
+    "lot_depth_ft": 20,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-3",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Inner Richmond",
+    "analysis_neighborhood": "Inner Richmond",
+    "property_location_raw": "0472 0470 05TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 264049,
+    "assessed_improvement_value": 162476
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "Historic Survey Result and 45 years or older",
+    "yearbuilt": "1906",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200201146860",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2002-01-14",
+      "status_date": "2003-01-06",
+      "estimated_cost": 12000,
+      "revised_cost": 12000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9108842",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1991-05-21",
+      "status_date": "1992-05-08",
+      "estimated_cost": 5000,
+      "description": "replace existing staircase at rear of bldg. due to dry rot.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=05TH&street_type=AVE&address_number=470",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1540029&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1540&lot=029",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1540029",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "id": "edwards-abstract-1906-n9",
+      "name": "McCord's Edwards Abstract from Records, 6 June 1906",
+      "label": "McCord's Edwards Abstract from Records, 1906-07 volume, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/mccords-edwards-abstract-from-records_1907-12-30_no-4539-no-5015/page/n9/mode/1up",
+      "retrieved": "2026-12-11"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1906-06-02",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a one-storey frame building with a basement, at $2,850. Rousseau & Sons was named as architect and Little and Christiansen as contractors.",
+      "source": "edwards-abstract-1906-n9"
+    }
+  ],
+  "building": {
+    "architect": "Rousseau & Sons",
+    "builder": "Little and Christiansen"
+  }
+}

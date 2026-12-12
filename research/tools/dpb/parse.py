@@ -34,7 +34,7 @@ RENAME = {"DUPONT": "GRANT", "BERLIN": "BRUSSELS", "H": "LINCOLN", "I": "IRVING"
           "D": "FULTON", "POINT LOBOS": "GEARY", "CLARA": "ORD", "HAYES": "HAYES",
           "DOUGLAS": "DOUGLASS", "DEVISADERO": "DIVISADERO", "ARMY": "CESAR CHAVEZ",
           "GRENWICH": "GREENWICH", "LEGUNA": "LAGUNA", "VARRENNES": "VARENNES", "FAIR OAK": "FAIR OAKS", "PT LOBOS": "GEARY", "PT. LOBOS": "GEARY", "LYONS": "LYON",
-          "ELSWORTH": "ELLSWORTH", "COURTLAND": "CORTLAND", "MIRIMAR": "MIRAMAR",
+          "ELSWORTH": "ELLSWORTH", "SACTO": "SACRAMENTO", "BORDMAN": "BOARDMAN", "WEST MISSION": "OTIS", "CENTRAL": "CENTRAL", "TREMONT": "DOWNEY", "DEETH": "CORNWALL", "LILLY": "LILY", "HARDY": "HARDIE", "RIDLEY": "DUBOCE", "COURTLAND": "CORTLAND", "MIRIMAR": "MIRAMAR",
           "CHAPUTAPEC": "CHAPULTEPEC", "UNION SQUARE": "MAIDEN", "UNION SQ": "MAIDEN", "OFARRELL": "OFARRELL", "SAN JOSE": "SAN JOSE",
           "DE HARO": "DE HARO", "SOUTH PARK": "SOUTH PARK", "TWIN PEAKS": "TWIN PEAKS",
           "VAN NESS": "VAN NESS", "GOLDEN GATE": "GOLDEN GATE"}
@@ -58,7 +58,7 @@ def street(raw):
     name = " ".join(toks).strip(".")
     low = name.lower()
     num = None
-    m = re.match(r"^(\d+)(ST|ND|RD|TH)?$", name)
+    m = re.match(r"^(\d+)(ST|ND|RD|TH|D)?$", name)     # 1906 prints "3d", "22d"
     if m:
         num = int(m.group(1))
     elif low in ORD_WORDS:
@@ -128,12 +128,22 @@ def parse(loc):
     s = re.sub(r"\s+", " ", loc.strip().rstrip("."))
     s = s.replace('"', "").replace("½", " 1/2").replace("¼", " 1/4").replace("¾", " 3/4").replace("⅛", " 1/8").replace("⅜", " 3/8").replace("⅝", " 5/8").replace("⅞", " 7/8")
     s = re.sub(r"\s+", " ", s)
+    # 1906 wordings: "lot on W Valencia ...", "at 1314 Harrison", "— Lexington ...",
+    # "S E cor Clay and Tay sts", "southwest 4th and Mission"
+    s = re.sub(r"^(?:[—-]+ ?|lots? on |at |bldg on )", "", s, flags=re.I)
+    s = re.sub(r"^([NS]) ?([EW]) cor(?:ner)?\.? (?:of )?", r"\1\2 ", s)
+    s = re.sub(r"^(north|south)(east|west) (?:cor(?:ner)? (?:of )?)?",
+               lambda m: m.group(1)[0].upper() + m.group(2)[0].upper() + " ", s, flags=re.I)
+    s = re.sub(r"(?<= and )(.+?) sts\b", r"\1", s)
     s = re.sub(r"\s+\((?:[A-Z]|So|rear)\)", "", s)          # "Lincoln Way (H)", "Page No. 820 (rear)"
     s = re.sub(r"(\d|[NSEW])\s*[xX]\s*(?=[NSEW]? ?\d)", r"\1x", s)  # "30 xN 137" -> "30xN 137"
     s = re.sub(r",? (?:W ?A|O ?L|M ?B|P ?V)\.? ?\d+\s*$", "", s)  # trailing block references
     # feet and inches printed with a dash ("157-6", "25-1 1/2") -> the dotted form
     s = re.sub(r"(?<![\d.])(\d+)-(\d{1,2})(?=( \d/\d)?(?:[^\d/]|$))",
                lambda m: f"{m.group(1)}.{m.group(2)}" if int(m.group(2)) < 12 else m.group(0), s)
+    # 1906 forms: "68-9 by 77-6", "112-6 on Mission by 125 on 22nd"
+    s = re.sub(r"(\d) on [A-Za-z0-9 ]+? by (\d[\d. /]*?)(?: on [A-Za-z0-9 ]+)?$", r"\1x\2", s)
+    s = re.sub(r"(\d) by (?=[NSEW]? ?\d)", r"\1x", s)
     s = s.replace(" x ", "x").replace(" X ", "x")
     # 1912 prints the side first: "E Folsom 225 N Ripley", "SE Nineteenth and Noe E 105xS 57",
     # "No. 3249 Folsom" -> the street-first forms below
@@ -183,12 +193,26 @@ def parse(loc):
     return {"mode": None, "why": "location form not parsed"}
 
 
+def svn(p):
+    """Howard Street south of 13th (the numbered streets 14th-26th, or a line
+    measured south of 13th) is South Van Ness Avenue: renamed and renumbered in
+    1909. Only the geometry carries over, never the number."""
+    a, b = p["a"], p["b"]
+    def south(bname):
+        m = re.match(r"^(\d+)", bname or "")
+        return bool(m) and int(m.group(1)) >= 14
+    if a[0] == "HOWARD" and (south(b[0]) or (b[0] == "13TH" and p.get("dir") == "S")):
+        p["a"] = ("SOUTH VAN NESS", "AVE", a[2], "Howard Street south of 13th is South Van Ness Avenue today")
+    if b[0] == "HOWARD" and south(a[0]):
+        p["b"] = ("SOUTH VAN NESS", "AVE", b[2], "Howard Street south of 13th is South Van Ness Avenue today")
+
+
 def lotdims(t):
     t = (t or "").strip().rstrip(".")
     t = re.sub(r"\s+(WA|MB|PV|OL|SB|HB|O L|W A|M B)\.? ?\d+\s*$", "", t).strip()
     if not t:
         return None
-    m = re.match(rf"^(?:([NSEW]) )?({FT}) ?x ?(?:([NSEW]) )?({FT})$", t, re.I)
+    m = re.match(rf"^(?:([NSEW]{{1,2}}) )?({FT}) ?x ?(?:([NSEW]{{1,2}}) )?({FT})$", t, re.I)
     if not m:
         return None
     a, b = feet(m.group(2)), feet(m.group(4))
@@ -249,6 +273,8 @@ def main():
         d["parse"] = p
         alt = is_alteration(d.get("work") or "")
         d["alteration"] = alt
+        if p["mode"] in ("line", "corner"):
+            svn(p)
         if p["mode"] in ("line", "corner"):
             types_a = [p["a"][1]] if p["a"][1] else (["ST", "AVE"] if re.match(r"^\d", p["a"][0]) else [None])
             types_b = [p["b"][1]] if p["b"][1] else (["ST", "AVE"] if re.match(r"^\d", p["b"][0]) else [None])

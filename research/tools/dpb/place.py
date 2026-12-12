@@ -17,6 +17,10 @@ import datetime
 TODAY = datetime.date.today().isoformat()
 YEAR = int(os.environ.get("DPB_YEAR", "1908"))
 VOL = os.environ.get("DPB_VOL", "dailypacificbui91908fwdo")
+# Another source read with the same brief and engine (the Edwards Abstract's
+# 1906 contracts): its source id and the title its citations carry.
+SOURCE = os.environ.get("DPB_SOURCE", "daily-pacific-builder")
+TITLE = os.environ.get("DPB_TITLE", "Daily Pacific Builder")
 # Numbers printed after the 1909 renumbering are today's numbers unless the
 # street was renumbered later; before it, a number is only taken for a new
 # building the roll dates to the contract (the lot carries what was built).
@@ -57,11 +61,15 @@ def work_phrase(w):
     s = re.sub(r"\bstor(y|ies)\b", lambda m: "storey" if m.group(1) == "y" else "storeys", s, flags=re.I)
     s = re.sub(r"\b(\w+-storey) and (?:rough )?basement (.*?)(,|$)", r"\1 \2 with a basement\3", s)
     s = re.sub(r"\band basement\b", "with a basement", s)
-    s = re.sub(r"^erect ", "", s, flags=re.I)
+    s = re.sub(r"\b\w+ \[(\w+)\]", r"\1", s)          # a reader's "[correction]" of the word before it
+    s = re.sub(r"\s*\[[^\]]*\]", "", s)
+    s = re.sub(r"^to (alter|repair|raise|move|remodel|reconstruct|rebuild|complete) ", r"\1 ", s, flags=re.I)
+    s = re.sub(r"^(?:to )?(?:erect|build|construct)(?: and complete)? ", "", s, flags=re.I)
     s = re.sub(r"^repair ", "repairs to ", s, flags=re.I)
     s = re.sub(r",? etc\.?", "", s)
     s = s.replace('Class "C"', "Class C").replace('Class "A"', "Class A").replace('Class "B"', "Class B")
     s = re.sub(r"\s+(on|for) (the )?above( building)?$", "", s, flags=re.I)
+    s = re.sub(r",?\s+(?:on|for|in) (?:the )?(?:same|building|bldg)$", "", s, flags=re.I)   # 1906: "brick work for same"
     low = s[0].lower() + s[1:]
     m = re.match(r"^all work except .*? (?:for|on) (.*)$", low, re.I)
     if m:
@@ -101,13 +109,14 @@ def credit_sentence(d):
     if con in ("(owner)", "Day's work", None) or (con and d.get("contractor_at_owner_address") and not firm(con)):
         con = None
     parts = []
-    many = bool(con and re.search(r" and ", con) and not firm(con))
+    many = bool(con and re.search(r" and | & ", con) and not firm(con))
+    amany = bool(arch and re.search(r" and | & ", arch) and not firm(arch))
     if arch and con and arch == con:
         parts.append(f"{arch} was named as architect and contractor.")
     elif arch and con:
-        parts.append(f"{arch} was named as architect and {the(con)} as contractor{'s' if many else ''}.")
+        parts.append(f"{arch} {'were' if amany else 'was'} named as architect{'s' if amany else ''} and {the(con)} as contractor{'s' if many else ''}.")
     elif arch:
-        parts.append(f"{arch} was named as architect.")
+        parts.append(f"{arch} {'were' if amany else 'was'} named as architect{'s' if amany else ''}.")
     elif con:
         parts.append(f"{cap(the(con))} {'were' if many else 'was'} named as contractor{'s' if many else ''}.")
     own = d.get("owner")
@@ -117,6 +126,8 @@ def credit_sentence(d):
 
 
 def firm(n):
+    if re.search(r"&\s*Sons?\b", n or ""):
+        return True
     return bool(re.search(r"\b(Co\.?|Company|Inc\.?|Bros\.?|Brothers|& Son|& Sons|Corporation|Works|Mill)\b", n or ""))
 
 
@@ -282,8 +293,8 @@ def main():
                 apn, x = None, None
         # From 1910 everything under "Building Contracts" is a recorded contract;
         # the small ones print no filing date and are dated by the issue.
-        contracted = bool(d.get("filed")) or YEAR >= 1910
-        date = d.get("filed") or d["issue_date"]
+        contracted = bool(d.get("filed") or d.get("dated")) or YEAR >= 1910
+        date = d.get("filed") or d.get("dated") or d["issue_date"]
         desc = o.get("description") or describe(d, contracted)
         cs, arch, con = credit_sentence(d)
         p = d["parse"]
@@ -301,6 +312,8 @@ def main():
             raw += f" ${d['cost']}."
         if d.get("filed"):
             raw += f" Filed {human_date(d['filed'])}"
+        elif d.get("dated"):
+            raw += f" Dated {human_date(d['dated'])}"
         f = {
             "id": f"{BATCH}-{n:04d}",
             "date": date,
@@ -312,9 +325,9 @@ def main():
                       "record": "recorded contract" if contracted else "reported contract",
                       "item": pit},
             "citation": {
-                "label": f"Daily Pacific Builder, {human_date(d['issue_date'])}",
+                "label": f"{TITLE}, {human_date(d['issue_date'])}",
                 "url": f"https://archive.org/details/{VOL}/page/n{d['leaf']}/mode/1up",
-                "corpus_path": f"research/corpora/daily-pacific-builder/{VOL}/page/n{d['leaf']}.jpg",
+                "corpus_path": f"research/corpora/{SOURCE}/{VOL}/page/n{d['leaf']}.jpg",
                 "locator": f"{d['issue_date']}-n{d['leaf']} : item ({pit}), Building Contracts",
             },
             "raw": {"text": raw.strip(),
@@ -365,7 +378,7 @@ def main():
             f["resolution"] = {"status": "unresolved", "checked_on": TODAY, "note": note}
         stats[status] = stats.get(status, 0) + 1
         findings.append(f)
-    json.dump({"source_id": "daily-pacific-builder", "batch": BATCH, "read_on": TODAY, "notes": "",
+    json.dump({"source_id": SOURCE, "batch": BATCH, "read_on": TODAY, "notes": "",
                "coverage": {"unit": "contracts", "examined": n}, "findings": findings},
               open(OUT, "w"), indent=1, ensure_ascii=False)
     print(stats)

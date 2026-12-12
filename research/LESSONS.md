@@ -3781,3 +3781,31 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   other sources were repeats of entries already on the page (the trade paper
   had the same contract): read the page before publishing a held fact, not
   only the source. (2026-12-06)
+- **An Internet Archive item is named for its last issue, not its first.**
+  The Edwards Abstract dossier said for months that no 1906 volume was
+  scanned; the item `…_1907-12-30_no-4539-no-5015` begins on 5 June 1906, and
+  its metadata `year` field says so ("1906-06-05 -- 1907-12-30"). Seven months
+  of post-fire rebuilding contracts sat in an item filed as 1907. *Before a
+  dossier says a year is not scanned, read every item's `year` (or its first
+  masthead), not its identifier.*
+  ([sources/edwards-abstract.md](sources/edwards-abstract.md))
+- **A heading search misses issues; readers checking gaps find them.** On the
+  1906 Edwards issues the OCR found the contract section by its heading in 143
+  issues; the heading is misprinted ("BUILING", "BUILLING") or under another
+  name ("BUILDERS CONTRACTS") in others, and readers told to look at any gap of
+  more than five leaves between their assigned leaves found six more issues.
+  *Give readers the leaves found and the rule for the gaps; don't trust a
+  heading search to be the issue list.*
+- **Readers keep a private name out of their reply, not only their output.**
+  A reader correctly wrote every private owner as "private" in its file, then
+  quoted one owner's name in its hand-back summary as an example of what it had
+  withheld. The summary lands in the session transcript, not in the repository,
+  but it is still the name. *Say in the brief that a private name appears
+  nowhere — output, notes or the reply — and give a placeholder for examples.*
+- **A trade journal's twin list carries a different total.** Matching the
+  *Call*'s 1906 contract list against the Edwards Abstract by cost alone
+  missed the same filing where the *Call* printed no cost, or a different one
+  (the Call's "M. Hohn & Son … $43,910" for Edwards' Holm & Son $41,330 at
+  1390 Larkin). *Match a repeat on cost or the contractor's surname within 30
+  days* (`tools/edwards/repeats.py`), and expect a residue the match can't
+  see.
