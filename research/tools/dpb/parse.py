@@ -180,6 +180,10 @@ def parse(loc):
         a, b = street(m.group(1)), street(m.group(2))
         if not a or not b:
             return {"mode": None, "why": "street not in EAS: " + (m.group(1) if not a else m.group(2))}
+        if re.search(r"\btherefrom\b|\bfrom (?:said )?cor", m.group(4) or "", re.I):
+            # "NE Sacramento & Leavenworth 137-6 therefrom N 70 x E 20": a lot measured
+            # along from the corner, not the corner lot (1907: 1202 Leavenworth)
+            return {"mode": None, "why": "a lot measured from the corner; the direction of the offset is not printed"}
         lot = lotdims(m.group(4) or "")
         return {"mode": "corner", "a": a, "b": b, "quad": m.group(3).upper(), "lot": lot,
                 "lot_printed": m.group(4)}
