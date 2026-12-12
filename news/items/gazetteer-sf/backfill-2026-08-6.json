@@ -1,0 +1,60 @@
+{
+  "source_id": "gazetteer-sf",
+  "batch": "backfill-2026-08-6",
+  "read_on": "2026-12-12",
+  "notes": "8 queued item(s) read; 1 finding(s) kept.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 8,
+    "mentions": 1,
+    "remaining": "Nothing outstanding on this batch.",
+    "note": "Extracted from news/queue/backfill-2026-08-01-to-2026-08-31.json. Declined: Daniel Lurie is the highest paid mayor in the US even if he barely sees any of it: Headline names a private individual (Mayor Daniel Lurie) who is not an architect, builder, developer, or firm. The article is a political/civic salary story with no address-level building facts (no sold, opened, closed, burned, landmarked, evicted, demolished, or rebuilt events). No addresses detected. Not a building fact worth reading on a building's page in 10 years. | Anti-surveillance protestors flock to Chris Larsen's house: Headline names a private individual (Chris Larsen, a cryptocurrency billionaire and Ripple co-founder) who is not an architect, builder, developer, or named firm — mandatory decline under Rule 2. Additionally, the article is a multi-topic roundup ('Manic Monday') reporting a transient protest event outside a private residence, not a durable address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). No specific address is identified in the text. | Goodnight, issue four: Newsletter announcement/roundup with no address-level building facts. The only location reference (newsstand at Market and First) is a pickup point for a magazine, not a building-level event. The Mechanics' Institute is a passing link, not a fact about the building. No sales, openings, closings, landmarkings, or other 10-year-worthy building events are present. | A new dating site wants to match (only) 'Western' men to Asian women: No address-level building fact. The article covers a pre-launch online dating platform (WMAF Meet) with no physical address, no building event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt), and no standing structure involved. It is a passing mention of a new internet service, not a fact that would appear on a building's page in 10 years. | Bay Area artists commit to avoiding venues employing surveillance technology: No address-level building facts. The article is a broad roundup of an artist pledge against surveillance tech at venues; the brief mention of Badlands and Toad Hall pausing PatronScan is a temporary operational update, not a permanent building-level event (sold, closed, landmarked, demolished, etc.). No addresses are detected, and the piece is not focused on any single building. | Take a Flyer on our new classifieds section: Not a building-level fact. This is a promotional announcement from Gazetteer SF about launching a new classifieds section ('Flyers') in their quarterly newspaper. No address is identified, no standing building is discussed, and no dated event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) pertains to a specific San Francisco location. It is a passing media-outlet announcement with no 10-year building-page value. | Fire season brings dangerous risks to wedding season: No San Francisco address-level building fact. The article is a general feature about fire-season risks to wedding venues in Sonoma/Napa counties (Driftwood Lodge in Jenner, CA). No SF building is mentioned, no addresses detected, and the content is a seasonal roundup rather than a dated, sourced event tied to a specific structure."
+  },
+  "findings": [
+    {
+      "id": "backfill-2026-08-6-0001",
+      "date": "2026-08-17",
+      "date_precision": "day",
+      "kind": "renovation",
+      "address_as_written": "57 Post St.",
+      "description": "The Mechanics' Institute, a membership library founded in 1854, lost its original structure in the 1906 earthquake and fire. Architect Albert Pissis designed the current nine-story replacement at 57 Post St. in 1920, featuring a cast-iron spiral staircase. In fall 2026 the Institute is set to begin a $5 million renovation to modernize furnishings, expand ADA compliance, and add new study areas around the library.",
+      "citation": {
+        "label": "Gazetteer SF, “The Mechanics' Institute's next move,” 2026-08-17",
+        "url": "https://sf.gazetteer.co/the-mechanics-institutes-next-move",
+        "locator": "57 Post St."
+      },
+      "raw": {
+        "text": "In 1920, Albert Pissis, the architect behind the Flood Building and the domed Hibernia Bank building, built a replacement at 57 Post St. featuring a cast-iron staircase that spirals nine stories."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2026-08-01-to-2026-08-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "57",
+      "street_name": "POST",
+      "street_type": "ST",
+      "extra": {
+        "planned_renovation": {
+          "amount_usd": 5000000,
+          "start": "fall 2026",
+          "scope": "update furnishings and fixtures, expand ADA compliance, install modern study areas",
+          "status": "planned, not yet begun as of publication date"
+        },
+        "founding_year": 1854,
+        "original_building_destroyed": "1906 earthquake and fire",
+        "current_building_year": 1920,
+        "architect": "Albert Pissis",
+        "architect_notable_works": [
+          "Flood Building",
+          "Hibernia Bank building"
+        ],
+        "building_feature": "cast-iron staircase spiraling nine stories",
+        "membership": "2,400 patrons; $150/year ($80 students)"
+      }
+    }
+  ]
+}
