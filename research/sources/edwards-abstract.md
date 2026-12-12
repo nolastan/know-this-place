@@ -281,7 +281,7 @@
   paragraph carries a payment schedule and a Total. A few paragraphs are
   reprinted in a later issue (leaf 44 reprints 34 and 36), cancelled (leaf 434
   cancels 415's 12th) or withdrawn by a correction (488 replaces 484's 14th):
-  `tools/edwards/clean1906.py` drops them. 1,783 paragraphs → 1,777 contracts →
+  `tools/edwards/clean.py` drops them. 1,783 paragraphs → 1,777 contracts →
   1,773 location lines placed with `corner.py` at `DPB_YEAR=1906` → 358
   resolved (319 by geometry, 2 retracted by `corner.py --retest`, 34 by name
   on three pages, 5 declined by name), 306 published on 197 pages (16 seeded),
