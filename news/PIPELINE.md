@@ -644,6 +644,20 @@ whose read failed is retried by the next pass; with no window left it looks
 again every 30 minutes. It lets go of the lock between passes, and a waiting
 daily run marks itself so the backlog starts no new window until it is done.
 
+`routine.py start` launches that continuous walk (or, with `--daily`, one daily
+run) as a detached process that outlives the Terminal or window that started it,
+logging to `~/Library/Logs/`; `stop --cancel` withdraws a stop request. Every
+run also writes its own lines, dated and with its pid, to
+`.cache/news-routine/routine.log`, notes itself in `.cache/news-routine/procs/`
+and, in the backlog, the window it is on in `window.json`. `routine.py status`
+reads those back (`--json` for a program, `--pr` to also ask GitHub for the
+open news PR). [`news/app/runner.html`](app/runner.html) is a desktop app on
+``start`, `stop` and `status`: a window and a menu-bar item with Start, Stop
+after this window, Run the daily run now, the window being walked, Ollama's
+state, the news PR and the log. It is published as a Claude artifact; install
+it from the Claude desktop app with Install as app, and republish it from this
+file when it changes.
+
 **`publish.py`** is stages 4–5, one subcommand each:
 
 - `resolve` runs `resolve_eas.py apply` on the batch's items files. An older
