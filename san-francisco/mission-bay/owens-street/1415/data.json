@@ -1,0 +1,116 @@
+{
+  "address": "1415 Owens Street, San Francisco, CA 94158",
+  "path": "/san-francisco/mission-bay/owens-street/1415/",
+  "apn": "8709025",
+  "block": "8709",
+  "lot": "025",
+  "eas_baseid": "505226",
+  "coordinates": {
+    "lat": 37.769787,
+    "lng": -122.395536
+  },
+  "parcel": {
+    "lot_area_sqft": 95875,
+    "use": "Commercial Misc",
+    "property_class": "GARAGE",
+    "construction_type_code": "NA",
+    "supervisor_district": 6,
+    "assessor_neighborhood": "Mission Bay",
+    "analysis_neighborhood": "Mission Bay",
+    "property_location_raw": "0000 1415 OWENS               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202412056214",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-12-05",
+      "status_date": "2026-01-14",
+      "estimated_cost": 102600,
+      "revised_cost": 102600,
+      "description": "revise fdc from a 2 way to a 4 way detail and site plan ref pa# 2024-0802-7795",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202408027795",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2024-08-02",
+      "status_date": "2024-08-02",
+      "estimated_cost": 84000,
+      "revised_cost": 102600,
+      "description": "installation of new fw line from owes street to the new building",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "M1230287",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2023-02-28",
+      "status_date": "2023-02-28",
+      "revised_cost": 244,
+      "description": "per sfusd request, created address on misson bay school at apn; 8709/025 as 1415 owens st",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=OWENS&street_type=ST&address_number=1415",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=8709025&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=8709&lot=025",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=8709025",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "id": "local-news-matters-2026-08-17",
+      "name": "Local News Matters (Bay City News), “New Mission Bay elementary school opens after 28 years in the making,” 17 August 2026",
+      "query": "https://localnewsmatters.org/2026/08/10/mission-bay-school-opens-san-francisco/",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2026-08-17",
+      "kind": "opened",
+      "headline": "New Mission Bay elementary school opens after 28 years in the making",
+      "outlet": "Local News Matters (Bay City News)",
+      "url": "https://localnewsmatters.org/2026/08/10/mission-bay-school-opens-san-francisco/",
+      "source": "local-news-matters-2026-08-17"
+    }
+  ],
+  "building": {
+    "name": "Mission Bay School",
+    "completed": 2026,
+    "sources": [
+      "local-news-matters-2026-08-17"
+    ]
+  }
+}
