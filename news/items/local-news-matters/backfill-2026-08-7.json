@@ -28,11 +28,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-12",
+        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
+        "note": "The record locates it only as \"40th Avenue and Vicente Street\" — the street (40TH AV). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-08-01-to-2026-08-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The record locates it only as \"40th Avenue and Vicente Street\" — the street (40TH AV). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "street_name": "40TH",
       "street_type": "AV",
@@ -82,11 +85,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-12",
+        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
+        "note": "The record locates it only as \"Alice Griffith Apartments, Bayview neighborhood, San Francisco (no street address detected in article)\". Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-08-01-to-2026-08-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The record locates it only as \"Alice Griffith Apartments, Bayview neighborhood, San Francisco (no street address detected in article)\". Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "extra": {
         "building_type": "subsidized housing complex",
@@ -120,11 +126,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-12",
+        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
+        "note": "The record locates it only as \"Gene Friend Recreation Center, South of Market (SoMa), San Francisco\". Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-08-01-to-2026-08-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The record locates it only as \"Gene Friend Recreation Center, South of Market (SoMa), San Francisco\". Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "extra": {
         "original_name": "SoMa Rec Center (built 1990)",
@@ -160,11 +169,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "8709025",
+        "path": "/san-francisco/mission-bay/owens-street/1415/",
+        "eas_address": "1415 OWENS ST",
+        "method": "EAS exact match on 1415 OWENS ST → parcel 8709025; sf-parcels has blklot 8709025 active, 1415–1415 OWENS; the 2025 roll records it as commercial misc.",
+        "checked_on": "2026-12-12",
+        "note": "No page at this path yet; the parcel is the publisher's to seed."
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-08-01-to-2026-08-31.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/mission-bay/owens-street/1415/ as local-news-matters-2026-08-17. The parcel was seeded from research/manifests/news-backfill-2026-08-7.json in the same PR. Building fields from the article: name, completed."
       },
       "street_number": "1415",
       "street_name": "OWENS",
@@ -195,11 +210,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0333012",
+        "path": "/san-francisco/tenderloin/eddy-street/366/",
+        "eas_address": "366 EDDY ST",
+        "method": "EAS exact match on 398 EDDY ST → parcel 0333012; sf-parcels has blklot 0333012 active, 366–398 EDDY; the 2025 roll records it as commercial hotel, built 1908. EAS puts 366, 380, 398 EDDY ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 366.",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-08-01-to-2026-08-31.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/tenderloin/eddy-street/366/ as local-news-matters-2026-06-27."
       },
       "street_number": "398",
       "street_name": "EDDY",
