@@ -28,11 +28,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-12",
+        "method": "sf-eas-addresses has 2889 CALIFORNIA ST but it does not join to one parcel.",
+        "note": "The address exists but cannot be joined to a parcel, so there is no page to put it on. EAS leaves addresses unparcelled for rear units, vacated lots and addresses in flux; a later pass may find one."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The address exists but cannot be joined to a parcel, so there is no page to put it on. EAS leaves addresses unparcelled for rear units, vacated lots and addresses in flux; a later pass may find one."
       },
       "street_number": "2889",
       "street_name": "CALIFORNIA",
@@ -70,11 +73,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3713006",
+        "path": "/san-francisco/south-beach/market-street/1/",
+        "eas_address": "1 MARKET ST",
+        "method": "EAS exact match on 1 MARKET ST → parcel 3713006; sf-parcels has blklot 3713006 active, 1–1 MARKET; the 2025 roll records it as commercial office, built 1917.",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/south-beach/market-street/1/ as sf-chronicle-2026-06-30."
       },
       "street_number": "1",
       "street_name": "MARKET",
@@ -103,11 +111,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "1181015",
+        "path": "/san-francisco/haight-ashbury/divisadero-street/736/",
+        "eas_address": "736 DIVISADERO ST",
+        "method": "EAS exact match on 736 DIVISADERO ST → parcel 1181015; sf-parcels has blklot 1181015 active, 736–736 DIVISADERO; the 2025 roll records it as commercial retail, built 1929.",
+        "checked_on": "2026-12-12",
+        "note": "No page at this path yet; the parcel is the publisher's to seed."
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/haight-ashbury/divisadero-street/736/ as sf-chronicle-2026-06-29. The parcel was seeded from research/manifests/news-backfill-2026-06-6.json in the same PR."
       },
       "street_number": "736",
       "street_name": "DIVISADERO",
@@ -140,11 +154,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "1025037",
+        "path": "/san-francisco/pacific-heights/california-street/2800/",
+        "eas_address": "2800 CALIFORNIA ST",
+        "method": "EAS exact match on 2800 CALIFORNIA ST → parcel 1025037; sf-parcels has blklot 1025037 active, 2800–2800 CALIFORNIA; the 2025 roll records it as commercial retail, built 1987. Parcel 1025037 is one unit of a condominium (the 2025 roll classes this parcel as a Condominium with zero lot area and gives its location as unit 0101 of the building, which is a flat and not the building); the fact is the building's, and goes on the building's page at this path, which lists its units (#228).",
+        "checked_on": "2026-12-12",
+        "note": "No page at this path yet; the publisher seeds it with seed-list, which writes a condominium building with a page per unit."
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/pacific-heights/california-street/2800/ as sf-chronicle-2026-06-29. The parcel was seeded from research/manifests/news-backfill-2026-06-6.json in the same PR. Building fields from the article: name."
       },
       "street_number": "2800",
       "street_name": "CALIFORNIA",
@@ -177,11 +197,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "1181015",
+        "path": "/san-francisco/haight-ashbury/divisadero-street/736/",
+        "eas_address": "736 DIVISADERO ST",
+        "method": "EAS exact match on 736 DIVISADERO ST → parcel 1181015; sf-parcels has blklot 1181015 active, 736–736 DIVISADERO; the 2025 roll records it as commercial retail, built 1929.",
+        "checked_on": "2026-12-12",
+        "note": "No page at this path yet; the parcel is the publisher's to seed."
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "declined",
+        "note": "Duplicate: /san-francisco/haight-ashbury/divisadero-street/736/ already carries this article (2026-06-29 San Francisco Chronicle — One of S.F.’s most popular sourdough bakeries is temporarily closed after fire)."
       },
       "street_number": "736",
       "street_name": "DIVISADERO",
@@ -214,11 +240,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "1025037",
+        "path": "/san-francisco/pacific-heights/california-street/2800/",
+        "eas_address": "2800 CALIFORNIA ST",
+        "method": "EAS exact match on 2800 CALIFORNIA ST → parcel 1025037; sf-parcels has blklot 1025037 active, 2800–2800 CALIFORNIA; the 2025 roll records it as commercial retail, built 1987. Parcel 1025037 is one unit of a condominium (the 2025 roll classes this parcel as a Condominium with zero lot area and gives its location as unit 0101 of the building, which is a flat and not the building); the fact is the building's, and goes on the building's page at this path, which lists its units (#228).",
+        "checked_on": "2026-12-12",
+        "note": "No page at this path yet; the publisher seeds it with seed-list, which writes a condominium building with a page per unit."
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "declined",
+        "note": "Duplicate: /san-francisco/pacific-heights/california-street/2800/ already carries this article (2026-06-29 San Francisco Chronicle — San Francisco church fire contained after prompting power shutoff, shelter order)."
       },
       "street_number": "2800",
       "street_name": "CALIFORNIA",
@@ -250,11 +282,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3783009",
+        "path": "/san-francisco/south-of-market/8th-street/699/",
+        "eas_address": "650 TOWNSEND ST",
+        "method": "EAS exact match on 650 TOWNSEND ST → parcel 3783009; sf-parcels has blklot 3783009 active, 699–699 08TH; the 2025 roll records it as commercial office, built 1990. The assessor files the parcel as 699 08TH ST.",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/south-of-market/8th-street/699/ as sf-chronicle-2026-06-26."
       },
       "street_number": "650",
       "street_name": "TOWNSEND",
@@ -282,11 +319,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-12",
+        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
+        "note": "The record locates it only as \"SoMa (no street address detected in article)\". Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The record locates it only as \"SoMa (no street address detected in article)\". Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "extra": {
         "first_star_year": 2015,
@@ -324,11 +364,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3783009",
+        "path": "/san-francisco/south-of-market/8th-street/699/",
+        "eas_address": "650 TOWNSEND ST",
+        "method": "EAS exact match on 650 TOWNSEND ST → parcel 3783009; sf-parcels has blklot 3783009 active, 699–699 08TH; the 2025 roll records it as commercial office, built 1990. The assessor files the parcel as 699 08TH ST.",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "declined",
+        "note": "Duplicate: /san-francisco/south-of-market/8th-street/699/ already carries this article (2026-06-26 San Francisco Chronicle — Exclusive: Amazon Robotics nears 250,000-square-foot S.F. lease in city’s new AI enclave)."
       },
       "street_number": "650",
       "street_name": "TOWNSEND",
@@ -371,11 +416,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-12",
+        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
+        "note": "The record locates it only as \"SoMa, San Francisco (relocated from Mission District in 2021)\". Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The record locates it only as \"SoMa, San Francisco (relocated from Mission District in 2021)\". Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "extra": {
         "prior_stars": "1 star (2015), 2 stars (2018), 3 stars (2026)",
@@ -403,11 +451,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0446002",
+        "path": "/san-francisco/marina/marina-boulevard/15/",
+        "eas_address": "15 MARINA BLVD",
+        "method": "EAS exact match on 15 MARINA BLVD → parcel 0446002; sf-parcels has blklot 0446002 active, 15–15 MARINA; the 2025 roll records it as commercial retail, built 1959.",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/marina/marina-boulevard/15/ as sf-chronicle-2026-06-26."
       },
       "street_number": "15",
       "street_name": "MARINA",
@@ -443,11 +496,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0446002",
+        "path": "/san-francisco/marina/marina-boulevard/15/",
+        "eas_address": "15 MARINA BLVD",
+        "method": "EAS exact match on 15 MARINA BLVD → parcel 0446002; sf-parcels has blklot 0446002 active, 15–15 MARINA; the 2025 roll records it as commercial retail, built 1959.",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "declined",
+        "note": "Duplicate: /san-francisco/marina/marina-boulevard/15/ already carries this article (2026-06-26 San Francisco Chronicle — Controversial 25-story Marina Safeway tower faces a new obstacle: Nearby parks)."
       },
       "street_number": "15",
       "street_name": "MARINA",
@@ -481,11 +539,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "6574071",
+        "path": "/san-francisco/mission/valencia-street/1633/",
+        "eas_address": "1633 VALENCIA ST",
+        "method": "EAS exact match on 1633 VALENCIA ST → parcel 6574071; sf-parcels has blklot 6574071 active, 1633–1633 VALENCIA; the 2025 roll records it as miscellaneous/mixed-use. EAS files the address under parcel 6574068, which sf-parcels reports retired; the active parcel its coordinates fall in is 6574071.",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/mission/valencia-street/1633/ as sf-chronicle-2026-06-25."
       },
       "street_number": "1633",
       "street_name": "VALENCIA",
@@ -525,11 +588,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "5642050",
+        "path": "/san-francisco/mission/mission-street/3355/",
+        "eas_address": "3355 MISSION ST",
+        "method": "EAS exact match on 3355 MISSION ST → parcel 5642050; sf-parcels has blklot 5642050 active, 3355–3355 MISSION; the 2025 roll records it as commercial hotel, built 1916.",
+        "checked_on": "2026-12-12",
+        "note": "No page at this path yet; the parcel is the publisher's to seed."
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/mission/mission-street/3355/ as sf-chronicle-2026-06-22. The parcel was seeded from research/manifests/news-backfill-2026-06-6.json in the same PR."
       },
       "street_number": "3355",
       "street_name": "MISSION",
@@ -567,11 +636,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "5642050",
+        "path": "/san-francisco/mission/mission-street/3355/",
+        "eas_address": "3355 MISSION ST",
+        "method": "EAS exact match on 3355 MISSION ST → parcel 5642050; sf-parcels has blklot 5642050 active, 3355–3355 MISSION; the 2025 roll records it as commercial hotel, built 1916.",
+        "checked_on": "2026-12-12",
+        "note": "No page at this path yet; the parcel is the publisher's to seed."
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "declined",
+        "note": "Duplicate: /san-francisco/mission/mission-street/3355/ already carries this article (2026-06-22 San Francisco Chronicle — S.F.’s newest tasting menu goes all in on the fish taco)."
       },
       "street_number": "3355",
       "street_name": "MISSION",
@@ -609,11 +684,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3704078",
+        "path": "/san-francisco/south-of-market/6th-street/1/",
+        "eas_address": "995 MARKET ST",
+        "method": "EAS exact match on 995 MARKET ST → parcel 3704078; sf-parcels has blklot 3704078 active, 1–1 06TH; the 2025 roll records it as commercial office, built 1908.",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/south-of-market/6th-street/1/ as sf-chronicle-2026-06-21. Dated to the article's publication (2026-06-21); the extractor's 2025 is not a day the article prints."
       },
       "street_number": "995",
       "street_name": "MARKET",
@@ -645,11 +725,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3725093",
+        "path": "/san-francisco/south-of-market/mission-street/901/",
+        "eas_address": "901 MISSION ST",
+        "method": "EAS exact match on 901 MISSION ST → parcel 3725093; sf-parcels has blklot 3725093 active, 901–925 MISSION; the 2025 roll records it as commercial office, built 1924. EAS puts 901, 905, 925 MISSION ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 901.",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "declined",
+        "note": "Duplicate: /san-francisco/south-of-market/mission-street/901/ already carries this article (2026-06-18 San Francisco Chronicle — The Chronicle is leaving its home of 102 years. It’s not the tragedy I expected)."
       },
       "street_number": "901",
       "street_name": "MISSION",
@@ -680,11 +765,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3516011",
+        "path": "/san-francisco/mission/11th-street/298/",
+        "eas_address": "298 11TH ST",
+        "method": "EAS exact match on 298 11TH ST → parcel 3516011; sf-parcels has blklot 3516011 active, 298–298 11TH; the 2025 roll records it as commercial retail, built 1970.",
+        "checked_on": "2026-12-12",
+        "note": "No page at this path yet; the parcel is the publisher's to seed."
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/mission/11th-street/298/ as sf-chronicle-2026-06-18. The parcel was seeded from research/manifests/news-backfill-2026-06-6.json in the same PR. Building fields from the article: name."
       },
       "street_number": "298",
       "street_name": "11TH",
@@ -718,11 +809,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3554059",
+        "path": "/san-francisco/mission/mission-street/1928/",
+        "eas_address": "1928 MISSION ST",
+        "method": "EAS exact match on 1928 MISSION ST → parcel 3554059; sf-parcels has blklot 3554059 active, 1928–1928 MISSION; the 2025 roll records it as commercial retail, built 1993. Parcel 3554059 is one unit of a condominium (the 2025 roll classes this parcel as a Condominium with zero lot area and gives its location as unit 0001 of the building, which is a flat and not the building); the fact is the building's, and goes on the building's page at this path, which lists its units (#228).",
+        "checked_on": "2026-12-12",
+        "note": "No page at this path yet; the publisher seeds it with seed-list, which writes a condominium building with a page per unit."
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/mission/mission-street/1928/ as sf-chronicle-2026-06-18. The parcel was seeded from research/manifests/news-backfill-2026-06-6.json in the same PR."
       },
       "street_number": "1928",
       "street_name": "MISSION",
@@ -755,11 +852,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3725093",
+        "path": "/san-francisco/south-of-market/mission-street/901/",
+        "eas_address": "901 MISSION ST",
+        "method": "EAS exact match on 901 MISSION ST → parcel 3725093; sf-parcels has blklot 3725093 active, 901–925 MISSION; the 2025 roll records it as commercial office, built 1924. EAS puts 901, 905, 925 MISSION ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 901.",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/south-of-market/mission-street/901/ as sf-chronicle-2026-06-18. Dated to the article's publication (2026-06-18); the extractor's 2026-06-11 is not a day the article prints. Building fields from the article: completed."
       },
       "street_number": "901",
       "street_name": "MISSION",
@@ -792,11 +894,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3516011",
+        "path": "/san-francisco/mission/11th-street/298/",
+        "eas_address": "298 11TH ST",
+        "method": "EAS exact match on 298 11TH ST → parcel 3516011; sf-parcels has blklot 3516011 active, 298–298 11TH; the 2025 roll records it as commercial retail, built 1970.",
+        "checked_on": "2026-12-12",
+        "note": "No page at this path yet; the parcel is the publisher's to seed."
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "declined",
+        "note": "Duplicate: /san-francisco/mission/11th-street/298/ already carries this article (2026-06-18 San Francisco Chronicle — Famed San Francisco drag club Oasis is reopening. Here’s what’s changing)."
       },
       "street_number": "298",
       "street_name": "11TH",
@@ -831,11 +939,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3703004",
+        "path": "/san-francisco/south-of-market/6th-street/32/",
+        "eas_address": "32 06TH ST",
+        "method": "EAS exact match on 34 06TH ST → parcel 3703004; sf-parcels has blklot 3703004 active, 32–40 06TH; the 2025 roll records it as commercial hotel, built 1911. EAS puts 32, 34, 40 06TH ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 32. The record spells the street out as SIXTH; EAS holds the numbered streets as zero-padded ordinals, so this is 06TH.",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/south-of-market/6th-street/32/ as sf-chronicle-2026-06-13. Building fields from the article: name."
       },
       "street_number": "34",
       "street_name": "SIXTH",
@@ -871,11 +984,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3643048",
+        "path": "/san-francisco/mission/23rd-street/3339/",
+        "eas_address": "3339 23RD ST",
+        "method": "EAS exact match on 3349 23RD ST → parcel 3643048; sf-parcels has blklot 3643048 active, 3339–3349 23RD; the 2025 roll records it as multi-family residential, built 1900. EAS puts 3339, 3341, 3343, 3345, 3349 23RD ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 3339.",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/mission/23rd-street/3339/ as sf-chronicle-2026-07-11."
       },
       "street_number": "3349",
       "street_name": "23RD",
@@ -906,11 +1024,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0341004",
+        "path": "/san-francisco/south-of-market/market-street/934/",
+        "eas_address": "934 MARKET ST",
+        "method": "EAS exact match on 934 MARKET ST → parcel 0341004; sf-parcels has blklot 0341004 active, 934–936 MARKET; the 2025 roll records it as commercial retail, built 1974. EAS puts 934, 936 MARKET ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 934.",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/south-of-market/market-street/934/ as sf-chronicle-2026-06-11."
       },
       "street_number": "934",
       "street_name": "MARKET",
@@ -970,11 +1093,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3643048",
+        "path": "/san-francisco/mission/23rd-street/3339/",
+        "eas_address": "3339 23RD ST",
+        "method": "EAS exact match on 3349 23RD ST → parcel 3643048; sf-parcels has blklot 3643048 active, 3339–3349 23RD; the 2025 roll records it as multi-family residential, built 1900. EAS puts 3339, 3341, 3343, 3345, 3349 23RD ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 3339.",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "declined",
+        "note": "Duplicate: /san-francisco/mission/23rd-street/3339/ already carries this article (2026-07-11 San Francisco Chronicle — It was one of the country’s best new restaurants. Now this wildly fun S.F. spot is closing after 4 years)."
       },
       "street_number": "3349",
       "street_name": "23RD",
@@ -1008,11 +1136,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3012028",
+        "path": "/san-francisco/west-of-twin-peaks/west-portal-avenue/381/",
+        "eas_address": "381 WEST PORTAL AVE",
+        "method": "EAS exact match on 385 WEST PORTAL AVE → parcel 3012028; sf-parcels has blklot 3012028 active, 381–385 WEST PORTAL; the 2025 roll records it as commercial retail, built 1992. EAS puts 381, 385 WEST PORTAL AVE on that parcel, so per the directory contract the fact belongs on one page at the lowest, 381.",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "declined",
+        "note": "Duplicate: /san-francisco/west-of-twin-peaks/west-portal-avenue/381/ already carries this article (2026-06-10 San Francisco Chronicle — West Portal Indian restaurant closes after 17 years)."
       },
       "street_number": "385",
       "street_name": "WEST PORTAL",
@@ -1042,11 +1175,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3012028",
+        "path": "/san-francisco/west-of-twin-peaks/west-portal-avenue/381/",
+        "eas_address": "381 WEST PORTAL AVE",
+        "method": "EAS exact match on 385 WEST PORTAL AVE → parcel 3012028; sf-parcels has blklot 3012028 active, 381–385 WEST PORTAL; the 2025 roll records it as commercial retail, built 1992. EAS puts 381, 385 WEST PORTAL AVE on that parcel, so per the directory contract the fact belongs on one page at the lowest, 381.",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/west-of-twin-peaks/west-portal-avenue/381/ as sf-chronicle-2026-06-10. Dated to the article's publication (2026-06-10); the extractor's 2026-04 is not a day the article prints."
       },
       "street_number": "385",
       "street_name": "WEST PORTAL",
@@ -1079,11 +1217,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0103043",
+        "path": "/san-francisco/north-beach/stockton-street/1648/",
+        "eas_address": "1652 STOCKTON ST",
+        "method": "EAS exact match on 1652 STOCKTON ST → parcel 0103043; sf-parcels has blklot 0103043 active, 1652–1652 STOCKTON; the 2025 roll records it as single family residential, built 1908. Parcel 0103043 is one unit of a condominium (the 2025 roll classes this parcel as a Condominium with zero lot area, which is a unit and not a building); the fact is the building's, and goes on the building's page at this path, which lists its units (#228).",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/north-beach/stockton-street/1648/ as sf-chronicle-2026-06-09."
       },
       "street_number": "1652",
       "street_name": "STOCKTON",
@@ -1116,11 +1259,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0103043",
+        "path": "/san-francisco/north-beach/stockton-street/1648/",
+        "eas_address": "1652 STOCKTON ST",
+        "method": "EAS exact match on 1652 STOCKTON ST → parcel 0103043; sf-parcels has blklot 0103043 active, 1652–1652 STOCKTON; the 2025 roll records it as single family residential, built 1908. Parcel 0103043 is one unit of a condominium (the 2025 roll classes this parcel as a Condominium with zero lot area, which is a unit and not a building); the fact is the building's, and goes on the building's page at this path, which lists its units (#228).",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "declined",
+        "note": "Duplicate: /san-francisco/north-beach/stockton-street/1648/ already carries this article (2026-06-09 San Francisco Chronicle — Park Tavern to close, ending short-lived revival in North Beach)."
       },
       "street_number": "1652",
       "street_name": "STOCKTON",
@@ -1151,11 +1299,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-12",
+        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
+        "note": "The record locates it only as \"Portsmouth Square, Chinatown, San Francisco\" — the street (WASHINGTON ST). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The record locates it only as \"Portsmouth Square, Chinatown, San Francisco\" — the street (WASHINGTON ST). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "street_name": "WASHINGTON",
       "street_type": "ST",
@@ -1189,11 +1340,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-12",
+        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
+        "note": "The record locates it only as \"22nd Street, Mission District (same block; no street numbers given in article)\" — the street (22ND ST). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The record locates it only as \"22nd Street, Mission District (same block; no street numbers given in article)\" — the street (22ND ST). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "street_name": "22ND",
       "street_type": "ST",
@@ -1233,11 +1387,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-12",
+        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
+        "note": "The record locates it only as \"Washington and Mason streets\" — the street (WASHINGTON ). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The record locates it only as \"Washington and Mason streets\" — the street (WASHINGTON ). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "street_name": "WASHINGTON",
       "extra": {
@@ -1273,11 +1430,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3730254",
+        "path": "/san-francisco/south-of-market/folsom-street/1168/",
+        "eas_address": "1168 FOLSOM ST",
+        "method": "EAS exact match on 1168 FOLSOM ST → parcel 3730254; sf-parcels has blklot 3730254 active, 1168–1168 FOLSOM; the 2025 roll records it as commercial retail, built 2005. Parcel 3730254 is one unit of a condominium (the 2025 roll classes this parcel as a Condominium with zero lot area and gives its location as unit -101 of the building, which is a flat and not the building); the fact is the building's, and goes on the building's page at this path, which lists its units (#228).",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/south-of-market/folsom-street/1168/ as sf-chronicle-2026-06-20."
       },
       "street_number": "1168",
       "street_name": "FOLSOM",
@@ -1308,11 +1470,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-12",
+        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
+        "note": "The record locates it only as \"22nd Street, Mission District\" — the street (22ND ST). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The record locates it only as \"22nd Street, Mission District\" — the street (22ND ST). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "street_name": "22ND",
       "street_type": "ST",
@@ -1352,11 +1517,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3730254",
+        "path": "/san-francisco/south-of-market/folsom-street/1168/",
+        "eas_address": "1168 FOLSOM ST",
+        "method": "EAS exact match on 1168 FOLSOM ST → parcel 3730254; sf-parcels has blklot 3730254 active, 1168–1168 FOLSOM; the 2025 roll records it as commercial retail, built 2005. Parcel 3730254 is one unit of a condominium (the 2025 roll classes this parcel as a Condominium with zero lot area and gives its location as unit -101 of the building, which is a flat and not the building); the fact is the building's, and goes on the building's page at this path, which lists its units (#228).",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "declined",
+        "note": "Duplicate: /san-francisco/south-of-market/folsom-street/1168/ already carries this article (2026-06-20 San Francisco Chronicle — An S.F. wine bar and community hub is closing after years of neighborhood challenges)."
       },
       "street_number": "1168",
       "street_name": "FOLSOM",
@@ -1392,11 +1562,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0346001",
+        "path": "/san-francisco/tenderloin/hyde-street/147/",
+        "eas_address": "147 HYDE ST",
+        "method": "EAS exact match on 155 HYDE ST → parcel 0346001; sf-parcels has blklot 0346001 active, 147–161 HYDE; the 2025 roll records it as multi-family residential, built 1927. EAS puts 147, 149, 155, 161 HYDE ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 147.",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/tenderloin/hyde-street/147/ as sf-chronicle-2026-06-04."
       },
       "street_number": "155",
       "street_name": "HYDE",
@@ -1436,11 +1611,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0117016",
+        "path": "/san-francisco/chinatown/union-street/653/",
+        "eas_address": "653 UNION ST",
+        "method": "EAS exact match on 659 UNION ST → parcel 0117016; sf-parcels has blklot 0117016 active, 585–585 COLUMBUS; the 2025 roll records it as multi-family residential, built 1914. The assessor files the parcel as 1636–1656 POWELL ST. EAS puts 653, 655, 659, 663, 673 UNION ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 653.",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/chinatown/union-street/653/ as sf-chronicle-2026-05-20. Building fields from the article: name, developer."
       },
       "street_number": "659",
       "street_name": "UNION",
@@ -1474,11 +1654,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0346001",
+        "path": "/san-francisco/tenderloin/hyde-street/147/",
+        "eas_address": "147 HYDE ST",
+        "method": "EAS exact match on 155 HYDE ST → parcel 0346001; sf-parcels has blklot 0346001 active, 147–161 HYDE; the 2025 roll records it as multi-family residential, built 1927. EAS puts 147, 149, 155, 161 HYDE ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 147.",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "declined",
+        "note": "Duplicate: /san-francisco/tenderloin/hyde-street/147/ already carries this article (2026-06-04 San Francisco Chronicle — S.F. sues Tenderloin landlord who allegedly housed tenants in fire-damaged building)."
       },
       "street_number": "155",
       "street_name": "HYDE",
@@ -1514,11 +1699,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0117016",
+        "path": "/san-francisco/chinatown/union-street/653/",
+        "eas_address": "653 UNION ST",
+        "method": "EAS exact match on 659 UNION ST → parcel 0117016; sf-parcels has blklot 0117016 active, 585–585 COLUMBUS; the 2025 roll records it as multi-family residential, built 1914. The assessor files the parcel as 1636–1656 POWELL ST. EAS puts 653, 655, 659, 663, 673 UNION ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 653.",
+        "checked_on": "2026-12-12"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "status": "declined",
+        "note": "Duplicate: /san-francisco/chinatown/union-street/653/ already carries this article (2026-05-20 San Francisco Chronicle — S.F. developer can tear down historic North Beach building in danger of collapsing)."
       },
       "street_number": "659",
       "street_name": "UNION",
@@ -1553,11 +1743,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-12",
+        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
+        "note": "The record locates it only as \"Geary Boulevard, Richmond District\" — the street (GEARY BLVD). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2026-06-01-to-2026-07-01.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The record locates it only as \"Geary Boulevard, Richmond District\" — the street (GEARY BLVD). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "street_name": "GEARY",
       "street_type": "BLVD",

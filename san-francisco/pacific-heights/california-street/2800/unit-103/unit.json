@@ -1,0 +1,94 @@
+{
+  "address": "2800 California Street, San Francisco, CA 94115",
+  "path": "/san-francisco/pacific-heights/california-street/2800/unit-103/",
+  "unit": "103",
+  "apn": "1025039",
+  "block": "1025",
+  "lot": "039",
+  "parcel": {
+    "building_area_sqft": 747
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 474471,
+    "assessed_improvement_value": 316314,
+    "last_sale_date": "2018-02-20"
+  },
+  "permits": [
+    {
+      "number": "202306270919",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2023-06-27",
+      "status_date": "2023-07-13",
+      "estimated_cost": 1500,
+      "revised_cost": 1500,
+      "description": "modify (e) exhaust & move to exterior perimeter wall. no exterior work",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202305238404",
+      "type": "otc alterations permit",
+      "status": "cancelled",
+      "filed": "2023-05-23",
+      "status_date": "2026-01-23",
+      "estimated_cost": 600,
+      "revised_cost": 0,
+      "description": "relocate the exhast vent duct to the exterior parking area (open area)",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201809170432",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-09-17",
+      "status_date": "2018-09-24",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "one unit: rev to pa#201802020266: administrative permit to correct d.a checklist.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201804166472",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-04-16",
+      "status_date": "2018-04-30",
+      "estimated_cost": 1500,
+      "revised_cost": 1500,
+      "description": "#103 fire sprinkler t.i. ref app#201802020266. n/a for maher//relocate 4 heads",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201802020266",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-02-02",
+      "status_date": "2018-09-24",
+      "estimated_cost": 80000,
+      "revised_cost": 100000,
+      "description": "(n) demising walls/ceiling, dental equipment, plumbing lines/stubout, vav box & duct distribution, electrical wiring. panel board circuiting, receptacles, switch & lighting fixture installation - no exterior work",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 6,
+    "range": "2018–2023",
+    "shown_on_page": 5,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1025039&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1025&unit=103",
+      "retrieved": "2026-12-12"
+    }
+  ]
+}
