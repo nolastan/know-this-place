@@ -7,7 +7,7 @@
 >
 > - **Kind:** daily legal abstract (scanned volumes, read from page images) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one 800-leaf scan per year whose OCR is unusable; nothing indexes a building in it.
-> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) January to December 1900 (the whole 1900 volume), 1908 to 1913, and 5 June to 31 December 1906 (the first part of the 1906–07 item). No 1901–1903 volume, nor any issue of January to 4 June 1906, is scanned; the 1907 issues are unread.
+> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) January to December 1900 (the whole 1900 volume), 1908 to 1913, 5 June to 31 December 1906 and 2 May to 30 December 1907 (the 1906–07 item). No 1901–1903 volume, nor any issue of January to 4 June 1906, is scanned; the issues of 2 January to 1 May 1907 are unread.
 > - **Local corpus:** none committed (page images are fetched on demand)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -58,7 +58,7 @@
   building on the lot), 70 held for parcels with no page, 135 set aside as
   burned, the rest unmeasurable (no offset printed, a re-cut block, an
   irregular lot) or in conflict with the roll.
-- **Open:** the Notices of Acceptance; the 1907 issues of the 1906–07 item and the 1914–1930 volumes (they overlap the newspaper and trade-weekly runs); issues whose contract column the OCR
+- **Open:** the Notices of Acceptance; the issues of 2 January to 1 May 1907 (leaves about 585–977, overlapping the *Daily Pacific Builder*'s 1907 reel) and the 1914–1930 volumes (they overlap the newspaper and trade-weekly runs); issues whose contract column the OCR
   missed entirely. `crops2.py` also misses a column's first entry when its
   "contractor" and "architect" fall on different lines; check each tile's
   top against the heading and recut with `crop1.py`.
@@ -300,5 +300,36 @@
   Mutual Savings Bank and the Call (Spreckels) Building, none of which has a
   page under the number tried. Taken up: the *Call*'s held contract at 2665
   Lombard is the same filing and is declined there.
+- **The 1907 issues, 2 May – 30 December (2026-12-12):** the same item, image
+  leaves 978–1719 (issues of 2 May to 30 December 1907), batch `edwards-1907`,
+  source ids `edwards-abstract-1907-n<page image>`. Ten readers on
+  [`tools/edwards/BRIEF-1907.md`](../tools/edwards/BRIEF-1907.md), each issue
+  dated from its masthead. **Image n is the OCR page index − 1** (n1141 in the
+  OCR index is image n1140). The section sits in the first columns of the leaf
+  after the front page and ends at ACCEPTANCES; four issues the OCR missed
+  (leaves 1367, 1583, 1603 and a continuation on 1458) were found by readers
+  checking gaps. The 27 December issue prints no contracts. 1,640 paragraphs →
+  1,632 contracts (a reprint, a duplicate filing, a twice-printed paragraph,
+  two cancellations and three printed corrections handled in
+  `tools/edwards/clean.py`) → 287 resolved, 240 published on 152 pages (19
+  seeded), 47 of them only adding the architect to a contract the *Call* or the
+  *Daily Pacific Builder* already dated; 47 declined as repeats; 17 held. Most of
+  the rest fit no parcel with a roll year of 1906–1910. Placed by name: the
+  Metropolis Trust & Savings Bank at 625 Market (eleven subcontracts under
+  Thompson-Starrett; Edwards names L. B. Dutton as architect where the page
+  credits MacDonald & Applegarth, stated in its `unknowns`), the Palace Hotel's
+  steel erection (W. B. Abbott Co.; its iron and elevator contracts are the
+  *Call*'s $144,280 of 25 December) and the Pacific Building at 801 Market.
+  Three placements were refused by hand: two parcels retired since corner.py's
+  roll (181 Fremont, now a 2018 tower; 700 Kearny and 1900 Polk, redrawn) and
+  "NE Sacramento & Leavenworth **137-6 therefrom**", a lot measured from the
+  corner that the parser had read as the corner lot (`parse.py` now refuses
+  "therefrom"). `parse.py` also reads South of Market's one-point corners ("N
+  Mission & 2d NE 112 x NW 160"). The *Call* printed some 1907 contracts up to
+  seven weeks after Edwards dated them: `repeats.py` now matches a cost within
+  60 days. Left by name for a later run: a café's heating at
+  "S Market & Annie" (the building not named), the Wilson Building at 147 Montgomery, the Builders'
+  Exchange, sidewalk elevators at Fourth and Market for "Pacific Co."
+- **Verified:** 2026-12-12 (2 May – 30 December 1907: read 1,632 contracts, resolved 287, published 240 on 152 pages; `corner.py --retest` 266 of 268 ok, one untested; the one that disagreed — SW Third and Market, 701 Market — retracted before merge).
 - **Verified:** 2026-12-11 (5 June – 31 December 1906: read 1,777 contracts, resolved 358, published 306 on 197 pages; `corner.py --retest` 317 of 319 ok, the two that disagreed — 16th and Albion, Market and Third — retracted before merge; nine readers each checked the gaps between their leaves against the mastheads).
 - **Verified:** 2026-12-07 (1905, 1904, 1900, 1908, 1909, 1910, 1911, 1912 and 1913 volumes: 30,783 read → 1,708 published, 1,962 held; plus 198 completions).

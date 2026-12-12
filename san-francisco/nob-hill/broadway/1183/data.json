@@ -1,0 +1,117 @@
+{
+  "address": "1183–1185 Broadway, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/broadway/1183/",
+  "apn": "0156045",
+  "block": "0156",
+  "lot": "045",
+  "eas_baseid": "434954",
+  "coordinates": {
+    "lat": 37.796453,
+    "lng": -122.416408
+  },
+  "address_range": "1183–1185",
+  "street_numbers_on_parcel": [
+    "1183",
+    "1185"
+  ],
+  "parcel": {
+    "year_built": 1906,
+    "units": 2,
+    "stories": 2,
+    "rooms": 11,
+    "bathrooms": 2,
+    "lot_area_sqft": 1376,
+    "building_area_sqft": 2330,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-3",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "Nob Hill",
+    "analysis_neighborhood": "Nob Hill",
+    "property_location_raw": "1185 1183 BROADWAY              0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 54704,
+    "assessed_improvement_value": 69026
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "Historic Survey Result and 45 years or older",
+    "yearbuilt": "1906",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "200607136393",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2006-07-13",
+      "status_date": "2006-07-13",
+      "estimated_cost": 7500,
+      "revised_cost": 7500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200606275180",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2006-06-27",
+      "status_date": "2006-06-27",
+      "estimated_cost": 3534,
+      "revised_cost": 3534,
+      "description": "install 6 vinyl windows in kind into existing frames. no change in size/location. windows do not face street. if applicable, bedroom windows will comply with section 310.4 for rescue. all windows will be double pane and have a u-factor of .30",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=BROADWAY&street_type=&address_number=1183",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0156045&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0156&lot=045",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0156045",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "id": "edwards-abstract-1907-n1020",
+      "name": "McCord's Edwards Abstract from Records, 15 May 1907",
+      "label": "McCord's Edwards Abstract from Records, 1906-07 volume, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/mccords-edwards-abstract-from-records_1907-12-30_no-4539-no-5015/page/n1020/mode/1up",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1907-05-08",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a two-storey building (2 flats), at $3,100. Pietro Ghio was named as architect and Maurice Rouxel as contractor.",
+      "source": "edwards-abstract-1907-n1020"
+    }
+  ],
+  "building": {
+    "architect": "Pietro Ghio",
+    "builder": "Maurice Rouxel"
+  }
+}
