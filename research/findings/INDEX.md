@@ -243,7 +243,7 @@ sit in — the three it touched most, and how many in all.
 | `edwards-abstract/building-contracts-1905-09-12.json` | 443 | 720 KB | 1905 | 70 | 70 | `mission`, `castro`, `presidio-heights` +13 |
 | `edwards-abstract/edwards-1906.json` | 1,777 | 3.3 MB | 1905–1906 | 358 | 306 | `tenderloin`, `mission`, `financial-district` +16 |
 | `edwards-abstract/edwards-1907.json` | 1,632 | 3.0 MB | 1906–1907 | 287 | 240 | `mission`, `tenderloin`, `financial-district` +23 |
-| `edwards-abstract/edwards-1907a.json` | 1,247 | 2.4 MB | 1906–1907 | 315 | 74 | `tenderloin`, `nob-hill`, `chinatown` +18 |
+| `edwards-abstract/edwards-1907a.json` | 1,247 | 2.4 MB | 1906–1907 | 311 | 70 | `tenderloin`, `nob-hill`, `mission` +18 |
 | `edwards-abstract/edwards-1908a.json` | 1,336 | 2.1 MB | 1907–1908 | 58 | 58 | `mission`, `financial-district`, `south-of-market` +15 |
 | `edwards-abstract/edwards-1908b.json` | 3,102 | 4.4 MB | 1907–1908 | 117 | 117 | `mission`, `chinatown`, `castro` +21 |
 | `edwards-abstract/edwards-1909a.json` | 2,672 | 3.8 MB | 1908–1909 | 200 | 200 | `mission`, `financial-district`, `nob-hill` +25 |

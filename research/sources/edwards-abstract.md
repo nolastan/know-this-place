@@ -7,7 +7,7 @@
 >
 > - **Kind:** daily legal abstract (scanned volumes, read from page images) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one 800-leaf scan per year whose OCR is unusable; nothing indexes a building in it.
-> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) January to December 1900 (the whole 1900 volume), 1908 to 1913, 5 June to 31 December 1906 and 2 May to 30 December 1907 (the 1906–07 item). No 1901–1903 volume, nor any issue of January to 4 June 1906, is scanned; the issues of 2 January to 1 May 1907 are unread.
+> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) January to December 1900 (the whole 1900 volume), 1908 to 1913, 5 June 1906 to 30 December 1907 (the whole 1906–07 item). No 1901–1903 volume, nor any issue of January to 4 June 1906, is scanned.
 > - **Local corpus:** none committed (page images are fetched on demand)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -330,6 +330,36 @@
   60 days. Left by name for a later run: a café's heating at
   "S Market & Annie" (the building not named), the Wilson Building at 147 Montgomery, the Builders'
   Exchange, sidewalk elevators at Fourth and Market for "Pacific Co."
+- **The 1907 issues, 2 January – 1 May (2026-12-13):** the same item, image
+  leaves 583–977 (issues 4713–4814), batch `edwards-1907a`, source ids
+  `edwards-abstract-1907-n<page image>`. Eight readers on
+  [`tools/edwards/BRIEF-1907.md`](../tools/edwards/BRIEF-1907.md); every issue
+  dated from its masthead, the run of issue numbers and weekdays checked with no
+  gap (no issue on 22 February). **The hOCR page index's offsets are
+  characters, not bytes:** slicing the gzip's bytes drifted the hint files up
+  to 19 leaves from the images by February, and a masthead check on four
+  images caught it before any reader started. 1,254 paragraphs → 1,247
+  contracts (seven reprints, repeats and printed corrections in
+  `tools/edwards/clean.py`, one of them an owner correction: the Mercantile
+  Trust Co's building on California) → 311 resolved; **241 declined as repeats**
+  — this window is the *Daily Pacific Builder*'s 1907 reel and the *Call*'s
+  list, which printed most of the same filings, so most of this batch's value
+  is the architect and the trade contracts they left out — 70 published on 55
+  pages (5 seeded), 26 of them only adding the architect; 17 held. Firsts here:
+  Julia Morgan's two-storey frame building at 1050 Jackson (masonry, carpentry
+  and plumbing, Arthur L. Crockett, 17 January 1907), the Haight Street
+  apartments and stores at 1701 Haight (Chas. J. Rousseau), the Johann A.
+  Schmidt Co. building at 101 Natoma (Herman Barth; an earlier contractor than
+  the one the page had), 107 Stevenson (Will D. Shea, three trades), 2000 16th
+  Street (E. W. Bennett & Co.'s factory). `corner.py --retest` disagreed on 7 of
+  314; the four published ones (301 Columbus, 2 California, 701 Market and 24
+  Ellis) were retracted before merge. A contract let months before it was
+  filed ("Sept 26, 06" printed in January) sits on the page under the filing
+  date, so `repeats.py` now measures the gap from the issue as well; a year
+  misprint ("Jan 12, 06" in a January 1907 issue, "Nov 1, 07" in April) is
+  dated by the issue (`clean.py`). Leaf 873's left column is lost in the
+  binding: eight paragraphs are partial. Nothing left in the item.
+- **Verified:** 2026-12-13 (2 January – 1 May 1907: read 1,247 contracts, resolved 311, published 70 on 55 pages, 241 declined as repeats; `corner.py --retest` 306 of 314 ok, one untested, the four published disagreements retracted before merge; eight readers checked mastheads and gaps across images 583–977).
 - **Verified:** 2026-12-12 (2 May – 30 December 1907: read 1,632 contracts, resolved 287, published 240 on 152 pages; `corner.py --retest` 266 of 268 ok, one untested; the one that disagreed — SW Third and Market, 701 Market — retracted before merge).
 - **Verified:** 2026-12-11 (5 June – 31 December 1906: read 1,777 contracts, resolved 358, published 306 on 197 pages; `corner.py --retest` 317 of 319 ok, the two that disagreed — 16th and Albion, Market and Third — retracted before merge; nine readers each checked the gaps between their leaves against the mastheads).
 - **Verified:** 2026-12-07 (1905, 1904, 1900, 1908, 1909, 1910, 1911, 1912 and 1913 volumes: 30,783 read → 1,708 published, 1,962 held; plus 198 completions).
