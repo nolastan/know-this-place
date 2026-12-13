@@ -29,7 +29,14 @@ and each model call its own request:
               extraction failed), commit, push, open or update the PR
 
 It refuses to start on a dirty working tree, never pushes to main, and returns
-the checkout to the branch it found.
+the checkout to the branch it found; when that is main, it fast-forwards main
+to origin/main, so a merged change to these tools reaches the next launch (and
+a continuous backlog restarts itself as the new version between passes).
+
+The daily run (`install --hour 7`) and the continuous backlog share one lock.
+A daily run that finds the backlog mid-window waits (up to --lock-wait, 6 hours)
+and leaves a flag; the backlog finishes that window, starts no other, and lets
+the daily run in before its next pass.
 """
 from __future__ import annotations
 
@@ -752,6 +759,12 @@ def run(args) -> int:
         if not dirty() and start_branch != "HEAD" and \
                 git("rev-parse", "--abbrev-ref", "HEAD", check=False) != start_branch:
             sh("git", "checkout", start_branch, check=False)
+        # Nothing else ever updates this checkout's main, so a merged fix to
+        # these tools would never reach the next launch. Fast-forward only:
+        # a main with local commits is left as it is.
+        if start_branch == "main" and not dirty() and \
+                git("rev-parse", "--abbrev-ref", "HEAD", check=False) == "main":
+            sh("git", "merge", "--ff-only", "--quiet", "origin/main", check=False)
 
 
 # --------------------------------------------------------------------------- #
@@ -768,6 +781,8 @@ def continuous(args) -> int:
     when no window is left the loop sleeps and looks again."""
     args.lock_wait = 24 * 60            # wait out a daily run instead of giving up
     log("continuous backlog: `python3 news/tools/routine.py stop` (or Ctrl-C) ends it")
+    me = Path(__file__).resolve()
+    born = me.read_bytes()
     passes = 0
     while not STOP_FILE.exists():
         passes += 1
@@ -789,6 +804,11 @@ def continuous(args) -> int:
         deadline = time.time() + pause
         while time.time() < deadline and not STOP_FILE.exists():
             time.sleep(5)
+        # The pass fast-forwarded main; if that changed this file, carry on as
+        # the new version rather than run old code until someone restarts it.
+        if not STOP_FILE.exists() and me.exists() and me.read_bytes() != born:
+            log("routine.py changed on main; restarting as the new version")
+            os.execv(sys.executable, [sys.executable, str(me), *sys.argv[1:]])
     STOP_FILE.unlink(missing_ok=True)
     log(f"continuous backlog stopped after {passes} pass(es)")
     return 0
@@ -1105,7 +1125,9 @@ def main() -> int:
         p.add_argument("--notify", action="store_true", help="macOS notification at the end")
         p.add_argument("--base", default="origin/main",
                        help="where a new news branch starts when no news PR is open")
-        p.add_argument("--lock-wait", type=int, default=180 if name == "run" else 0,
+        # A daily run waits out the backlog window in progress. An sf-chronicle
+        # month takes about 2.5 hours plus the checks, so 3 hours was too close.
+        p.add_argument("--lock-wait", type=int, default=360 if name == "run" else 0,
                        help="minutes to wait for another run to finish")
         if name == "run":
             p.add_argument("--no-poll", action="store_true", help="skip polling the feeds")
