@@ -16,7 +16,9 @@ A run is the /news skill's ladder done by scripts, each stage its own process
 and each model call its own request:
 
   1. branch   continue on the open news PR (branch `news/…` or title
-              `news: <date>`), merging main in; else `news/<today>` off main
+              `news: <date>`), merging main in; else `news/<today>` off main.
+              If that PR merges while the run is going, the run moves its
+              work to a fresh `news/<today>-n` and opens a PR for it
   2. drain    extract any queue file a previous run left on disk
   3. poll     poll.py poll; commit + push the queue and cursors at once
   4. extract  extract_ollama.py on today's queue; commit + push the items
@@ -151,6 +153,70 @@ def merge_main() -> None:
     sh("git", "commit", "--no-edit")
 
 
+def pr_state(number: int) -> str:
+    """OPEN, MERGED or CLOSED, as GitHub has it now."""
+    return sh("gh", "pr", "view", str(number), "--json", "state", "--jq", ".state",
+              capture=True).stdout.strip()
+
+
+def free_branch(today: str) -> str:
+    """The first `news/<today>[-n]` that is neither on origin nor local."""
+    head, n = f"news/{today}", 1
+    while sh("git", "ls-remote", "--exit-code", "--heads", "origin", head,
+             check=False, capture=True).returncode == 0 or \
+            sh("git", "rev-parse", "--verify", "--quiet", f"refs/heads/{head}",
+               check=False, capture=True).returncode == 0:
+        n += 1
+        head = f"news/{today}-{n}"
+    return head
+
+
+def still_open(where: dict, today: str, push: bool) -> None:
+    """A backfill pass runs for hours on the branch it took at the start. If
+    its PR is merged meanwhile, everything pushed after that lands on a merged
+    branch that no PR will ever carry (PR #965 merged at 15:31 and the pass
+    went on pushing to news/2026-12-11-5 until 17:16). So before each window
+    and before the PR step, look: if the PR has merged, move the work to a new
+    branch cut from HEAD, so the commits main lacks go with it; the next PR
+    step opens a PR for it. A PR closed without merging stops the run: someone
+    decided against that work, and a script should not carry it on."""
+    pr = where.get("pr")
+    if not (push and pr):
+        return
+    state = pr_state(pr["number"])
+    if state == "OPEN":
+        return
+    if state != "MERGED":
+        raise Stop(f"PR #{pr['number']} was closed without merging; the work since "
+                   f"is committed on {where['branch']} for a human to look at")
+    fetch("main")
+    head = free_branch(today)
+    sh("git", "checkout", "--no-track", "-b", head)
+    merge_main()
+    log(f"PR #{pr['number']} merged during this run; carrying on as {head}")
+    where["branch"], where["pr"] = head, None
+
+
+def prune_orphan_pages() -> None:
+    """A branch switch deletes a page's data.json when the new branch lacks
+    it, but leaves its rendered index.html, which is gitignored, so the next
+    validate fails on a page nobody has (150 Greenwich, 12 Dec). A generated
+    index.html in a directory with no tracked file of its own is such an
+    orphan; the build rewrites every real page right after this, so removing
+    one is safe."""
+    tracked = {os.path.dirname(f) for f in
+               git("ls-files", "--", "san-francisco").splitlines()}
+    for f in git("ls-files", "--others", "--ignored", "--exclude-standard",
+                 "--", "san-francisco").splitlines():
+        if os.path.basename(f) == "index.html" and os.path.dirname(f) not in tracked:
+            (REPO / f).unlink(missing_ok=True)
+            try:
+                (REPO / f).parent.rmdir()
+            except OSError:
+                pass
+            log(f"removed {f}: no page on this branch")
+
+
 def take_branch(today: str, push: bool, base: str = "origin/main") -> tuple[str, dict | None]:
     fetch("main")
     pr = open_news_pr() if push else None
@@ -187,6 +253,7 @@ def take_branch(today: str, push: bool, base: str = "origin/main") -> tuple[str,
             n += 1
             head = f"news/{today}-{n}"
     merge_main()
+    prune_orphan_pages()
     return head, pr
 
 
@@ -481,7 +548,7 @@ def stop_time(hhmm: str | None) -> datetime | None:
     return t if t > now else t + timedelta(days=1)
 
 
-def backlog(args, today: str, branch: str, push: bool, batches: list[str],
+def backlog(args, today: str, where: dict, push: bool, batches: list[str],
             leftover: dict) -> None:
     """Window after window: list, screen, commit, read, publish, commit, drain —
     the whole of one before the next is listed, as PIPELINE.md → "Batch it" asks."""
@@ -498,6 +565,8 @@ def backlog(args, today: str, branch: str, push: bool, batches: list[str],
         if WAITING_FILE.exists():
             log("stopping this pass: the daily run is waiting for the lock")
             break
+        still_open(where, today, push)
+        branch = where["branch"]
         w = pick_window(args.feed, floor, date.fromisoformat(today))
         if not w:
             log("backlog: no window left to walk for these feeds")
@@ -553,6 +622,7 @@ def run(args) -> int:
         # the branch it found: a checkout left on an old news branch runs that
         # branch's older routine.py at the next launch.
         branch, pr = take_branch(today, push, args.base)
+        where = {"branch": branch, "pr": pr}
         considered0, queued0 = cursor_totals()
         # 2. A queue on disk is work a previous run did not finish.
         # It is finished here — read, published, and drained — before anything
@@ -581,7 +651,7 @@ def run(args) -> int:
                 log(f"backlog: {', '.join(waiting)} still has item(s) a read failed "
                     "on; no new window until a later run reads or gives up on them")
             else:
-                backlog(args, today, branch, push, batches, leftover)
+                backlog(args, today, where, push, batches, leftover)
         elif not args.no_poll:
             fresh = NEWS / "queue" / f"{today}.json"
             had = {i["url"] for i in queue_items(fresh)} if fresh.exists() else set()
@@ -603,6 +673,8 @@ def run(args) -> int:
                     batches.append(batch)
                     commit_push(f"news: read {fresh.name} into batch {batch}", branch, push)
         considered1, queued1 = cursor_totals()
+        still_open(where, today, push)
+        branch, pr = where["branch"], where["pr"]
 
         # 5. Resolve, seed, publish, grid — pending findings anywhere included.
         work = batches or [free_batch(today)]
@@ -648,6 +720,8 @@ def run(args) -> int:
                   "published": len(published), "pending": len(held)}
         log("counts: " + ", ".join(f"{k} {v}" for k, v in counts.items()))
         failing = [k for k, ok in checks.items() if not ok]
+        still_open(where, today, push)      # the checks take minutes
+        branch, pr = where["branch"], where["pr"]
         commit_push(f"news: {today} — publish {len(published)}, pending {len(held)}"
                     + (f" (checks failing: {', '.join(failing)})" if failing else ""),
                     branch, push)
