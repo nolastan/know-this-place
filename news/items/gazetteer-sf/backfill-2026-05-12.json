@@ -1,0 +1,80 @@
+{
+  "source_id": "gazetteer-sf",
+  "batch": "backfill-2026-05-12",
+  "read_on": "2026-12-12",
+  "notes": "15 queued item(s) read; 2 finding(s) kept.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 15,
+    "mentions": 5,
+    "remaining": "Nothing outstanding on this batch.",
+    "note": "Extracted from news/queue/backfill-2026-05-01-to-2026-05-31.json. Declined: Can you actually buy a house with Anthropic stock? Probably not: Extraction error: timed out | Waymo's double parking problem is our double parking problem: General commentary/opinion piece about Waymo autonomous-vehicle double-parking behavior in San Francisco. No address-level building facts, no specific building or business is the subject, and no dated event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is reported. Fails the 10-year building test. | A fake receipt on Facebook is causing real headaches for one Mission restaurant: Passing mention of a transient social-media incident (an AI-generated fake receipt posted on Facebook targeting a Mission restaurant called Picaro). No address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is established. No address is detected in the article. This would not be worth reading on a building's page in 10 years. | Aella wants to know how you'd defile a cow: No San Francisco building or address-level fact. The article is about a person (Aella) and a social event/application in Berkeley, CA. No addresses detected, no building is discussed, and the content is a passing mention of a social gathering rather than a durable building fact. | SFUSD is extending the school year by five days. That is, if kids actually show up: District-wide policy story (SFUSD extending the school year by five days after a teachers' strike). No address-level building fact. Mission High School is mentioned only as a photo/interview location, not as the subject of a building-level event. No addresses detected. Fails the 10-year building test: a district scheduling decision is not a fact worth reading on a building's page in a decade. | Everybody's confused about the smoking ban: No address-level building fact. The article discusses a proposed city-wide ordinance (smoking ban on outdoor bar patios in District 7) and the confusion surrounding it. No specific building, address, or business is identified. It is a general policy discussion, not a dated event tied to a standing structure. | Everlane's fire sale is a race to the bottom: Commentary/opinion piece about Everlane's corporate sale to Shein; no address-level building fact is reported. The Valencia St. shop appears only in a photo caption, and no specific building event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is established at a standing address. Fails the 10-year building test as a passing mention of a corporate transaction rather than a building-level event. | Market Match connects low income Californians with farmers market produce. Gavin Newsom may be about to cut it: No address-level building fact. The article is a statewide policy story about the Market Match nutrition program and a potential budget cut from the 2026-2027 state budget. Alemany Farmers Market is mentioned in passing as one of 14 SF markets offering the program, but no specific address, building event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt), or standing-building fact is established. This is a program/funding story, not a building-level fact worth reading on a building's page in 10 years. | The Natural throws San Francisco a curveball: Lifestyle/venue profile with no dated building event (no opening, closing, sale, landmarking, demolition, etc.). The article is a 'check out this cool spot' feature describing the atmosphere of The Natural batting cage at 358 Brannan St., but it does not report a specific, sourced, address-level fact that would remain meaningful on a building's page in 10 years. It is a passing descriptive mention of the venue's character rather than a building event. | Philz Coffee United joins UFCW 5: The only address in the article (1313 Gilman St.) is in Berkeley, not San Francisco, so it falls outside the scope of SF building facts. Additionally, the article reports a union affiliation (Philz Coffee United joining UFCW Local 5), which is a labor-organizational event, not a building-level fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). The building is a passing mention as the workplace of the unionized staff, not the subject of the article. | The 20-percent solution: No address-level building fact. The article is a general cultural commentary on tipping norms and point-of-sale anxiety; no specific San Francisco building, business, or address is discussed, and no dated event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is reported. | Gazetteer acquires The Potrero View: No address-level building facts. The article reports a media-company acquisition (Gazetteer Inc. buying The Potrero View newspaper). No building is sold, opened, closed, burned, landmarked, evicted, demolished, or rebuilt. No addresses are detected. This is a corporate/media transaction, not a fact that would appear on a building's page in 10 years. | Drinking Companion: Mauna Loa Club is a balmy, unpretentious watering hole: This is a monthly 'Drinking Companion' lifestyle column recommending a bar, not a news event about the building. The 'since 1950' fact is a passing mention within a promotional/recommendation feature, not a standalone building event (sold, opened, closed, landmarked, etc.) worth reading on a building's page in 10 years."
+  },
+  "findings": [
+    {
+      "id": "backfill-2026-05-12-0001",
+      "date": "2025-12",
+      "date_precision": "month",
+      "kind": "closed",
+      "address_as_written": "1454 Grant St.",
+      "description": "Cafe Jacqueline, a long-running French restaurant in North Beach, closed in December 2025 after 46 years at 1454 Grant Street. In May 2026 an estate sale of kitchen artifacts—whisks, aprons, soufflé bowls, linens, and light fixtures—was held at the former location to clear out the space.",
+      "citation": {
+        "label": "Gazetteer SF, “Own a piece of Cafe Jacqueline,” 2025-12",
+        "url": "https://sf.gazetteer.co/own-a-piece-of-cafe-jacqueline",
+        "locator": "1454 Grant St, San Francisco, CA"
+      },
+      "raw": {
+        "text": "Dedicated fans and souffle lovers heartbroken over the December closing of Cafe Jacqueline , the iconic French restaurant in North Beach, can take a piece of the restaurant home with them. An estate sale will be held Friday and Saturday from 9 a.m. to 1 p.m. at Cafe Jacqueline's former location at 1454 Grant St. to clear out the many whisks, aprons, souffle bowls, and artifacts of her kitchen that assisted chef-owner Jacqueline Margulis throughout her 46 years in North Beach."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2026-05-01-to-2026-05-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "1454",
+      "street_name": "GRANT",
+      "street_type": "ST",
+      "extra": {
+        "estate_sale_dates": "2026-05-15 to 2026-05-16, 9 a.m.–1 p.m.",
+        "years_in_operation": 46,
+        "cuisine": "French",
+        "neighborhood": "North Beach",
+        "note": "Article is framed around a weekend estate sale; the 10-year-worthy fact is the December 2025 closure after 46 years. Owner name omitted per privacy rule."
+      }
+    },
+    {
+      "id": "backfill-2026-05-12-0002",
+      "date": "2026-05-06",
+      "date_precision": "day",
+      "kind": "burned",
+      "address_as_written": "Ferry Plaza",
+      "description": "The Vaillancourt Fountain, Isamu Noguchi's landmark sculpture at Ferry Plaza, caught fire on the afternoon of May 6, 2026, while it was being disassembled after 55 years at the site. Trash inside the structure was ignited by a blowtorch, producing smoke visible to nearby workers. The fire occurred during the ongoing deconstruction/removal of the fountain.",
+      "citation": {
+        "label": "Gazetteer SF, “Fire on the Fountain: Vaillancourt was torched during deconstruction,” 2026-05-06",
+        "url": "https://sf.gazetteer.co/fire-on-the-fountain-vaillancourt-was-torched-during-deconstruction",
+        "locator": "Ferry Plaza, San Francisco"
+      },
+      "raw": {
+        "text": "Vaillancourt Fountain, the much-debated sculpture being removed from its home of 55 years, had caught fire."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2026-05-01-to-2026-05-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "extra": {
+        "structure_type": "landmark sculpture (Vaillancourt Fountain, Isamu Noguchi)",
+        "deconstruction_context": "Being removed after 55 years at Ferry Plaza; fire occurred during active disassembly",
+        "cause": "Trash inside the sculpture ignited by a blowtorch",
+        "source_note": "Article is short and appears paywalled; key fact established in headline and opening paragraph",
+        "source_characterization": "Article calls the sculpture 'brutalist'; it is generally classified as modernist"
+      }
+    }
+  ]
+}
