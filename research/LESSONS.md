@@ -3852,3 +3852,18 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   date; run again after that main contract was declined by hand, it left the
   other entries filed under the declined one's date. *Make each marking pass
   clear its own marks first (fold.py now does).*
+- **A repeat or a folded trade contract is declined, not held.** Of the 79
+  overdue held facts in mid-December 2026, 20 had never been waiting for a
+  page at all: Building and Engineering News permits already judged repeats
+  against the image (2026-12-03), and Edwards trade contracts an earlier run
+  had folded into the main contract's entry on the page. Both kept
+  `placed_apn` and the held form, so `--held pages` listed them to every
+  later run. *Reserve the held form for "no page yet"; a repeat or a fold is
+  `resolved` with `publish.status: declined` and the reason in its note.*
+  The same take-up found that **a held Building and Industrial News permit
+  whose Daily Pacific Builder contract is already on the page is a repeat**
+  (12 of 15 were: same work, same names, often the same cost), and one held
+  permit was in Alameda ("401 CENTRAL AVE., Alameda"): the weeklies print
+  East Bay entries in the San Francisco list with the city after the street,
+  which the parse did not screen. *Read the page before the image, and the
+  image before the parse.* (2026-12-14)
