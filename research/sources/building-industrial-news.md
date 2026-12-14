@@ -111,6 +111,7 @@
   against the image; 131 published on 125 pages, 52 of them seeded.
   Unfinished: 133 placed single houses and small alterations held until the
   parcel gets a page, 827 not placed. Nothing is unread.
+- **Verified:** 2026-12-14 (held take-up: 15 overdue held facts on parcels that now have pages. 12 declined as repeats of the Daily Pacific Builder contract already on the page for the same job, with the same names and usually the same cost; 3 read against the page image and published: 62 Carmelita (1913), 2009 Stockton (1914), and 2815 Polk (1914), written as an earlier building because the page records its demolition.)
 - **Verified:** 2026-11-24 (vol. 14 pt. 2: read 2,231 entries, found 1,416
   San Francisco rows, resolved 149, published 149 on 134 pages. Learned: the
   entries have the 1915 layout, with "COST, $…" closing each permit;

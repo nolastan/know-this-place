@@ -252,6 +252,7 @@
   until the parcel gets a page (14 are row-of-houses permits), 331 rows with
   a nearest parcel not accepted, 681 not placed. Unread: the 10 volumes
   before 1920.
+- **Verified:** 2026-12-14 (held take-up: 18 overdue held facts on parcels that now have pages. 8 read against the page image and published, one gaining the contractor the parse lost and one its cost; 5 already judged repeats declined; 4 kept back (a cut-off entry, a probable misprint for the next lot, and a pair of 1923 permits for 1485 Chestnut that conflict with the page's later permit); 1 rejected: item 1765 of 21 May 1921 is 401 Central Avenue, **Alameda** — the San Francisco list carries East Bay entries with the city after the street.)
 - **Verified:** 2026-11-15 (vol. 15 pt. 1: read 2,491 entries, found 1,556
   San Francisco rows, resolved 191, published 191 on 181 pages. Learned:
   in 1915 `vol1.sh` stops at `extract.py`; set `issues.json` by hand
