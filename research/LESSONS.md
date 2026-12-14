@@ -3831,3 +3831,24 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   weeks.** The *Call*'s 1907 list printed contracts up to 48 days after Edwards
   dated them, past `repeats.py`'s 30-day window; it now matches the same cost
   within 60 days.
+- **An Internet Archive hOCR page index counts characters, not bytes.**
+  `hocr_pageindex.json.gz` gives each page's span of `hocr_searchtext.txt.gz`;
+  slicing the gzip's raw bytes with it drifted the per-leaf hint files 5 to 19
+  leaves from the images by February 1907 (every accented or curly character
+  adds a byte), and four readers would have read the wrong issues. *Decode the
+  text first, then slice; and before briefing readers, check two or three
+  mastheads on the images against the hint files.*
+  ([sources/edwards-abstract.md](sources/edwards-abstract.md))
+- **A hold for a conflict is not a hold for a page.** `dpb/place.py` holds a
+  placement whose roll storeys differ from the record's by two or more, with
+  `placed_apn` set like any fact waiting for a page — so once the parcel had a
+  page, `check.py --held pages` listed it as overdue to every later run (45 of
+  the 123 overdue facts in December 2026 were these). A page doesn't settle a
+  storey conflict. *A hold whose reason is not the missing page says it was
+  judged ("once the parcel had a page"); `place.py` now writes that wording
+  where the page already exists, and the 45 were marked.*
+- **A tool a run re-runs after hand edits has to start from scratch.**
+  `edwards/fold.py` folded a page's trade contracts under the main contract's
+  date; run again after that main contract was declined by hand, it left the
+  other entries filed under the declined one's date. *Make each marking pass
+  clear its own marks first (fold.py now does).*

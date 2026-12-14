@@ -29,10 +29,13 @@ for f in d["findings"]:
     words = [w for w in re.findall(r"[A-Z][a-z]{3,}", con) if w not in ("Bros", "Company", "Construction", "Building", "Sons")]
     key = max(words, key=len) if words else None
     d0 = dt(f["date"])
+    # the issue that printed it: a contract let months before it was filed (Edwards prints
+    # "Sept 26, 06" in January 1907) sits on the page under the filing date
+    d1 = dt(f["citation"]["locator"][:10])
     for e in page.get("historical_record", []):
         de = dt(e.get("date"))
         desc = e.get("description") or ""
-        gap = abs((de - d0).days) if de and d0 else None
+        gap = min(abs((de - x).days) for x in (d0, d1) if x) if de and (d0 or d1) else None
         # the same cost within 60 days (the Call printed some 1907 contracts seven weeks
         # after Edwards dated them), or the contractor's name within 30
         if gap is not None and ((money and money in desc and gap <= 60) or (key and key in desc and gap <= 30)):

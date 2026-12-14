@@ -22,6 +22,12 @@ def trade(f):
     bits = [x for x in (con, f"${f['extra']['cost_usd']:,}" if f["extra"].get("cost_usd") else None, human(f["date"])) if x]
     return f"{w} ({', '.join(bits)})"
 pages = defaultdict(list)
+# idempotent: a re-run after hand declines starts from no folds, or an entry keeps the
+# date of a main contract that has since been declined
+for f in d["findings"]:
+    if not (f.get("publish") or {}).get("status"):
+        f["extra"].pop("_group_date", None)
+        f["extra"].pop("_merged", None)
 for f in d["findings"]:
     r = f["resolution"]
     if r["status"] == "resolved" and r.get("path") and not (f.get("publish") or {}).get("status") and not f["extra"].get("_credit_only"):

@@ -11,7 +11,7 @@ usage: clean.py OUT.jsonl reader-*.jsonl
 - a reader's "correction" that is a new contract replacing a withdrawn one is
   an ordinary row
 """
-import json, re, sys
+import datetime, json, re, sys
 
 FIRM = re.compile(r"\b(Co|Company|Corporation|Inc|Bros|Brothers|Bank|Society|Socy|Church|Archbishop|Bishop|"
                   r"Association|Assn|Union|Hospital|Asylum|College|School|Club|Lodge|Order|Hotel|Ry|Railway|"
@@ -23,7 +23,14 @@ DROP = {"415:12": "cancelled (leaf 434)", "484:14": "withdrawn (correction, leaf
         "44:4": "reprint of 36:2", "24:2": "reprint of 16:1", "537:3": "reprint of 533:5",
         # 1907
         "1293:1": "reprint of 1289:4", "1607:4": "filed in duplicate with 1607:1", "1225:7": "printed twice (1225:3)",
-        "1489:3": "cancelled (leaf 1489)", "1533:2": "cancelled (leaf 1534)"}
+        "1489:3": "cancelled (leaf 1489)", "1533:2": "cancelled (leaf 1534)",
+        # January - April 1907
+        "776:12": "printed twice (776:1)", "941:4": "reprint of 938:16, filed again 19 April at $1800",
+        "946:6": "reprint of 902:5 under a new date", "974:22": "correction confirming 970:26 is a building contract",
+        "922:16": "correction naming the owner of 914:5", "836:10": "printed twice (836:8)",
+        "803:1": "refiling of 792:4 (same work, contractor and amount, dated 7 March)"}
+# a printed correction of a contract's owner: the row -> the owner the paper printed
+OWNER = {"914:5": ("922:16", "Mercantile Trust Co of S F")}
 NOT_CORRECTION = {"488:15"}
 # a printed correction -> (the row it corrects, the corrected location); None: nothing to apply here
 CORRECT = {"1440:9": ("1436:4", "W 22d 73 N California N 27 x W 57-6"),
@@ -41,7 +48,7 @@ fix = {t[0]: (k, t[1]) for k, t in CORRECT.items() if t}
 out = open(sys.argv[1], "w")
 n = 0
 for d in rows:
-        if d.get("_summary"):
+        if d.get("_summary") or "_leaf_done" in d:
             continue
         d["item"] = str(d["item"])
         k = f'{d["leaf"]}:{d["item"]}'
@@ -50,8 +57,17 @@ for d in rows:
         if k in fix:
             d["location"] = fix[k][1]
             d["corrected_by"] = [fix[k][0]]
+        if k in OWNER:
+            d["corrected_by"], d["owner"] = [OWNER[k][0]], OWNER[k][1]
         if k in NOT_CORRECTION:
             d["correction"] = False
+        # a misprinted year ("Jan 12, 06" in a January 1907 issue, "Nov 1, 07" in April):
+        # a contract can't be dated after the issue that prints it, and none in the 1907
+        # issues was filed more than ~8 months late ("Mar 7, 06" in March 1907), so the issue dates it
+        if d.get("dated"):
+            gap = (datetime.date.fromisoformat(d["issue_date"]) - datetime.date.fromisoformat(d["dated"])).days
+            if gap < 0 or gap > 300:
+                d["dated"] = None
         own = d.get("owner")
         if own:
             own = re.sub(r"\s*\(.*?\)\s*$", "", own)          # "Glaser Bros (jointly with ...)"

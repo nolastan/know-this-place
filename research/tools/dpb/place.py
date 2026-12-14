@@ -372,6 +372,11 @@ def main():
                 f["extra"]["_held"] = True
                 f["extra"]["_nowords"] = True
         elif status == "held":
+            # a storey conflict on a parcel that already has a page has been judged here;
+            # say so, or check.py --held lists it as overdue for every later run
+            if x.get("pages"):
+                note += (" Read once the parcel had a page: kept back, since the roll's building"
+                         " is not the one the record describes (rebuilt, or the wrong lot).")
             f["resolution"] = {"status": "unresolved", "checked_on": TODAY, "note": note}
             f["extra"]["placed_apn"] = apn
         else:

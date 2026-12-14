@@ -1,0 +1,163 @@
+{
+  "address": "1455 Golden Gate Avenue, San Francisco, CA 94115",
+  "path": "/san-francisco/western-addition/golden-gate-avenue/1455/",
+  "apn": "0775020A",
+  "block": "0775",
+  "lot": "020A",
+  "eas_baseid": "288280",
+  "coordinates": {
+    "lat": 37.778939,
+    "lng": -122.434432
+  },
+  "parcel": {
+    "year_built": 1907,
+    "stories": 1,
+    "rooms": 16,
+    "bathrooms": 10,
+    "lot_area_sqft": 20442,
+    "use": "Commercial Misc",
+    "property_class": "Churches,Convents,Rectories",
+    "construction_type_code": "C",
+    "zoning": "RH-3",
+    "supervisor_district": 5,
+    "assessor_neighborhood": "Alamo Square",
+    "analysis_neighborhood": "Western Addition",
+    "property_location_raw": "0000 1455 GOLDEN GATE         AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 181180,
+    "assessed_improvement_value": 385046
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A*",
+    "ceqa_status_label": "Historic resource",
+    "reason": "Article 10 Historic District, California Register Historic District",
+    "yearbuilt": "1907",
+    "survey_name": "MISSION TEMPLE",
+    "in_article_10_11_historic_district": true,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Alamo Square Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "Article 10 historic district",
+    "local_landmark_protection": true,
+    "period_of_significance": "1890–1915",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202201105607",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-01-10",
+      "status_date": "2022-01-26",
+      "estimated_cost": 26250,
+      "revised_cost": 26250,
+      "description": "reroofing. tear off/install comp shingles - class a. to comply with coof roof requirements per 2019 california energy code 141.0(b)2b",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201803063043",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "2018-03-06",
+      "status_date": "2019-06-14",
+      "estimated_cost": 20000,
+      "revised_cost": 20000,
+      "description": "establish child care facility on 1st floor of church per plan, serving max. 30 childres. establish e occupancy on groundfloor.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201701096772",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-01-09",
+      "status_date": "2017-01-25",
+      "estimated_cost": 20000,
+      "revised_cost": 35431,
+      "description": "installation of a manual and automatic fire alarm system per csfm request.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200909187169",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2009-09-18",
+      "status_date": "2010-02-26",
+      "estimated_cost": 60000,
+      "revised_cost": 60000,
+      "description": "replacement of exisitng (broken) elevator with new replacement. elevator in same shaft. also small closet for new elevator pump including non-structural interior partition, door & electrical.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9914071",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1999-07-12",
+      "status_date": "2001-09-14",
+      "estimated_cost": 21000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 6,
+    "range": "1999–2022",
+    "shown_on_page": 5,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=GOLDEN%20GATE&street_type=AVE&address_number=1455",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0775020A&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0775&lot=020A",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0775020A",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.43443209011316%2037.77893919380604)%27)",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "id": "edwards-abstract-1907-n876",
+      "name": "McCord's Edwards Abstract from Records, 2 April 1907",
+      "label": "McCord's Edwards Abstract from Records, 1906-07 volume, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/mccords-edwards-abstract-from-records_1907-12-30_no-4539-no-5015/page/n876/mode/1up",
+      "retrieved": "2026-12-13"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1907-03-30",
+      "kind": "building contract",
+      "description": "A building contract was recorded for excavating and bulkheading, at $1,700. T P Ross and A W Burgren were named as architects and the S F Paving Co as contractor. The Trustees of the First United Presbyterian Church was listed as owner.",
+      "source": "edwards-abstract-1907-n876"
+    }
+  ],
+  "building": {
+    "architect": "T P Ross and A W Burgren"
+  }
+}
