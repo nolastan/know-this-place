@@ -1,0 +1,64 @@
+{
+  "source_id": "sf-standard",
+  "batch": "2026-12-13-2",
+  "read_on": "2026-12-13",
+  "notes": "5 queued item(s) read; 1 finding(s) kept.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 5,
+    "mentions": 4,
+    "remaining": "Nothing outstanding on this batch.",
+    "note": "Extracted from news/queue/2026-12-13.json. Declined: This Lurie critic is diplomatic in the streets, but a freak in the tweets: No address-level building facts. The article is a political profile of a private individual (Zack Rosen, founder of Abundance Network) discussing his social media criticism of Mayor Lurie on housing policy. The headline names a private individual who is not an architect, builder, developer, or firm. No building is sold, opened, closed, burned, landmarked, evicted, demolished, or rebuilt. No addresses are present. The content is a person-focused political opinion piece, not a building fact. | Second victim dies after Haight-Ashbury stabbing, fire, and police shooting: Crime incident (stabbing, fire, police shooting) at 142 Central Ave. is a people-centered news story about victims and a suspect, not a building-level fact. The second-floor fire was doused within an hour and did not destroy the structure; no sale, closure, demolition, landmarking, or other durable building event is reported. The article's content is entirely about individuals (victims, suspect, officers), which the privacy rule prohibits from appearing in output fields. Not a fact worth reading on a building's page in 10 years. | Lowell High paraeducator identified as woman killed by off-duty border officer in Sunset: Headline names a private individual (a paraeducator/victim), triggering mandatory decline under Rule 2. Additionally, the article contains no address-level building facts — the intersection '19th Avenue and Quintara Street' is a crime scene, not a building event, and the reference to Lowell High School is a passing identification of the victim's workplace, not a fact about the building itself. No addresses were detected. | Off-duty CBP officer fired service weapon after car was struck, agency says: Crime/shooting incident (road rage) at an intersection; no address-level building fact. The article is a passing news event about a fatal shooting, not a durable building-level fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). No addresses detected. The story centers on individuals (officer, victim, witnesses) rather than a standing structure, and would not survive the 10-year building test."
+  },
+  "findings": [
+    {
+      "id": "2026-12-13-2-0001",
+      "date": "2026-12-13",
+      "date_precision": "day",
+      "kind": "renovation",
+      "address_as_written": "2100 Jackson St.",
+      "description": "The 1923 eight-story Beaux-Arts tower at 2100 Jackson, designed by Conrad Alfred Meussdorffer (also responsible for 2006 Washington and 2500 Steiner), is mid-renovation after a 2024 purchase for $17.5 million. In 1996 the building's then-owner invoked the Ellis Act to evict all twelve original tenants and convert the structure into a single-occupancy residence; that owner died in 2022 and the estate sold the property. Construction resumed in summer 2026 after two years of planning, with a non-ductile concrete seismic retrofit using Z-shaped shear walls running through every unit. The project, which has exceeded its original budget and timeline, targets a mid-2028 completion and will convert the building into luxury tenancies-in-common, with full-floor units of roughly 3,500 square feet and a penthouse exceeding 4,000 square feet with exclusive roof-deck access.",
+      "citation": {
+        "label": "The San Francisco Standard, “The developer transforming an eight-story bachelor pad to luxury units,” 2026-12-13",
+        "url": "https://sfstandard.com/2026/12/13/2100-jackson-overhaul/",
+        "locator": "2100 Jackson St., San Francisco, CA"
+      },
+      "raw": {
+        "text": "In 1996, Kanbar bought what was then a 12-unit building, invoked the Ellis Act to evict all the tenants, and essentially turned it into a 33,000-square-foot bachelor pad."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "resolved",
+        "apn": "0590002",
+        "path": "/san-francisco/pacific-heights/jackson-street/2100/",
+        "eas_address": "2100 JACKSON ST",
+        "method": "EAS exact match on 2100 JACKSON ST → parcel 0590002; sf-parcels has blklot 0590002 active, 2100–2100 JACKSON; the 2025 roll records it as multi-family residential, built 1923.",
+        "checked_on": "2026-12-13"
+      },
+      "publish": {
+        "status": "published",
+        "note": "Published on /san-francisco/pacific-heights/jackson-street/2100/ as sf-standard-2026-12-13. Building fields from the article: builder.",
+        "pr": "https://github.com/nolastan/know-this-place/pull/968"
+      },
+      "street_number": "2100",
+      "street_name": "JACKSON",
+      "street_type": "ST",
+      "extra": {
+        "architect": "Conrad Alfred Meussdorffer (1923)",
+        "built": 1923,
+        "stories": 8,
+        "original_units": 12,
+        "purchase_year": 2024,
+        "purchase_price_usd": 17500000,
+        "construction_started": "summer 2026",
+        "expected_completion": "mid-2028",
+        "seismic_retrofit": "non-ductile concrete; Z-shaped shear walls through every unit; three engineering designs before final",
+        "unit_plan": "luxury tenancies-in-common; ~3,500 sq ft full-floor units (4 bed / 4.5 bath); penthouse >4,000 sq ft with roof deck",
+        "interior_design_firm": "Rismodo Design",
+        "builder": "JS Builders",
+        "budget_status": "costs roughly double original budget; original investor group replaced by new investors",
+        "note_on_1996_eviction": "Ellis Act eviction and conversion to single-occupancy residence; former owner died 2022 at age 93; estate sold 2024"
+      }
+    }
+  ]
+}

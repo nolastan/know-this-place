@@ -998,9 +998,14 @@ are listed so their size is visible before anyone opens one.
 | `news-2026-12-05.json` | 1 | 1 KB | `western-addition` |
 | `news-2026-12-11-2.json` | 1 | 1 KB | `outer-richmond` |
 | `news-2026-12-11.json` | 1 | 1 KB | `inner-sunset` |
+| `news-2026-12-12-16.json` | 1 | 1 KB | `south-of-market` |
 | `news-2026-12-12-7.json` | 3 | 1 KB | `hayes-valley`, `mission`, `mission-bay` |
+| `news-2026-12-13-2.json` | 2 | 1 KB | `hayes-valley`, `mission` |
+| `news-backfill-2026-04-2.json` | 2 | 1 KB | `south-of-market`, `bayview-hunters-point` |
+| `news-backfill-2026-04-3.json` | 1 | 1 KB | `excelsior` |
 | `news-backfill-2026-05-2.json` | 2 | 1 KB | `north-beach`, `pacific-heights` |
 | `news-backfill-2026-05-4.json` | 1 | 1 KB | `marina` |
+| `news-backfill-2026-05-7.json` | 1 | 1 KB | `north-beach` |
 | `news-backfill-2026-06-13.json` | 1 | 1 KB | `nob-hill` |
 | `news-backfill-2026-06-2.json` | 2 | 1 KB | `hayes-valley`, `mission` |
 | `news-backfill-2026-06-3.json` | 1 | 1 KB | `north-beach` |
