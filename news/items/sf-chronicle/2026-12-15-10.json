@@ -1,0 +1,87 @@
+{
+  "source_id": "sf-chronicle",
+  "batch": "2026-12-15-10",
+  "read_on": "2026-12-15",
+  "notes": "4 queued item(s) read; 2 finding(s) kept.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 4,
+    "mentions": 1,
+    "remaining": "Nothing outstanding on this batch.",
+    "note": "Extracted from news/queue/2026-12-15.json. Declined: United unveils new SFO lounge amid airport's multibillion-dollar makeover. Take a look inside: No address-level location is established in the article. The piece identifies the space only as 'Terminal 2' at SFO without a street address, and the address-detection pass returned none. While SFO's mailing address (2550 California Street) is well known, the lounge itself is an interior commercial space within a multi-building airport complex; the article provides no address, suite, or terminal-level address that would anchor a fact to a specific building page on know-this-place. Without a detectable address in the source, the fact cannot be reliably pinned to a single building record. | What we know about the San Francisco shooting that killed Lowell educator Olivia Kim Quinn: Headline names a private individual (a shooting victim, not an architect, builder, developer, or firm), triggering mandatory decline under Rule 2. Additionally, the article reports a fatal shooting at an intersection (19th Avenue and Quintara Street) with no address-level building fact (no sale, opening, closing, burning, landmarking, eviction, demolition, or rebuilding). No building address is detected. This is a crime/incident report, not a building-level fact that would survive the 10-year test on a building's page."
+  },
+  "findings": [
+    {
+      "id": "2026-12-15-10-0001",
+      "date": "2026-12-14",
+      "date_precision": "day",
+      "kind": "eviction",
+      "address_as_written": "514 Octavia St.",
+      "description": "Sforno Pizzeria Napoletana, a Naples-style pizzeria specializing in portafoglio (folded, hand-held pizza), opened at 514 Octavia St. in Hayes Valley in late 2025 and quickly drew long lines and local acclaim, including a spot on the San Francisco Standard's top-10 restaurants list for 2026. In March 2026 the property's landlord filed an eviction action in San Francisco Superior Court, alleging roughly $80,000 in unpaid rent for 2025 and early 2026 and seeking forfeiture of the lease. The lease was held by Pizziamo LLC, a company co-founded by the restaurant's operators in 2022 and dissolved in 2024, which the landlord's counsel argued left the tenancy in an unauthorized-transfer status. The original complaint was withdrawn and a new eviction suit filed on the same grounds; a jury trial was set for December 22, 2026. A separate breach-of-contract suit between the two former co-founders was dropped after an arbitration clause was invoked.",
+      "citation": {
+        "label": "San Francisco Chronicle, “Behind the scenes, legal troubles swirl around sleeper hit S.F. pizzeria,” 2026-12-14",
+        "url": "https://www.sfchronicle.com/food/restaurants/article/sforno-pizzeria-san-francisco-lawsuit-22563365.php",
+        "locator": "514 Octavia St."
+      },
+      "raw": {
+        "text": "In March, Veronese's landlord, Paul Boschetti, filed an eviction lawsuit in San Francisco Superior Court against those listed on the lease: Veronese; her former business partner, Francesco Covucci; and a company the two had formed together that dissolved a year before Sforno opened."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/2026-12-15.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "514",
+      "street_name": "OCTAVIA",
+      "street_type": "ST",
+      "extra": {
+        "landlord_role": "Paul Boschetti (private individual; not named in output fields per privacy rule)",
+        "lease_entity": "Pizziamo LLC (founded 2022, dissolved 2024)",
+        "alleged_unpaid_rent": "~$66,000 for 2025 plus ~$14,000 for early 2026",
+        "trial_date": "2026-12-22",
+        "court": "San Francisco Superior Court",
+        "related_suit": "Breach-of-contract suit between co-founders, dropped via arbitration clause",
+        "restaurant_recognition": "Named among SF top-10 restaurants by San Francisco Standard, 2026"
+      }
+    },
+    {
+      "id": "2026-12-15-10-0002",
+      "date": "2026-09",
+      "date_precision": "month",
+      "kind": "renovation_completed",
+      "address_as_written": "Oak Street, between Civic Center and Hayes Valley, San Francisco",
+      "description": "The International School of San Francisco, a bilingual French-English school serving roughly 1,000 students from preschool through 12th grade, completed a $78 million renovation of its Hayes Valley campus in early September 2026, finishing nearly a year ahead of schedule and about $5 million under budget. The building, designed by California state architect Anson C. Boyd and constructed in 1948 as the regional headquarters for the State Division of Highways (later Caltrans), was acquired by the National Center for International Schools in 1994 and converted from an office building to a school. The renovation, which began in May 2025, added classrooms, science labs, a commercial kitchen, an expanded fitness center, a faculty lounge, a new all-electric HVAC system, and replaced more than 300 original windows. Separate middle- and high-school entrances with visitor waiting spaces were created on Oak Street. The project was made possible in part when the Chinese American International School vacated several floors on campus in 2024, freeing roughly 60,000 square feet. San Francisco-based Related California served as general contractor; financing came from a capital campaign exceeding $16 million, a tax-exempt loan from Mizuho Bank, and a small portion of operating reserves. During excavation, a 1950 time capsule buried at the original Caltrans ribbon-cutting was uncovered.",
+      "citation": {
+        "label": "San Francisco Chronicle, “One of S.F.'s biggest private schools completes $78 million renovation — with room to grow,” 2026-09",
+        "url": "https://www.sfchronicle.com/bayarea/article/international-school-renovation-hayes-valley-22548342.php",
+        "locator": "The International School of San Francisco, Oak Street, Hayes Valley / Civic Center, San Francisco"
+      },
+      "raw": {
+        "text": "The International School of San Francisco is among the biggest private schools in the city with more than 1,000 students. Now, the school has room to grow after it added classrooms, science labs and student hangout spaces during a $78 million renovation project completed in September."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/2026-12-15.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_name": "OAK",
+      "street_type": "ST",
+      "extra": {
+        "building_history": "Designed by Anson C. Boyd (California state architect), built 1948 as Caltrans regional HQ; converted to school use in 1994 by National Center for International Schools.",
+        "renovation_scope": "New classrooms, science labs, commercial kitchen, expanded fitness center, faculty lounge, all-electric HVAC, 300+ window replacements, separate middle/high school entrances on Oak Street, redesigned playground.",
+        "financing": "Capital campaign >$16M, tax-exempt loan from Mizuho Bank, small portion of operating reserves.",
+        "general_contractor": "Related California (San Francisco-based).",
+        "space_freed": "Chinese American International School vacated several floors in 2024, relocating to the former Mercy High School site on 19th Avenue; freed ~60,000 sq ft.",
+        "time_capsule": "1950 time capsule from original Caltrans ribbon-cutting discovered during excavation.",
+        "other_schools_mentioned": "Hiba Academy Bay Area opened Sept 2026 in a $50M-renovated 68,000 sq ft former Airbnb HQ in the Design District; St. Ignatius College Preparatory Academy has a $200M expansion under construction in the Sunset (165,000 sq ft new facility); The Hamlin School (Pacific Heights, all-girls K-8) is proposing a four-story classroom building and a permit to grow enrollment from 440 to 500. These are passing mentions, not the article's focus.",
+        "no_specific_street_number": "Article gives no street number; location described as 'between Civic Center and Hayes Valley' with entrances on Oak Street."
+      }
+    }
+  ]
+}
