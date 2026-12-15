@@ -1,0 +1,47 @@
+{
+  "address": "1117 Ocean Avenue, San Francisco, CA 94112",
+  "path": "/san-francisco/oceanview-merced-ingleside/ocean-avenue/1125/unit-308/",
+  "unit": "308",
+  "apn": "6944053",
+  "block": "6944",
+  "lot": "053",
+  "parcel": {
+    "building_area_sqft": 1450,
+    "rooms": 6,
+    "bedrooms": 3,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 649989,
+    "assessed_improvement_value": 649989,
+    "last_sale_date": "2021-10-21"
+  },
+  "permits": [
+    {
+      "number": "201806111477",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-06-11",
+      "status_date": "2019-01-04",
+      "estimated_cost": 35000,
+      "revised_cost": 35000,
+      "description": "one unit: remove/replace kitchen cabinets & counter tops; remove/replace bathtub tile @ (2) bathrooms",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=6944053&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=6944&unit=308",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}
