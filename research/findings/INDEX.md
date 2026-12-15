@@ -1004,6 +1004,7 @@ are listed so their size is visible before anyone opens one.
 | `news-2026-12-14-4.json` | 2 | 1 KB | `hayes-valley`, `mission` |
 | `news-backfill-2026-04-2.json` | 2 | 1 KB | `south-of-market`, `bayview-hunters-point` |
 | `news-backfill-2026-04-3.json` | 1 | 1 KB | `excelsior` |
+| `news-backfill-2026-04-7.json` | 5 | 2 KB | `tenderloin`, `russian-hill`, `pacific-heights` +2 |
 | `news-backfill-2026-05-2.json` | 2 | 1 KB | `north-beach`, `pacific-heights` |
 | `news-backfill-2026-05-4.json` | 1 | 1 KB | `marina` |
 | `news-backfill-2026-05-7.json` | 1 | 1 KB | `north-beach` |
