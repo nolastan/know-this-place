@@ -1,0 +1,134 @@
+{
+  "address": "1 Daniel Burnham Court, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/daniel-burnham-court/1/unit-205/",
+  "unit": "205",
+  "apn": "0690046",
+  "block": "0690",
+  "lot": "046",
+  "parcel": {
+    "building_area_sqft": 732,
+    "rooms": 3,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 75041,
+    "assessed_improvement_value": 275373,
+    "last_sale_date": "1989-02-15"
+  },
+  "permits": [
+    {
+      "number": "202511139486",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2025-11-13",
+      "status_date": "2026-01-05",
+      "estimated_cost": 1000,
+      "revised_cost": 2500,
+      "description": "2nd fl ref pa # 2025-1021-7762: relocate 2 pendents, and convert 2 uprights to pendents",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201507232230",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-07-23",
+      "status_date": "2015-10-13",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "ste. 205c: revision to 201505015088. revision to fire rated walls at gas room",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201506229506",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-06-22",
+      "status_date": "2015-09-11",
+      "estimated_cost": 34000,
+      "revised_cost": 34000,
+      "description": "2nd floor: fire sprinkler only. relocate 68 sprinkler pendents with existing flex hose. n/a for maher. ref app#2015-0501-5088.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201506128814",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-06-12",
+      "status_date": "2015-09-11",
+      "estimated_cost": 12000,
+      "revised_cost": 17476,
+      "description": "2nd floor:fire alarm system t.i. add 2 smoke detectors 1 control module, one power supply, 10 speakers 22 strobes to extg fa system. ref app# 201505015088. n/a for maher.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201506037945",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-06-03",
+      "status_date": "2015-10-13",
+      "estimated_cost": 52000,
+      "revised_cost": 52000,
+      "description": "suite 205c: adding medical gas system (piping) for oxygen and vacuum. ref. appl. # 2015.0501.5088. maher n/a.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201505015088",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-05-01",
+      "status_date": "2015-10-13",
+      "estimated_cost": 1990000,
+      "revised_cost": 1999000,
+      "description": "2nd flr: suite 205c - ti. demo (e) offices, remodel for new medical office. fire/life safety under sep permit.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200704138776",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2007-04-13",
+      "status_date": "2007-10-26",
+      "estimated_cost": 150000,
+      "revised_cost": 150000,
+      "description": "interior ti space complies with accesibility",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200701041020",
+      "type": "additions alterations or repairs",
+      "status": "cancelled",
+      "filed": "2007-01-04",
+      "status_date": "2007-08-13",
+      "estimated_cost": 345000,
+      "description": "tenant finish out of 6200 sf, new r.r hvac & electrical. interior finishes, carpet, walls, paint & ceiling.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200401305229",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2004-01-30",
+      "status_date": "2004-04-19",
+      "estimated_cost": 7000,
+      "revised_cost": 7000,
+      "description": "ada upgrade, replace carpet. install new sales fixtures. to abate complaint #200225792&200225793.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0690046&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0690&unit=205",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

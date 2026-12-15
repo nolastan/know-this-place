@@ -1,0 +1,68 @@
+{
+  "address": "1 Daniel Burnham Court, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/daniel-burnham-court/1/unit-920/",
+  "unit": "920",
+  "apn": "0690200",
+  "block": "0690",
+  "lot": "200",
+  "parcel": {
+    "building_area_sqft": 586,
+    "rooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 313650,
+    "assessed_improvement_value": 209100,
+    "last_sale_date": "2023-10-13"
+  },
+  "permits": [
+    {
+      "number": "201911227950",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-11-22",
+      "status_date": "2020-07-13",
+      "estimated_cost": 60000,
+      "revised_cost": 60000,
+      "description": "#920 - 9th flr -replace kitchen cabinets, counters, appliances. reposition light switches to orig height. new engineered flooring and baseboards. new paint. remodel in kind. comply with 150.0 k 3. no plans.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201208036478",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2012-08-03",
+      "status_date": "2012-09-19",
+      "estimated_cost": 6000,
+      "revised_cost": 6000,
+      "description": "bathroom: shower stall replacement only, remove & replace tile, shower walls and floor, all work in existing footprint, no structural/wall changes, no changes to lighting.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201205311568",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2012-05-31",
+      "status_date": "2012-07-31",
+      "estimated_cost": 15000,
+      "revised_cost": 15000,
+      "description": "bath remodel- partial, replace tub and shower walls, replace tile floor and toilet, all work in existing bath, no structural, no wall change, no lighting change. lighting to comply with cec150(k)",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0690200&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0690&unit=920",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

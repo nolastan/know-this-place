@@ -1,0 +1,80 @@
+{
+  "address": "1 Daniel Burnham Court, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/daniel-burnham-court/1/unit-724/",
+  "unit": "724",
+  "apn": "0690162",
+  "block": "0690",
+  "lot": "162",
+  "parcel": {
+    "building_area_sqft": 1131,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 594254,
+    "assessed_improvement_value": 396169,
+    "last_sale_date": "2021-03-15"
+  },
+  "permits": [
+    {
+      "number": "202202288842",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2022-02-28",
+      "status_date": "2022-04-08",
+      "estimated_cost": 50000,
+      "revised_cost": 50000,
+      "description": "kitchen renovation, paint new flooring, new cabinets. reference complaint # 202287601. new bathroom vanity.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201507302939",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2015-07-30",
+      "status_date": "2015-07-30",
+      "estimated_cost": 40000,
+      "revised_cost": 40000,
+      "description": "kitchen and bathroom remodels. no relocations, no walls removed. replace cabinets, counter tops & fixtures.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201204097943",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2012-04-09",
+      "status_date": "2012-04-18",
+      "estimated_cost": 600,
+      "revised_cost": 1,
+      "description": "to obtain final inspection for work approved under pa#2010-04-02-9561. all work is complete.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201004029561",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2010-04-02",
+      "status_date": "2010-04-02",
+      "estimated_cost": 9000,
+      "revised_cost": 13540,
+      "description": "one unit - removal of existing tub & tile, & fixtures. install new tub, tile in entire bahtroom & installation of all new fixtures. bathroom remodel, no wall removal. area:5'-6\"x9' no windows and no doors and no new wall work on this permit.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0690162&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0690&unit=724",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

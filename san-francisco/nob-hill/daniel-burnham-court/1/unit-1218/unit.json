@@ -1,0 +1,46 @@
+{
+  "address": "1 Daniel Burnham Court, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/daniel-burnham-court/1/unit-1218/",
+  "unit": "1218",
+  "apn": "0690240",
+  "block": "0690",
+  "lot": "240",
+  "parcel": {
+    "building_area_sqft": 586,
+    "rooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 389024,
+    "assessed_improvement_value": 259349,
+    "last_sale_date": "2020-09-08"
+  },
+  "permits": [
+    {
+      "number": "201006174743",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2010-06-17",
+      "status_date": "2011-03-01",
+      "estimated_cost": 20000,
+      "revised_cost": 20000,
+      "description": "remodel kitchen and one bathroom",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0690240&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0690&unit=1218",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

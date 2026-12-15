@@ -1,0 +1,75 @@
+{
+  "address": "1 Daniel Burnham Court, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/daniel-burnham-court/1/unit-912/",
+  "unit": "912",
+  "apn": "0690196",
+  "block": "0690",
+  "lot": "196",
+  "parcel": {
+    "building_area_sqft": 1149,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 554400,
+    "assessed_improvement_value": 369600,
+    "last_sale_date": "2022-11-22"
+  },
+  "permits": [
+    {
+      "number": "201702088986",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2017-02-08",
+      "status_date": "2017-05-17",
+      "estimated_cost": 13000,
+      "revised_cost": 13000,
+      "description": "kitchen remodel in kind.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201606210461",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2016-06-21",
+      "status_date": "2016-10-13",
+      "estimated_cost": 15000,
+      "revised_cost": 15000,
+      "description": "remodel two baths in kind",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200104056107",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2001-04-05",
+      "status_date": "2001-07-17",
+      "estimated_cost": 30000,
+      "revised_cost": 30000,
+      "description": "take out (e) int.doors from (e) openings& make smooth cased ,replace 6 new doors, paint hardwood flo",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 4,
+    "range": "2001–2017",
+    "shown_on_page": 3,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0690196&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0690&unit=912",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

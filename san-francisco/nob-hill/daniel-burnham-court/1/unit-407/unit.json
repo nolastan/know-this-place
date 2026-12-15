@@ -1,0 +1,57 @@
+{
+  "address": "1 Daniel Burnham Court, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/daniel-burnham-court/1/unit-407/",
+  "unit": "407",
+  "apn": "0690095",
+  "block": "0690",
+  "lot": "095",
+  "parcel": {
+    "building_area_sqft": 586,
+    "rooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 337378,
+    "assessed_improvement_value": 337378,
+    "last_sale_date": "2016-04-27"
+  },
+  "permits": [
+    {
+      "number": "201605177680",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2016-05-17",
+      "status_date": "2016-05-17",
+      "estimated_cost": 18000,
+      "revised_cost": 18000,
+      "description": "#407 - 1 bathroom & kitchen , update like for like ; in kitchen add 3 recessed lights & 3 pendant and undercabinet lights. flooring.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201605056615",
+      "type": "otc alterations permit",
+      "status": "cancelled",
+      "filed": "2016-05-05",
+      "status_date": "2016-06-03",
+      "estimated_cost": 8000,
+      "revised_cost": 11000,
+      "description": "kitchen remodel: demolition of old cabinets, install new. modify electrical and plumbing layouts.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0690095&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0690&unit=407",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

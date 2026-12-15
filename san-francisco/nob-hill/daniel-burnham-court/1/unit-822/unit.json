@@ -1,0 +1,58 @@
+{
+  "address": "1 Daniel Burnham Court, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/daniel-burnham-court/1/unit-822/",
+  "unit": "822",
+  "apn": "0690183",
+  "block": "0690",
+  "lot": "183",
+  "parcel": {
+    "building_area_sqft": 818,
+    "rooms": 3,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 511336,
+    "assessed_improvement_value": 368106,
+    "last_sale_date": "2018-02-07"
+  },
+  "permits": [
+    {
+      "number": "201903145280",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2019-03-14",
+      "status_date": "2019-05-31",
+      "estimated_cost": 3000,
+      "revised_cost": 3000,
+      "description": "revisions to pa 201812107843. convert single sink vanity to double. add 6 led lights fixtures. add wall light and gfi outlet near hallway vanity.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201812107843",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-12-10",
+      "status_date": "2019-05-31",
+      "estimated_cost": 40000,
+      "revised_cost": 40000,
+      "description": "kitchen and bath repair, remove replace cabinets, flooring, appliances, remove tub & convert to shower, replace hallway vanity, add 220v/30a circut \"110/204 microwave circuit, retile floors shower walls, add branch circuit for washlet, create pass through window in non-bearing wall",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0690183&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0690&unit=822",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

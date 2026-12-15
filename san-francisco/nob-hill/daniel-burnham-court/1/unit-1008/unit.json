@@ -1,0 +1,57 @@
+{
+  "address": "1 Daniel Burnham Court, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/daniel-burnham-court/1/unit-1008/",
+  "unit": "1008",
+  "apn": "0690211",
+  "block": "0690",
+  "lot": "211",
+  "parcel": {
+    "building_area_sqft": 586,
+    "rooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 349408,
+    "assessed_improvement_value": 232938,
+    "last_sale_date": "2021-04-22"
+  },
+  "permits": [
+    {
+      "number": "202107305523",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2021-07-30",
+      "status_date": "2021-07-30",
+      "estimated_cost": 2500,
+      "revised_cost": 7000,
+      "description": "demo (e) kitchen cabinets, install new kitchen cabinets, install new kitchen floor",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202008262644",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2020-08-26",
+      "status_date": "2020-10-05",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "replace bathroom tub shower, like for like. replace bathroom tile with new.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0690211&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0690&unit=1008",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

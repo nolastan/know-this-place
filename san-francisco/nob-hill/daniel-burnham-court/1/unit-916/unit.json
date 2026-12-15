@@ -1,0 +1,47 @@
+{
+  "address": "1 Daniel Burnham Court, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/daniel-burnham-court/1/unit-916/",
+  "unit": "916",
+  "apn": "0690198",
+  "block": "0690",
+  "lot": "198",
+  "parcel": {
+    "building_area_sqft": 739,
+    "rooms": 3,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 275104,
+    "assessed_improvement_value": 275104,
+    "last_sale_date": "2003-07-09"
+  },
+  "permits": [
+    {
+      "number": "201709077274",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2017-09-07",
+      "status_date": "2017-09-07",
+      "estimated_cost": 3000,
+      "revised_cost": 20000,
+      "description": "kitchen and bathroom remodel. countertops and cabinets will be replaced. n appliance work or movement is required. no electrical or plumbing modifications are required.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0690198&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0690&unit=916",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}
