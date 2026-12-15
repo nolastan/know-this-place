@@ -7,7 +7,7 @@
 >
 > - **Kind:** printed minutes of the Board's meetings (scanned, Internet Archive OCR) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — scanned volumes in the SFPL collection, no index on the web.
-> - **Coverage:** 157 volumes 1906–1999 on IA (`sanfranciscopubliclibrary`). 1967–1997 (71 items, volumes 62–92) read for zoning actions at an address on 2026-11-26. 1946–1966 (22 items, volumes 41–61) read the same day for every measure at a numbered address (`board-actions-1946-1966`). 1926–1931 (vols 21–26) read on 2026-11-28 for the Board's garage, filling-station and parking-station permits (`board-permits-1926-1931`). 1926–1945 (vols 21–40) read the same day for every other measure at a numbered address (`board-measures-1926-1945`). 1906–1907 (vols 1–2) not read; vols 3–20 (1908–1925) are not on IA; leases and other non-zoning measures in 1967–1997 not read.
+> - **Coverage:** 157 volumes 1906–1999 on IA (`sanfranciscopubliclibrary`). 1967–1997 (71 items, volumes 62–92) read for zoning actions at an address on 2026-11-26. 1946–1966 (22 items, volumes 41–61) read the same day for every measure at a numbered address (`board-actions-1946-1966`). 1926–1931 (vols 21–26) read on 2026-11-28 for the Board's garage, filling-station and parking-station permits (`board-permits-1926-1931`). 1926–1945 (vols 21–40) read the same day for every other measure at a numbered address (`board-measures-1926-1945`). 1906–1925 (vols 1–20, all but vol 6 of 1911, which is not on IA) read on 2026-12-15 for every measure at a numbered address (`board-measures-1906-1925`); leases and other non-zoning measures in 1967–1997 not read.
 > - **Local corpus:** `research/corpora/sf-supervisors-journal/` (IA `_djvu.txt`, one per item)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -211,3 +211,49 @@ batch, 2232 Webster's 1967 rezoning, was taken up on a page seeded here.)
   held; 56 pages seeded where a held fact from another source waited (Fable's
   B&EN/B&IN/DPB/Edwards parcels and the predecessor and condo cases left
   in the 2026-12-05 pairs round excluded).)
+
+- **1906–1925: what the volumes hold.** The early volumes **are** on the
+  Internet Archive as `journalofproceed01sanfrich` (April–December 1906),
+  `journalofproceed02sanfrich` (1907) and `journalofproceed<year>sanfrich`
+  for 1908–1925, except 1911. The dossier said for months that vols 3–20
+  were missing; an `advancedsearch` on the collection with `fl[]=volume,year`
+  lists them. (`journalofproceed59sanfrich` is the 1964 volume, mis-dated
+  1906 in its metadata.) The `_djvu.txt` downloads stall: fetch with
+  `curl -C -` in parallel and retry on a 500.
+  The yield: (1) **the city's own quarters**, densest in 1906–1916 when it
+  had no City Hall: 2511–2513 Sacramento five days after the fire, Oakwood
+  Hall at 1805 Divisadero for the Police Courts, the Hall of Justice built
+  and leased at 32 then 64–70 Eddy (the lease itself gives no number; the
+  rent warrants do, and the number changes in mid-1907), and the Whitcomb
+  building at 1231 Market as City Hall 1912–1916 (EAS files it at 1215);
+  (2) **Board permits for a use** — undertakers (1906 a whole spring of
+  them, re-granted en bloc on 4 June 1906), hospitals and sanitariums,
+  veterinary hospitals, boxing at a club's gym; (3) **auctions of
+  city-owned houses for removal** on land bought for schools, playgrounds,
+  the Twin Peaks tunnel and the Market Street extension — nearly 300 rows,
+  almost none placeable, because the lots were merged into the school or
+  street; where the roll dates today's building before the sale the entry is
+  left unplaced, since the record says that building was removed;
+  (4) **named halls**, from the masquerade-ball and dance-hall permit lists.
+  Most of the famous ones already had pages saying more; four of seven
+  readers took the hall names and three skipped them, so the 1909–10 and
+  1915–1921 lists are not read for halls.
+- **Cautions, 1906–1925:** the index pages and budget tables fill most
+  candidate windows (page numbers run into street names: "1086 Seventeenth
+  Street"); every resolution prints twice, passed for printing and then
+  adopted a week later, so count only the adoption; house numbers in a list
+  are abbreviated ("Nos. 402, 06 and 08 Church") and garbled in runs; a
+  letterhead address (Public Works at "995" and "955 Market") is not an
+  occupancy. Pre-1910 numbers were resolved by hand only in the Mission and
+  the Western Addition (whose numbers were today's by 1899) where the roll
+  dates the building before the record, and in the burned district where the
+  roll's year is within three years before it. Scratch: the window scan
+  (`cand.py`) and the readers' brief, not kept.
+- **Verified:** 2026-12-15 (volumes 1–20 less 6, 1906–1925: 1,938 candidate
+  windows read by seven readers under one brief → 584 findings, 115 resolved
+  (18 by hand past the renumbering guard), 64 published on 59 pages, 8
+  pages seeded, 51 declined; 469 unresolved, mostly houses auctioned off
+  school and street land and numbers the city no longer has. Two held facts
+  on seeded parcels taken up: 1531 Golden Gate's 2007 LPAB approval and 1440
+  Clement's 1919 alteration, read against the page image.)
+
