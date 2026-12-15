@@ -1,0 +1,112 @@
+{
+  "address": "659 12th Avenue, San Francisco, CA 94118",
+  "path": "/san-francisco/inner-richmond/12th-avenue/659/",
+  "apn": "1632008B",
+  "block": "1632",
+  "lot": "008B",
+  "eas_baseid": "311391",
+  "coordinates": {
+    "lat": 37.775824,
+    "lng": -122.47068
+  },
+  "parcel": {
+    "year_built": 1924,
+    "units": 1,
+    "stories": 2,
+    "rooms": 8,
+    "bathrooms": 2,
+    "bedrooms": 4,
+    "lot_area_sqft": 3000,
+    "building_area_sqft": 2931,
+    "basement_area_sqft": 179,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-1",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Inner Richmond",
+    "analysis_neighborhood": "Inner Richmond",
+    "property_location_raw": "0000 0659 12TH                AV0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1667963,
+    "assessed_improvement_value": 714840,
+    "last_sale_date": "2012-11-15"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "Historic Survey Result and 45 years or older",
+    "yearbuilt": "1924",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201308154475",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2013-08-15",
+      "status_date": "2013-09-05",
+      "estimated_cost": 5000,
+      "revised_cost": 5000,
+      "description": "perform repairs per termite report #60636-s1 item #5f",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201101047841",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2011-01-04",
+      "status_date": "2011-05-19",
+      "estimated_cost": 90000,
+      "revised_cost": 90000,
+      "description": "replace e windows with new. remove 1 wndow and 1 door. gr fl: enlarge storage rm in garge. remove 2nd stair to 1st fl.replace 2 walls w beams,remodel kitchen, dining, family rm, 1/2 bath. 3rd fl: replace 1 wall w/beam to expand mstr bdrm. relocate 1 non struct wall in front bedrms.rmdl baths.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=12TH&street_type=AVE&address_number=659",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1632008B&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1632&lot=008B",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1632008B",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "gazetteer-sf-2026-03-19",
+      "name": "Gazetteer SF, “Blockbuster: A $4.95 million price sets the bar for home ownership that much higher,” 19 March 2026",
+      "query": "https://sf.gazetteer.co/blockbuster-a-4-95-million-price-sets-the-bar-for-home-ownership-that-much-higher",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2026-03-19",
+      "kind": "sold",
+      "headline": "Blockbuster: A $4.95 million price sets the bar for home ownership that much higher",
+      "outlet": "Gazetteer SF",
+      "url": "https://sf.gazetteer.co/blockbuster-a-4-95-million-price-sets-the-bar-for-home-ownership-that-much-higher",
+      "source": "gazetteer-sf-2026-03-19"
+    }
+  ]
+}
