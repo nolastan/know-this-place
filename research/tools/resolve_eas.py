@@ -1494,6 +1494,10 @@ def renumbering_guard(f: dict, res: dict, city: "City" = None) -> dict:
                      + (" — close enough that the modern number probably does carry this "
                         "building, which is the check that would settle it."
                         if gap <= 3 else
+                        " — the building is older than the record, so the roll does not "
+                        "contradict the number; whether the number moved in 1909 is the "
+                        "open question (a placeholder 1900 says nothing either way)."
+                        if yb < int(m.group(1)) else
                         " — far enough apart that the number probably points at a later "
                         "building on the lot."))
     return {"status": "unresolved", "checked_on": res.get("checked_on"),
