@@ -1,0 +1,49 @@
+{
+  "source_id": "gazetteer-sf",
+  "batch": "backfill-2026-03-12",
+  "read_on": "2026-12-15",
+  "notes": "11 queued item(s) read; 1 finding(s) kept.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 11,
+    "mentions": 4,
+    "remaining": "Nothing outstanding on this batch.",
+    "note": "Extracted from news/queue/backfill-2026-03-01-to-2026-03-31.json. Declined: One reset after another: The article is a status update on the repeated delay of a sobering center's opening at 444 Sixth Street. The facility has not yet opened (target: early May 2026), so no definitive building event (opened, closed, sold, etc.) has occurred. The core fact—that the city designated 444 Sixth Street as a sobering center—was established in prior reporting (November 2025 onward); this piece adds only the next delay and an unfinished-interior photo, which are passing status updates rather than a new, durable building-level fact. In ten years, the relevant entry would be the actual opening (or failure to open), not the third postponement. | Downtown murals of Iryna Zarutska are right-wing dogwhistles: Headline names a private individual (Iryna Zarutska, a murder victim) who is not an architect, builder, developer, or firm — mandatory decline under Rule 2. Additionally, no specific building address is identified (only a cross-street reference), and the article is a political opinion/analysis piece rather than a report of a building-level event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). | Four SF restaurants added to Michelin Guide: Roundup of four restaurants with no specific street addresses detected; not focused on a single building. Additionally, the article names private individuals (spouses Anissa and George Dingle, Chef Joseph Magidow) as operators, which violates the privacy rule for output fields. No address-level fact can be established. | Nataki Garrett joins African-American Shakespeare Company as interim director: Headline names a private individual (Nataki Garrett, a theater director — not an architect, builder, developer, or firm), triggering the mandatory privacy decline. Additionally, no address-level building facts are present; the article reports a personnel appointment at a theater company, not a building-level event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). No addresses detected. | Overlooked no more: Florio's pappardelle with white Bolognese: Passing food-review mention. The article is a 'Order Up' recommendation column highlighting a dish at Florio Bar & Cafe (1915 Fillmore St.); it reports no dated, address-level building event (sale, opening, closing, landmarking, demolition, etc.) that would remain useful on the building's page in ten years. | Save the Mothers Building!: No address-level fact is reported. The article is a preservation-advocacy feature ('Save the Mothers Building!') that recites historical background (built 1925, welcome center/gift shop 1973–2002, later deemed seismically unsound and not ADA-accessible) to motivate an ongoing fundraising effort. No specific completed building event (sold, closed, landmarked, demolished, rebuilt, etc.) is reported, no date is attached to the seismic/ADA determination, and no street address is detected in the text. The piece reads as a call to action rather than a dated, sourced building-level fact suitable for a 10-year building page. | Jollibee Watch, March 12, 2026: Another step closer: No address-level fact. The article is a recurring 'watch' update (a teaser with a photo and a subscription pitch) about a Jollibee that has not yet opened on Market Street. No specific address is identified, no confirmed building event (opened, closed, sold, etc.) is stated, and the text is too thin to extract a durable fact. Fails the 10-year building test as a passing 'another step closer' update in a series. | Former Twitter CFO takes the stand in Federal Court: Headline names a private individual (Ned Segal, a city official and former CFO), not an architect, builder, developer, or firm. Additionally, the article contains no address-level building facts; it is a court-testimony story with no detected addresses and no standing-building event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) to extract. | Nazis in Your Neighborhood: Anti-fascist researchers out an extremist music label operating in the Tenderloin: No address-level building fact. The article is a profile of a private individual (Charles McLaughlin) and his music-label activities; the 'building' is merely the location of his apartment in an unnamed Tenderloin supportive housing building. No address is detected, no building-level event (sold, opened, closed, evicted, demolished, etc.) is reported, and the content is fundamentally about a resident's activities, which the privacy rule (buildings, not people) prohibits surfacing. | Highwire Coffee's Montclair location abruptly closes, lays off staff: The address 2059 Mountain Blvd. is in Oakland, not San Francisco. This is not a San Francisco building fact and falls outside the scope of know-this-place/news for SF addresses."
+  },
+  "findings": [
+    {
+      "id": "backfill-2026-03-12-0001",
+      "date": "2026-03-16",
+      "date_precision": "day",
+      "kind": "sold",
+      "address_as_written": "659 12th Avenue",
+      "description": "The four-bedroom house at 659 12th Avenue in the Inner Richmond sold for $4.95 million, roughly 70 percent above its $2.9 million asking price, in what the Gazetteer SF described as a record-breaking sale for the neighborhood.",
+      "citation": {
+        "label": "Gazetteer SF, “Blockbuster: A $4.95 million price sets the bar for home ownership that much higher,” 2026-03-16",
+        "url": "https://sf.gazetteer.co/blockbuster-a-4-95-million-price-sets-the-bar-for-home-ownership-that-much-higher",
+        "locator": "Inner Richmond"
+      },
+      "raw": {
+        "text": "Such was the case with 659 12th Ave. in the Inner Richmond, which sold on Monday at nearly 70 percent over asking price."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2026-03-01-to-2026-03-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "659",
+      "street_name": "12TH",
+      "street_type": "AVE",
+      "extra": {
+        "asking_price": "$2.9 million",
+        "sale_price": "$4.95 million",
+        "over_asking_pct": "~70%",
+        "property_type": "four-bedroom house with backyard and renovated interior",
+        "record_context": "described as a record-breaking sale for the Richmond neighborhood"
+      }
+    }
+  ]
+}
