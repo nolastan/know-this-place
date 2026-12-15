@@ -1,0 +1,50 @@
+{
+  "source_id": "mission-local",
+  "batch": "2026-12-15-5",
+  "read_on": "2026-12-15",
+  "notes": "5 queued item(s) read; 1 finding(s) kept.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 5,
+    "mentions": 10,
+    "remaining": "Nothing outstanding on this batch.",
+    "note": "Extracted from news/queue/backfill-2026-02-01-to-2026-02-28.json. Declined: People go to the Sunset for the food. Now, they come for the arts, too.: Roundup/feature not focused on a single building. The article is a general neighborhood trend piece about the rise of small art galleries across the Sunset District. The two detected addresses are passing references: 1890 Bryant St. is cited only as a size comparison ('tiny compared to… the three-story artist building at 1890 Bryant St.'), and 1288 15th Ave. (Problem Library) appears in a photo caption with no dated, sourced event (no opening, closing, sale, landmarking, etc.). No single building has a fact that would stand on its own page in 10 years. | S.F. teachers strike: Schools to close for 4th day, negotiations slow: The article is a labor-dispute roundup (SFUSD teachers' strike, day 3). The only address-level mention—555 Franklin St. as the district's  | People We Meet: His wife told him to get out of the house, and a crossing guard was born: The headline names a private individual (Leland Pon, a crossing guard) who is not an architect, builder, developer, or named firm, triggering the mandatory privacy decline. Additionally, this is a 'People We Meet' human-interest profile with no address-level building facts (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) that would survive the 10-year test. No addresses were detected in the article. | Excelsior Buzz: Get ready for the year of the fire horse!: Extraction error: timed out"
+  },
+  "findings": [
+    {
+      "id": "2026-12-15-5-0001",
+      "date": "2025-12-12",
+      "date_precision": "day",
+      "kind": "burned",
+      "address_as_written": "50 Golden Gate Ave.",
+      "description": "A fire on December 12, 2025, at 50 Golden Gate Ave. in the Tenderloin displaced more than 140 residents. The building's landlord, Mosser Companies—one of San Francisco's largest corporate landlords—had pledged under the city's \"Good Samaritan\" ordinance to rehouse displaced tenants in comparably priced units, but by early 2026 many residents remained without stable housing, relying on emergency hotel stays that expired after roughly five weeks. The city's fire-displacement rental-assistance program, which offers up to two years of aid for those evicted from rent-controlled homes, excluded some former residents because of a $30,000 personal-savings cap. A Board of Supervisors resolution to raise that cap to $130,000 and to increase funding for the Human Services Agency passed unanimously in February 2026 and was forwarded to the mayor's office for approval.",
+      "citation": {
+        "label": "Mission Local, “Tenderloin fire victims find themselves homeless, displaced from S.F., despite promises,” 2025-12-12",
+        "url": "https://missionlocal.org/2026/02/sf-tenderloin-fire-homeless-50-golden-gate-avenue/",
+        "locator": "Tenderloin"
+      },
+      "raw": {
+        "text": "After a fire at 50 Golden Gate Ave. in San Francisco's Tenderloin displaced more than 140 people on Dec. 12, landlord Mosser Companies promised to help rehouse residents, under the city's \"Good Samaritan\" ordinance."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2026-02-01-to-2026-02-28.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "50",
+      "street_name": "GOLDEN GATE",
+      "street_type": "AVE.",
+      "extra": {
+        "landlord_firm": "Mosser Companies",
+        "displaced_count": "more than 140",
+        "city_aid_program": "Rental assistance program for fire-displaced rent-controlled tenants; up to two years of aid; $30,000 savings disqualification threshold",
+        "resolution_status": "Board of Supervisors resolution (Feb 2026) to raise savings cap to $130,000 and increase HSA funding passed unanimously; pending mayor's approval",
+        "secondary_address_mention": "1499 California St. (Mosser-managed SRO building where a small number of displaced residents were briefly rehoused)",
+        "mosser_financial_context": "Mosser Companies had defaulted on millions in loans and was at risk of losing hundreds of units at the time of the fire"
+      }
+    }
+  ]
+}
