@@ -1003,6 +1003,7 @@ are listed so their size is visible before anyone opens one.
 | `news-2026-12-13-2.json` | 2 | 1 KB | `hayes-valley`, `mission` |
 | `news-2026-12-14-4.json` | 2 | 1 KB | `hayes-valley`, `mission` |
 | `news-backfill-2026-03-2.json` | 2 | 1 KB | `north-beach`, `south-of-market` |
+| `news-backfill-2026-03-3.json` | 2 | 1 KB | `mission` |
 | `news-backfill-2026-04-13.json` | 1 | 1 KB | `bayview-hunters-point` |
 | `news-backfill-2026-04-2.json` | 2 | 1 KB | `south-of-market`, `bayview-hunters-point` |
 | `news-backfill-2026-04-3.json` | 1 | 1 KB | `excelsior` |
