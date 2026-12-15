@@ -1,0 +1,88 @@
+{
+  "source_id": "new-fillmore",
+  "batch": "backfill-2026-04-8",
+  "read_on": "2026-12-14",
+  "notes": "3 queued item(s) read; 2 finding(s) kept.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 3,
+    "mentions": 9,
+    "remaining": "Nothing outstanding on this batch.",
+    "note": "Extracted from news/queue/backfill-2026-04-01-to-2026-04-30.json. Declined: Fillmore has 2 of the top 5 restaurants: Roundup of the Chronicle's Top 100 restaurant list highlighting multiple Fillmore-area addresses (1525, 1700, 1375, 1529, 237, 3127 Fillmore) in a ranking context. No single building is the focus; each address is a passing mention within a listicle. Fails the 10-year building test as a roundup not focused on one building/business."
+  },
+  "findings": [
+    {
+      "id": "backfill-2026-04-8-0001",
+      "date": "2026-04-24",
+      "date_precision": "day",
+      "kind": "evicted",
+      "address_as_written": "2001 Fillmore",
+      "description": "On April 24, 2026, JJD Property Management sent unsigned letters to every upstairs tenant at the corner building at 2001 Fillmore (Fillmore and Pine) ordering them to vacate by the end of May to make way for a full build-out of a new Korean barbecue restaurant called Monami on the ground floor, which had sat empty since Noosh closed after the building's 2024 purchase. The letters state that construction will affect the second floor and the roof (a complete roof replacement) and is expected to run through at least early November 2026 and possibly into 2027. The ground floor had cycled through Pacific Heights Bar & Grill, Thai Stick, and Noosh over the years, while the upstairs offices have housed small professional practices—salons, a healing clinic, a psychology office, a milliner, and others—some for more than two decades. Tenants, many of whom had survived previous ground-floor restaurant turnovers, described the notice as a sudden surprise and framed the move as a temporary construction relocation rather than a permanent eviction, with at least one tenant attempting to organize a collective meeting with the property manager.",
+      "citation": {
+        "label": "The New Fillmore, “Tenants ousted for build-out of new restaurant,” 2026-04-24",
+        "url": "https://newfillmore.com/2026/04/30/tenants-ousted-for-build-out-of-new-restaurant/",
+        "locator": "2001 Fillmore, corner of Fillmore and Pine, San Francisco"
+      },
+      "raw": {
+        "text": "All got letters on April 24 that they must move by the end of May to accommodate construction of Monami, a new Korean barbecue restaurant that will replace Noosh."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2026-04-01-to-2026-04-30.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "2001",
+      "street_name": "FILLMORE",
+      "extra": {
+        "planned_restaurant": "Monami, a Korean barbecue restaurant, is the proposed ground-floor tenant; a rendering shows a sleek dining room with the bar removed.",
+        "construction_scope": "Work on the second floor and a full roof replacement; major construction expected through at least early November 2026, possibly into 2027.",
+        "construction_start": "Ground-floor restaurant tenant scheduled to begin construction June 1, 2026.",
+        "building_history_ground_floor": "Pacific Heights Bar & Grill → Thai Stick → Noosh → vacant (post-2024 purchase) → Monami (planned).",
+        "upstairs_tenure_range": "Some upstairs businesses have occupied their offices for 12 to 20+ years.",
+        "tenant_framing": "At least one tenant publicly characterized the situation as a 'temporary construction relocation rather than a permanent eviction' and was seeking a collective meeting with JJD Property Management as of late April 2026."
+      }
+    },
+    {
+      "id": "backfill-2026-04-8-0002",
+      "date": "2026-04-28",
+      "date_precision": "day",
+      "kind": "sold",
+      "address_as_written": "2606 Jackson",
+      "description": "The Olle Lundberg–designed modern house at 2606 Jackson, completed in 2006 on the site of two former townhouses at the northern edge of Alta Plaza Park, sold for $24 million, setting a record for the most expensive transaction on the park. The 7,000-square-foot residence, which had been on the market for the first time since its construction, was in contract at a $22.5 million asking price before the final figure was updated to $24 million.",
+      "citation": {
+        "label": "The New Fillmore, “A record-setting sale on Alta Plaza,” 2026-04-28",
+        "url": "https://newfillmore.com/2026/04/28/record-setting-sale-on-alta-plaza/",
+        "locator": "Pacific Heights"
+      },
+      "raw": {
+        "text": "The home — offered for $22.5 million just days ago for the first time since it was built — is already in contract, according to listing agents Stacey Caen and Joseph Lucier. [UPDATE: Final sale price: $24 million.]"
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2026-04-01-to-2026-04-30.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "2606",
+      "street_name": "JACKSON",
+      "street_type": "ST",
+      "extra": {
+        "architect": "Olle Lundberg",
+        "year_built": 2006,
+        "square_feet": 7000,
+        "prior_structures": "two townhouses (demolished circa 1957 per SF Heritage archives)",
+        "record_scope": "most expensive sale on Alta Plaza Park",
+        "listing_agents": "Stacey Caen, Joseph Lucier",
+        "first_listed": "2026-04-19 (per San Francisco Standard entry already on page)",
+        "asking_price": "$22,500,000",
+        "final_sale_price": "$24,000,000",
+        "views": "Alta Plaza Park (south) to the bay (north)"
+      }
+    }
+  ]
+}
