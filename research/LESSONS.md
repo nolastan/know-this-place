@@ -3867,3 +3867,25 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   East Bay entries in the San Francisco list with the city after the street,
   which the parse did not screen. *Read the page before the image, and the
   image before the parse.* (2026-12-14)
+
+- **"Not on the Internet Archive" is a claim to re-check, not to inherit.**
+  The Supervisors' Journal dossier said for weeks that volumes 3–20
+  (1908–1925) were not scanned; an `advancedsearch` listing the collection
+  with `fl[]=volume,year` showed seventeen of the eighteen. A title search
+  misses items whose metadata puts the year in a field you did not ask for.
+  Before writing "not scanned", list the collection with every date-like
+  field. (2026-12-15, [sources/sf-supervisors-journal.md](sources/sf-supervisors-journal.md))
+- **A building sold "for removal" is not the building the roll dates.**
+  Hundreds of the city's auction resolutions sell houses off land bought for
+  a school or a street. Where EAS still holds the number and the roll dates
+  today's building *before* the sale, the record contradicts the parcel: the
+  lot was re-lotted, or the roll's year is a placeholder. Don't publish it as
+  the building's history, and don't frame it as site history either. Leave
+  it unplaced. Where the roll dates today's building after the sale, it is
+  honest site history. (2026-12-15)
+- **Split a corpus across readers, and the readers split on a judgement.**
+  Seven readers under one brief took named halls out of dance-permit lists
+  in four volumes and skipped them in three, because the brief excluded
+  dances and also took "a named building at a number". Where an exclusion
+  and an inclusion can both claim a row, say which one wins in the brief. (2026-12-15)
+

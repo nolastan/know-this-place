@@ -1,0 +1,136 @@
+{
+  "address": "2624–2630 Bush Street, San Francisco, CA 94115",
+  "path": "/san-francisco/pacific-heights/bush-street/2624/",
+  "apn": "1049008",
+  "block": "1049",
+  "lot": "008",
+  "eas_baseid": "293791",
+  "coordinates": {
+    "lat": 37.78639,
+    "lng": -122.440661
+  },
+  "address_range": "2624–2630",
+  "street_numbers_on_parcel": [
+    "2624",
+    "2626",
+    "2628",
+    "2630"
+  ],
+  "parcel": {
+    "year_built": 1900,
+    "units": 8,
+    "stories": 2,
+    "rooms": 27,
+    "bathrooms": 7,
+    "lot_area_sqft": 5156.25,
+    "building_area_sqft": 4440,
+    "lot_depth_ft": 37.5,
+    "use": "Multi-Family Residential",
+    "property_class": "Apartment 5 to 14 Units",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Lower Pacific Heights",
+    "analysis_neighborhood": "Pacific Heights",
+    "property_location_raw": "0000 2624 BUSH                ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1588650,
+    "assessed_improvement_value": 680850,
+    "last_sale_date": "2024-02-08"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1900",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202403208251",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2024-03-20",
+      "status_date": "2024-07-24",
+      "estimated_cost": 48000,
+      "revised_cost": 48000,
+      "description": "one unit: kitchen and bathroom remodel - new wiring and subpanel. no wall alteration",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9703238",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1997-02-24",
+      "status_date": "1998-03-23",
+      "estimated_cost": 14000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8510283",
+      "type": "additions alterations or repairs",
+      "status": "complete",
+      "filed": "1985-09-18",
+      "status_date": "1986-12-24",
+      "estimated_cost": 3500,
+      "description": "bring building into conformity with dahi report #t23336",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8500498",
+      "type": "additions alterations or repairs",
+      "status": "expired",
+      "filed": "1985-01-16",
+      "status_date": "1985-10-02",
+      "estimated_cost": 800,
+      "description": "bring bldg into conformity with dahi report",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=BUSH&street_type=ST&address_number=2624",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1049008&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1049&lot=008",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1049008",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-supervisors-journal-1919-12-15",
+      "name": "Journal of Proceedings, Board of Supervisors of the City and County of San Francisco, December 15, 1919",
+      "label": "Board of Supervisors Journal of Proceedings, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/journalofproceed1919sanfrich",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "1919-12-15",
+      "kind": "permit",
+      "description": "A revocable permit was granted to run a small sanitarium here for no more than five persons.",
+      "source": "sf-supervisors-journal-1919-12-15"
+    }
+  ]
+}
