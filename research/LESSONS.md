@@ -3781,6 +3781,26 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   other sources were repeats of entries already on the page (the trade paper
   had the same contract): read the page before publishing a held fact, not
   only the source. (2026-12-06)
+- **An Internet Archive item is named for its last issue — except when it
+  isn't.** In the Edwards Abstract collection the 1915 volume is
+  `…_1915-01-04_no-7427-no-7129`: named for its *first* issue, its numbers
+  printed high-to-low, and the scan bound backwards (31 December at image n5).
+  *Read the item's `year` field and two mastheads before planning batches;
+  never infer a volume's span or order from its identifier.* (2026-12-16,
+  [sources/edwards-abstract.md](sources/edwards-abstract.md))
+- **A run's tools outside the repository are gone next session.** The 1914
+  Edwards run kept its prep, publish and hand scripts and its readers' files
+  in `/mnt/project-files/`, which the next cloud session did not have; the
+  1915 run spent its first hour rebuilding them. *Commit the scripts a run
+  publishes with (not the corpus, not the readings) under `research/tools/`,
+  in the same PR, and name them in the dossier.*
+- **An APN-less condominium page hides from the placement tools.** `place.py`
+  and `corner.py` look a parcel's page up by `data.json`'s `apn`; a
+  condominium page (1001 California, 2550 Gough) has none, so a fact placed
+  on its lot was held "for a page" it already had, and `check.py --held
+  pages`, which also knows the page by its lot, listed it as overdue at once.
+  *Run `--held pages` before closing a batch; whatever it lists from your own
+  batch is a page the placer missed.*
 - **An Internet Archive item is named for its last issue, not its first.**
   The Edwards Abstract dossier said for months that no 1906 volume was
   scanned; the item `…_1907-12-30_no-4539-no-5015` begins on 5 June 1906, and

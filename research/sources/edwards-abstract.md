@@ -7,7 +7,7 @@
 >
 > - **Kind:** daily legal abstract (scanned volumes, read from page images) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one 800-leaf scan per year whose OCR is unusable; nothing indexes a building in it.
-> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) January to December 1900 (the whole 1900 volume), 1908 to 1914, 5 June 1906 to 30 December 1907 (the whole 1906–07 item). No 1901–1903 volume, nor any issue of January to 4 June 1906, is scanned.
+> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) January to December 1900 (the whole 1900 volume), 1908 to 1915, 5 June 1906 to 30 December 1907 (the whole 1906–07 item). No 1901–1903 volume, nor any issue of January to 4 June 1906, is scanned.
 > - **Local corpus:** none committed (page images are fetched on demand)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -58,7 +58,7 @@
   building on the lot), 70 held for parcels with no page, 135 set aside as
   burned, the rest unmeasurable (no offset printed, a re-cut block, an
   irregular lot) or in conflict with the roll.
-- **Open:** the Notices of Acceptance; the issues of 2 January to 1 May 1907 (leaves about 585–977, overlapping the *Daily Pacific Builder*'s 1907 reel) and the 1914–1930 volumes (they overlap the newspaper and trade-weekly runs); issues whose contract column the OCR
+- **Open:** the Notices of Acceptance; the 1916–1930 volumes (they overlap the newspaper and trade-weekly runs); issues whose contract column the OCR
   missed entirely. `crops2.py` also misses a column's first entry when its
   "contractor" and "architect" fall on different lines; check each tile's
   top against the heading and recut with `crop1.py`.
@@ -381,8 +381,54 @@
   at 1355 Franklin. One point placement on a parcel addressed on another
   street (Cortland for Santa Marina) was withheld. Tools: `prep-1914.py`,
   `publish-1914.py`, `hand-1914.py`, `force-num-1914.json`; readers' files in
-  `out-1914/`. The 1915 issues are
-  `mccords-edwards-abstract-from-records_1915-01-04_no-7427-no-7129`.
+  `out-1914/`. **Those tools were never committed and are gone**; the 1915
+  run rebuilt the pipeline in the repository (below).
+- **1915 volume (2026-12-16):** item
+  `mccords-edwards-abstract-from-records_1915-01-04_no-7427-no-7129` (1,146
+  images), batch `edwards-1915`, source ids `edwards-abstract-1915-n<page
+  image>`. **The item's name is its first issue, and the volume is bound
+  backwards:** image n5 is the issue of 31 December 1915 and n1139 that of
+  4 January; inside an issue the leaves run forwards. Image n = hOCR page
+  index (no offset). **The OCR of this scan is readable** (a recent camera
+  scan): `tools/edwards/leaves.py` finds the contract and permit headings on
+  330 leaves and writes them as hint files, and every leaf's running head
+  ("DOCUMENTS RECORDED <day>") dates it. The `_jp2.zip` (1.1 GB, ten minutes)
+  is converted per leaf on demand by `tools/edwards/img.sh`. Eighteen readers
+  on [`tools/edwards/BRIEF-1915.md`](../tools/edwards/BRIEF-1915.md), about 60
+  leaves each, read every one of 299 filing days in 17 minutes: 1,201
+  contracts and 2,174 permits (of $500 and over all year); the heading finder
+  had missed about one section in ten (singular "BUILDING CONTRACT" /
+  "BUILDING PERMIT", a section with no running head), which the readers found.
+  Some issues print the previous day's permits, or two days' under one
+  heading. Ten lines dropped by hand (`tools/edwards/fixes-1915.json`: three
+  contracts released on the same leaf, a permit replaced by a printed
+  correction, contracts printed twice), and five contractors and two
+  architects withheld because they are the private owner or carry the owner's
+  surname. **Owners:** readers wrote private for two-surname partnerships,
+  estates and trustees; `prep-1915.py` also writes private for any "Bros" or
+  "& Son" owner (a family can own a house), so Hale Bros. is not named either.
+  3,365 rows → 399 resolved; **243 published on 153 pages** (109 contract and
+  134 permit rows; nothing seeded), 156 declined as repeats of *Building and
+  Engineering News* 1915 entries already on the page (144 by cost or
+  contractor, 12 by `publish-1915.py near`: the weekly's copy of the same
+  whole-building contract or permit within 90 / 45 days, with another total),
+  5 kept only for an architect credit, 462 held for a page. Placed by name:
+  Rudgear-Merle Co's 1915 iron and bronze work in the Claus Spreckels
+  building, on 701 Market (the geometry put the lot 125 ft off;
+  `corner.py --retest` disagreed). Two condominium pages have no APN in their
+  `data.json` (1001 California, the Morsehead Apartments; 2550 Gough), so
+  `place.py` saw no page and held three rows that `check.py --held pages`
+  then listed as overdue: they are published by hand. Firsts: Lewis P.
+  Hobart's residence at 2970 Broadway (eight trade contracts, 1915–16), the
+  Lewis Packing Co plant at 990 Columbus (D. D. Kearns), Houghton Sawyer on
+  the Morsehead Apartments. Tools, all committed: `leaves.py`, `img.sh`,
+  `BRIEF-1915.md`, `prep-1915.py`, `run-1915.sh` (parse, `corner.py` in four
+  parallel chunks, numbers, `place.py`, shape), `publish-1915.py
+  hand|near|publish`, `fixes-1915.json`. The 1916 volume is
+  `mccords-edwards-abstract-from-records_1917-01-02_no-5625-no-7429-no-7728`
+  (its IA `year` is "1910-01-04; 1916-01-04 -- 1917-01-02": the 1916 issues,
+  with issue no. 5625 of January 1910 bound in somewhere — find it and skip it).
+- **Verified:** 2026-12-16 (1915 volume: read 1,201 contracts and 2,174 permits on 299 filing days; 243 published on 153 pages, 156 declined as repeats, 462 held; `corner.py --retest` 368 of 370 ok, one untested, the one that disagreed (S Market & 3d) kept by name as the Claus Spreckels building; every published row's printed street checked against its page's street, the one that differed (O'Farrell measured onto an Ada Court parcel) withheld).
 - **Verified:** 2026-12-16 (1914 volume: read 3,948 contracts and permits, 196 published on 196 pages, 214 held; every published row's street checked against its page's street, the five that differ being four site-history parcels and one withheld; two misprints the readers flagged checked against the image).
 - **Verified:** 2026-12-14 (held take-up: 25 overdue held facts on parcels that now have pages. 11 were trade contracts an earlier run had already folded into the main entry on the page: declined, not held. 14 published as 8 entries: the six 1904 contracts for William Mooser and Edward G. Bolles's brick residence at NE Scott and California (2698 California, written as an earlier building since the roll dates today's 1971) in one entry citing its four page images, and Sylvain Schnaittacher's 1912 addition to 394 Pacific.)
 - **Verified:** 2026-12-13 (2 January – 1 May 1907: read 1,247 contracts, resolved 311, published 70 on 55 pages, 241 declined as repeats; `corner.py --retest` 306 of 314 ok, one untested, the four published disagreements retracted before merge; eight readers checked mastheads and gaps across images 583–977).

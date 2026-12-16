@@ -20,3 +20,31 @@ The steps of the 1906 and 1907 runs (batches `edwards-1906`, `edwards-1907`), on
    (the collection label is the one the pages already carry; a different one splits the source list).
 8. Named buildings that stood through the fire are placed by hand, by name,
    on the page that documents them.
+
+## The 1915 volume (and the volumes after it)
+
+Batch `edwards-1915`. The scan's OCR is readable, the item is bound in reverse
+date order, and each issue prints both the Recorder's building contracts and
+the Board of Public Works' permits. RUN is a scratch directory.
+
+1. Download the item's `hocr_pageindex.json.gz`, `hocr_searchtext.txt.gz` and
+   `_jp2.zip` into `research/corpora/edwards-abstract/1915/` (gitignored);
+   unzip the zip to `jp2/`. `img.sh N` converts leaf N to a JPEG on demand.
+2. `leaves.py CORPUS RUN`: each leaf's running-head date, mastheads, and the
+   leaves with a contract or permit heading, as OCR hint files.
+3. Read with [BRIEF-1915.md](BRIEF-1915.md): split the volume at mastheads
+   into ranges of ~18 hint leaves, one reader each, every reader's directory
+   made first.
+4. Put this run's hand decisions on readers' lines in `fixes-1915.json`
+   (drop / no_contractor / no_names, keyed leaf:item; `_withhold`, `_by_name`,
+   `_condo_pages` keyed by finding id or APN), then
+   `run-1915.sh RUN OUT.json out/r*.jsonl` (prep, parse, `corner.py` in four
+   parallel chunks, numbers, `place.py`, `publish-1915.py shape`).
+5. `publish-1915.py hand OUT.json`, `repeats.py OUT.json`,
+   `publish-1915.py near OUT.json`, then `publish-1915.py publish RUN OUT.json PR`.
+6. `check.py --landed`, `--held pages` (anything of this batch it lists is a
+   condominium page the placer missed: add it to `_condo_pages`),
+   `corner.py --retest`, `build_site.py`, `validate.py`.
+
+For another year: copy `prep-1915.py`, `publish-1915.py` (its `ITEM` and
+`VOL`), `run-1915.sh` (`DPB_YEAR`, the item id) and `fixes-1915.json`.
