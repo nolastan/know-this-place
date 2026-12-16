@@ -28,11 +28,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-16",
+        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
+        "note": "The record locates it only as \"Castro-Mission Health Center (Castro / Mission, San Francisco)\". Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The record locates it only as \"Castro-Mission Health Center (Castro / Mission, San Francisco)\". Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "extra": {
         "anniversary_year": 2025,
@@ -60,11 +63,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0446002",
+        "path": "/san-francisco/marina/marina-boulevard/15/",
+        "eas_address": "15 MARINA BLVD",
+        "method": "EAS exact match on 15 MARINA BLVD → parcel 0446002; sf-parcels has blklot 0446002 active, 15–15 MARINA; the 2025 roll records it as commercial retail, built 1959.",
+        "checked_on": "2026-12-16"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/marina/marina-boulevard/15/ as sf-chronicle-2025-12-23."
       },
       "street_number": "15",
       "street_name": "MARINA",
@@ -109,11 +117,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-16",
+        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
+        "note": "The record locates it only as \"Mission and 8th streets (south of Market), San Francisco\" — the street (MISSION ). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The record locates it only as \"Mission and 8th streets (south of Market), San Francisco\" — the street (MISSION ). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "street_name": "MISSION",
       "extra": {
@@ -156,11 +167,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0292002",
+        "path": "/san-francisco/financial-district/montgomery-street/1/",
+        "eas_address": "1 MONTGOMERY ST",
+        "method": "EAS exact match on 1 MONTGOMERY ST → parcel 0292002; sf-parcels has blklot 0292002 active, 1–1 MONTGOMERY; the 2025 roll records it as commercial retail, built 1908.",
+        "checked_on": "2026-12-16"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/financial-district/montgomery-street/1/ as sf-chronicle-2025-12-18."
       },
       "street_number": "1",
       "street_name": "MONTGOMERY",
@@ -196,11 +212,21 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3940003",
+        "path": "/san-francisco/dogpatch/illinois-street/409/",
+        "eas_address": "409 ILLINOIS ST",
+        "method": "EAS exact match on 409 ILLINOIS ST → parcel 3940003; sf-parcels has blklot 3940003 active, 409–409 ILLINOIS; the 2025 roll records it as commercial office, built 2008. Parcel 3940003 is one of 3 airspace parcels of one building (3940003, 3940004, 3940005); the fact is the building's, and goes on the building's page at this path, which lists its parcels. 409 ILLINOIS ST's coordinates fall in 3 active parcels that sf-parcels files under one map lot, 3940003: one building divided into airspace parcels; 3940003 stands for the building.",
+        "checked_on": "2026-12-16",
+        "building_lots": [
+          "003",
+          "004",
+          "005"
+        ]
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "status": "declined",
+        "note": "One event, one entry: /san-francisco/dogpatch/illinois-street/409/ already carries it as 2025-12-17 The Registry — “UCSF Spends $767MM on 525,000 SQFT Mission Bay Properties Owned by Alexandria”."
       },
       "street_number": "409",
       "street_name": "ILLINOIS",
@@ -230,11 +256,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0312009",
+        "path": "/san-francisco/union-square/market-street/722/",
+        "eas_address": "722 MARKET ST",
+        "method": "EAS exact match on 722 MARKET ST → parcel 0312009; sf-parcels has blklot 0312009 active, 49–67 GEARY; the 2025 roll records it as commercial office, built 1912. EAS puts 722, 724, 726, 730, 732, 734, 736, 738, 740, 742 MARKET ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 722.",
+        "checked_on": "2026-12-16"
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "The headline “GNC is closing at San Francisco Centre on Dec. 29, joining almost every other tenant in leaving the beleaguered mall.” matches neither the article's own <h1> (Another retailer calls it quits at S.F.’s biggest mall) nor its feed title; it is published verbatim or not at all."
       },
       "street_number": "722",
       "street_name": "MARKET",
@@ -277,11 +308,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0312009",
+        "path": "/san-francisco/union-square/market-street/722/",
+        "eas_address": "722 MARKET ST",
+        "method": "EAS exact match on 722 MARKET ST → parcel 0312009; sf-parcels has blklot 0312009 active, 49–67 GEARY; the 2025 roll records it as commercial office, built 1912. EAS puts 722, 724, 726, 730, 732, 734, 736, 738, 740, 742 MARKET ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 722.",
+        "checked_on": "2026-12-16"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/union-square/market-street/722/ as sf-chronicle-2025-12-29. Building fields from the article: name."
       },
       "street_number": "722",
       "street_name": "MARKET",
@@ -313,11 +349,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-16",
+        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
+        "note": "The record locates it only as \"Divisadero Street, San Francisco\" — the street (DIVISADERO ST). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The record locates it only as \"Divisadero Street, San Francisco\" — the street (DIVISADERO ST). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "street_name": "DIVISADERO",
       "street_type": "ST",
@@ -349,11 +388,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-16",
+        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
+        "note": "The record locates it only as \"Divisadero Street, San Francisco\" — the street (DIVISADERO ST). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The record locates it only as \"Divisadero Street, San Francisco\" — the street (DIVISADERO ST). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "street_name": "DIVISADERO",
       "street_type": "ST",
@@ -383,11 +425,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0343008",
+        "path": "/san-francisco/tenderloin/golden-gate-avenue/48/",
+        "eas_address": "48 GOLDEN GATE AVE",
+        "method": "EAS exact match on 50 GOLDEN GATE AVE → parcel 0343008; sf-parcels has blklot 0343008 active, 48–50 GOLDEN GATE; the 2025 roll records it as multi-family residential, built 1911. EAS puts 48, 50 GOLDEN GATE AVE on that parcel, so per the directory contract the fact belongs on one page at the lowest, 48. EAS files this street as GOLDEN GATE AVE, not AVE..",
+        "checked_on": "2026-12-16"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/tenderloin/golden-gate-avenue/48/ as sf-chronicle-2025-12-12."
       },
       "street_number": "50",
       "street_name": "GOLDEN GATE",
@@ -425,11 +472,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0343008",
+        "path": "/san-francisco/tenderloin/golden-gate-avenue/48/",
+        "eas_address": "48 GOLDEN GATE AVE",
+        "method": "EAS exact match on 50 GOLDEN GATE AVE → parcel 0343008; sf-parcels has blklot 0343008 active, 48–50 GOLDEN GATE; the 2025 roll records it as multi-family residential, built 1911. EAS puts 48, 50 GOLDEN GATE AVE on that parcel, so per the directory contract the fact belongs on one page at the lowest, 48. EAS files this street as GOLDEN GATE AVE, not AVE..",
+        "checked_on": "2026-12-16"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "status": "declined",
+        "note": "Duplicate: /san-francisco/tenderloin/golden-gate-avenue/48/ already carries this article (2025-12-12 San Francisco Chronicle — Fire rips through top floors of S.F. apartment building, displacing 45 people)."
       },
       "street_number": "50",
       "street_name": "GOLDEN GATE",
@@ -462,11 +514,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3708055",
+        "path": "/san-francisco/east-cut/1st-street/42/",
+        "eas_address": "42 01ST ST",
+        "method": "EAS exact match on 50 01ST ST → parcel 3708055; sf-parcels has blklot 3708055 active, 42–50 01ST; the 2025 roll records it as miscellaneous/mixed-use, built 1917. EAS puts 42, 50 01ST ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 42. The record spells the street out as FIRST; EAS holds the numbered streets as zero-padded ordinals, so this is 01ST.",
+        "checked_on": "2026-12-16"
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "The headline “The bid to reboot downtown San Francisco's largest and longest stalled development site is gaining steam, and could end with a steep 92% discount.” matches neither the article's own <h1> (Exclusive: Downtown S.F.’s most troubled development to sell for a massive discount) nor its feed title; it is published verbatim or not at all."
       },
       "street_number": "50",
       "street_name": "FIRST",
@@ -498,11 +555,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0271005",
+        "path": "/san-francisco/financial-district/bush-street/500/",
+        "eas_address": "500 BUSH ST",
+        "method": "EAS exact match on 500 BUSH ST → parcel 0271005; sf-parcels has blklot 0271005 active, 500–510 BUSH; the 2025 roll records it as commercial hotel, built 1912. EAS puts 500, 502, 510 BUSH ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 500.",
+        "checked_on": "2026-12-16"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/financial-district/bush-street/500/ as sf-chronicle-2026-01-04. Building fields from the article: name."
       },
       "street_number": "500",
       "street_name": "BUSH",
@@ -537,11 +599,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-16",
+        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
+        "note": "The record locates it only as \"Embarcadero Plaza\" — the street (EMBARCADERO ). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The record locates it only as \"Embarcadero Plaza\" — the street (EMBARCADERO ). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "street_name": "EMBARCADERO",
       "extra": {
@@ -584,11 +649,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0446002",
+        "path": "/san-francisco/marina/marina-boulevard/15/",
+        "eas_address": "15 MARINA BLVD",
+        "method": "EAS exact match on 15 MARINA BLVD → parcel 0446002; sf-parcels has blklot 0446002 active, 15–15 MARINA; the 2025 roll records it as commercial retail, built 1959.",
+        "checked_on": "2026-12-16"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "status": "declined",
+        "note": "One event, one entry: /san-francisco/marina/marina-boulevard/15/ already carries it as 2025-12-09 San Francisco YIMBY — “Preliminary Permits Filed For Fourth Safeway Redevelopment in the Marina, San Francisco”."
       },
       "street_number": "15",
       "street_name": "MARINA",
@@ -637,11 +707,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-16",
+        "method": "No record in sf-eas-addresses for 525 CALIFORNIA ST.",
+        "note": "The address does not exist today, so there is no page it can go on. The nearest surviving numbers on the street are 530, 540. Per \"The evidence bar\" in research/AGENTS.md this is a street-hub fact: a dated record of a building at a number the city no longer has."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The address does not exist today, so there is no page it can go on. The nearest surviving numbers on the street are 530, 540. Per \"The evidence bar\" in research/AGENTS.md this is a street-hub fact: a dated record of a building at a number the city no longer has."
       },
       "street_number": "525",
       "street_name": "CALIFORNIA",
@@ -681,11 +754,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-16",
+        "method": "No record in sf-eas-addresses for 525 CALIFORNIA ST.",
+        "note": "The address does not exist today, so there is no page it can go on. The nearest surviving numbers on the street are 530, 540. Per \"The evidence bar\" in research/AGENTS.md this is a street-hub fact: a dated record of a building at a number the city no longer has."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The address does not exist today, so there is no page it can go on. The nearest surviving numbers on the street are 530, 540. Per \"The evidence bar\" in research/AGENTS.md this is a street-hub fact: a dated record of a building at a number the city no longer has."
       },
       "street_number": "525",
       "street_name": "CALIFORNIA",
@@ -726,11 +802,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3705050",
+        "path": "/san-francisco/south-of-market/market-street/845/",
+        "eas_address": "845 MARKET ST",
+        "method": "EAS exact match on 845 MARKET ST → parcel 3705050; sf-parcels has blklot 3705050 active, 845–845 MARKET; the 2025 roll records it as commercial retail, built 2006. 845 MARKET ST's coordinates fall in 5 active parcels; 3705050 is the one with a page.",
+        "checked_on": "2026-12-16"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/south-of-market/market-street/845/ as sf-chronicle-2025-12-18."
       },
       "street_number": "845",
       "street_name": "MARKET",
@@ -773,11 +854,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3706270",
+        "path": "/san-francisco/south-of-market/market-street/757/",
+        "eas_address": "757 MARKET ST",
+        "method": "EAS exact match on 757 MARKET ST → parcel 3706270; sf-parcels has blklot 3706270 active, 757–757 MARKET; the 2025 roll records it as commercial hotel.",
+        "checked_on": "2026-12-16"
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "San Francisco Chronicle is relaying San Francisco Business Times, Wall Street Journal's report. Cite the reporting, not the relay: the entry should be the original's headline, outlet and date, which needs the original article."
       },
       "street_number": "757",
       "street_name": "MARKET",
@@ -814,11 +900,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-16",
+        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
+        "note": "The record locates it only as \"intersection of Castro and 14th streets, Castro\" — the street (CASTRO ). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The record locates it only as \"intersection of Castro and 14th streets, Castro\" — the street (CASTRO ). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "street_name": "CASTRO",
       "extra": {
@@ -851,11 +940,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3706270",
+        "path": "/san-francisco/south-of-market/market-street/757/",
+        "eas_address": "757 MARKET ST",
+        "method": "EAS exact match on 757 MARKET ST → parcel 3706270; sf-parcels has blklot 3706270 active, 757–757 MARKET; the 2025 roll records it as commercial hotel.",
+        "checked_on": "2026-12-16"
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "San Francisco Chronicle is relaying San Francisco Business Times; Wall Street Journal's report. Cite the reporting, not the relay: the entry should be the original's headline, outlet and date, which needs the original article."
       },
       "street_number": "757",
       "street_name": "MARKET",
