@@ -1,0 +1,878 @@
+{
+  "source_id": "sf-chronicle",
+  "batch": "backfill-2025-12-7",
+  "read_on": "2026-12-16",
+  "notes": "173 queued item(s) read; 21 finding(s) kept.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 173,
+    "mentions": 268,
+    "remaining": "Nothing outstanding on this batch.",
+    "note": "Extracted from news/queue/backfill-2025-12-01-to-2025-12-31.json. Declined: Power restored to 3,600 PG&E customers in Richmond District after latest outage: Passing mention of a utility outage and a substation fire, not an address-level building fact. The article is a neighborhood-level outage report (Richmond District, 3,600 customers) with no specific building address. The Mission Street substation fire is referenced in one background sentence without a street address, and the temporary generators at 24th Ave/Balboa St were removed the next day. No standing-building event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is established at a specific address. The '3 Bay' address hit is a false positive from the 'Most Popular' sidebar. | Their American dream was almost dashed by his back injury. Season of Sharing Fund kept them housed: Headline names private individuals (Elba Castro and Saul Arriaga) who are not architects, builders, developers, or firms. Additionally, the article is a human-interest charity feature about a family in Pacifica receiving rent assistance from the Season of Sharing Fund; it contains no address-level building fact (no sale, opening, closing, burning, landmarking, eviction, demolition, or rebuilding) and is not focused on a specific building. | This Bay Area-made 'hangover cure' has sold 10 million bottles. But does it work?: No address-level building fact. The article is a product explainer/review of ZBiotics' Pre-Alcohol drink (a genetically engineered probiotic marketed as a hangover mitigation product). No specific building address is identified; '3 Bay' in the address scan is a navigation element, not a location. The piece is a consumer-product feature, not a record of a building being sold, opened, closed, burned, landmarked, evicted, demolished, or rebuilt. Fails the 10-year building test. | A long-stalled 67-story tower project has received city approval to rise to 820 feet, potentially making it San Francisco's third-tallest building.: Fetch failed (timeout) and no article text was retrieved. No address was detected in the available data, so an address-level fact cannot be constructed. Additionally, the headline describes a proposal/permit approval (a 67-story tower project receiving city approval to rise to 820 feet), not a fact about a standing building. Without the article body, the specific project name, location, and any address-level detail are unavailable. | Allegations that Beya Alcaraz had mismanaged the Sunset District pet shop precipitated her resignation from the Board of Supervisors after one week in office.: Headline names a private individual (Beya Alcaraz, a political figure — not an architect, builder, developer, or firm), which triggers a mandatory decline. Additionally, the story is about a political resignation from the Board of Supervisors, not an address-level building event (no sold, opened, closed, burned, landmarked, evicted, demolished, or rebuilt fact). No addresses were detected, no article text was retrieved, and the 'Sunset District pet shop' is a passing reference in a political story rather than the subject of a building-level fact. | Where to eat right now? Get personalized answers from our critics' 1,300 restaurant recommendations: Not an address-level building fact. The article is a product/feature announcement for Chowbot, an AI-powered restaurant search tool built by the SF Chronicle. No specific building, address, or physical structure is discussed. No sales, openings, closings, landmarkings, or other building events are reported. This is a digital tool description with no standing-building fact that would be worth reading on a building's page in 10 years. | PG&E transformer fire triggers another unplanned power outage in S.F.: Not an address-level building fact. The article reports a PG&E transformer fire and resulting power outage in the general 'area of 12th Avenue and Balboa Street' in the Richmond District. No specific building or address is identified; the event is a transient utility outage (11,000+ customers, resolved by ~11 p.m.), not a dated, sourced fact about a standing structure (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). The '3 Bay' string in the address scan is a sidebar/navigation artifact, not an in-article address. Fails the 10-year building test. | Ex-Sunset supervisor sued over alleged unpaid pet shop rent: No address-level fact: the article never states the street address of the Animal Connection pet shop (the '3 Bay' token is a sidebar link, not article content). Additionally, the headline and story center on a private individual (a former Supervisor sued as a defendant in a civil rent dispute), which triggers the privacy rule. The underlying facts—a $9,500 unpaid-rent lawsuit and an eviction notice—do not constitute a durable, address-anchored building event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) that would warrant a line on a building's page in ten years. | From AIDS to COVID to addiction care, the Castro-Mission Health Center has quietly shaped San Francisco's public health for six decades.: Fetch failed (timeout); no article text retrieved and no addresses detected. Additionally, the headline describes a 60-year retrospective profile of the Castro-Mission Health Center rather than a specific address-level event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) that would pass the 10-year building test. | PG&E transformer fire triggers another unplanned power outage in S.F.: Utility event (transformer fire / power outage) in a general area ('the area of 12th Avenue and Balboa Street'), not an address-level building fact. No specific building is identified, and a transient power outage does not meet the 10-year building-page test (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). The '3 Bay' address in the extraction is from an unrelated sidebar link, not the article body. | Driver detained after S.F. sideshow sets U-Haul truck ablaze: Crime/incident report about a sideshow and vehicle fire in the Outer Sunset; no address-level building fact is established. The headline names a private individual (a detained driver/suspect), which triggers the mandatory privacy decline. The event is a passing news item with no lasting building-level significance (no structure sold, opened, closed, burned, landmarked, evicted, demolished, or rebuilt). The 'addresses found' are sidebar links unrelated to the article body. | There's a new trend in San Francisco's Italian restaurant boom: fusion: Trend roundup, not a building-level fact. The article surveys a dining trend (Italian fusion) across multiple SF restaurants (Modi, Ciaorigato, Ama by Brad Kilgore, Morella, On the Bridge, Mission Chinese, Jilli, La Mar, Roosters) without focusing on any single building or address. No street addresses are provided for any of the venues; only vague locators like 'foot of the Salesforce Tower' or 'Union Square' appear. Per Rule 1, roundups not focused on a specific building/business are declined. | She wants S.F. to legalize her in-law rental units. City rules could trigger $1 million in costs: No specific street address is provided for the Cole Valley Edwardian home at the center of the article (the 730 Stanyan St. hit is a different Haight-Ashbury property mentioned in passing). The piece is a personal-finance narrative about a named homeowner's two-decade bureaucratic struggle, not a discrete building-level event (sold, opened, closed, landmarked, etc.). The output would require naming the owner, violating the privacy rule against including owners in output fields. | Tucked inside the surge of new Italian restaurants in San Francisco is another mini-trend: Italian fusion.: Trend roundup not focused on a single building. The article surveys multiple Italian-fusion restaurants (Modi, Ciaorigato, Ama, Morella, On the Bridge, Mission Chinese, Jilli, La Mar, Roosters) as part of a broader dining-trend piece. No specific street address is provided for any of the venues; the only 'address' detected ('3 Bay') is a sidebar/navigation element, not a building reference. The opening dates and locations ('foot of Salesforce Tower,' 'Union Square,' 'foot of the TransAmerica Pyramid') are passing mentions within a multi-restaurant feature, not address-level facts anchored to a single building page. | Snow in San Francisco? City fire stations transform into winter wonderlands for holiday contest: Passing mention: the article is a seasonal culture piece about the SF Fire Department's annual holiday decoration contest. The only address-level detail (Station 39 at 1091 Portola Drive, 'still in its original 1936 building') is incidental context, not a building event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). No fact here would be worth reading on a building's page in 10 years. The '3 Bay' address is a false positive from the sidebar. | Christmas Day 2025: What's open and closed in San Francisco and the Bay Area: Roundup/listicle of Bay Area store, mall, and museum hours for Christmas Day 2025. Not focused on any single building or business; the addresses that appear (Church & Market Safeway, Fourth & Market Trader Joe's) are only in photo captions, not as address-level facts. Ephemeral seasonal hours information that would not survive the 10-year building test. | Christmas Day 2025: What's open and closed in San Francisco and the Bay Area: Seasonal roundup of Christmas Day 2025 store/mall/museum hours across the Bay Area. No address-level, permanent building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is established. Holiday closures are annual, temporary events that would not be worth reading on a building's page in 10 years. The article is a multi-tenant listicle, not focused on any single building or business. The '3 Bay' address hit is a parsing artifact from the 'Most Popular' sidebar, not a real address in the article. | Snow in San Francisco? City fire stations transform into winter wonderlands for holiday contest: Passing seasonal culture piece about an annual fire-station holiday decoration contest. No address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is the focus. The mention of Station 39 at 1091 Portola Drive as a '1936 building' is incidental context, not a standalone building event. The '3 Bay' address is a false positive from the sidebar. Fails the 10-year building test. | California flood risk map: See which neighborhoods near you are danger zones: No address-level building facts. The article is a California-wide interactive flood-risk map (First Street / FEMA data) with no specific San Francisco building, address, or business mentioned. The only SF reference is a county-level statistic (4% of properties at high risk), which is not a dated, sourced fact about a standing building worth reading in 10 years. | At least three fires have broken out in the last three decades at a critical PG&E substation in San Francisco.: Fetch failed (timeout) and no article text was retrieved. No specific address for the PG&E substation is identified in the headline or any extracted text, so an address-level building fact cannot be established. Without a confirmed address and source text, the entry cannot meet the 10-year building test at a specific location. | Buyouts and NDAs: How the AI boom is feeding into S.F. restaurants: General industry-trend feature about the AI boom's effect on San Francisco restaurants broadly; no single building-level event (sale, opening, closing, landmarking, etc.) is the focus. Mentions of Happy Crane, Nisei, Via Aurelia, Che Fico, George's Donuts & Merriment, Spruce, and Village Pub are passing examples within a roundup, not address-level facts worth reading on a building's page in 10 years. The '3 Bay' address is a sidebar link, not article content. | Older, richer, more likely to live alone: Here's how S.F. life has changed since 2019: Citywide demographic analysis with no address-level facts. The article is a statistical roundup of San Francisco population trends (age, race, income, transit, household size) since 2019, sourced from Census ACS and BLS data. No specific building, address, or business is discussed. No facts here would appear on a building's page in 10 years. | Businesses opened their doors Sunday morning in San Francisco despite an ongoing power outage that left thousands of residents without electricity.: No article text was retrieved (fetch failed), no addresses were detected, and the headline describes a city-wide power outage event rather than a specific building-level fact. This is a transient, passing mention of a utility disruption that would not survive the 10-year building test for any individual property page. | Buyouts and NDAs: How the AI boom is feeding into S.F. restaurants: General industry-trend feature about the AI boom's effect on San Francisco restaurants as a sector. No single building or business is the focus; multiple venues (Happy Crane, Nisei, Via Aurelia, Che Fico, George's Donuts & Merriment, Spruce, Village Pub) are mentioned only as illustrative examples of a broader economic pattern. No address-level event (sale, opening, closing, landmarking, demolition, etc.) is reported. Fails the 10-year building test as a passing mention / roundup not focused on a specific building. | Older, richer, more likely to live alone: Here's how S.F. life has changed since 2019: Citywide demographic data-visualization piece (population by race, age, income, transit mode, household size, private-school share) with no address-level building or business fact. No addresses detected; no specific structure, sale, opening, closing, landmarking, or demolition is reported. Fails the 10-year building test as a general citywide roundup rather than a fact tied to a particular place. | S.F. power outage: restaurants and cafes open without electricity: Passing event / roundup: The article reports a temporary PG&E power outage (Dec 21, 2025) affecting ~17,000 customers across the Presidio, Richmond, Golden Gate Park, and downtown. It is a multi-business roundup (Royal Grounds Cafe, Ilana Cafe, Wood Goods and Hot Sauce, Uncommon SF, Beanery, Java Beach, Balboa Theater, de Young, Cal Academy of Sciences, etc.) with no single building as its focus. No permanent, address-level fact is established—no sale, permanent opening/closure, demolition, landmarking, or structural change. A one-time cancelled holiday party at the Balboa Theater and businesses operating without power for a day or two do not survive the 10-year building test. The only building-level event (a fire at the PG&E substation at Eighth and Mission) is mentioned in passing within a general outage story, not as the article's subject. Additionally, the 'addresses found' entry ('3 Bay') is a navigation-element parsing artifact, not a real address. | She wants S.F. to legalize her in-law rental units. City rules could trigger $1 million in costs: Extraction error: timed out | San Francisco Chronicle (@sfchronicle.com): Multiple grounds: (1) The queued title names a private individual (Jesse Ahluwalia, the owner of the Laundry Corner), which triggers the mandatory privacy decline. (2) The detected headline is merely the Bluesky profile name 'San Francisco Chronicle (@sfchronicle.com)', not a usable article headline. (3) A transient power outage at a laundromat is a passing utility disruption, not a 10-year-worthy building fact (no sale, opening, closing, burning, landmarking, eviction, demolition, or rebuilding). (4) No address is detected in the article. | S.F. police detain man who barricaded himself in Palace Hotel after hourslong standoff: Transient police standoff/barricade incident at the Palace Hotel (Dec 20, 2025). The hotel remained open for business, no injuries were reported, and no structural, ownership, or status change to the building occurred. This is a one-time emergency event, not a dated, sourced fact that would be worth reading on the Palace Hotel's page in 10 years (no sale, opening, closing, burning, landmarking, eviction, demolition, or rebuilding). The story is fundamentally about a private individual's actions (a barricaded suspect), which also triggers the privacy rule against including accused individuals. Fails the 10-year building test. | S.F. police detain man who barricaded himself in Palace Hotel after hourslong standoff: Transient police-standoff incident at the Palace Hotel; the building is merely the location of a one-time event (a man barricading himself in a room). This is not a sale, opening, closing, landmarking, fire, demolition, or other permanent change to the building that would be worth reading on its page in 10 years. The core subject is a private individual's actions (an accused person), which also triggers the privacy rule against including accused individuals in output fields. | Massive San Francisco power outage darkened entire neighborhoods for hours: City-wide power outage report (≈130,000 customers) not focused on any single building. The detected 'addresses' (2017 California, 3 Bay) are false positives from a byline and a navigation menu. The PG&E substation fire at Eighth and Mission is mentioned only as the cause of the outage, not as the subject; no specific building address is established, and the article is a roundup of a city-wide event rather than a building-level story. | S.F. police detain man who barricaded himself in Palace Hotel after hourslong standoff: Transient police-standoff incident, not a building-level fact (no sale, opening, closing, landmarking, demolition, or structural change). The story centers on a private individual's actions (a man barricading himself), which triggers the privacy rule: the headline names a private individual (a suspect), not an architect, builder, developer, or firm. No address-level building fact worth reading in 10 years is established. | S.F. paramedics are an 'easy target' for assault. The city is trying to change that: No address-level building fact. The article is a general workforce-safety story about violence against SFFD EMS workers citywide; it names no specific building, and the only address token ('3 Bay') is a sidebar/navigation artifact (page=NONE) unrelated to the article body. No sale, opening, closing, burning, landmarking, eviction, demolition, or rebuilding event is reported for any structure. | Massive San Francisco power outage darkened entire neighborhoods for hours: City-wide utility outage report, not an address-level building fact. The article covers a ~130,000-customer PG&E outage across San Francisco on Dec 20, 2025. While a fire at the PG&E substation at Eighth and Mission is mentioned as a trigger, the story is not focused on that substation or any single building; it is a city-wide event roundup. Individual businesses (Industry of All Nations, Foghorn Taproom, Bill's Place, The Grove, Ben & Jerry's) are passing mentions of affected tenants, not the subject of the piece. No lasting, address-level fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is established for any specific building that would warrant a line on a building's page in 10 years. | Massive San Francisco power outage darkened entire neighborhoods for hours: City-wide event report (PG&E outage affecting ~130,000 customers across San Francisco). No address-level building fact is the focus; the substation fire at Eighth and Mission is mentioned only as a cause, not as a building-level story. The 'addresses found' (2017 California, 3 Bay) are false positives from navigation/byline text. This is a general outage roundup, not a fact worth reading on a specific building's page in 10 years. | How S.F.’s only tipless coffee shop pays baristas $30 an hour: No specific street address is provided for Hedge Coffee (only 'Mission District' and 'former Shotwell Street warehouse' are mentioned, which is not a precise address). The article is a feature/profile of a tipless business model rather than a hard building event (sale, closure, landmarking, demolition, etc.). The story is centrally built around the owners' (Olga and Alex Sobal) philosophy and quotes, which the privacy rule prohibits in output fields. Additionally, the queued title ('Can a gratuity-free coffee shop — even one of San Francisco's most popular — survive in the city?') does not match the detected <h1> ('How S.F.'s only tipless coffee shop pays baristas $30 an hour'), making the headline unusable as a verbatim anchor. | S.F. police detain man who barricaded himself in Palace Hotel after hourslong standoff: Transient police standoff/barricade incident at the Palace Hotel (Dec 20, 2025). This is a one-time emergency response, not a dated, address-level building fact (sale, opening, closing, burning, landmarking, eviction, demolition, rebuilding) that would be worth reading on the Palace Hotel's page in 10 years. The article is centered on a person's actions and a police response, not on a structural, ownership, or permanent change to the building. It also quotes a guest and hotel staff, pulling the piece toward a people-centered narrative rather than a building fact. | San Francisco Chronicle (@sfchronicle.com): City-wide PG&E blackout affecting ~125,000 households and businesses; no address-level building fact. No specific building, business, or address is identified. The source is a Bluesky social post (not a proper article), the detected headline is merely the profile name, and the content is a general city-wide event roundup with no standing-building fact that would be worth reading on a building's page in 10 years. | S.F. police detain man who barricaded himself in Palace Hotel after hourslong standoff: Transient police-standoff/crime incident at the Palace Hotel (a man barricaded himself, was detained after a standoff, no injuries). This is a breaking-news security event, not a structural or lifecycle fact about the building (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). It would not survive the 10-year building-page test; in a decade it reads as a passing mention rather than a fact worth retaining on the Palace Hotel's page. Additionally, the story centers on a police response and a named guest (Ernie Bunnell) and a hotel manager, making it a people-centric crime report rather than a building-level fact. | This liberal city sees San Francisco as a role model — for home building failure: The article is a policy comparison between Portland's Residential Infill Project and San Francisco's SB9 implementation. The only San Francisco address (1216 Fulton St.) appears solely in a photo caption as an illustrative example of a fourplex project that 'continues to lag in the development pipeline' — a passing mention, not a focused, dated, address-level fact (no sale, opening, closing, landmarking, demolition, etc.). The '3 Bay' hit is a navigation artifact, not a real address. No standing-building fact worth reading in 10 years is established for any SF address. | S.F. police detain man who barricaded himself in Palace Hotel after hourslong standoff: Transient police-standoff/crime incident at the Palace Hotel (a man barricaded in a room, detained after ~9 hours). No structural, ownership, landmark, or operational change to the building is reported; the hotel remained open for business. This is a passing news event, not a dated, address-level building fact that would be worth reading on the Palace Hotel's page in 10 years (not a sale, opening, closure, burning, landmarking, eviction, demolition, or rebuild). Additionally, the story centers on an un-named suspect (an 'accused' under the privacy rule) and quotes a private guest, making clean extraction difficult even if the 10-year test were met. | The chef from one of S.F.'s hardest-to-book restaurants is striking out on her own: The queued title names a private individual (Gizela Ho, a chef), which triggers the mandatory privacy decline. Additionally, no address-level fact is established: the new restaurant 'Good Morning 96' is a proposal with no location yet, and no address for Rich Table or any other building appears in the article text. The piece is a personal profile of a chef, not a dated, address-level building event. | The city's long history of poetry continues on a street corner where poet H. Brian McFarland has set up a sidewalk table to sell his literary art.: The article is a human-interest profile of a private individual (poet H. Brian McFarland) selling books at a sidewalk table near Market and Spear. The queued headline names a private individual who is not an architect, builder, developer, or firm, triggering a mandatory decline under Rule 2. No building-level event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is reported. The piece is a feature on a person and the city's poetry tradition, not a dated, address-level building fact that would survive the 10-year test on a building's page. | A San Francisco woman has been on a yearslong quest to bring two small ADUs to code. She's faced an uphill battle every step of the way.: No specific street address is provided for the property in question (730 Stanyan St. is a separate affordable-housing development nearby, not the subject home). The article is a personal-finance human-interest column centered on a private homeowner's multi-year bureaucratic struggle; it names no address-level building event (sale, opening, closure, demolition, landmarking) and the privacy rule bars including the owner in output fields. The headline is a general narrative, not a building-specific fact. | S.F.'s nonprofit housing market could be in trouble as longtime developer plans to sell buildings: The article is a broad market-analysis piece about the nonprofit affordable-housing sector, using TNDC's decision to list four buildings for sale as its lead. Three of the four addresses (34 Turk, 141 Eddy, 44 McAllister) already carry later, more developed entries on the page (the 2026-12-01 Chronicle follow-up about TNDC being unable to sell and pivoting to moving out tenants), making this earlier announcement a duplicate. The fourth address, 270 Turk St., is mentioned only in a single-sentence list alongside the other three and receives no building-specific treatment; the 921 Howard St. reference is a photo-caption nod to a 2021 groundbreaking, not a new fact. The two paused projects (1234 Great Highway, 149 Pennsylvania St.) are pre-construction proposals, not standing-building events. No single address gets enough focused, new, address-level detail to pass the 10-year test independently of the broader sector narrative. | Tech boom fuels S.F.'s best year for office leasing since 2019: This is a city-wide office-market roundup (top-10 leases of 2025) not focused on any single building. Every address-level fact is either a one-line passing mention in a ranked list (560 Mission St., 222 Second St.) or a duplicate of an entry already on the page (185 Berry St. / Sierra AI, 1455 Market St. / City & County, 555 California St. / Kirkland & Ellis, 1 Sansome St. / Databricks, 221 Main St. / DocuSign). '3 Bay' is a false positive from the 'Most Popular' sidebar (Nevada crash story), not a building address. No new, building-focused, 10-year-durable fact is introduced. | Man charged with arson in fire at S.F. Hillel: The article is a criminal-prosecution story centered on a named individual being charged with arson; the building damage is secondary context, not the article's focus. The address is also non-specific ('unit block of Banbury Drive'), so the fact cannot be pinned to a standing building page. While a fire/closure is a valid building event, the piece is structured as a crime report, not a building record, and the accused individual dominates the narrative. | The chef from one of S.F.'s hardest-to-book restaurants is striking out on her own: The queued title names a private individual (Gizela Ho, a chef), triggering the mandatory privacy decline. Additionally, the article is a personal career profile with no address-level building fact: the new restaurant 'Good Morning 96' has no address (she is 'looking for a space'), and the only address detected ('3 Bay') is from a sidebar navigation element, not the article body. No standing-building event (sold, opened, closed, landmarked, etc.) is established here. | S.F. paramedics are an 'easy target' for assault. The city is trying to change that: No address-level building fact. The article is a general news piece about violence against SFFD EMS workers and the city's response; mentions of Ellis Street and San Francisco General Hospital are incidental locations where events occurred, not facts about a specific building (no sale, opening, closing, burning, landmarking, eviction, demolition, or rebuilding). The '3 Bay' address in the detected list is a sidebar/navigation artifact, not article content. The story centers on named individuals (paramedics, a DA, an assailant) rather than on any building, and contains no durable, address-level fact that would warrant a line on a building's page in 10 years. | North Bay hospital to close pediatric unit, sending kids hours away for care: The building in question (Providence Santa Rosa Memorial Hospital) is in Santa Rosa, CA, not San Francisco. No San Francisco address-level fact is established; mentions of UCSF Benioff Children's Hospital are passing references to transfer destinations, not facts about a SF building. | USPS truck hits building in San Francisco's Sunset District: Fails the 10-year building test. A USPS truck backing into the corner of 2505 Noriega St., with no injuries, a temporary spot shore installed, and the property returned to the owner within ~1.5 hours, is a minor collision incident rather than a significant building-level event (sale, closure, demolition, landmarking, fire, eviction, etc.). It is a passing mention that would not be worth reading on the building's page in 10 years. | San Francisco to debut League One Volleyball women's pro team in 2027: No address-level building fact. The article announces a League One Volleyball expansion franchise for San Francisco with a 'to be determined' venue; no specific building, address, or physical structure is identified. This is a sports-league ownership announcement, not a building event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). The only 'address' detected ('3 Bay') is a sidebar link in the 'Most Popular' list, not article content. Additionally, the article names numerous private individuals (owners, investors, athletes) who are not architects, builders, developers, or named firms, triggering the privacy rule. | California sends rescue teams to Washington state due to severe floods: No address-level San Francisco building facts. The article is a state-level emergency response story (California first responders deployed to Washington state floods). The detected 'addresses' are false positives: '100 California' is from 'more than 100 California first responders' and '3 Bay' is from a navigation sidebar item. No standing building, sale, closure, landmarking, or other 10-year-durable fact about a specific SF address is present. | Jobs are down, housing is up: Inside San Francisco's latest economic report: City-wide economic report (controller's office data on jobs, housing, downtown visitation). No address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is present. The Ferry Building appears only in a photo caption; '3 Bay' is a navigation link to an unrelated story. This is a macro-economic roundup, not a building-level event. | Hit and run driver kills pedestrian in S.F.'s Outer Mission: Breaking news hit-and-run/traffic fatality report. No address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is established. The 5500 block of Mission Street is merely the scene of a pedestrian collision; the story is a passing crime/accident mention, not a durable building fact. Also involves private individuals (victim, unidentified driver) with no architect, builder, developer, or firm named. | Hit and run driver kills pedestrian in S.F.'s Outer Mission: Crime report (fatal hit-and-run) on a street block, not an address-level building fact. No specific building is identified, and a pedestrian fatality is a passing news event, not a durable building-history fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). The '5500 block of Mission Street' is a block reference, not a building address. | Katie Yu has been behind the grill of this 55-year-old San Francisco restaurant since 1995.: Headline names a private individual (Katie Yu, the restaurant's owner/operator), which triggers the mandatory privacy decline under Rule 2. Additionally, the article is a food-profile/feature celebrating a long-running restaurant rather than reporting a discrete building-level event (sale, closure, landmarking, eviction, demolition, etc.), so it would not pass the 10-year building test as a standalone fact worth reading on a building's page a decade from now. | All I want for Christmas is 65 tubas: Bay Area players take on a low-octave holiday tradition: One-time cultural event (a Tuba Christmas concert at Noe Valley Town Square). No lasting, address-level building fact is established—no sale, opening, closing, landmarking, demolition, or structural change. The square and the El Rio bar are mentioned only as venues for a passing holiday performance, which will not be worth reading on a building's page in 10 years. | Jobs are down, housing is up: Inside San Francisco's latest economic report: City-wide economic report (controller's office data on metro employment, tech layoffs, housing permits, downtown visitation indicators). No address-level building fact; the only 'address' detected (3 Bay) is a sidebar 'Most Popular' link, not article content. This is a macro-economic roundup, not a fact about a specific standing building. | S.F. condo owners might get relief in fight over controversial sprinkler law: Citywide policy proposal (mayor-introduced legislation to delay a 2022 sprinkler ordinance from 2027 to 2030 and appoint a feasibility committee) affecting 126 buildings / 9,800 units. Not a building-specific established event; the 1750 Taylor St. mention is a single illustrative cost example among 126 impacted buildings, and the '3 Bay' address is a navigation artifact. Fails the 10-year building test as a roundup/policy story not focused on any one building, and the core fact is a proposal, not an enacted change. | UCSF buys former biotech headquarters in Mission Bay expansion: Duplicate of the existing 409 Illinois St. entry (2025-12-17, UCSF $767MM purchase from Alexandria). The remaining details — the School of Dentistry relocation (planned ~2029), renovation into dental clinics and an education center, and FibroGen's $10M early lease exit — are either future proposals (rule 4: put in extra, not established facts) or tenant-level events (rule 2: buildings, not people/tenants). No new address-level building fact beyond what is already on the page. | Katie Yu has been behind the grill of this 55-year-old San Francisco restaurant since 1995.: Headline names a private individual (Katie Yu, the restaurant's owner/operator), which triggers the mandatory privacy decline under Rule 2. Additionally, the article is a profile/feature celebrating an existing establishment's longevity rather than reporting a discrete building-level event (sale, closure, landmarking, demolition, etc.), making it a passing mention that fails the 10-year building test under Rule 1. | All I want for Christmas is 65 tubas: Bay Area players take on a low-octave holiday tradition: One-time holiday concert event (Tuba Christmas at Noe Valley Town Square) with no address-level building fact that would survive the 10-year test. The article is a culture-critic review of a single performance; no building is sold, opened, closed, landmarked, evicted, demolished, or rebuilt. The 'addresses found' are sidebar links unrelated to the article body. No standing-building fact is established. | This liberal city sees San Francisco as a role model — for home building failure: The article is a policy-comparison feature (Portland's Residential Infill Project vs. California's SB9) with no address-level building event. The sole SF address, 1216 Fulton St., appears only in a photo caption as an illustrative example of a fourplex project that 'continues to lag in the development pipeline'—a passing mention, not a dated, sourced fact about a sale, opening, closing, landmarking, or other discrete building event. No standing-building fact survives the 10-year test. | S.F. condo owners might get relief in fight over controversial sprinkler law: City-wide policy article about a proposed delay to the 2022 fire-sprinkler ordinance affecting 126 buildings / 9,800 units; the 1750 Taylor St. (Royal Towers) mention is a single illustrative cost example, not the article's focus. The legislative change (deadline moved from 2027 to 2030, feasibility committee) was only 'introduced' by the mayor and is not yet adopted, so no standing-building fact is established. This is a roundup/policy piece, not an address-level building event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) that would survive the 10-year test on a single building's page. | 'A matter of time': Fatal stabbing at S.F. General came after years of sanctions and warnings: The article is a systemic crime-and-safety story about San Francisco General Hospital as an institution, the DPH–sheriff's office tensions, union grievances, and a criminal case. Building 80 / Ward 86 is the setting of the stabbing, not the subject of the piece; the narrative focus is on inter-agency policy disputes, a murder charge, and a citywide safety crisis rather than on a dated, address-level fact about the building itself. No street address for S.F. General or Building 80 appears in the text (the only 'address' detected, '3 Bay,' is a navigation artifact). The story also centers on a named victim and a named accused, making it a people-centric crime report rather than a building-history entry. In 10 years a reader of a Building 80 page would not find this article's systemic-policy and criminal-case framing useful as a building fact; a one-line 'fatal stabbing, Dec 4 2025' could be noted, but the article does not deliver a building-level fact worth its own entry. | This liberal city sees San Francisco as a role model — for home building failure: The article is a comparative policy analysis of Portland's Residential Infill Project versus San Francisco's SB9 implementation. The only SF address (1216 Fulton St.) appears solely in a photo caption as an illustrative example of a fourplex project that 'continues to lag in the development pipeline' — a passing, undated, non-event reference within a city-wide policy discussion, not a standalone address-level fact (no sale, opening, closing, demolition, landmarking, or other discrete event). No 10-year-worthy building fact is established. | Three hospitalized after San Francisco SoMa stabbing, suspect arrested: Crime report (stabbing near Sixth and Natoma in SoMa). No address-level building fact: the article describes a violent incident in a general corridor, not a specific building event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). The '3 Bay' address in the extraction is from a sidebar link, not the article body. Fails the 10-year building test as a passing crime news item. | A killing at San Francisco General Hospital follows years of warnings by whistleblowers and sanctions by state regulators, and exposes simmering tensions between city agencies.: Crime/safety story centered on a fatal stabbing (a victim and an accused), not a building-level fact. The article does not establish a dated, sourced fact about the physical status of a specific building (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). The only 'address' detected ('3 Bay') is a navigation artifact, not a real building address. The content is fundamentally about a person's killing and regulatory tensions, which also collides with the privacy rule (victims and accused must not appear in output fields). Fails the 10-year building test. | Three hospitalized after San Francisco SoMa stabbing, suspect arrested: Crime report (stabbing near Sixth and Natoma). No address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). The Sixth Street corridor is referenced only as a crime location and a policy context, not as a building event. Fails the 10-year building test; it is a passing incident, not a durable fact about a structure. | San Francisco Chronicle (@sfchronicle.com): No specific address identified (only 'a Mission District gas station'); the source is a Bluesky social-media post with no proper article headline (detected <h1> is the profile name 'San Francisco Chronicle (@sfchronicle.com)'); the event is a passing fire report with no durable, address-level building fact (no sale, closure, landmarking, demolition, etc.) that would survive the 10-year test. | A nationally recognized S.F. chef power couple's next project is an upscale Mexican restaurant: The article is a food/restaurant preview centered on a chef couple's upcoming culinary concept (menu, cultural narrative, bar program). The address 500 Presidio Ave. is mentioned only as the location of a planned February 2026 opening (not yet established), and the piece is not focused on the building itself. The '3 Bay' address is a false positive from a sidebar. No standing-building fact is plainly stated; the opening is a future proposal, and the article's substance is a food feature rather than a building-level event. | San Francisco firefighters battle Mission District gas station blaze: Minor construction-site fire (underground tank residual fuel ignited during removal, extinguished in 10 minutes, no injuries, no structural damage) at a gas station still under construction. This is a passing news incident, not a dated building-level event (sold, opened, closed, burned down, landmarked, demolished, etc.) that would be worth reading on a location's page in 10 years. The gas station was not a standing structure that burned; it was a construction site where a brief fire occurred during tank removal. | Driver flees after crashing into S.F. cable car, injuring 3, officials say: Passing news event (hit-and-run traffic accident at an intersection), not a building-level fact. The article concerns a driver fleeing after crashing into a cable car near Van Ness Ave and California St., injuring three people. No specific building is the subject; the only address (650 California St.) appears solely in a photo caption as a cable-car route reference. The story is fundamentally about people (victims, a fleeing driver), triggering the privacy rule. Additionally, the queued title is a body sentence, not the verbatim <h1> headline. | A nationally recognized S.F. chef power couple's next project is an upscale Mexican restaurant: The article is a forward-looking feature about a restaurant that has not yet opened (planned for February 2026; article published December 2025). No established, dated event has occurred at 500 Presidio Ave. The only completed fact is the prior tenancy of Ella's American Kitchen, which is a passing mention in service of the new-restaurant profile rather than a standalone building event. The piece is a restaurant-opening preview/announcement, not a record of a sale, closure, landmarking, demolition, or other concrete building-level event. Under the 10-year test, a planned opening that may or may not materialize does not yet constitute a sourced, address-level fact worth reading on a building's page a decade from now. | Talk of school closures often sparks fury across the Bay Area. Except in this city: Extraction error: timed out | Driver flees after crashing into S.F. cable car, injuring 3, officials say: Passing news event (hit-and-run involving a cable car), not a building-level fact. The address 650 California St. is merely a photo caption location, not the subject of the article. The queued title is a body sentence, not a headline. The incident involves victims, triggering the privacy rule. No durable, address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is present. | San Francisco Rabbis said that although the antisemitic attack on Bondi Beach struck close to home, it would not stop them from celebrating the Jewish festival of lights.: No address-level building fact. The article is a community-reaction roundup about Bay Area Jewish groups lighting Hanukkah menorahs in response to an antisemitic shooting in Australia. The only location-specific detail (Union Square's 50th-anniversary Bill Graham Menorah lighting) is a recurring annual civic event, not a one-time building event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). No standing-building fact would be worth reading on a building's page in 10 years. The '3 Bay' address hit is a false positive from the 'Most Popular' sidebar. | This new San Francisco clinic for older adults signals a growing recognition that the aging population with chronic health conditions faces unique medical challenges and needs specialized care.: Fetch failed (SSL timeout); no article text retrieved, no addresses detected, and the headline names no specific building, business, or address. Cannot establish any address-level fact for a standing building. | 1-year-old child dies after being run over in S.F., police report says: The article is a crime/accident report about a 1-year-old child fatally struck by a car at the Hayes and Webster intersection. The headline names a private individual (a child victim), which triggers a mandatory decline under the privacy rule. Additionally, the story is a passing news event (a traffic collision) with no building-level fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) that would survive the 10-year test. No specific building address is identified; 'Hayes and Webster streets' is an intersection, and the '3 Bay' address in the feed metadata is a sidebar link, not article content. | Go to the swank new restaurant in the Transamerica Pyramid to see, be seen and eat killer steak: Roundup column: The article is the Chronicle's weekly 'What to eat' roundup by critic MacKenzie Chung Fegan, explicitly described as sharing 'some of her favorite recent bites, the dishes and snacks and baked goods that didn't find their way into a full review.' It covers two restaurants (Ama at the Transamerica Pyramid and Mägo in Oakland) in a digest format. Although the headline foregrounds Ama, the piece is a multi-venue roundup rather than a report focused on the Transamerica Pyramid or on Ama's opening as a building-level event. No dated, sourced, address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is established with the specificity required for a 10-year building page; the article is a dining digest, not an opening announcement or building event report. | How S.F.’s only tipless coffee shop pays baristas $30 an hour: Extraction error: timed out | She was the 'mad genius' behind a S.F. restaurant empire — then it fell apart. Can she make a comeback?: The headline and article are a personal profile of restaurateur Anna Weinberg (a private individual, not an architect, builder, developer, or named firm). Per Rule 2, when the headline centers on a private individual, the entry must be declined. The article is a human-interest feature about her background, personality, addiction, divorce, and pending lawsuit; no established address-level building event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is reported as a completed fact. The Lusty Lady conversion and Tosca plans are aspirational/proposed, and the trial outcome is pending. | UCSF doctors see more cases of this chronic disease in older adults. So they opened a new clinic: No specific street address is provided for the IBD Longevity Clinic; the article references only the UCSF system and 'UCSF Mount Zion' as an infusion site, which is a hospital campus rather than a discrete building address. The 'addresses found' in the feed are parsing artifacts ('3 Bay' from a sidebar headline, '2025 Add Us Dr.' from the page header), not real building addresses. Additionally, the piece is a feature/explainer on IBD in aging populations and the growing need for geriatric gastroenterology, not a hard address-level building event (opened, closed, etc.) that would anchor a fact to a specific structure on a building page in 10 years. | Benjamin Schneider and Emily Hoeven go head-to-head on the merits of the plan to redevelop a Safeway in San Francisco's Marina District into a 25-story apartment tower.: Headline names two private individuals (author Benjamin Schneider and opinion columnist Emily Hoeven) as its primary subjects; neither is an architect, builder, developer, or named firm, triggering the mandatory privacy decline. Additionally, the article is a 'Two Takes' opinion debate about a *proposal* (Align Real Estate's 25-story, 790-unit plan at the Marina Safeway site) that has not yet been built or approved; no standing-building event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is reported. The piece is a political/design debate, not a dated, sourced, address-level fact about a completed structure. | Dennis Duree will be sentenced in January in the attack at a South of Market encampment, District Attorney Brooke Jenkins announced.: Headline names a private individual (Dennis Duree, the convicted person). Additionally, this is a criminal-conviction story about a stabbing at a SoMa encampment, not an address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). It fails the 10-year building test. | Go to the swank new restaurant in the Transamerica Pyramid to see, be seen and eat killer steak: Roundup not focused on this building/business. The article is a weekly food-critic column ('What to eat') covering multiple restaurants (Ama at the Transamerica Pyramid and Mägo in Oakland). The Transamerica Pyramid is mentioned only as the address of one restaurant in a multi-venue food roundup, not as the subject of the piece. No building-level fact (opening date, landmark status, structural change, etc.) is established for the Pyramid itself. Additionally, the queued title does not match the detected <h1>, and the '3 Bay' address is a false positive from a sidebar headline about a Nevada crash. | Can a gratuity-free coffee shop — even one of San Francisco's most popular — survive in the city?: Feature/analysis piece asking whether a tipless coffee model can survive; not a hard-news building event. No specific street address is provided (only 'Mission District' and 'former Shotwell Street warehouse' without a number). The '3 Bay' address detected is from the page's 'Most Popular' sidebar, not the article. The piece is a speculative trend profile rather than a dated, sourced, address-level fact (opened, sold, closed, etc.) worth attaching to a building page in 10 years. | She was the 'mad genius' behind a S.F. restaurant empire — then it fell apart. Can she make a comeback?: The article is a personal profile of restaurateur Anna Weinberg (a private individual, not an architect, builder, developer, or named firm). The headline and content center on her career, divorce, addiction, and an upcoming lawsuit — none of which constitute a dated, address-level building fact. The trial is future-tense ('set to begin Monday'), the Lusty Lady plans are aspirational, and no standing-building event (sold, closed, demolished, landmarked, etc.) is established. The piece is a character study, not a building record. | S.F. Mayor Daniel Lurie seeks $400 million in cuts as he confronts growing budget deficit: City-wide budget/policy story about Mayor Lurie's $400M spending-cut directive and the $936M two-year deficit. No address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is the focus. The '3 Bay' hit is a navigation link to an unrelated story; passing mentions of Union Square and downtown storefronts are not the article's subject. Fails the 10-year building test. | San Francisco house fire in Mission Terrace displaces 10 people, damages two structures: The article reports a two-alarm fire on the 200 block of Niagara Street that damaged two homes, but no specific building address is given (only a block-level reference to two unnamed structures). The event is a brief, routine fire report with no building-specific detail (age, style, prior history, structural outcome beyond 'damaged'), making it a passing neighborhood-level mention rather than a durable, address-level fact worth reading on a specific building's page in 10 years. | What a new chef means for this S.F. brunch institution: Fails the 10-year building test: a new-chef appointment and menu refresh at a standing restaurant are ephemeral personnel/business updates, not a sale, opening, closing, landmarking, eviction, demolition, or other durable event worth reading on a building's page a decade from now. The article is also fundamentally a profile of a private individual (the chef), and no address-level fact about the Outerlands building itself is established. The only 'address' detected ('3 Bay') is a sidebar link to an unrelated story, not a location for this restaurant. | San Francisco house fire in Mission Terrace displaces 10 people, damages two structures: No specific building address is provided; the article only references the '200 block of Niagara Street' and 'two homes' without identifying individual addresses. This is a neighborhood/block-level fire event, not an address-level fact that can be attached to a specific building page. In 10 years, a two-alarm fire affecting two unnamed structures on a block would not constitute a durable, address-level building fact. | Crime in San Francisco is declining even faster than other cities. Will the trend continue?: City-wide crime statistics analysis with no address-level building facts. The article discusses aggregate crime trends in San Francisco (violent crime down 34%, property crime down 54%, larceny theft declines, homicide lows). The only address-adjacent mention is a passing reference to Target at Fourth and Mission as a location where larceny reports increased, which is not a fact about the building itself. No building was sold, opened, closed, burned, landmarked, evicted, demolished, or rebuilt. The '3 Bay' string in the sidebar is a navigation link, not article content. | What a new chef means for this S.F. brunch institution: Routine chef-change and menu-update story at a standing restaurant; not a 10-year-worthy building event (no sale, closure, landmarking, demolition, etc.). The article is fundamentally a profile of a private individual (the new chef) and her dish additions, which fails the privacy test. No specific street address for Outerlands is provided (only 'Judah Street' without a number); the '3 Bay' hit is a false positive from the 'Most Popular' sidebar. | San Francisco firefighters get new gear free of cancer-causing chemicals: Press conference announcement about SFFD PFAS-free turnout gear procurement; no address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). The event took place on the steps of City Hall but the substance is a municipal equipment milestone, not a building-level event. Fails the 10-year building test. | California sends rescue teams to Washington state due to severe floods: No address-level San Francisco building fact. The article reports on California dispatching first responders to Washington state for flood response. The detected 'addresses' (100 California, 3 Bay) are false positives from 'more than 100 California first responders' and a 'Most Popular' list item. No standing building, sale, closure, landmarking, or other 10-year-durable fact about a specific SF address is present. | Inside and outside of his job at San Francisco General Hospital, Alberto Rangel approached life with optimism — and trust that even the most uncertain moments would work out.: Headline names a private individual (Alberto Rangel, a slain social worker/clinician) who is not an architect, builder, developer, or firm. Per Rule 2, this must be declined. Additionally, the article is a personal tribute/obituary focused on the individual's life and character rather than on a building-level fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) at an address. While a fatal stabbing occurred at S.F. General Hospital (Ward 86), the article's substance is a human-interest memorial, not a building fact worth reading on a building's page in 10 years. | San Francisco fire stations let it snow with return of decoration contest: Passing mention / roundup: The article is a seasonal event announcement about the annual fire-station holiday decoration contest. The only address found (499 41st Ave., Station 34) appears solely in a 2020 photo caption. No building-level fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is established for any specific address. This is a recurring-event roundup, not a fact worth reading on a building's page in 10 years. | California law turned a four-story site into a 25-story tower. S.F. is scrambling to catch up: No specific street address is provided (only 'Marina District' and 'Safeway site'); the article is a policy/legal analysis of state density-bonus and vesting statutes (SB 423, AB 2011) and the mayor's 'Family Zoning' plan rather than a dated, address-level event at a standing building. The 25-story, 790-unit tower by Align Real Estate / Arquitectonica is a proposal whose development rights were 'locked in' but which has not been approved or built, so no standing-building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is established. The piece reads as a housing-law case study, not a building-specific news item. | Muni tax: Some Boomer homeowners get exemptions. But what about Gen Z renters?: Citywide policy discussion about a proposed Muni parcel tax ballot measure; no address-level building fact. The '3 Bay' address detected is from the 'Most Popular' sidebar, not the article body. No standing building is sold, opened, closed, burned, landmarked, evicted, demolished, or rebuilt. The tax is still a proposal pending a November vote. | School rallies for Palo Alto administrator injured in San Francisco hit-and-run: The article is a crime/accident story about a private individual (Erika Yeates, a school administrator) injured in a hit-and-run in the Mission District. The headline names a private individual who is not an architect, builder, developer, or firm, triggering the mandatory privacy decline. There is no address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) in the article; the only SF location is a street intersection where a collision occurred, which is a passing mention in a person-centered news story, not a building-level fact worth reading in 10 years. | Woman delivers baby in Waymo robotaxi en route to San Francisco hospital: No address-level building fact. The article reports a birth inside a Waymo robotaxi en route to a UCSF medical center — a service-incident story, not a building event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). No specific building address is identified in the article body. Additionally, the story centers on a private individual (a woman and her newborn), which triggers the privacy rule: the headline and narrative name a private person rather than an architect, builder, developer, or firm. The '3 Bay' string in the addresses list is a sidebar/related-link artifact (a shooting story), not an address from this article. | S.F. housing nonprofit fund hits $100 million, promising faster and cheaper affordable homes: The article is a funding-milestone announcement for the Housing Accelerator Fund's Bay Area Housing Innovation Fund ($100M raised), not a building-level event. The only San Francisco address, 1633 Valencia, is mentioned as context for the fund's first project, and its key facts (145-unit senior housing, opening, cost per unit) are already on the page. The other projects discussed (Harvey West Studios in Santa Cruz, Berryessa in North San Jose) are outside San Francisco. This is a nonprofit fundraising announcement, not a dated, address-level building fact worth reading in 10 years. | Woman delivers baby in Waymo robotaxi en route to San Francisco hospital: No address-level building fact. The article reports a birth inside a Waymo robotaxi en route to a UCSF medical center — a service-incident story, not a building event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). No specific building address is identified in the article body. Additionally, the story centers on a private individual (a woman giving birth and her newborn), which triggers the privacy rule: the headline and narrative name a private person rather than an architect, builder, developer, or firm. The '3 Bay' string in the addresses list is a sidebar/related-link artifact (a shooting story), not evidence from this article. | The 15 best new Bay Area restaurants of 2025: Roundup not focused on a single building or business. The article is a '15 best new Bay Area restaurants of 2025' listicle covering 15 separate restaurants across multiple cities (Petaluma, Oakland, Menlo Park, San Francisco, Fremont). Per Rule 1, roundups not focused on this building/business are declined. No single address-level fact about one standing building is the subject of the piece. | School rallies for Palo Alto administrator injured in San Francisco hit-and-run: Extraction error: timed out | Muni tax: Some Boomer homeowners get exemptions. But what about Gen Z renters?: No address-level building fact. The article is a citywide policy discussion about a proposed Muni parcel tax and its senior exemption provision. The only 'address' detected (3 Bay) is a sidebar 'Most Popular' link unrelated to the article. No standing building, no specific property, no sale/closure/landmark/demolition event at an address is described. This is a proposal-level tax-policy piece, not a building fact. | From expense account dining in San Francisco to a former food truck in Fremont to a second act in Oakland, these were the year's most exciting new restaurants.: Roundup of the year's most exciting new restaurants across multiple cities (San Francisco, Fremont, Oakland); not focused on a single building or business. Additionally, the fetch failed and no article text or addresses were retrieved, so no address-level building fact can be extracted. | California law turned a four-story site into a 25-story tower. S.F. is scrambling to catch up: Proposal, not a standing building. The article reports that Align Real Estate has 'locked in development rights' for a 25-story, 790-unit tower at the Marina Safeway site, but the structure does not yet exist and no definitive event (approval, groundbreaking, opening, closing of the Safeway) has occurred. The piece is a zoning-law case study and forward-looking analysis rather than a dated, address-level building event. No specific street address is given in the article text (the '3 Bay' hit is a sidebar artifact). In 10 years the relevant entry would be the approval, groundbreaking, or opening—not the proposal-stage analysis. Additionally, the queued title is a paraphrased summary sentence, not a verbatim headline; the detected <h1> ('California law turned a four-story site into a 25-story tower. S.F. is scrambling to catch up') is a general framing headline, not an address-level event headline. | Prosecutors file murder charges against man suspected in deadly S.F. hospital stabbing: The headline and article center on a private individual (a murder suspect) and a criminal prosecution. Per Rule 2, when the headline names a private individual who is not an architect, builder, developer, or firm, the entry must be declined. The story is a crime/court proceeding, not an address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) that would remain meaningful on a building's page in 10 years. | Home sales rarely fall through in the Bay Area — but that's starting to change: Aggregate market-data roundup (Redfin fall-through rates for SF/San Mateo counties in October 2025). No address-level building fact: no specific building is sold, opened, closed, burned, landmarked, evicted, demolished, or rebuilt. The '3 Bay' string in the address scan is a sidebar 'Most Popular' link, not article content. | Man killed, suspect arrested in Bay Area shooting: Not a San Francisco building story. The article reports a fatal shooting on Cambridge Drive in Fairfield, Solano County — a crime incident with no address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). It is a passing public-safety news item, not a durable building-level fact, and the location is outside San Francisco. | Let’s Glow SF: Here’s where to see buildings transformed into kaleidoscopes of color: Extraction error: timed out | 'Fighting back': S.F. campaign launched to tax corporations with highest-paid CEOs: The article reports a political campaign kickoff (the Overpaid CEO Act petition drive) held at SEIU 1021's Union Hall on Rhode Island Street. The union hall is merely a venue for a rally; no address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is established. The '3 Bay' address in the detected list is a sidebar/navigation artifact, not article content. This is a passing mention of a location for a political event, not a building fact worth reading on a building's page in 10 years. | A ride on S.F.'s 'iron monster' as a boy sparked a lifelong dedication to city's streetcars: Profile of a private individual (Rick Laubscher, president/CEO of a nonprofit advocacy group) and a transit-history feature. No address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is established for any specific structure. The '3 Bay' address detected is a sidebar/navigation artifact, not article content. Fails the 10-year building test and raises a privacy concern (the piece is a human-interest profile of a named private individual, not an architect, builder, developer, or firm). | SFO's first-in-the-nation route to Australian city starts this week: Passing mention of an airline route launch (United Airlines SFO→Adelaide). Not an address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). The article is a travel/airline service announcement with no specific building address in the body; the '3 Bay' address detected is a sidebar/navigation artifact, not article content. Fails the 10-year building test. | S.F. General Hospital social worker's death after stabbing a 'devastating loss': Crime/violence story centered on a specific victim (a social worker) and a specific accused (Wilfredo Tortolero-Arriechi). The headline names a private individual, triggering the mandatory privacy decline. The event is a stabbing and subsequent death at S.F. General Hospital — a passing incident, not a dated, address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) that would warrant a line on the hospital's page in 10 years. No building-level structural or status change is reported. | 'Fighting back': S.F. campaign launched to tax corporations with highest-paid CEOs: Passing mention of a building (SEIU 1021 Union Hall on Rhode Island Street) as a venue for a political petition-drive kickoff. No address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is established. The article is a campaign-launch roundup about a proposed ballot measure (Overpaid CEO Act), which is a proposal, not a standing-building fact. The '3 Bay' address in the sidebar is unrelated to the article body. | S.F. General Hospital social worker's death after stabbing a 'devastating loss': Crime/violence story centered on a private individual (a social worker stabbed and killed at S.F. General Hospital) and a named accused (Wilfredo Tortolero-Arriechi). The headline names a private individual, not an architect, builder, developer, or firm. The core fact is a person's death from an assault, not a building-level event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). Fails both the 10-year building test and the privacy rule. | SFO's first-in-the-nation route to Australian city starts this week: Passing mention: the article is a travel/airline-route story (United Airlines launching a nonstop SFO→Adelaide service). It is not an address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). SFO is referenced only as a departure point for a new flight route, which does not meet the 10-year building test for a building's page. | Exclusive: S.F. 'sleeping pods' startup buys downtown building for 400-bed megadorm: Rule 3 (verbatim headline): The queued title — 'The new Market Street building features more than 10 times the capacity of the Mint Plaza building that features dormitory-style housing for adults in San Francisco.' — is not the article's actual headline. The detected <h1> reads 'Exclusive: S.F. 'sleeping pods' startup buys downtown building for 400-bed megadorm.' The queued title is a rewritten, paraphrased sentence that does not match the source headline verbatim, making it unusable under the verbatim-headline rule. | A ride on S.F.'s 'iron monster' as a boy sparked a lifelong dedication to city's streetcars: This is a personal profile of Rick Laubscher, president and CEO of the Market Street Railway advocacy group, tracing his childhood streetcar ride to his lifelong dedication to vintage transit. It contains no address-level building fact (no sale, opening, closing, burning, landmarking, eviction, demolition, or rebuilding of a specific structure). The '3 Bay' string in the address scan is a sidebar/navigation artifact, not an in-article address. The piece is a human-interest column about a person and an advocacy organization, not a building event, and fails the 10-year building test. | Let's Glow SF: Here's where to see buildings transformed into kaleidoscopes of color: Seasonal event roundup/listicle: the article is a 'where to go' guide for Let's Glow SF, a recurring annual holiday projection festival. It lists eight buildings as light-show canvases but is not focused on any single building, and a building's participation in a 10-day seasonal light show is a passing mention that would not survive the 10-year test on a building's page. No sold, opened, closed, burned, landmarked, evicted, demolished, or rebuilt fact is established for any address. | Source: S.F. General staff raised fears about troubled patient in weeks before fatal stabbing: The article is a crime/safety story about a fatal stabbing of a UCSF social worker at San Francisco General Hospital's Ward 86. The core event is a violent crime involving named private individuals (the alleged assailant, the victim, a targeted doctor), not a building-level fact. The building-related details (security wanding, consolidating entryways, weapons detection system) are proposals announced in response to the incident, not established standing-building facts. The 2020 Cal/OSHA fine and deputy-staffing reductions are background context, not the article's subject. This does not pass the 10-year building test as a fact worth reading on a building's page, and the privacy rule is implicated because the story centers on a specific violent crime involving private individuals. | Marina’s reaction to Safeway tower plans: ‘Along comes this behemoth right on the waterfront’: The article is a community-reaction and poll piece about a submitted proposal, not a report of a building event (sale, closure, demolition, landmarking, etc.). The headline frames the story as neighborhood reaction ('Marina's reaction to Safeway tower plans'), and the queued title is a poll question. No specific street address for the Marina District Safeway is stated in the article text; the detected '8 Washington St.' is from an unrelated quote about waterfront corridors, and '3 Bay' is a sidebar link to an unrelated Los Altos shooting story. Without a confirmed address and with the primary news being a proposal-and-reaction rather than an established building event, this does not meet the 10-year building-fact test. | After spending several years on the brink of fiscal insolvency, the San Francisco school district's financial bottom line is showing the first real signs of progress since 2021.: District-wide fiscal matter (SFUSD budget rating, labor negotiations, state oversight) with no address-level building event. The '3 Bay' address is a sidebar link, not article content. No standing building was sold, opened, closed, burned, landmarked, evicted, demolished, or rebuilt. | Marina's reaction to Safeway tower plans: 'Along comes this behemoth right on the waterfront': The article reports community and political reaction to a *proposed* 25-story tower on the Marina Safeway site. No standing-building event (sold, opened, closed, landmarked, demolished, rebuilt) is established. The 1959 Wurster-designed Safeway is referenced only as background context, not as the subject of a new fact. All project metrics (790 units, two towers, Align Real Estate, Arquitectonica) are proposal-stage details, and the grocery store's future closure is a conditional, not an established event. In ten years the useful fact would be whether the tower was approved/built or the Safeway closed—neither is reported here. | Former S.F. strip club employee pleads no contest to role in manager's killing: Headline names private individuals (a former employee and a manager) in a crime/plea story; not a building-level fact. The Condor Club is mentioned only as context for a murder and subsequent no-contest plea, which is a passing mention in a crime story, not a dated building event (sale, opening, closing, landmarking, demolition, etc.). Rule 2 mandates decline when the headline names a private individual who is not an architect, builder, developer, or firm. | S.F. social worker in critical condition after hospital stabbing: Crime/violence incident (stabbing of a social worker at S.F. General Hospital) is not a building-level fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). The headline and article center on a private individual (the social worker victim), which triggers the mandatory privacy decline. No address-level building fact is established; the '3 Bay' address is a false positive from the sidebar. This is a passing news event, not a durable fact for a building's page. | ‘Burning smell’ forces San Francisco-bound United jet to divert to Edinburgh: No address-level San Francisco building fact. The article reports a United Airlines flight diverting to Edinburgh due to a burning smell; San Francisco is mentioned only as the intended destination city. No building, structure, or address in San Francisco is the subject of any durable, sourced event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). The '3 Bay' string in the address scan is a sidebar/related-articles artifact, not a fact from the article body. | Man charged with murder in fatal SoMa shooting, San Francisco DA says: Crime/criminal prosecution story with no address-level building fact. The headline names a private individual (the accused), triggering mandatory decline under the privacy rule. The only location reference (near Sixth and Natoma) is a crime scene, not a building event. No fact here would be worth reading on a building's page in 10 years. | Two hospitalized after early morning rollover crash in San Francisco, officials say: Passing mention of a routine traffic accident (rollover crash) on South Van Ness Avenue. No address-level building fact is established — no building was sold, opened, closed, burned, landmarked, evicted, demolished, or rebuilt. The article is a standard SFFD/SFPD incident report with no lasting building-level significance for a 10-year test. | Exclusive: S.F. 'sleeping pods' startup buys downtown building for 400-bed megadorm: The queued title ('The new Market Street building features more than 10 times the capacity of the Mint Plaza building that features dormitory-style housing for adults in San Francisco.') is not the verbatim headline of the article. The detected <h1> is 'Exclusive: S.F. 'sleeping pods' startup buys downtown building for 400-bed megadorm.' The queued title is a paraphrase/rewrite, violating Rule 3 (verbatim headline only). Additionally, the article is built around named private individuals — founder/CEO James Stallworth and seller John Gall (a former professional baseball player, not an architect, builder, developer, or firm) — who are quoted and central to the narrative, making it difficult to produce output fields that comply with the privacy rule (Rule 2) without stripping the story of its substance. | Body found inside burning San Francisco home, officials say: No specific address is provided (only '200 block of London Street'), so this fails the address-level requirement. Additionally, the story is centered on a fatality (a victim found in the fire) rather than on the building itself; the structure is incidental to the news. The 'Addresses found in article' entry ('3 Bay') is a navigation/sidebar artifact, not a location in the article. Without a precise address and with the narrative focus on a person's death rather than a building-level event, this does not meet the 10-year building-page test. | S.F. woman was strangled to death in Ingleside break-in, prosecutors say: Extraction error: timed out | S.F. Black Friday spending jumps by $10 million and outpaces other cities, according to Block data: City-wide Black Friday spending roundup (Block/Square aggregate data for San Francisco vs. 20 other cities). No address-level building fact: the neighborhood revenue figures (Mission $2.4M, Hayes Valley $1.1M, Polk Gulch $1M) are aggregate payment-processor totals, not facts about a specific standing building. The passing mention of Union Square's 'revival' and low retail vacancy is context, not a focused, sourced, address-level event (sold, opened, closed, landmarked, etc.) that would survive a 10-year test on a building's page. | S.F. Mayor Lurie's 'Family Zoning' plan approved in major legislative victory: City-wide zoning policy event, not an address-level building fact. The only address mentioned (2550 Irving St.) is already on the page. The article reports the Board of Supervisors' passage of a city-wide rezoning plan — a legislative/policy event with no standing-building fact worth reading on a specific building's page in 10 years. | Map: Where S.F.'s 'family zoning' plan will allow taller, denser buildings: Citywide zoning proposal (not yet adopted) with no address-level building facts. The article is a map/overview of SF's 'Family Zoning' plan affecting corridors and neighborhoods generally; no specific standing building at a specific address is the subject. No addresses detected. The plan is still pending Board of Supervisors approval, so even the corridor height changes are proposals, not established facts about a standing structure. | Driver fatally strikes pedestrian in S.F.'s Russian Hill: Not a building-level fact. The article reports a fatal pedestrian-vehicle collision at the intersection of Mason Street and Broadway in Russian Hill. It is a passing traffic-accident news item with no address-level building event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). The only 'address' detected (3 Bay) is from a sidebar link, not the article body. Additionally, the story centers on a victim (a 72-year-old pedestrian), which triggers the privacy rule against including victims in output fields. | After years of drug addiction, homelessness and stints in prison, David Chavez is turning his life around in San Francisco — and has landed his first-ever apartment.: Headline names a private individual (David Chavez), not an architect, builder, developer, or firm. The article is a human-interest feature about a person's recovery journey and charity assistance, not an address-level building event. No specific building address is identified, and no fact here would survive the 10-year building test. | Exclusive: S.F. 'sleeping pods' startup buys downtown building for 400-bed megadorm: Rule 3 violation: The queued title ('The new Market Street building features more than 10 times the capacity of the Mint Plaza building that features dormitory-style housing for adults in San Francisco') is a paraphrase/rewrite and does not match the detected article headline ('Exclusive: S.F. 'sleeping pods' startup buys downtown building for 400-bed megadorm'). The queued title is not the verbatim headline and is therefore unusable. | Waymo, Uber and Lyft could expand operations on SF's Market Street amid criticism: Not a building-level fact. The article concerns a city transit policy (ride-hailing pilot program on the Market Street corridor between Fifth and Eighth streets). No specific building address is involved; the only 'address' detected ('3 Bay') is a sidebar 'Most Popular' link unrelated to the article. The story is a policy/operational update about Waymo, Uber, and Lyft pilot operations on a street corridor, which does not meet the 10-year building test (no sale, opening, closing, burning, landmarking, eviction, demolition, or rebuilding of a specific structure). | Map: Where S.F.'s 'family zoning' plan will allow taller, denser buildings: Citywide zoning policy proposal (the 'Family Zoning' plan is 'set to pass' and not yet enacted). No address-level fact about a specific standing building is reported—no building is sold, opened, closed, burned, landmarked, evicted, demolished, or rebuilt. The article is a citywide policy overview with an interactive map, not a fact tied to a particular address. No addresses detected in the article. | S.F. Mayor Lurie's 'Family Zoning' plan approved in major legislative victory: City-wide legislative event (passage of the 'Family Zoning' rezoning plan), not an address-level building fact. The only address mentioned (2550 Irving St.) is already on the page and is used merely as an illustrative example, not as the subject of a new building-level fact. The article is a policy/legislative roundup focused on the Board of Supervisors vote, political debate, and city-wide zoning metrics — it does not establish a dated, sourced fact about a specific standing building that would warrant a line on a building's page in 10 years. | San Francisco school shooting: Student hospitalized and juvenile suspect in custody, police say: Crime event (shooting) at a school, not a building-level fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). The article is fundamentally about people — a student victim, a juvenile suspect, and quoted students/officials — violating the privacy rule. The headline names private individuals (a student, a juvenile). This is a passing incident at a location, not a dated, address-level fact about the building itself that would be worth reading on a building's page in 10 years. | Does S.F. need another fancy tasting menu? If it's this one, the answer is yes: This is a restaurant review (first impressions) of Wolfsbane, not a building or business news article. The October 2025 opening at 2495 Third St. is mentioned as context for the food critique, not as the news event. The article's focus is the tasting-menu experience, dish descriptions, and the economics of fine dining in S.F. — a passing mention of the opening within a review, not a standalone 'opened' fact worth surfacing on a building page in 10 years. | Police arrest man in connection with fatal San Francisco shooting: Extraction error: timed out | Mayor Lurie’s ‘Family Zoning’ housing plan is one step closer to being approved: Extraction error: timed out | Jim Marshall, the legendary, irascible rock photographer who captured the biggest acts of the 1960s and 70s, will be honored with his own San Francisco street in the Castro District.: Headline names a private individual (Jim Marshall, a photographer) who is not an architect, builder, developer, or named firm. Per Rule 2, this triggers a mandatory decline. Additionally, the article is a civic street-rename ceremony (3600 block of 16th St. → Jim Marshall Way) rather than a building-level event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) tied to a specific address; 3622 16th St. is mentioned only as Marshall's former residence, not as the subject of a building-specific fact. | A lot of S.F. residents live alone. This map shows which neighborhoods have the smallest households: Neighborhood-level demographic data visualization (Census household-size trends). No address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is present. The 'addresses' detected are sidebar navigation links, not in-article references. This is a passing aggregate discussion of neighborhoods, not a fact worth reading on a specific building's page in 10 years. | Jim Marshall, the legendary, irascible rock photographer who captured the biggest acts of the 1960s and 70s, will be honored with his own San Francisco street in the Castro District.: Headline names a private individual (Jim Marshall, a rock photographer) who is not an architect, builder, developer, or firm, triggering the mandatory privacy decline. The article is a street-renaming ceremony honoring a person, not a building-level event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) at 3622 16th St."
+  },
+  "findings": [
+    {
+      "id": "backfill-2025-12-7-0001",
+      "date": "1965-01-01",
+      "date_precision": "year",
+      "kind": "opened",
+      "address_as_written": "Castro-Mission Health Center (Castro / Mission, San Francisco)",
+      "description": "The Castro-Mission Health Center opened in 1965 as a neighborhood clinic serving the Castro and Mission districts and is marking its 60th anniversary in 2025. In the mid-1990s it became one of the first community sites to absorb HIV outpatient care as San Francisco moved treatment out of San Francisco General Hospital's Ward 5A and Ward 86, a shift that became part of the city's broader model of decentralizing serious-disease care. The center has since broadened its services to include PrEP distribution, addiction medicine, gender-affirming care, and general primary care for a multigenerational, multilingual patient base spanning Latino families, long-term HIV survivors, and transgender youth.",
+      "citation": {
+        "label": "San Francisco Chronicle, “This Castro clinic was on the front lines of HIV care. After 60 years, it's still changing lives,” 1965-01-01",
+        "url": "https://www.sfchronicle.com/health/article/castro-mission-health-center-21206438.php",
+        "locator": "Castro-Mission Health Center, Castro / Mission, San Francisco"
+      },
+      "raw": {
+        "text": "The Castro-Mission Health Center opened in 1965 as a neighborhood center, and over the past six decades as the city's primary public health clinic, it's been on the front lines of the AIDS epidemic and COVID."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "extra": {
+        "anniversary_year": 2025,
+        "anniversary_milestone": "60 years of operation",
+        "note_on_address": "No specific street address is given in the article; the center is identified by name and neighborhood only.",
+        "institutional_shift": "Mid-1990s transfer of HIV outpatient care from SFGH Ward 5A / Ward 86 to community health centers, including Castro-Mission, is described as part of the 'San Francisco model' of AIDS care.",
+        "current_service_scope": "HIV treatment, PrEP, addiction medicine, gender health, primary care; serves Castro and Mission districts.",
+        "privacy_note": "Article quotes a patient, a practicing physician, and a retired nurse manager; none of these individuals are named in the output fields per the buildings-not-people rule."
+      }
+    },
+    {
+      "id": "backfill-2025-12-7-0002",
+      "date": "2025-12-23",
+      "date_precision": "day",
+      "kind": "proposal_milestone",
+      "address_as_written": "15 Marina Blvd.",
+      "description": "Align Real Estate locked in the two union partnerships mandated by California's AB 2011 — the San Francisco Building and Construction Trades Council and the NorCal Carpenters Union — and planned to file its application the following day for a 25-story, roughly 790-unit housing tower to replace the long-standing Safeway at 15 Marina Blvd. Webcor was confirmed as the project's general contractor. The filing would have triggered a state-mandated review clock, though Align and the city disagreed on whether the window was 30 or 180 days.",
+      "citation": {
+        "label": "San Francisco Chronicle, “Controversial S.F. Safeway housing project one step closer to approval as key labor unions sign on,” 2025-12-23",
+        "url": "https://www.sfchronicle.com/realestate/article/marina-safeway-housing-project-lands-sf-union-ok-21259168.php",
+        "locator": "15 Marina Blvd."
+      },
+      "raw": {
+        "text": "The San Francisco Building and Construction Trades Council and the NorCal Carpenters Union this week confirmed their involvement with the plan — partnerships that are required under California's Assembly Bill 2011."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "15",
+      "street_name": "MARINA",
+      "street_type": "BLVD",
+      "extra": {
+        "proposal_metrics": {
+          "stories": 25,
+          "total_units": 790,
+          "affordable_units_approx": 86,
+          "ground_floor_use": "Safeway grocery store",
+          "replaces": "six-decades-old Safeway",
+          "zoning_conflict": "site zoned for four stories; project submitted before Lurie's Family Zoning plan took effect",
+          "state_law": "AB 2011 (authored by Assembly Member Buffy Wicks)"
+        },
+        "general_contractor": "Webcor",
+        "architect": "Arquitectonica",
+        "developer": "Align Real Estate",
+        "other_align_safeway_proposals": [
+          "Fillmore district – 1,800 homes",
+          "Outer Richmond – 526 homes",
+          "Bernal Heights – 370 homes"
+        ],
+        "city_review_timeline_dispute": "City Planning (Dan Sider) cited 180 days; Align argued 30 days to determine completeness then 90 days to approve",
+        "opposition_context": "Mayor Daniel Lurie's administration and Supervisor Stephen Sherrill opposed the project; Lurie's Family Zoning plan would have reduced the project's size",
+        "note": "This is a proposal-stage milestone; the building does not yet exist. The 'already on the page' entries (2026) document subsequent steps through final approval."
+      }
+    },
+    {
+      "id": "backfill-2025-12-7-0003",
+      "date": "2025-12-20",
+      "date_precision": "day",
+      "kind": "fire",
+      "address_as_written": "Mission and 8th streets (south of Market), San Francisco",
+      "description": "A fire broke out on the below-ground floor of the PG&E substation at Mission and 8th streets on Dec. 20, 2025, cutting power to tens of thousands of San Franciscans. The windowless, four-story concrete substation (three above ground, one below) has been unmanned since 1992 and is the site of at least three fires in three decades: a 1996 incident that caused no widespread outages, a Dec. 20, 2003 fire caused by a short-circuited cable that blacked out roughly 120,000 businesses and homes and drew a $6.5 million regulatory fine on PG&E, and the 2025 fire. PG&E reported the 2025 fire at 2:16 p.m.; firefighters entered the smoky building at about 4:50 p.m. and reported it extinguished at 6:38 p.m. The facility had been inspected on Dec. 5 and received preventive maintenance in October 2025. Since the 2003 fire, PG&E has spent more than $200 million upgrading equipment at the substation.",
+      "citation": {
+        "label": "San Francisco Chronicle, “This isn't the first S.F. holiday season power outage. A blackout 22 years ago was eerily similar,” 2025-12-20",
+        "url": "https://www.sfchronicle.com/bayarea/article/sf-holiday-power-outage-22-years-ago-pg-e-21257602.php",
+        "locator": "Mission and 8th streets, San Francisco"
+      },
+      "raw": {
+        "text": "Twenty-two years before Saturday's fire at a Pacific Gas and Electric Co. substation cut power for tens of thousands of San Franciscans, flames erupted in the same building at Mission and 8th streets housing critical equipment for the city's electric grid."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_name": "MISSION",
+      "extra": {
+        "building_description": "Windowless concrete structure, three stories above ground and one below; unmanned since 1992; receives high-voltage electricity via underground lines from the Peninsula and distributes lower-voltage power to smaller substations.",
+        "fire_history": [
+          {
+            "year": 1996,
+            "note": "Fire at the substation; no widespread outages; regulators recommended smoke detectors, fire-seal systems, and faster alarm-response policies."
+          },
+          {
+            "year": 2003,
+            "date": "2003-12-20",
+            "note": "Cable short-circuited and exploded; ~120,000 businesses and homes lost power; PG&E fined $6.5 million by state regulators for failing to implement post-1996 recommendations."
+          },
+          {
+            "year": 2025,
+            "date": "2025-12-20",
+            "note": "Fire on below-ground floor; reported 2:16 p.m., extinguished 6:38 p.m.; PG&E hired a third-party engineering firm to investigate cause."
+          }
+        ],
+        "spending_since_2003": "PG&E has spent more than $200 million (roughly $9 million annually) upgrading equipment at the substation since the 2003 fire.",
+        "inspection_schedule": "Inspected every two months; most recent inspection Dec. 5, 2025; preventive maintenance in October 2025.",
+        "ongoing_investigation": "PG&E engaged a third-party engineering firm to conduct a thorough review of the 2025 fire's cause; the Utility Reform Network urged the CPUC to examine the connection between all three fires."
+      }
+    },
+    {
+      "id": "backfill-2025-12-7-0004",
+      "date": "2025-12-18",
+      "date_precision": "day",
+      "kind": "approved",
+      "address_as_written": "One Montgomery St.",
+      "description": "On December 18, 2025, the San Francisco Planning Commission approved Empire Records' plan to convert the long-vacant 1908 Willis Polk–designed banking hall at One Montgomery Street into the independent label's global headquarters. After an initial 3-3 deadlock, the commission voted 5-1 in favor following a recess during which the company agreed to raise its annual public-concert commitment to four events drawing at least 10,000 attendees each and to drop a fee-based opt-out clause. Empire had purchased the roughly 100,000-square-foot building for approximately $24.5 million. The approval permits the label to close the building's privately owned public rooftop space, a move allowed because the project predates the city's POPOS program. The label plans to relocate about 150 local employees into the structure, which had previously been occupied by Wells Fargo.",
+      "citation": {
+        "label": "San Francisco Chronicle, “Global music HQ in downtown S.F. wins approval,” 2025-12-18",
+        "url": "https://www.sfchronicle.com/bayarea/article/global-music-hq-empire-records-wins-sf-approval-21248930.php",
+        "locator": "One Montgomery St., San Francisco"
+      },
+      "raw": {
+        "text": "San Francisco-based Empire — whose artists have included Kendrick Lamar and Shaboozey — plans to move its roughly 150 local employees into One Montgomery St., the iconic 1908 Willis Polk-designed banking hall. It bought the building for about $24.5 million and plans to spend $40 million on the renovation, the company said previously."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "1",
+      "street_name": "MONTGOMERY",
+      "street_type": "ST",
+      "extra": {
+        "renovation_budget": "$40 million",
+        "purchase_price": "$24.5 million",
+        "building_year": 1908,
+        "architect": "Willis Polk",
+        "building_type": "banking hall",
+        "square_footage": "100,000 sq ft",
+        "previous_occupant": "Wells Fargo",
+        "planning_commission_vote": "5-1 (after 3-3 deadlock and recess)",
+        "rotopos_condition": "Roo-top closure approved in exchange for four annual public concerts of ≥10,000 attendees; project predates POPOS program so not technically subject to its rules",
+        "planned_uses": "Offices in basement and second floor; full-service restaurant in one banking hall; second banking hall and rooftop for private use with flexible public programming",
+        "context": "Part of the mayor's plan to revitalize the Financial District with arts and culture"
+      }
+    },
+    {
+      "id": "backfill-2025-12-7-0005",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "kind": "sold",
+      "address_as_written": "409 Illinois St.",
+      "description": "UCSF closed a $767 million purchase of the roughly 280,000-square-foot former FibroGen headquarters at 409 Illinois and the adjacent 24,000-square-foot building at 499 Illinois from Alexandria Real Estate Equities, adding the two properties and a parking lot (525,000 sq ft combined) to its Mission Bay and Dogpatch holdings. FibroGen, an early Mission Bay biotech anchor, had paid $10 million the prior year to exit its lease after two pancreatic-cancer trial failures. The Chronicle notes UCSF was competing with AI-startup tenants for the space.",
+      "citation": {
+        "label": "San Francisco Chronicle, “UCSF buys former biotech headquarters in Mission Bay expansion,” 2025-12-17",
+        "url": "https://www.sfchronicle.com/realestate/article/ucsf-buys-former-biotech-hq-in-sf-s-mission-bay-21247412.php",
+        "locator": "Mission Bay"
+      },
+      "raw": {
+        "text": "The university closed a deal Wednesday to purchase 409 Illinois St., the former headquarters of struggling drug maker FibroGen Inc., and an adjacent building that UCSF already occupies at 499 Illinois St. from Alexandria Real Estate Equities, one of Mission Bay's biggest landlords. The purchase price for the properties, which together with a parking lot span over 525,000 square feet, was $767 million — or roughly $1,460 per square foot."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "409",
+      "street_name": "ILLINOIS",
+      "street_type": "ST",
+      "extra": {
+        "planned_use": "UCSF plans to convert 409 Illinois into dental clinics and a 60,000-square-foot education center serving its dentistry, medicine, nursing, pharmacy, and physical-therapy programs; the School of Dentistry (currently at the Parnassus campus near Golden Gate Park) is slated to relocate there once renovations are complete, potentially in 2029, with construction expected to begin in 2026.",
+        "current_occupancy_499": "UCSF already leases approximately 90% of the 24,000-square-foot building at 499 Illinois; the purchase is expected to produce cost savings.",
+        "parnassus_condition": "The Parnassus campus building housing the School of Dentistry is described as a half-century-old structure that is functionally obsolete and in need of substantial seismic upgrades.",
+        "capacity_plan": "The four-year dental program currently graduates 80 students per year; UCSF hopes to raise that to 120 over time, subject to UC Regents approval.",
+        "context_1800_owens": "The Chronicle compares the $1,460/sq ft price to the 2021 sale of Dropbox's 750,000-sq ft Exchange complex at 1800 Owens St. to Kilroy Realty Trust for just over $1 billion (~$1,140/sq ft), the second-highest single-property price in the city's history."
+      }
+    },
+    {
+      "id": "backfill-2025-12-7-0006",
+      "date": "2025-12-29",
+      "date_precision": "day",
+      "kind": "closed",
+      "address_as_written": "722 Market St.",
+      "description": "GNC announced the closure of its San Francisco Centre location on December 29, 2025, via a sign posted at the store's entrance. The nutritional-supplement chain is redirecting shoppers to a separate 722 Market St. address. The closure is part of a broader exodus from the former Westfield mall, which has lost nearly all of its roughly 200 pre-pandemic tenants; fewer than 20 remain. Former owners Westfield and Brookfield relinquished control of the property in 2023 after a sharp drop in foot traffic, and anchor tenants Nordstrom and Bloomingdale's had already shuttered. Aritzia, H&M, and Shake Shack were also set to vacate in the same period under a new owner's order to terminate existing leases.",
+      "citation": {
+        "label": "San Francisco Chronicle, “GNC is closing at San Francisco Centre on Dec. 29, joining almost every other tenant in leaving the beleaguered mall.,” 2025-12-29",
+        "url": "https://www.sfchronicle.com/bayarea/article/sf-gnc-closure-mall-21246365.php",
+        "locator": "722 Market St."
+      },
+      "raw": {
+        "text": "GNC is closing at San Francisco Centre on Dec. 29, according to a sign near the store's entrance on Tuesday. Some of the nutritional supplement shop's shelves are already partially empty. The company is directing customers to another location at 722 Market St., joining almost every other tenant in leaving the beleaguered mall."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "722",
+      "street_name": "MARKET",
+      "street_type": "ST",
+      "extra": {
+        "other_tenants_closing": [
+          "Aritzia",
+          "H&M",
+          "Shake Shack"
+        ],
+        "former_owners": [
+          "Westfield",
+          "Brookfield"
+        ],
+        "former_owners_relinquished_control": "2023",
+        "anchor_tenants_shuttered": [
+          "Nordstrom",
+          "Bloomingdale's"
+        ],
+        "remaining_tenants_estimate": "fewer than 20 (less than 10% of ~200 pre-pandemic)",
+        "new_owner_order": "vacate and termination of existing leases",
+        "complete_shutdown_confirmed": false,
+        "nearby_contrast": "Union Square seeing revival with new openings (Bang & Olufsen, Dandelion Chocolate, Bourbon Steak)"
+      }
+    },
+    {
+      "id": "backfill-2025-12-7-0007",
+      "date": "2025-12-29",
+      "date_precision": "day",
+      "kind": "closed",
+      "address_as_written": "722 Market St.",
+      "description": "GNC, a nutritional-supplement retailer, is closing its San Francisco Centre location on December 29, 2025, as the mall at 722 Market St. continues to shed tenants. The property, which once housed roughly 200 businesses, has fallen to fewer than 20 remaining occupants. Former owners Westfield and Brookfield relinquished control in 2023 after a pandemic-era collapse in foot traffic; anchor tenants Nordstrom and Bloomingdale's had already shuttered. A new owner has since ordered remaining tenants to vacate and terminated existing leases, accelerating the exodus.",
+      "citation": {
+        "label": "San Francisco Chronicle, “Another retailer calls it quits at S.F.'s biggest mall,” 2025-12-29",
+        "url": "https://www.sfchronicle.com/bayarea/article/sf-gnc-closure-mall-21246365.php",
+        "locator": "722 Market St."
+      },
+      "raw": {
+        "text": "GNC is closing at San Francisco Centre on Dec. 29, according to a sign near the store's entrance on Tuesday. Some of the nutritional supplement shop's shelves are already partially empty. The company is directing customers to another location at 722 Market St., joining almost every other tenant in leaving the beleaguered mall."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "722",
+      "street_name": "MARKET",
+      "street_type": "ST",
+      "extra": {
+        "other_tenants_closing_soon": "Aritzia, H&M, and Shake Shack are reported to be shutting down in the coming weeks under the new owner's vacate order; these are not yet confirmed closures as of the article date.",
+        "pre_pandemic_tenant_count": "~200",
+        "current_tenant_count": "fewer than 20 (less than 10% of pre-pandemic)",
+        "former_owners": "Westfield, Brookfield (relinquished control 2023)",
+        "anchor_tenants_closed": "Nordstrom, Bloomingdale's",
+        "new_owner_action": "ordered remaining tenants to vacate; terminated existing leases",
+        "nearby_contrast": "Union Square is seeing new openings (Bang & Olufsen, Dandelion Chocolate, Bourbon Steak)"
+      }
+    },
+    {
+      "id": "backfill-2025-12-7-0008",
+      "date": "2026-01-01",
+      "date_precision": "day",
+      "kind": "closed",
+      "address_as_written": "Divisadero Street, San Francisco",
+      "description": "Cookin', a vintage and antique kitchenware shop on Divisadero Street, is set to close on January 1, 2026, ending 44 years of continuous operation. The store specialized in hard-to-find and collectible kitchen items and was profiled in a 1991 New York Times piece. The owner cited the rise of online retail and nearby construction disrupting customer parking among the reasons for shutting the doors.",
+      "citation": {
+        "label": "San Francisco Chronicle, “Cookin', S.F. store known for vintage kitchenware, set to close,” 2026-01-01",
+        "url": "https://www.sfchronicle.com/food/article/cookin-sf-kitchenware-store-closing-21242325.php",
+        "locator": "Divisadero Street, San Francisco (no specific street number given in the article)"
+      },
+      "raw": {
+        "text": "Cookin', a kitchenware store known for hard-to-find items, will close on Jan. 1 after 44 years on Divisadero Street in San Francisco."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_name": "DIVISADERO",
+      "street_type": "ST",
+      "extra": {
+        "years_in_business": 44,
+        "first_reported_by": "Jewish News of Northern California",
+        "nyt_feature_year": 1991,
+        "closure_reasons": [
+          "online retail competition",
+          "nearby construction affecting parking"
+        ],
+        "note": "Article does not provide a specific street number for the store; only 'Divisadero Street' is given."
+      }
+    },
+    {
+      "id": "backfill-2025-12-7-0009",
+      "date": "2026-01-01",
+      "date_precision": "day",
+      "kind": "closed",
+      "address_as_written": "Divisadero Street, San Francisco",
+      "description": "Cookin', a vintage and antique kitchenware shop on Divisadero Street, announced its closure effective January 1, 2026, ending 44 years of operation. The store, which had been featured in a 1991 New York Times profile, sold hard-to-find cookware and collectible kitchen items. Cited reasons for the shutdown include the shift toward online retail and nearby construction that had reduced customer parking. The closure was first reported by the Jewish News of Northern California.",
+      "citation": {
+        "label": "San Francisco Chronicle, “Cookin', S.F. store known for vintage kitchenware, set to close,” 2026-01-01",
+        "url": "https://www.sfchronicle.com/food/article/cookin-sf-kitchenware-store-closing-21242325.php",
+        "locator": "Divisadero Street, San Francisco"
+      },
+      "raw": {
+        "text": "Cookin', a kitchenware store known for hard-to-find items, will close on Jan. 1 after 44 years on Divisadero Street in San Francisco."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_name": "DIVISADERO",
+      "street_type": "ST",
+      "extra": {
+        "years_in_business": 44,
+        "closure_announced": "2025-12-14",
+        "closure_effective": "2026-01-01",
+        "notable_mentions": "Featured in the New York Times in 1991; first reported by the Jewish News of Northern California.",
+        "cited_reasons": "Challenges of brick-and-mortar retail in the online era; ongoing area construction impacting customer parking.",
+        "address_precision": "Street name only; no street number given in the article."
+      }
+    },
+    {
+      "id": "backfill-2025-12-7-0010",
+      "date": "2025-12-12",
+      "date_precision": "day",
+      "kind": "burned",
+      "address_as_written": "50 Golden Gate Ave.",
+      "description": "In the early hours of December 12, 2025, a fire ignited on the sixth floor of this six-story Tenderloin apartment building and spread to the attic and roof. More than 100 firefighters and over 50 pieces of equipment responded; the blaze was contained by 5:30 a.m. with no injuries reported. Approximately 45 residents were displaced and sheltered in an MTA bus, with the American Red Cross providing assistance. The fire department cited the building's age and construction materials as complicating factors during the response.",
+      "citation": {
+        "label": "San Francisco Chronicle, “Fire rips through top floors of S.F. apartment building, displacing 45 people,” 2025-12-12",
+        "url": "https://www.sfchronicle.com/sf/article/tenderloin-fire-apartment-building-21238790.php",
+        "locator": "Tenderloin"
+      },
+      "raw": {
+        "text": "Firefighters were dispatched shortly after 3 a.m. to 50 Golden Gate Ave., where flames on the sixth floor had spread to the attic and roof. Crews mounted what officials described as an aggressive attack that kept the fire from reaching lower floors and nearby structures."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "50",
+      "street_name": "GOLDEN GATE",
+      "street_type": "AVE.",
+      "extra": {
+        "building_type": "six-story multi-residential",
+        "residents_displaced": 45,
+        "injuries": 0,
+        "fire_origin_floor": 6,
+        "contained_time": "5:30 a.m.",
+        "response_scale": "100+ firefighters, 50+ pieces of equipment",
+        "shelter": "SF MTA bus; American Red Cross assistance",
+        "complicating_factors": "building age and construction materials",
+        "follow_up_coverage": [
+          "2025-12-12 Mission Local — displacement and homelessness aftermath",
+          "2026-01-15 SF Standard — looting of displaced residents' belongings",
+          "2026-01-27 Mission Local — landlord may sell belongings of displaced residents"
+        ]
+      }
+    },
+    {
+      "id": "backfill-2025-12-7-0011",
+      "date": "2025-12-12",
+      "date_precision": "day",
+      "kind": "fire",
+      "address_as_written": "50 Golden Gate Ave.",
+      "description": "A fire that began on the sixth floor of a six-story residential building in the Tenderloin spread to the attic and roof early on December 12, 2025. More than 100 firefighters and over 50 pieces of equipment responded; the blaze was contained by 5:30 a.m. The building's age and construction materials complicated the response. No injuries were reported, but roughly 45 residents were temporarily displaced and sheltered in an MTA bus, with the American Red Cross brought in to assist.",
+      "citation": {
+        "label": "San Francisco Chronicle, “Fire rips through top floors of S.F. apartment building, displacing 45 people,” 2025-12-12",
+        "url": "https://www.sfchronicle.com/sf/article/tenderloin-fire-apartment-building-21238790.php",
+        "locator": "Tenderloin"
+      },
+      "raw": {
+        "text": "Firefighters were dispatched shortly after 3 a.m. to 50 Golden Gate Ave., where flames on the sixth floor had spread to the attic and roof. Crews mounted what officials described as an aggressive attack that kept the fire from reaching lower floors and nearby structures."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "50",
+      "street_name": "GOLDEN GATE",
+      "street_type": "AVE.",
+      "extra": {
+        "building_type": "six-story multi-residential",
+        "fire_origin_floor": "sixth floor, spreading to attic and roof",
+        "response_scale": "100+ firefighters, 50+ pieces of equipment, police, other city agencies",
+        "containment_time": "5:30 a.m.",
+        "displaced_count": "~45",
+        "injuries": "none reported",
+        "shelter": "SF MTA bus; American Red Cross assisted",
+        "complicating_factors": "building age and construction materials"
+      }
+    },
+    {
+      "id": "backfill-2025-12-7-0012",
+      "date": "2025-12-10",
+      "date_precision": "day",
+      "kind": "sale",
+      "address_as_written": "50 First St.",
+      "description": "The San Francisco Recovery Fund, an investment vehicle focused on reviving stalled post-pandemic projects, is reported to be closing on a purchase of the Oceanwide Center construction site for $95 million, roughly a 92% discount to the more than $1 billion already sunk into the project before construction halted in 2020. The 1.2-acre parcel at First and Mission, bought by Oceanwide Holdings in 2016 for $296 million, has sat as an open foundation pit since the smaller tower's work stopped in 2019 and the taller tower's work ceased by mid-2020. Haitong International, which seized the unfinished project from Oceanwide Holdings in 2021, is the counterparty in the pending transaction. The site carries entitlements for a 2.4-million-square-foot, two-tower mixed-use development that would have made it the city's second-tallest building after Salesforce Tower.",
+      "citation": {
+        "label": "San Francisco Chronicle, “The bid to reboot downtown San Francisco's largest and longest stalled development site is gaining steam, and could end with a steep 92% discount.,” 2025-12-10",
+        "url": "https://www.sfchronicle.com/realestate/article/sf-oceanwide-sale-downtown-21235668.php",
+        "locator": "50 First St., San Francisco"
+      },
+      "raw": {
+        "text": "The San Francisco Recovery Fund, a new investment vehicle focused on investing in languishing projects in the wake of the pandemic, is expected to close a deal next month to purchase the Oceanwide Center project at 50 First St. for $95 million, according to sources with insight into the transaction."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "50",
+      "street_name": "FIRST",
+      "street_type": "ST",
+      "extra": {
+        "pending_status": "Deal reported as expected to close in January 2026; not yet finalized at time of publication.",
+        "discount_basis": "92% discount calculated against the $1 billion+ already invested in the project before the 2020 construction stoppage.",
+        "entitlements": "City-approved for a 910-foot tower (1.2 million sq ft office, 109 residential units) and a 600-foot tower (156 residential units, 169-room Waldorf Astoria hotel); total pre-pandemic cost estimate $1.6 billion.",
+        "construction_history": "Smaller tower construction halted 2019 amid soaring costs and Chinese capital-outflow restrictions; taller tower stopped by mid-2020; only foundation completed.",
+        "prior_ownership": "Oceanwide Holdings purchased the site in 2016 for $296 million; Haitong International seized the project in 2021.",
+        "buyer_entity": "San Francisco Recovery Fund, headed by a retired co-founder of SKS Partners and a private-equity investor; both declined to comment citing a confidentiality agreement.",
+        "site_condition": "Described as an open hole in the ground across from Salesforce Tower, collecting rainwater; characterized by city leaders as a downtown eyesore."
+      }
+    },
+    {
+      "id": "backfill-2025-12-7-0013",
+      "date": "2026-01-04",
+      "date_precision": "day",
+      "kind": "closed",
+      "address_as_written": "500 Bush Street",
+      "description": "Aritzia, a Canadian clothing chain that opened a two-level store at the San Francisco Centre in 2017, confirmed it will close its doors on January 4, 2026. The store, which had entrances on both Market Street and inside the mall, was among the most prominent remaining tenants. Its departure follows similar January closures by H&M and Shake Shack, all triggered by a notice to vacate issued by the group of lenders that acquired the mall at auction in November 2025. The San Francisco Centre, which had roughly 200 tenants before the pandemic, is down to approximately 20 and is being marketed by CBRE as a redevelopment opportunity.",
+      "citation": {
+        "label": "San Francisco Chronicle, “Another retailer to close shop at S.F.'s biggest mall,” 2026-01-04",
+        "url": "https://www.sfchronicle.com/bayarea/article/another-retailer-close-shop-s-f-s-biggest-mall-21233945.php",
+        "locator": "San Francisco Centre, 500 Bush Street, San Francisco"
+      },
+      "raw": {
+        "text": "The Canadian retailer opened the two-level store in 2017. With entrances on both Market Street and within the mall, Aritzia is one of the most prominent retailers still remaining at the mall."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "500",
+      "street_name": "BUSH",
+      "street_type": "ST",
+      "extra": {
+        "tenant_count_pre_pandemic": "~200",
+        "tenant_count_current": "~20",
+        "other_closings_jan_2026": [
+          "H&M",
+          "Shake Shack"
+        ],
+        "mall_acquisition": "Won at auction by a group of lenders, approximately November 2025",
+        "redevelopment_marketing": "CBRE marketing the property for sale as a redevelopment opportunity (proposal phase, not yet established)",
+        "aritzia_opened": "2017",
+        "aritzia_store_type": "Two-level store with entrances on Market Street and within the mall"
+      }
+    },
+    {
+      "id": "backfill-2025-12-7-0014",
+      "date": "2025-12-09",
+      "date_precision": "day",
+      "kind": "appeal_filed",
+      "address_as_written": "Embarcadero Plaza",
+      "description": "The architectural preservation group Docomomo US/Northern California filed an appeal with the San Francisco Board of Supervisors challenging the city's plan to dismantle and store the 710-ton Vaillancourt Fountain, a Brutalist concrete landmark installed at Embarcadero Plaza in 1971 by Canadian artist Armand Vaillancourt. The San Francisco Arts Commission had approved removal on an 8-5 vote in November 2025, invoking a California Environmental Quality Act emergency exemption to bypass a full environmental review. Docomomo argues the exemption is a workaround to avoid studying the fountain's role in a planned $32.5 million Embarcadero Plaza overhaul and that the situation reflects decades of deferred maintenance rather than a genuine emergency. The fountain had been fenced off and drained in July 2025 after city inspectors flagged it as a safety hazard. Disassembly is estimated at $4.4 million; restoration would cost roughly $29 million. The Board of Supervisors scheduled a public hearing on the appeal for January 13, 2026, at City Hall. The fountain is designated a historic resource by the planning commission, is owned by the Arts Commission, and is maintained by the Recreation and Park Department.",
+      "citation": {
+        "label": "San Francisco Chronicle, “Preservationists challenge S.F.'s plan to dismantle landmark Embarcadero fountain,” 2025-12-09",
+        "url": "https://www.sfchronicle.com/sf/article/vaillancourt-fountain-appeal-21230841.php",
+        "locator": "Embarcadero Plaza, San Francisco"
+      },
+      "raw": {
+        "text": "An appeal by preservationists in the long-running fight over San Francisco's Vaillancourt Fountain is headed to the Board of Supervisors, which will decide whether the city can move ahead with tearing the 710-ton concrete landmark out of Embarcadero Plaza — a process that could begin as soon as February."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_name": "EMBARCADERO",
+      "extra": {
+        "fountain_weight_tons": 710,
+        "installed_year": 1971,
+        "artist": "Armand Vaillancourt (Canadian)",
+        "style": "Brutalist",
+        "arts_commission_vote": "8-5 in favor of removal (November 2025)",
+        "ceqa_emergency_exemption": "invoked by Arts Commission to bypass full environmental review",
+        "appeal_filer": "Docomomo US/Northern California",
+        "board_hearing_date": "2026-01-13",
+        "board_hearing_time": "3:00 p.m.",
+        "board_hearing_location": "City Hall",
+        "disassembly_cost_usd": 4400000,
+        "restoration_cost_usd": 29000000,
+        "plaza_overhaul_cost_usd": 32500000,
+        "fenced_off_date": "July 2025",
+        "safety_hazard_determination": "October 2025 (Rec and Park inspectors)",
+        "historic_resource_designation": "planning commission",
+        "owner": "San Francisco Arts Commission",
+        "maintainer": "San Francisco Recreation and Park Department",
+        "removal_start_window": "as early as February 2026",
+        "note": "No specific street address given in article; Embarcadero Plaza is a public open space. The '3 Bay' string in the feed's address extraction is from the 'Most Popular' sidebar, not the article body."
+      }
+    },
+    {
+      "id": "backfill-2025-12-7-0015",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "kind": "filed",
+      "address_as_written": "15 Marina Blvd.",
+      "description": "Align Real Estate filed a preliminary application in December 2025 to replace the long-standing Safeway grocery store and its surface parking lot on the 2.6-acre waterfront parcel at 15 Marina Blvd. with a 25-story, 250-foot residential tower designed by Arquitectonica. The proposal calls for 790 apartments (485 one-bedroom, 88 studio, 132 two-bedroom, 85 three-bedroom), 86 of them below-market-rate, plus a new 63,000-square-foot Safeway on the ground floor—57 percent larger than the existing 40,520-square-foot store. The filing was submitted before Mayor Daniel Lurie's citywide Family Zoning ordinance took effect, allowing the developer to invoke state height and density bonuses that the new zoning would restrict. Both Mayor Lurie and Supervisor Stephen Sherrill publicly opposed the project; Sherrill had amended the Family Zoning text to preserve a 40-foot height cap at the Marina site, which would have limited future construction to roughly six stories.",
+      "citation": {
+        "label": "San Francisco Chronicle, “Exclusive: Eye-catching 25-story complex planned for waterfront site in wealthy S.F. neighborhood,” 2025-12-04",
+        "url": "https://www.sfchronicle.com/sf/article/sf-25-story-apartment-safeway-marina-21223762.php",
+        "locator": "15 Marina Blvd."
+      },
+      "raw": {
+        "text": "Align Real Estate is proposing a unique housing development that would stand 25 stories tall at the site of the Safeway in San Francisco's Marina District. The grocer would open a location on the ground level."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "15",
+      "street_name": "MARINA",
+      "street_type": "BLVD",
+      "extra": {
+        "developer": "Align Real Estate",
+        "architect_firm": "Arquitectonica",
+        "architect_named": "Raymond Fort",
+        "stories": 25,
+        "height_ft": 250,
+        "total_units": 790,
+        "affordable_units": 86,
+        "unit_mix": "485 one-bedroom, 88 studio, 132 two-bedroom, 85 three-bedroom",
+        "grocery_sqft_new": 63000,
+        "grocery_sqft_existing": 40520,
+        "grocery_increase_pct": 57,
+        "residential_parking": 473,
+        "commercial_parking": 164,
+        "site_acres": 2.6,
+        "existing_store_age": "6 decades",
+        "zoning_context": "Filed before Family Zoning ordinance; developer invokes state height/density bonuses (AB 2011 / State Bonus)",
+        "opposition": "Mayor Daniel Lurie (formal opposition via spokesperson Charles Lutvak); Supervisor Stephen Sherrill (amended Family Zoning to cap site at ~6 stories / 40 ft)",
+        "related_align_proposals": [
+          "1335 Webster St. (Fillmore) – 1,800 homes",
+          "850 La Playa St. (Outer Richmond) – 526 homes",
+          "3350 Mission St. (Bernal Heights) – 370 homes"
+        ],
+        "fema_flood_zone": "Site sits just outside FEMA-designated flood zone",
+        "marina_bmr_history": "Only 14 below-market-rate units built in Marina District since 2005; project would add 86"
+      }
+    },
+    {
+      "id": "backfill-2025-12-7-0016",
+      "date": "2025-12-03",
+      "date_precision": "day",
+      "kind": "reopened",
+      "address_as_written": "525 California Street",
+      "description": "The Huntington Hotel, a 1920s Italian Renaissance Revival building on Nob Hill that first opened as apartments in 1922 and was converted to a hotel in 1924, is undergoing a full restoration after a long pandemic-era closure. Flynn Properties and Highgate acquired the property with the goal of returning it to its status as a premier luxury hotel. Designer Ken Fulk is reimagining the interiors, which will include 71 guest rooms and 72 suites, a penthouse with bay views, a restored Big Four restaurant, a revamped Nob Hill Spa, and a new bar called Arabella's. The iconic red rooftop sign above California Street is also being restored. The hotel is slated to reopen in 2026 and is already accepting reservations.",
+      "citation": {
+        "label": "San Francisco Chronicle, “San Francisco's Huntington Hotel is set to reopen in 2026 after major restoration,” 2025-12-03",
+        "url": "https://www.sfchronicle.com/bayarea/article/huntington-hotel-reopening-2026-21221462.php",
+        "locator": "525 California Street, San Francisco, CA 94108"
+      },
+      "raw": {
+        "text": "After years of uncertainty and a long pandemic shutdown, the historic Huntington Hotel — a onetime haunt of Hollywood stars and socialites — is set to reopen in 2026. Its new owners promised a careful restoration that honors one of the city's most storied addresses."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "525",
+      "street_name": "CALIFORNIA",
+      "street_type": "ST",
+      "extra": {
+        "acquired_by": "Flynn Properties and Highgate",
+        "interior_designer": "Ken Fulk",
+        "room_count": "71 guest rooms and 72 suites, including a penthouse",
+        "restored_features": [
+          "Big Four restaurant",
+          "Nob Hill Spa",
+          "red rooftop sign above California Street"
+        ],
+        "new_features": [
+          "Arabella's bar",
+          "revamped culinary program"
+        ],
+        "planned_reopening": "2026",
+        "building_history": "Opened as apartments in 1922; converted to hotel in 1924; 1920s Italian Renaissance Revival style",
+        "note": "Reopening is a planned 2026 event; acquisition and restoration are underway as of the article date."
+      }
+    },
+    {
+      "id": "backfill-2025-12-7-0017",
+      "date": "2025-12-03",
+      "date_precision": "day",
+      "kind": "reopened",
+      "address_as_written": "525 California Street",
+      "description": "The 1920s Italian Renaissance Revival Huntington Hotel in Nob Hill, originally opened as apartments in 1922 and converted to a hotel in 1924, is slated to reopen in 2026 after a pandemic-era closure and years of uncertainty. Flynn Properties and Highgate acquired the property and commissioned designer Ken Fulk to reimagine the interiors, which will include 71 guest rooms, 72 suites with a bay-view penthouse, a restored Big Four restaurant, the Nob Hill Spa, and a new bar called Arabella's. The hotel's signature red rooftop sign above California Street is also being restored. Reservations for the 2026 debut are already being accepted.",
+      "citation": {
+        "label": "San Francisco Chronicle, “San Francisco's Huntington Hotel is set to reopen in 2026 after major restoration,” 2025-12-03",
+        "url": "https://www.sfchronicle.com/bayarea/article/huntington-hotel-reopening-2026-21221462.php",
+        "locator": "Nob Hill, San Francisco"
+      },
+      "raw": {
+        "text": "After years of uncertainty and a long pandemic shutdown, the historic Huntington Hotel — a onetime haunt of Hollywood stars and socialites — is set to reopen in 2026. Its new owners promised a careful restoration that honors one of the city's most storied addresses."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "525",
+      "street_name": "CALIFORNIA",
+      "street_type": "ST",
+      "extra": {
+        "developers": [
+          "Flynn Properties",
+          "Highgate"
+        ],
+        "designer": "Ken Fulk",
+        "reopening_year": 2026,
+        "rooms": "71 guest rooms, 72 suites (including a penthouse)",
+        "restored_features": [
+          "Big Four restaurant",
+          "Nob Hill Spa",
+          "Arabella's bar",
+          "red rooftop sign"
+        ],
+        "original_opening": "1922 as apartments; converted to hotel 1924",
+        "style": "Italian Renaissance Revival",
+        "status_at_article_date": "Restoration underway; accepting reservations for 2026 debut; not yet open"
+      }
+    },
+    {
+      "id": "backfill-2025-12-7-0018",
+      "date": "2025-12-18",
+      "date_precision": "day",
+      "kind": "closed",
+      "address_as_written": "845 Market Street",
+      "description": "Shake Shack filed a Nov. 25, 2025 notice with state labor officials announcing the permanent closure of its San Francisco Centre restaurant on Dec. 18, 2025, eliminating 26 positions. The chain attributed the shutdown to the building's sale and a directive from the mall's new owner requiring all tenants to vacate. Lenders had foreclosed on the 1.5-million-square-foot complex that month, taking control through DBJPM 2016-SFC Emporium LLC; the property's valuation had fallen from roughly $1.2 billion in 2016 to the $134 million lenders bid at the foreclosure auction. The closure left only a Panda Express and a handful of other stores operating in the mall, which stood at roughly 9% occupancy after the earlier departures of anchor tenants Nordstrom and Bloomingdale's.",
+      "citation": {
+        "label": "San Francisco Chronicle, “Shake Shack is leaving San Francisco's largest mall — here's what we know,” 2025-12-18",
+        "url": "https://www.sfchronicle.com/food/restaurants/article/shake-shack-san-francisco-centre-closure-21219242.php",
+        "locator": "845 Market Street"
+      },
+      "raw": {
+        "text": "A Nov. 25 filing with state labor officials states the fast-casual chain will permanently close its location at 845 Market Street on Dec. 18, eliminating 26 jobs."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "845",
+      "street_name": "MARKET",
+      "street_type": "ST",
+      "extra": {
+        "closure_reason": "Sale of the building and new owner's requirement that all tenants vacate",
+        "foreclosure_entity": "DBJPM 2016-SFC Emporium LLC",
+        "foreclosure_auction_bid_usd": 134000000,
+        "prior_valuation_2016_usd": 1200000000,
+        "jobs_affected": 26,
+        "severance_days": 41,
+        "mall_occupancy_pct": 9,
+        "remaining_tenants_noted": [
+          "Panda Express",
+          "Ecco",
+          "Samsonite"
+        ],
+        "other_sf_shake_shack_locations": [
+          "Cow Hollow (3060 Fillmore St)",
+          "Stonestown Galleria"
+        ],
+        "state_filing_date": "2025-11-25",
+        "closure_date": "2025-12-18"
+      }
+    },
+    {
+      "id": "backfill-2025-12-7-0019",
+      "date": "2025-11-30",
+      "date_precision": "month",
+      "kind": "sold",
+      "address_as_written": "757 Market St.",
+      "description": "Blackstone closed its purchase of the 277-room Four Seasons Hotel San Francisco at 757 Market St. for roughly $130 million (about $470,000 per room) at the end of November 2025, marking the firm's first San Francisco hotel acquisition in approximately a decade. The transaction was reported by the San Francisco Business Times and the Wall Street Journal and was cited by city officials as evidence of a broader hospitality-market recovery after several years of depressed valuations.",
+      "citation": {
+        "label": "San Francisco Chronicle, “Four Seasons San Francisco sold to Blackstone in $130 million deal,” 2025-11-30",
+        "url": "https://www.sfchronicle.com/bayarea/article/four-seasons-san-francisco-blackstone-sale-21217976.php",
+        "locator": "757 Market St."
+      },
+      "raw": {
+        "text": "Blackstone has closed its acquisition of the 277-room Four Seasons Hotel San Francisco at 757 Market St., a property long regarded as one of the city's top luxury hotels, the company said Monday, according to the San Francisco Business Times."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "757",
+      "street_name": "MARKET",
+      "street_type": "ST",
+      "extra": {
+        "buyer_firm": "Blackstone",
+        "seller": "not named in article",
+        "price_usd_approx": 130000000,
+        "per_room_usd_approx": 470000,
+        "room_count": 277,
+        "deal_finalized": "end of November 2025",
+        "reported_by": [
+          "San Francisco Business Times",
+          "Wall Street Journal"
+        ],
+        "context_note": "Article also references the recent $408 million sale of the Hilton Union Square / Parc 55 complex (nearly 3,000 rooms), described as a 75% drop from its 2016 appraisal, but that is a separate property and not the subject of this entry.",
+        "blackstone_sf_history": "First Blackstone hotel acquisition in San Francisco in roughly ten years."
+      }
+    },
+    {
+      "id": "backfill-2025-12-7-0020",
+      "date": "2025-12-05",
+      "date_precision": "day",
+      "kind": "closed",
+      "address_as_written": "intersection of Castro and 14th streets, Castro",
+      "description": "Courtney's Produce, a family-run corner market that opened in 1969 and relocated to its Castro-and-14th-streets corner in the early 1970s, will shut its doors on December 5, 2025, ending 54 years of continuous operation. The store, recognized for its bright neon sign, fresh-pressed juices, and cinnamon-bread peanut-butter-and-jelly sandwiches, was inscribed on San Francisco's Legacy Business Registry in 2020. A window notice posted by the family announced the permanent closure, and employees confirmed to Hoodline that the business is not transitioning to new ownership.",
+      "citation": {
+        "label": "San Francisco Chronicle, “A beloved San Francisco corner store in the Castro is closing after 54 years,” 2025-12-05",
+        "url": "https://www.sfchronicle.com/sf/article/courtneys-produce-closing-san-francisco-21218059.php",
+        "locator": "Courtney's Produce"
+      },
+      "raw": {
+        "text": "After five wonderful decades of serving this community, our store will be closing as of December 5, 2025."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_name": "CASTRO",
+      "extra": {
+        "legacy_registry_year": 2020,
+        "original_open_year": 1969,
+        "moved_to_current_location": "early 1970s",
+        "known_for": [
+          "neon signage",
+          "fresh juices",
+          "cinnamon-bread PB&J sandwiches"
+        ],
+        "closure_announced_by": "window sign posted by the family; first reported by Hoodline",
+        "note_on_address": "No specific street number is given in the article; location is described only as the intersection of Castro and 14th streets in the Castro / Duboce Triangle."
+      }
+    },
+    {
+      "id": "backfill-2025-12-7-0021",
+      "date": "2025-11-30",
+      "date_precision": "month",
+      "kind": "sold",
+      "address_as_written": "757 Market St.",
+      "description": "The 277-room Four Seasons Hotel San Francisco at 757 Market St. was acquired by Blackstone in a deal valued at roughly $130 million (about $470,000 per room), with the transaction closing at the end of November 2025. The purchase marked Blackstone's first San Francisco hotel acquisition in approximately a decade and was reported by the S.F. Business Times and the Wall Street Journal. The sale came amid a broader discount environment for city hotel valuations, which had fallen sharply over the preceding years due to slow tourism recovery, rising insurance costs, and tight lending conditions.",
+      "citation": {
+        "label": "San Francisco Chronicle, “Four Seasons San Francisco sold to Blackstone in $130 million deal,” 2025-11-30",
+        "url": "https://www.sfchronicle.com/bayarea/article/four-seasons-san-francisco-blackstone-sale-21217976.php",
+        "locator": "757 Market St."
+      },
+      "raw": {
+        "text": "Blackstone has closed its acquisition of the 277-room Four Seasons Hotel San Francisco at 757 Market St., a property long regarded as one of the city's top luxury hotels, the company said Monday, according to the San Francisco Business Times. The deal, finalized at the end of November, is expected to land around $130 million, according to earlier reporting from the Wall Street Journal."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-12-01-to-2025-12-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "757",
+      "street_name": "MARKET",
+      "street_type": "ST",
+      "extra": {
+        "acquirer": "Blackstone",
+        "price_usd_approx": 130000000,
+        "per_room_usd_approx": 470000,
+        "room_count": 277,
+        "deal_closed": "end of November 2025",
+        "context": "Blackstone's first SF hotel acquisition in roughly a decade; city hotel valuations had dropped sharply (e.g., Hilton Union Square / Parc 55 complex sold for $408M, a ~75% drop from its 2016 appraisal).",
+        "sources_cited_in_article": [
+          "San Francisco Business Times",
+          "Wall Street Journal"
+        ],
+        "queued_title_mismatch": "Queued title is a general downtown-recovery roundup; the actual article (h1 and body) is a single-building sale story at 757 Market St."
+      }
+    }
+  ]
+}
