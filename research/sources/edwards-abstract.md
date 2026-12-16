@@ -7,7 +7,7 @@
 >
 > - **Kind:** daily legal abstract (scanned volumes, read from page images) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one 800-leaf scan per year whose OCR is unusable; nothing indexes a building in it.
-> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) January to December 1900 (the whole 1900 volume), 1908 to 1913, 5 June 1906 to 30 December 1907 (the whole 1906–07 item). No 1901–1903 volume, nor any issue of January to 4 June 1906, is scanned.
+> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) January to December 1900 (the whole 1900 volume), 1908 to 1914, 5 June 1906 to 30 December 1907 (the whole 1906–07 item). No 1901–1903 volume, nor any issue of January to 4 June 1906, is scanned.
 > - **Local corpus:** none committed (page images are fetched on demand)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -359,6 +359,31 @@
   misprint ("Jan 12, 06" in a January 1907 issue, "Nov 1, 07" in April) is
   dated by the issue (`clean.py`). Leaf 873's left column is lost in the
   binding: eight paragraphs are partial. Nothing left in the item.
+- **1914 volume (2026-12-16):** item
+  `mccords-edwards-abstract-from-records_1915-01-02_no-6829-no-7128` (the 1914
+  issues, 1,169 page images, 299 issues), batch `edwards-1914`, source ids
+  `edwards-abstract-1914-n<page image>`. 1,625 contracts and 2,323 permits
+  read from the page images by fourteen readers (`BRIEF-1914.md`); 196 page
+  entries, 214 held for a page, 396 rows left out because the page already
+  has the contract or permit from the *Building and Industrial News* or
+  another list. The whole volume's `_jp2.zip` (1.1 GB) downloads in six
+  minutes and converts locally; the per-page `/page/nN.jpg` endpoint stalls
+  after about 90 requests. The heading finder misses about one issue in ten
+  (a lone "BUILDING CONTRACT" or "BUILDING PERMIT", a faint heading) and a
+  list that reaches the foot of a column runs on at the top of the next:
+  every reader was given the issues with no tile and the tiles ending at the
+  page foot to check by eye, which added about 120 contracts and 90 permits.
+  The permit lists are of $500 and over all year. The paper misprints the
+  year ("Mar 12, 13" among March 1914 contracts): those are dated by the
+  volume year only. Street-number rows (alterations) were taken only where
+  the page's building is dated before 1914 by the assessor and the work is
+  $2,000 or more: 19, among them Julia Morgan's addition to the Century Club
+  at 1355 Franklin. One point placement on a parcel addressed on another
+  street (Cortland for Santa Marina) was withheld. Tools: `prep-1914.py`,
+  `publish-1914.py`, `hand-1914.py`, `force-num-1914.json`; readers' files in
+  `out-1914/`. The 1915 issues are
+  `mccords-edwards-abstract-from-records_1915-01-04_no-7427-no-7129`.
+- **Verified:** 2026-12-16 (1914 volume: read 3,948 contracts and permits, 196 published on 196 pages, 214 held; every published row's street checked against its page's street, the five that differ being four site-history parcels and one withheld; two misprints the readers flagged checked against the image).
 - **Verified:** 2026-12-14 (held take-up: 25 overdue held facts on parcels that now have pages. 11 were trade contracts an earlier run had already folded into the main entry on the page: declined, not held. 14 published as 8 entries: the six 1904 contracts for William Mooser and Edward G. Bolles's brick residence at NE Scott and California (2698 California, written as an earlier building since the roll dates today's 1971) in one entry citing its four page images, and Sylvain Schnaittacher's 1912 addition to 394 Pacific.)
 - **Verified:** 2026-12-13 (2 January – 1 May 1907: read 1,247 contracts, resolved 311, published 70 on 55 pages, 241 declined as repeats; `corner.py --retest` 306 of 314 ok, one untested, the four published disagreements retracted before merge; eight readers checked mastheads and gaps across images 583–977).
 - **Verified:** 2026-12-12 (2 May – 30 December 1907: read 1,632 contracts, resolved 287, published 240 on 152 pages; `corner.py --retest` 266 of 268 ok, one untested; the one that disagreed — SW Third and Market, 701 Market — retracted before merge).
