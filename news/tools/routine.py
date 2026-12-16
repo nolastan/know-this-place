@@ -596,6 +596,12 @@ def backlog(args, today: str, where: dict, push: bool, batches: list[str],
             py("news/tools/publish.py", "all", batch, "--on", today, "--model", args.model,
                "--host", args.host)
             failed = requeue(q, failed)     # handled here, so not in `leftover`
+            # This commit is pushed hours before step 6's full build, and CI
+            # fails on a stale corpus.jsonl or research findings INDEX.md:
+            # keep both current with what was just published (PR #976 went
+            # red on each in turn).
+            py("scripts/build_corpus_index.py", check=False)
+            py("research/tools/check.py", "--index", check=False)
             commit_push(f"news: backfill {fid} {since[:7]} published", branch, push)
             if failed:
                 log(f"{q.name}: {len(failed)} item(s) failed extraction; the next window "
