@@ -1007,6 +1007,7 @@ are listed so their size is visible before anyone opens one.
 | `news-2026-12-15-10.json` | 3 | 1 KB | `hayes-valley`, `mission` |
 | `news-backfill-2026-01-2.json` | 2 | 1 KB | `chinatown`, `nob-hill` |
 | `news-backfill-2026-01-3.json` | 1 | 1 KB | `tenderloin` |
+| `news-backfill-2026-01-6.json` | 1 | 1 KB | `north-beach` |
 | `news-backfill-2026-02-2.json` | 2 | 1 KB | `financial-district` |
 | `news-backfill-2026-02-4.json` | 1 | 1 KB | `nob-hill` |
 | `news-backfill-2026-02-5.json` | 1 | 1 KB | `tenderloin` |
