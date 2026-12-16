@@ -1,0 +1,47 @@
+{
+  "address": "1 Daniel Burnham Court, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/daniel-burnham-court/1/unit-224/",
+  "unit": "224",
+  "apn": "0690043",
+  "block": "0690",
+  "lot": "043",
+  "parcel": {
+    "building_area_sqft": 1131,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 403182,
+    "assessed_improvement_value": 268786,
+    "last_sale_date": "2012-03-02"
+  },
+  "permits": [
+    {
+      "number": "201508043327",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2015-08-04",
+      "status_date": "2015-08-04",
+      "estimated_cost": 3500,
+      "revised_cost": 8720,
+      "description": "#224 - remove existing kitchen cabinets & replace with new. replace countertop & kitchen sink only.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0690043&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0690&unit=224",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

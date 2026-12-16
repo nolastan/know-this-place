@@ -1,0 +1,47 @@
+{
+  "address": "1 Daniel Burnham Court, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/daniel-burnham-court/1/unit-1420/",
+  "unit": "1420",
+  "apn": "0690252",
+  "block": "0690",
+  "lot": "252",
+  "parcel": {
+    "building_area_sqft": 715,
+    "rooms": 3,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 518916,
+    "assessed_improvement_value": 345944,
+    "last_sale_date": "2020-11-17"
+  },
+  "permits": [
+    {
+      "number": "201212196599",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2012-12-19",
+      "status_date": "2012-12-19",
+      "estimated_cost": 7800,
+      "revised_cost": 9000,
+      "description": "condo bath leaking. replace shower over tub with shower enclosure, new pan under seperate permit. ew tile and fixtures in shower & vanity snk. repalce vanity cabinets. no structural or changes in walls. plumbing under separate permit.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0690252&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0690&unit=1420",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

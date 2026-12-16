@@ -1,0 +1,158 @@
+{
+  "address": "2229 Webster Street, San Francisco, CA 94115",
+  "path": "/san-francisco/pacific-heights/webster-street/2229/",
+  "apn": "0612004",
+  "block": "0612",
+  "lot": "004",
+  "eas_baseid": "286280",
+  "coordinates": {
+    "lat": 37.791289,
+    "lng": -122.432936
+  },
+  "parcel": {
+    "year_built": 1900,
+    "units": 1,
+    "stories": 2,
+    "rooms": 7,
+    "bathrooms": 2,
+    "bedrooms": 4,
+    "lot_area_sqft": 2426,
+    "building_area_sqft": 2080,
+    "basement_area_sqft": 900,
+    "use": "Single Family Residential",
+    "property_class": "Dwelling",
+    "construction_type_code": "D",
+    "zoning": "RH-2",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Pacific Heights",
+    "analysis_neighborhood": "Pacific Heights",
+    "property_location_raw": "0000 2229 WEBSTER             ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1990432,
+    "assessed_improvement_value": 853040,
+    "last_sale_date": "2019-12-18"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A*",
+    "ceqa_status_label": "Historic resource",
+    "reason": "Article 10 Historic District, California Register Historic District, Historic Survey Result",
+    "yearbuilt": "1900",
+    "in_article_10_11_historic_district": true,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Webster Street Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "Article 10 historic district",
+    "local_landmark_protection": true,
+    "period_of_significance": "1878–?",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202611301269",
+      "type": "additions alterations or repairs",
+      "status": "triage",
+      "filed": "2026-11-30",
+      "status_date": "2026-12-02",
+      "estimated_cost": 75000,
+      "description": "revision to bpa#202405283117 to comply with planning 2024-009-420enf and dbi nov 202429814 scope of work approved under certificate of appropriation. revision to strctural design as required.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202511260496",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2025-11-26",
+      "status_date": "2025-12-01",
+      "estimated_cost": 800000,
+      "revised_cost": 1000,
+      "description": "non structual exploratory demo of faux siding to explore if traces of window trims or wood work level 2 windows, above the entry of front facade cornice, in addition of existing bay window and below bay window.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202405283117",
+      "type": "otc alterations permit",
+      "status": "reinstated",
+      "filed": "2024-05-28",
+      "status_date": "2026-10-29",
+      "estimated_cost": 486400,
+      "revised_cost": 486400,
+      "description": "1st fl: excavate to 8'-0\" ceiling height. add new living space 799 sq ft. new laundry room replace existing brick foundation in kind. 2nd & 3rd fl full remodel per plans 2nd fl: (n) kitchen, powder room & family room. (n) interior stairs 3rd fl: add (n) bathrooms, skylights and hallway",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202201105686",
+      "type": "otc alterations permit",
+      "status": "cancelled",
+      "filed": "2022-01-10",
+      "status_date": "2024-05-21",
+      "estimated_cost": 360000,
+      "revised_cost": 360000,
+      "description": "new foundation and voluntary seismic retrofit. new interior renovations second and third floors. new partitions, new millwork, new fixtures.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "9609952",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "1996-06-10",
+      "status_date": "1997-04-23",
+      "estimated_cost": 8150,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=WEBSTER&street_type=ST&address_number=2229",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0612004&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0612&lot=004",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0612004",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.43293630340911%2037.79128854567445)%27)",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "new-fillmore-2026-02-03",
+      "name": "The New Fillmore, “Gutted Victorian may yet be rescued,” 3 February 2026",
+      "query": "https://newfillmore.com/2026/02/03/gutted-victorian-may-yet-be-rescued/",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2026-02-03",
+      "kind": "gutted",
+      "headline": "Gutted Victorian may yet be rescued",
+      "outlet": "The New Fillmore",
+      "url": "https://newfillmore.com/2026/02/03/gutted-victorian-may-yet-be-rescued/",
+      "source": "new-fillmore-2026-02-03"
+    }
+  ]
+}

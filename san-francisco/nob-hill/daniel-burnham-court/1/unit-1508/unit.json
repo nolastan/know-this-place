@@ -1,0 +1,47 @@
+{
+  "address": "1 Daniel Burnham Court, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/daniel-burnham-court/1/unit-1508/",
+  "unit": "1508",
+  "apn": "0690256",
+  "block": "0690",
+  "lot": "256",
+  "parcel": {
+    "building_area_sqft": 937,
+    "rooms": 3,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 274342,
+    "assessed_improvement_value": 254742,
+    "last_sale_date": "1999-02-02"
+  },
+  "permits": [
+    {
+      "number": "201501216319",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2015-01-21",
+      "status_date": "2015-04-24",
+      "estimated_cost": 10000,
+      "revised_cost": 12000,
+      "description": "remove and replace tile floor, tile shower walls, tub, vanity. will meet acoustical requirement per home owners association.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0690256&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0690&unit=1508",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

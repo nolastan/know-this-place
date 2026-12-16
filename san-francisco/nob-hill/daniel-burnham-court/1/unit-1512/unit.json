@@ -1,0 +1,47 @@
+{
+  "address": "1 Daniel Burnham Court, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/daniel-burnham-court/1/unit-1512/",
+  "unit": "1512",
+  "apn": "0690258",
+  "block": "0690",
+  "lot": "258",
+  "parcel": {
+    "building_area_sqft": 725,
+    "rooms": 3,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 722854,
+    "assessed_improvement_value": 481903,
+    "last_sale_date": "2018-07-17"
+  },
+  "permits": [
+    {
+      "number": "200610023902",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2006-10-02",
+      "status_date": "2007-01-29",
+      "estimated_cost": 7800,
+      "revised_cost": 7800,
+      "description": "convert from shower over tub to shower only with prefab shower pan. replace 6 ' vanity, 2 sinks, 1 toilet. replace bathroom door with pocket door of same dimension. repair sheetrock at construction area. retile bath area. work on one unit only",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0690258&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0690&unit=1512",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

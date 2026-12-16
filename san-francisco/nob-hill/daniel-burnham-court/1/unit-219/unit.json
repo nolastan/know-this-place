@@ -1,0 +1,63 @@
+{
+  "address": "1 Daniel Burnham Court, San Francisco, CA 94109",
+  "path": "/san-francisco/nob-hill/daniel-burnham-court/1/unit-219/",
+  "unit": "219",
+  "apn": "0690053",
+  "block": "0690",
+  "lot": "053",
+  "parcel": {
+    "building_area_sqft": 562,
+    "rooms": 2,
+    "bathrooms": 1
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 348950,
+    "assessed_improvement_value": 232633,
+    "last_sale_date": "2022-08-12"
+  },
+  "permits": [
+    {
+      "number": "201804277674",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2018-04-27",
+      "status_date": "2018-07-13",
+      "estimated_cost": 16000,
+      "revised_cost": 16000,
+      "description": "work in one unit: bathroom remodel, new complaint toilet and lighting in same location. no new wall and no existing wall relocation. lighting shall comply with cec 150.0(k)5.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201310038399",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2013-10-03",
+      "status_date": "2013-12-26",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "#219- remodel kitchen:remove/replace kitchen cabinets & countertops,patch & paint after electrician,install back splash, disposal,faucet & install hot water dispenser,light fixture,re-route gfci elec outlets as needed. re-route dedicated outlets for appliances,install recessed light @ bathrm closet.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "permit_summary": {
+    "count_on_file": 3,
+    "range": "2013–2018",
+    "shown_on_page": 2,
+    "note": "1 nominal $1 street-space or sidewalk permit is omitted from the timeline."
+  },
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0690053&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0690&unit=219",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

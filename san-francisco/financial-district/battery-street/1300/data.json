@@ -1,0 +1,107 @@
+{
+  "address": "1300 Battery Street, San Francisco, CA 94111",
+  "path": "/san-francisco/financial-district/battery-street/1300/",
+  "apn": "0082001",
+  "block": "0082",
+  "lot": "001",
+  "eas_baseid": "276872",
+  "coordinates": {
+    "lat": 37.803484,
+    "lng": -122.401831
+  },
+  "parcel": {
+    "year_built": 1930,
+    "units": 1,
+    "stories": 1,
+    "rooms": 3,
+    "bathrooms": 2,
+    "lot_area_sqft": 4900,
+    "building_area_sqft": 1760,
+    "use": "Commercial Retail",
+    "property_class": "Commercial Stores Gov",
+    "construction_type_code": "D",
+    "zoning": "C2",
+    "supervisor_district": 3,
+    "assessor_neighborhood": "North Waterfront",
+    "analysis_neighborhood": "Financial District/South Beach",
+    "property_location_raw": "0000 1300 BATTERY             ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1930",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "201306179655",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2013-06-17",
+      "status_date": "2013-06-17",
+      "estimated_cost": 48990,
+      "revised_cost": 48990,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201306179706",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2013-06-17",
+      "status_date": "2013-10-08",
+      "estimated_cost": 3000,
+      "revised_cost": 3000,
+      "description": "install (1) new ansul fire systems",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=BATTERY&street_type=ST&address_number=1300",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0082001&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0082&lot=001",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0082001",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "sf-standard-2026-03-16",
+      "name": "The San Francisco Standard, “SF’s legendary Fog City Diner to become a new restaurant,” 16 March 2026",
+      "query": "https://sfstandard.com/2026/03/16/moonchild-new-restaurant-fog-city-diner/",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2026-03-16",
+      "kind": "lease signed",
+      "headline": "SF’s legendary Fog City Diner to become a new restaurant",
+      "outlet": "The San Francisco Standard",
+      "url": "https://sfstandard.com/2026/03/16/moonchild-new-restaurant-fog-city-diner/",
+      "source": "sf-standard-2026-03-16"
+    }
+  ]
+}
