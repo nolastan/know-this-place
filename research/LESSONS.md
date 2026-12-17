@@ -13,6 +13,13 @@ procedure is in [RUNBOOK.md](RUNBOOK.md).
 
 ---
 
+- **A script outside the repo is gone by the next session — commit it under
+  `research/tools/<source>/`.** 58 dossiers point at `/mnt/project-files/...`
+  for the sweep or curate script their run used; cloud sessions have no such
+  mount, so the 2026-12-17 Coast Review run rebuilt its sweep from the
+  dossier's prose. Commit the script beside `tools/dpb/` and `tools/edwards/`,
+  with its usage in a docstring, and name that path in the dossier.
+
 - **A record written after 1909 gives a modern number for an old fact; say so
   with `extra.record_date`.** The HABS reports (1958-2020) date buildings to the
   1850s-1880s, and `resolve_eas.py` refused 20 of 145 findings under the
