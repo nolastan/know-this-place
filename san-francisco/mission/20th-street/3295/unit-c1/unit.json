@@ -1,0 +1,32 @@
+{
+  "address": "2405 Folsom Street, San Francisco, CA 94110",
+  "path": "/san-francisco/mission/20th-street/3295/unit-c1/",
+  "unit": "C1",
+  "apn": "3612120",
+  "block": "3612",
+  "lot": "120",
+  "parcel": {
+    "building_area_sqft": 634
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 129536,
+    "assessed_improvement_value": 86356,
+    "last_sale_date": "2010-08-27"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3612120&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3612&unit=C1",
+      "retrieved": "2026-12-17"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "source_id": "new-fillmore",
+  "batch": "backfill-2026-01-8",
+  "read_on": "2026-12-15",
+  "notes": "1 queued item(s) read; 1 finding(s) kept.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 1,
+    "mentions": 4,
+    "remaining": "Nothing outstanding on this batch.",
+    "note": "Extracted from news/queue/backfill-2026-01-01-to-2026-01-31.json."
+  },
+  "findings": [
+    {
+      "id": "backfill-2026-01-8-0001",
+      "date": "2025-12",
+      "date_precision": "month",
+      "kind": "sold",
+      "address_as_written": "2232 Bush Street",
+      "description": "The mixed-use building at 2232 Bush Street, which had previously housed Out the Door restaurant, changed hands near the end of 2025 for $4.5 million, a drop from its $5.5 million asking price. The property combines street-level restaurant space with a large residential unit above. Mattina, the current tenant, will continue operating in the space.",
+      "citation": {
+        "label": "The New Fillmore, “New landlords at Fillmore and Bush,” 2025-12",
+        "url": "https://newfillmore.com/2026/01/12/new-landlords-at-fillmore-and-bush/",
+        "locator": "2232 Bush Street, San Francisco, CA"
+      },
+      "raw": {
+        "text": "The building at 2232 Bush Street that's now home to Mattina restaurant — created as the home of superstar chef Charles Phan and his Out the Door restaurant — has changed hands. The mixed-use property, with restaurant space at street level and a large residential unit above, sold near the end of the year for $4.5 million, down from its $5.5 million asking price. Mattina will continue to operate downstairs, to the relief of neighborhood regulars."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "resolved",
+        "apn": "0659008",
+        "path": "/san-francisco/pacific-heights/bush-street/2232/",
+        "eas_address": "2232 BUSH ST",
+        "method": "EAS exact match on 2232 BUSH ST → parcel 0659008; sf-parcels has blklot 0659008 active, 2232–2232 BUSH; the 2025 roll records it as multi-family residential, built 1919.",
+        "checked_on": "2026-12-15"
+      },
+      "publish": {
+        "status": "published",
+        "note": "Published on /san-francisco/pacific-heights/bush-street/2232/ as new-fillmore-2026-01-12. Dated to the article's publication (2026-01-12); the extractor's 2025-12 is not a day the article prints.",
+        "pr": "https://github.com/nolastan/know-this-place/pull/982"
+      },
+      "street_number": "2232",
+      "street_name": "BUSH",
+      "street_type": "ST",
+      "extra": {
+        "sale_price": "$4.5M",
+        "prior_asking": "$5.5M",
+        "prior_tenant": "Out the Door",
+        "current_tenant": "Mattina",
+        "use": "mixed-use (street-level restaurant, upper residential)",
+        "related_sale": "2222 Bush (Victorian, formerly Liberty Cannabis) also sold for $2.85M to Depot Hills Farm, a New York–based company; cannabis return to the space is in early lease negotiations per a broker.",
+        "source_type": "neighborhood roundup (Street Talk column by Cynthia Traina)"
+      }
+    }
+  ]
+}

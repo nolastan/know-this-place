@@ -1,0 +1,54 @@
+{
+  "source_id": "new-fillmore",
+  "batch": "backfill-2025-10-9",
+  "read_on": "2026-12-17",
+  "notes": "6 queued item(s) read; 1 finding(s) kept.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 6,
+    "mentions": 2,
+    "remaining": "Nothing outstanding on this batch.",
+    "note": "Extracted from news/queue/backfill-2025-10-01-to-2025-10-31.json. Declined: Local teens create a Read Aloud program: No address-level building facts. The article is a first-person essay about a youth reading program ('Read Aloud Buddies') founded by two named private individuals (Ryan and Natalie Tonkovich). No building is the subject; no address is identified; no dated, sourced event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) pertains to a structure. Additionally, the headline and body center on private individuals rather than an architect, builder, developer, or firm, triggering the privacy rule. | Mark Evans creates 'jewelry for walls': Headline names a private individual (Mark Evans, a decorative-arts artist) who is not an architect, builder, developer, or named firm. Additionally, no address-level building event (sold, opened, closed, landmarked, demolished, etc.) is present; the article is a lifestyle profile of an artist's craft and studio, with no specific address detected and no fact that would remain meaningful on a building's page in ten years. | Sharing a home with somebody who needs one: No address-level building fact. The article is a human-interest feature about the Home Match home-sharing nonprofit, centered on private individuals (the O'Donnells, Mary Alice Rodrigues, Merrie Keoduangkham). No specific address is detected; the building is only described generically as a 'four-level 1901 Victorian across from Alamo Square Park.' No dated building event (sale, landmarking, demolition, etc.) is reported. The content is entirely about tenants/residents, which the privacy rule excludes. | And just like that, Fillmore changes: Roundup not focused on a single building or business. The article is a 'Street Talk' column covering at least a dozen separate Fillmore Street and Japantown changes (Starbucks closure, Alexis Bittar closure, Byredo closure, Pride of the Mediterranean closure, Aji Kiji relocation, Palmers reopening, Nordstrom Local opening, Morgan Oakes Gallery at 1906 Fillmore, Galerie 1900 at Fillmore & Bush, Miette patisserie, Soko Hardware 100th anniversary, Zuri 6th anniversary, Anchovy Bar 5th birthday). No single address or building is the focus; each item is a passing mention within a general neighborhood update. | The missing Mollie Bus returns: Passing operational mention: the Mollie Bus shuttle at Mollie Stone's was briefly out of service for a few weeks due to driver absences and then resumed. This is a minor, temporary service interruption, not a permanent or significant building-level event (no sale, closure, demolition, landmarking, etc.) that would be worth reading on a building's page in 10 years. No specific address is detected in the article, and the story is essentially a local-interest 'it's back' note rather than a dated, sourced fact about the standing building itself."
+  },
+  "findings": [
+    {
+      "id": "backfill-2025-10-9-0001",
+      "date": "2025-10-02",
+      "date_precision": "day",
+      "kind": "reopened",
+      "address_as_written": "2298 Fillmore",
+      "description": "Palmer's Tavern, a neighborhood restaurant at the Fillmore-and-Clay corner, is reopening after a plumbing leak forced its closure. The original Palmer's had first opened in August 2013; the rebuilt interior and menu were described as closely mirroring the original. Soft openings were underway as of the article date, with a full public opening expected within days.",
+      "citation": {
+        "label": "The New Fillmore, “Fillmore's clubhouse is reopening,” 2025-10-02",
+        "url": "https://newfillmore.com/2025/10/02/fillmores-clubhouse-is-reopening/",
+        "locator": "2298 Fillmore"
+      },
+      "raw": {
+        "text": "AFTER YEARS of darkness … the corner spot at Fillmore and Clay is only days away from opening its doors as Palmer's Tavern. The permits and licenses have been secured, the staff hired, the clubby interior shined and polished."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "resolved",
+        "apn": "0629043",
+        "path": "/san-francisco/pacific-heights/fillmore-street/2298/",
+        "eas_address": "2298 FILLMORE ST",
+        "method": "EAS exact match on 2298 FILLMORE ST → parcel 0629043; sf-parcels has blklot 0629043 active, 2481–2485 CLAY; the 2025 roll records it as commercial retail, built 1909.",
+        "checked_on": "2026-12-17"
+      },
+      "publish": {
+        "status": "published",
+        "note": "Published on /san-francisco/pacific-heights/fillmore-street/2298/ as new-fillmore-2025-10-02.",
+        "pr": "https://github.com/nolastan/know-this-place/pull/982"
+      },
+      "street_number": "2298",
+      "street_name": "FILLMORE",
+      "street_type": "ST",
+      "extra": {
+        "original_opening": "August 2013",
+        "closure_cause": "plumbing leak",
+        "status_at_article": "soft openings in progress; full public opening imminent",
+        "note_on_existing_entry": "The 2025-10-08 SF Standard entry is a later food-review feature of the same venue; this New Fillmore piece is the earlier source documenting the reopening event itself."
+      }
+    }
+  ]
+}

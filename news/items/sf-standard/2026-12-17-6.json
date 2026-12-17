@@ -1,0 +1,57 @@
+{
+  "source_id": "sf-standard",
+  "batch": "2026-12-17-6",
+  "read_on": "2026-12-17",
+  "notes": "4 queued item(s) read; 1 finding(s) kept.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 4,
+    "mentions": 1,
+    "remaining": "Nothing outstanding on this batch.",
+    "note": "Extracted from news/queue/2026-12-17.json. Declined: Lurie year 2: 'Frustrated' by SF housing and affordability crises, but working on it: No address-level building facts. This is a city-wide political profile of Mayor Lurie's second year, covering general housing policy (Family Zoning Plan, rent emergency, a $240 M philanthropic fund, a 'circuit breaker' rezoning trigger), Market Street revitalization proposals, and SFPD staffing. No specific building is identified, sold, opened, closed, burned, landmarked, evicted, demolished, or rebuilt. No addresses are detected in the article. The piece is a passing roundup of municipal priorities, not a fact about a standing building at a street address. | SFUSD poised to shed state oversight after clean audit: No address-level building fact. The article is a district-level governance story about SFUSD's financial oversight status (a 6-1 school board vote to exit state fiscal control). No specific building, address, or structure is identified or affected. It fails the 10-year building test: it is a policy/finance update about an organization, not a dated event tied to a standing building (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). | Navy vet charged with murdering 2 at Bible study in Haight-Ashbury: Headline names a private individual (a Navy veteran charged with murder), triggering mandatory decline under Rule 2. Additionally, no specific street address is provided (only 'Central Avenue home' in Haight-Ashbury), and the article is a crime/homicide report rather than a building-level fact (sold, opened, closed, burned as a building event, landmarked, demolished, rebuilt). The arson is a criminal act at a residence, not a building lifecycle event worth surfacing on a building page in 10 years."
+  },
+  "findings": [
+    {
+      "id": "2026-12-17-6-0001",
+      "date": "2026-12-16",
+      "date_precision": "day",
+      "kind": "lease",
+      "address_as_written": "555 Post St.",
+      "description": "Venture-capital firm Andreessen Horowitz signed a lease for the former Make School space at 555 Post St. in Union Square to house the Horowitz Andreessen Academy, a for-profit program for aspiring founders and funders. The first cohort is scheduled to begin in 2027. The lease had not been previously reported.",
+      "citation": {
+        "label": "The San Francisco Standard, “Andreessen Horowitz selects Union Square as location for new founder school,” 2026-12-16",
+        "url": "https://sfstandard.com/2026/12/16/horowitz-andreessen-academy-union-square/",
+        "locator": "555 Post St."
+      },
+      "raw": {
+        "text": "The for-profit school, intended to foster the next generation of founders and funders, has leased the former Make School space at 555 Post St. and will use the facility for its first cohort of students starting in 2027. The lease has not been previously reported."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "resolved",
+        "apn": "0306020",
+        "path": "/san-francisco/tenderloin/post-street/555/",
+        "eas_address": "555 POST ST",
+        "method": "EAS exact match on 555 POST ST → parcel 0306020; sf-parcels has blklot 0306020 active, 555–555 POST; the 2025 roll records it as commercial hotel, built 1922.",
+        "checked_on": "2026-12-17"
+      },
+      "publish": {
+        "status": "published",
+        "note": "Published on /san-francisco/tenderloin/post-street/555/ as sf-standard-2026-12-16. Building fields from the article: former_name."
+      },
+      "street_number": "555",
+      "street_name": "POST",
+      "street_type": "ST",
+      "extra": {
+        "former_tenant": "Make School",
+        "new_tenant_firm": "Andreessen Horowitz",
+        "new_tenant_program": "Horowitz Andreessen Academy",
+        "program_type": "for-profit founder/funder academy",
+        "first_cohort_year": 2027,
+        "neighborhood": "Union Square",
+        "paywalled": true,
+        "note": "Article is paywalled; only the lede paragraph is visible. Curriculum details (e.g., 'The Math of Getting Rich') and further operational specifics are behind the paywall and not extracted."
+      }
+    }
+  ]
+}
