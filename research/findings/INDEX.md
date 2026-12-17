@@ -1010,6 +1010,7 @@ are listed so their size is visible before anyone opens one.
 | `news-2026-12-15-17.json` | 3 | 1 KB | `marina`, `pacific-heights`, `bernal-heights` |
 | `news-2026-12-16-11.json` | 2 | 1 KB | `hayes-valley`, `mission` |
 | `news-2026-12-17-6.json` | 4 | 6 KB | `nob-hill`, `hayes-valley`, `mission` +1 |
+| `news-backfill-2025-08.json` | 2 | 1 KB | `mission`, `potrero-hill` |
 | `news-backfill-2025-09-3.json` | 1 | 1 KB | `mission` |
 | `news-backfill-2025-09-4.json` | 2 | 1 KB | `russian-hill`, `inner-richmond` |
 | `news-backfill-2025-09-7.json` | 4 | 2 KB | `pacific-heights`, `hayes-valley`, `outer-richmond` +1 |
