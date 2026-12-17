@@ -126,6 +126,9 @@ Write `research/findings/<source-id>/<batch>.json`, valid against
 [schema/finding.schema.json](schema/finding.schema.json). Rules and worked
 example: [findings/README.md](findings/README.md).
 
+- **A script you write to sweep or curate a source is committed** under
+  `research/tools/<source>/`, and the dossier names it. A path outside the
+  repo is gone by the next session.
 - **Read the whole batch.** Not a sample, not until you have "enough." Report
   the yield as counts in `coverage`.
 - **One entry per fact, not per passage.** A classified ad giving a number, a
