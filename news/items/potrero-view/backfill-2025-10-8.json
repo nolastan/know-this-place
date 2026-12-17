@@ -1,0 +1,65 @@
+{
+  "source_id": "potrero-view",
+  "batch": "backfill-2025-10-8",
+  "read_on": "2026-12-17",
+  "notes": "6 queued item(s) read; 1 finding(s) kept.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 6,
+    "mentions": 1,
+    "remaining": "Nothing outstanding on this batch.",
+    "note": "Extracted from news/queue/backfill-2025-10-01-to-2025-10-31.json. Declined: Reported Crime Sharply Down, Yet Residents Remain Uneasy: Neighborhood-level crime statistics roundup with no address-level building facts. No specific building is the subject of a dated event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). Mentions of Chase Center, Esprit Park, and other structures are passing context, not focused building-level facts. No addresses detected in the article. | Potrero Annex Inhabitants Await Resolution; Delayed Demolition Date: The article is fundamentally a social/housing-justice piece centered on the eviction litigation and personal circumstances of Potrero Annex occupants, not a building-level report. No street address is detected for the complex, so the fact cannot be pinned to a specific building page. The building-level context (delayed October 2025 demolition, Rebuild Potrero history, Eve Community Village opening) is secondary background to the primary news, which is the legal status of the inhabitants and their attorneys' strategies. The quoted individual (a litigation director at a tenant-rights program) is not an architect, builder, developer, or firm, and the narrative is saturated with references to tenants, households, and their personal histories, making it impossible to extract a clean, privacy-compliant building fact without the output reading as a people story rather than a building story. | Publisher's View: Books: No address-level San Francisco building fact. The article is a cultural opinion essay about book-burning art installations at Burning Man (Nevada), with no mention of any San Francisco building, address, or local development. Fails the 10-year building test entirely. | What Advice Would You Give Your Younger Self?: No address-level building facts. This is a personal-advice editorial (humor/opinion) in which named private individuals share life tips. The only location references (Farley's, Post & Parcel, Starr King Open Space) are interview sites, not building events. Fails the 10-year building test and the privacy rule (names private individuals, not architects/builders/developers). | ‘Blockheads’ Celebrates 10th Anniversary: Not a building fact. The article concerns a public art installation (painted concrete bollards/pillars) in Woods Yard Park, Dogpatch — not a building. No address is detected. The piece is a 10th-anniversary celebration/feature rather than a hard event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) tied to a standing structure. It also centers on named individuals (artist Dave Warnke, Rickshaw founder Mark Dwight, residents) whose quotes and personal histories dominate the text, making it a people-and-anniversary feature rather than an address-level building record worth retaining in 10 years."
+  },
+  "findings": [
+    {
+      "id": "backfill-2025-10-8-0001",
+      "date": "2025-10",
+      "date_precision": "month",
+      "kind": "opened",
+      "address_as_written": "1212 Maryland Street",
+      "description": "The Sophie Maxwell building, a 105-unit middle-income affordable housing complex at 1212 Maryland Street in the Power Station development, reached completion in October 2025 after Associate Capital installed elevators, painted interiors, and finished the exterior façade over the prior year. The complex, part of the broader Power Station waterfront redevelopment in Dogpatch, was set to open that month. The surrounding site also saw new sidewalks, street trees (red maples on the Humboldt Loop, African fern pines on Delaware and Maryland streets), an irrigation system, and an auxiliary water supply on 23rd Street. The electrical infrastructure for the wider development was completed by Liffey Electric with IBEW Local 6. Future components of the Power Station plan include a Heatherwick Studio–designed Prequel Park around a former gas-fired boiler and 300-foot stack (targeted early 2027, to be replaced by a hotel after 2032), a 10-level UCSF Life Sciences Building with a proton therapy center (clinical space 2028, proton therapy 2029), and a roughly 25,000-square-foot YMCA of Greater San Francisco facility in early design and fundraising.",
+      "citation": {
+        "label": "Potrero View, “Power Station Coming to Life,” 2025-10",
+        "url": "https://www.potreroview.net/power-station-coming-to-life/",
+        "locator": "1212 Maryland Street, San Francisco, CA"
+      },
+      "raw": {
+        "text": "Over the past year, Associate Capital has installed elevators, painted interiors, and finished the exterior façade of the Sophie Maxwell building, aka \"The Maxwell.\" The 105-unit housing complex, located at 1212 Maryland Street, is priced to be affordable for middle-income San Franciscans."
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-10-01-to-2025-10-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "1212",
+      "street_name": "MARYLAND",
+      "street_type": "ST",
+      "extra": {
+        "building_name": "Sophie Maxwell building (aka \"The Maxwell\")",
+        "units": 105,
+        "affordability_tier": "middle-income",
+        "developer": "Associate Capital",
+        "park_designer": "Heatherwick Studio (London)",
+        "park_name": "Prequel Park",
+        "park_features": "gardens, play areas, running loop, 100-person amphitheater, art gallery in 300-foot stack",
+        "park_target_open": "early 2027",
+        "park_replaced_by_hotel_after": "2032",
+        "ucsf_building_levels": 10,
+        "ucsf_proton_therapy_open": "2029",
+        "ucsf_clinical_open": "2028",
+        "ymca_size_sqft": 25000,
+        "ymca_funding_committed_usd": 6000000,
+        "ymca_funding_sources": "Loker Foundation ($3M, aquatics), Power Station Foundation ($3M, early capital)",
+        "electrical_contractor": "Liffey Electric",
+        "electrical_union": "IBEW Local 6",
+        "workforce_training": "CityBuild Academy (SF Office of Economic and Workforce Development), at least 13 participants placed",
+        "eifd": "Enhanced Infrastructure Financing District Number One",
+        "pfa_board": "Public Financing Authority, 5 members (3 elected officials, 2 community), approved by SF Board of Supervisors 2023",
+        "site_note": "Older foundations discovered during excavation beneath recently demolished groundworks"
+      }
+    }
+  ]
+}
