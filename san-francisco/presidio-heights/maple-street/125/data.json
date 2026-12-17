@@ -1,0 +1,106 @@
+{
+  "address": "125 Maple Street, San Francisco, CA 94118",
+  "path": "/san-francisco/presidio-heights/maple-street/125/",
+  "apn": "0989027",
+  "block": "0989",
+  "lot": "027",
+  "eas_baseid": "292113",
+  "coordinates": {
+    "lat": 37.789385,
+    "lng": -122.456022
+  },
+  "parcel": {
+    "lot_area_sqft": 4710,
+    "lot_depth_ft": 17.75,
+    "use": "Miscellaneous/Mixed-Use",
+    "property_class": "Vacant Lot Residential",
+    "construction_type_code": "NA",
+    "zoning": "RH-1",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Presidio Heights",
+    "analysis_neighborhood": "Presidio Heights",
+    "property_location_raw": "0000 0125 MAPLE               ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 1740877,
+    "last_sale_date": "2016-07-14"
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "California Register Historic District",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Presidio Heights Historic District",
+    "california_register_status": "Eligible (not listed)",
+    "national_register_status": "Not listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1890–1930",
+    "source": "sf-historic-districts"
+  },
+  "permits": [
+    {
+      "number": "202612011358",
+      "type": "new construction wood frame",
+      "status": "triage",
+      "filed": "2026-12-01",
+      "status_date": "2026-12-01",
+      "estimated_cost": 3400000,
+      "description": "erect a 3-story single family home w/ basement, type vb, 1-unit. new driveway, sitework & landscaping. includes shoring & structural work.",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=MAPLE&street_type=ST&address_number=125",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0989027&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0989&lot=027",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0989027",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.45602225039526%2037.78938463508524)%27)",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "id": "sfyimby-2025-11-23",
+      "name": "San Francisco YIMBY, “Permits Filed For 125 Maple Street, San Francisco,” 23 November 2025",
+      "query": "https://sfyimby.com/2025/11/permits-filed-for-125-maple-street-san-francisco.html",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2025-11-23",
+      "kind": "permit filed",
+      "headline": "Permits Filed For 125 Maple Street, San Francisco",
+      "outlet": "San Francisco YIMBY",
+      "url": "https://sfyimby.com/2025/11/permits-filed-for-125-maple-street-san-francisco.html",
+      "source": "sfyimby-2025-11-23"
+    }
+  ]
+}

@@ -1008,6 +1008,23 @@ are listed so their size is visible before anyone opens one.
 | `news-2026-12-13-2.json` | 2 | 1 KB | `hayes-valley`, `mission` |
 | `news-2026-12-14-4.json` | 2 | 1 KB | `hayes-valley`, `mission` |
 | `news-2026-12-15-10.json` | 3 | 1 KB | `hayes-valley`, `mission` |
+| `news-2026-12-15-17.json` | 3 | 1 KB | `marina`, `pacific-heights`, `bernal-heights` |
+| `news-2026-12-16-11.json` | 2 | 1 KB | `hayes-valley`, `mission` |
+| `news-2026-12-17-6.json` | 4 | 6 KB | `nob-hill`, `hayes-valley`, `mission` +1 |
+| `news-backfill-2025-09-3.json` | 1 | 1 KB | `mission` |
+| `news-backfill-2025-09-4.json` | 2 | 1 KB | `russian-hill`, `inner-richmond` |
+| `news-backfill-2025-09.json` | 2 | 1 KB | `mission`, `bayview-hunters-point` |
+| `news-backfill-2025-10-12.json` | 2 | 1 KB | `north-beach`, `haight-ashbury` |
+| `news-backfill-2025-10-2.json` | 2 | 1 KB | `financial-district`, `tenderloin` |
+| `news-backfill-2025-10-4.json` | 2 | 1 KB | `marina`, `pacific-heights` |
+| `news-backfill-2025-10.json` | 4 | 3 KB | `potrero-hill`, `glen-park`, `south-of-market` |
+| `news-backfill-2025-11-4.json` | 3 | 1 KB | `presidio-heights`, `inner-richmond`, `ingleside-terraces` |
+| `news-backfill-2025-11-7.json` | 3 | 4 KB | `west-of-twin-peaks`, `nob-hill` |
+| `news-backfill-2025-11.json` | 2 | 1 KB | `nob-hill`, `presidio-heights` |
+| `news-backfill-2025-12-2.json` | 1 | 1 KB | `dogpatch` |
+| `news-backfill-2025-12-3.json` | 1 | 1 KB | `mission` |
+| `news-backfill-2025-12-4.json` | 1 | 1 KB | `mission` |
+| `news-backfill-2025-12.json` | 2 | 1 KB | `hayes-valley`, `mission` |
 | `news-backfill-2026-01-2.json` | 2 | 1 KB | `chinatown`, `nob-hill` |
 | `news-backfill-2026-01-3.json` | 1 | 1 KB | `tenderloin` |
 | `news-backfill-2026-01-6.json` | 1 | 1 KB | `north-beach` |

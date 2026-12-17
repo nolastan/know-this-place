@@ -1,0 +1,125 @@
+{
+  "address": "2550–2552 Chestnut Street, San Francisco, CA 94123",
+  "path": "/san-francisco/marina/chestnut-street/2550/",
+  "apn": "0931014",
+  "block": "0931",
+  "lot": "014",
+  "eas_baseid": "290694",
+  "coordinates": {
+    "lat": 37.799943,
+    "lng": -122.445393
+  },
+  "address_range": "2550–2552",
+  "street_numbers_on_parcel": [
+    "2550",
+    "2552"
+  ],
+  "parcel": {
+    "year_built": 1929,
+    "units": 2,
+    "stories": 2,
+    "rooms": 12,
+    "bathrooms": 2,
+    "lot_area_sqft": 3437.5,
+    "building_area_sqft": 3500,
+    "lot_depth_ft": 37.5,
+    "use": "Multi-Family Residential",
+    "property_class": "Flats & Duplex",
+    "construction_type_code": "D",
+    "zoning": "RH-3",
+    "supervisor_district": 2,
+    "assessor_neighborhood": "Marina",
+    "analysis_neighborhood": "Marina",
+    "property_location_raw": "2552 2550 CHESTNUT            ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 91686,
+    "assessed_improvement_value": 128644
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "yearbuilt": "1929",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [
+    {
+      "number": "202604139346",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2026-04-13",
+      "status_date": "2026-08-11",
+      "estimated_cost": 40000,
+      "revised_cost": 40000,
+      "description": "to comply w/ notice of violation # 202544912: do repairs on the exterior stud wall in living room inboth units and the roof framing on the east side due to fire damage.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "202603057045",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2026-03-05",
+      "status_date": "2026-04-03",
+      "estimated_cost": 25000,
+      "revised_cost": 25000,
+      "description": "to comply with nov 202544912. remove (e) plaster wood lath in living room & dining room entry hall, hallway wall & ceiling. install new fire x sheet rock (5/8\") (approx) (1500sqft) repair.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "8819154",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "1988-12-05",
+      "status_date": "1989-03-06",
+      "estimated_cost": 3000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=CHESTNUT&street_type=ST&address_number=2550",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=0931014&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=0931&lot=014",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=0931014",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "id": "sf-standard-2025-10-15",
+      "name": "The San Francisco Standard, “2 firefighters injured from falls in burning Marina District building,” 15 October 2025",
+      "query": "https://sfstandard.com/2025/10/15/san-francisco-firefighters-injured-marina-district-fire/",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2025-10-15",
+      "kind": "burned",
+      "headline": "2 firefighters injured from falls in burning Marina District building",
+      "outlet": "The San Francisco Standard",
+      "url": "https://sfstandard.com/2025/10/15/san-francisco-firefighters-injured-marina-district-fire/",
+      "source": "sf-standard-2025-10-15"
+    }
+  ]
+}
