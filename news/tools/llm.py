@@ -31,6 +31,26 @@ def reachable(host: str = DEFAULT_HOST, model: str = DEFAULT_MODEL) -> str | Non
     return None
 
 
+PROBE_SCHEMA = {"type": "object", "properties": {"answer": {"type": "string"}},
+                "required": ["answer"]}
+
+
+def generates(host: str = DEFAULT_HOST, model: str = DEFAULT_MODEL,
+              timeout: int = 90) -> str | None:
+    """None when the model answers a one-line prompt; otherwise why not.
+    `reachable` is not enough: on 18 Dec /api/tags answered all day while every
+    /api/chat ran away to its timeout (a nine-day-old `ollama serve` that only a
+    restart cured), and the runs ground through four minutes a story for hours.
+    A healthy model answers this in seconds, a cold one in well under a minute."""
+    try:
+        chat_json("Answer in JSON.", "What is the capital of France?", PROBE_SCHEMA,
+                  model=model, host=host, num_ctx=2048, timeout=timeout, think=False)
+    except Exception as exc:  # noqa: BLE001 — any failure to answer is the answer
+        return (f"Ollama at {host} is up but {model} does not finish a one-line answer "
+                f"({exc}); restart the Ollama app")
+    return None
+
+
 def chat_json(system: str, user: str, schema: dict, *, model: str = DEFAULT_MODEL,
               host: str = DEFAULT_HOST, num_ctx: int = 8192, timeout: int = 300,
               think: bool | None = None) -> tuple[dict, dict]:
