@@ -20,3 +20,30 @@ The steps of the 1906 and 1907 runs (batches `edwards-1906`, `edwards-1907`), on
    (the collection label is the one the pages already carry; a different one splits the source list).
 8. Named buildings that stood through the fire are placed by hand, by name,
    on the page that documents them.
+
+# The 1914-and-later volumes: contracts and Board of Public Works permits
+
+Rebuilt for the 1917 run (batch `edwards-1917`) because the 1914–1916 runs'
+scripts lived outside the repository. RUN is a scratch directory under
+`research/corpora/edwards-abstract/<year>/`.
+
+1. Download the item's `_jp2.zip` (ten parallel `curl -r` ranges; see
+   LESSONS), convert leaf k to `img/n(k-1).jpg`, and fetch
+   `hocr_searchtext.txt.gz` + `hocr_pageindex.json.gz`.
+2. `mk_assign.py CORPUS_DIR 12` — the list leaves from the OCR and twelve reader
+   ranges (`assign.json`).
+3. Readers on [BRIEF-1917.md](BRIEF-1917.md) with [crop.py](crop.py), each with
+   its own WORK directory and output file; about ten minutes each, run six at
+   a time. Afterwards check every leaf's lines are in one file and inside that
+   reader's range.
+4. `vol.py merge RUN out/r*.jsonl` (privacy filter, misprinted years, printed
+   corrections set aside in `RUN/corrections.jsonl` to apply by hand in
+   `RUN/all.jsonl`), then `DPB_YEAR=<y> ../dpb/parse.py RUN RUN/all.jsonl`,
+   `corner.py --batch` on eight chunks in parallel into `RUN/corner.json`,
+   `../dpb/numbers.py RUN`, and `../dpb/place.py` with the `DPB_*` variables
+   of the 1906 steps above.
+5. `vol.py finish OUT.json RUN` — permits and contracts told apart, the
+   $2,000 street-number alteration rule, held facts, repeats of what the page
+   already carries; then review `RUN/plan.json` by eye (owners, wording).
+6. `vol.py publish OUT.json RUN PR`, render the pages, `corner.py --retest`
+   (retract what disagrees), copy OUT.json to `research/findings/edwards-abstract/`.

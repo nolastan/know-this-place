@@ -2704,7 +2704,13 @@ procedure is in [RUNBOOK.md](RUNBOOK.md).
   common scratchpad, then redid the work in private subfolders. Nothing was lost
   because each wrote its notes file as soon as a report was read. *Give every
   reader its own working directory in the brief, and keep the shared one for the
-  orchestrator's scripts.*
+  orchestrator's scripts.* It happened again with a WORK directory in the
+  brief (Edwards 1917, twelve readers): a subagent's own system prompt tells
+  it to use the session scratchpad, so readers saved helpers there, one ran
+  another's, and 30 lines landed in the wrong reader's output file. *Say in
+  the brief that the session scratchpad is off limits, and check after the
+  readers finish that every leaf's lines are in exactly one output file and
+  inside that reader's range.* (2026-12-18)
 - **A place page rejects keys an address page takes.** `city_landmark` and
   `notable_residents` are not in `seed_pages.PLACE_KEYS`, so a publish script that
   writes them onto a park's `place.json` fails `validate.py`. *Route by file: on a
@@ -3895,4 +3901,11 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   in four volumes and skipped them in three, because the brief excluded
   dances and also took "a named building at a number". Where an exclusion
   and an inclusion can both claim a row, say which one wins in the brief. (2026-12-15)
-
+- **An Internet Archive download runs at about 1 MB/s per connection; ten
+  range requests run ten times faster.** The Edwards 1917 `_jp2.zip` (1 GB)
+  was a 17-minute download on one `curl`; resolving the redirect to the
+  `dnNNN.ca.archive.org` URL and fetching the remainder as ten `curl -r`
+  ranges in parallel, then concatenating, took about a minute, and
+  `zipfile.testzip()` passed. The jp2 leaf is `_NNNN.jp2` with the color card
+  at 0000, so image n is leaf n+1; check one against `scandata.xml`'s
+  `addToAccessFormats` before converting. (2026-12-18)

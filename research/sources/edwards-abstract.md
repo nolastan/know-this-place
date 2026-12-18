@@ -7,7 +7,7 @@
 >
 > - **Kind:** daily legal abstract (scanned volumes, read from page images) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one 800-leaf scan per year whose OCR is unusable; nothing indexes a building in it.
-> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) January to December 1900 (the whole 1900 volume), 1908 to 1916, 5 June 1906 to 30 December 1907 (the whole 1906–07 item). No 1901–1903 volume, nor any issue of January to 4 June 1906, is scanned.
+> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) January to December 1900 (the whole 1900 volume), 1908 to 1917, 5 June 1906 to 30 December 1907 (the whole 1906–07 item). No 1901–1903 volume, nor any issue of January to 4 June 1906, is scanned.
 > - **Local corpus:** none committed (page images are fetched on demand)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -30,7 +30,7 @@
   (the date in the id is the volume's END). 1905 is
   `mccords-edwards-abstract-from-records_1905-12-30_no-4130-no-4433` (800
   leaves); 1904 is `…_1904-12-31_no-3825-no-4129` (706 leaves).
-- **How to get at it:** the 1900–1913 runs' tools are in `/mnt/project-files/edwards-abstract/`, which is not in the repository and was not mounted for the 1906 run. **The 1906 run's tools are committed:** [`tools/edwards/`](../tools/edwards/) (reader brief, merge, repeats, folding) on top of [`tools/dpb/`](../tools/dpb/README.md), which now takes another source's id and title. Start there.
+- **How to get at it:** for the 1914-and-later volumes (contracts and permits) start with [`tools/edwards/vol.py`](../tools/edwards/vol.py), [`mk_assign.py`](../tools/edwards/mk_assign.py), [`crop.py`](../tools/edwards/crop.py) and [`BRIEF-1917.md`](../tools/edwards/BRIEF-1917.md): the 1914–1916 runs' scripts were never committed and the 1917 run rebuilt them there. The 1900–1913 runs' tools are in `/mnt/project-files/edwards-abstract/`, which is not in the repository and was not mounted for the 1906 run. **The 1906 run's tools are committed:** [`tools/edwards/`](../tools/edwards/) (reader brief, merge, repeats, folding) on top of [`tools/dpb/`](../tools/dpb/README.md), which now takes another source's id and title. Start there.
   `words.py` turns the item's `_chocr.html.gz` into one row of OCR lines per
   leaf. The OCR cannot be read for content, but it finds the entries:
   `crops2.py` looks for "owner with … contractor architect" lines, groups
@@ -421,6 +421,37 @@
   `mk_sections.py` (issue fronts from the OCR text), `mk_assign.py`,
   `prep-1916.py`, `publish-1916.py`, `hand-1916.py`, `force-num-1916.json`;
   readers' files in `out-1916/`.
+- **1917 volume (2026-12-18):** item
+  `mccords-edwards-abstract-from-records_1918-01-02_no-7731-no-8030` (the 1917
+  issues, 3 January – 31 December, 1,140 page images; jp2 leaf k is image
+  n(k-1), the colour cards at leaves 0 and 1141), batch `edwards-1917`, source
+  ids `edwards-abstract-1917-n<page image>`. 894 contracts and 1,492 permits
+  read from the page images by twelve readers (`BRIEF-1917.md`; three
+  printed corrections applied by hand, one duplicate dropped) → 2,381 rows,
+  545 placed by `corner.py`, 102 published as 71 page entries on 71 pages,
+  228 held for a parcel with no page, 107 declined as repeats of entries the
+  pages already carry (105 from *Building and Engineering News*, which prints
+  the same contracts and permits within a few weeks), 110 street-number
+  alterations under $2,000 not published, 10 corners described by courses
+  not placed. `corner.py --retest`: 178 of 179 ok; the one that disagreed
+  (W Church 144 S Market, where Market crosses Church on the diagonal) was
+  retracted before merge. Wartime: about two-thirds of 1916's volume, and
+  many Saturday issues print one list or neither. Firsts here: the United
+  States Envelope Co's building at 400 Second Street (Palmer & Petersen,
+  W. H. Crim Jr., $123,638), the YWCA at 620 Sutter (permit, $150,000), the
+  Falch & Knoll apartment building at 746 Geary with its fourteen trade
+  contracts. **No issue of 17 August 1917 (No 7919) is in the scan**; the
+  issue of 2 January 1917 is in the 1916 item. The permits are of $500 and
+  over all year. A day's permits are sometimes printed in the next issue
+  under their own dated sub-heading; a printed correction may change only a
+  location (image 449, image 715). Readers called partnerships of two
+  surnames private, and `vol.py merge` sets any owner without a firm or
+  institution word to private. Notices of Acceptance are unread. The 1918
+  issues are `mccords-edwards-abstract-from-records_1919-01-02_no-8037-no-8330`;
+  its numbers start at 8037, so issues 8031–8036 (early January 1918) may be
+  missing from the scans. Run it with the same tools: `EDW_YEAR`/`DPB_YEAR`
+  and `EDW_VOL`/`DPB_VOL` set, a new brief only if the layout changed.
+- **Verified:** 2026-12-18 (1917 volume: read 2,381 contracts and permits, 102 published as 71 entries on 71 pages, 228 held, 107 declined as repeats; `corner.py --retest` 178 of 179 ok, the one disagreement retracted; every leaf's lines checked to be in exactly one reader's file and inside its range; every owner named in a published entry checked to be a firm or an institution).
 - **Verified:** 2026-12-18 (1916 volume: read 3,452 contracts and permits, 190 published on 190 pages, 171 held; every published row's street checked against its page's street, the eleven that differ being renamed streets (13th Avenue for Funston, Howard for South Van Ness), corner and through lots, and site-history parcels that now front another street; every owner named in the drafted text checked to be a firm or an institution; one doubtful reading checked against the image).
 - **Verified:** 2026-12-17 (1915 volume: read 3,316 contracts and permits, 162 published on 162 pages, 185 held; every published row's street checked against its page's street, the eight that differ being renamed streets (13th Avenue for Funston, Howard for South Van Ness), site-history parcels that now front another street, a through lot from Minna to Mission, and the corner of Jones and Vallejo, now Russian Hill Place; every owner named in the drafted text checked to be a firm or an institution).
 - **Verified:** 2026-12-16 (1914 volume: read 3,948 contracts and permits, 196 published on 196 pages, 214 held; every published row's street checked against its page's street, the five that differ being four site-history parcels and one withheld; two misprints the readers flagged checked against the image).
