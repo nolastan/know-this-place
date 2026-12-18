@@ -401,6 +401,23 @@
   writes their gap checks), `prep-1915.py`, `publish-1915.py`, `hand-1915.py`,
   `force-num-1915.json`; readers' files in `out-1915/`. The 1916 issues are
   the next item in the Internet Archive's list.
+- **1915 supplement (2026-12-16, merged after `edwards-1915`):** batch
+  `edwards-1915s`, the same source ids. A second session read the same 1915
+  volume in parallel (eighteen readers, 1,201 contracts and 2,174 permits on
+  299 filing days, 399 resolved) before either run had merged. Once
+  `edwards-1915` (PR 987) was in, this reading was cut to the **79 pages that
+  batch did not reach: 122 rows published there**, among them the Lewis
+  Packing Co plant at 990 Columbus (D. D. Kearns) and Rudgear-Merle Co's
+  1915 iron and bronze work in the Claus Spreckels building at 701 Market,
+  placed by name since `corner.py --retest` put the lot 125 ft off. On the
+  74 pages both runs reached, and wherever a page already dated the filing,
+  the second reading was declined; its held and unplaced rows are not kept
+  (`edwards-1915` records the same filings). **Its tools are committed** in
+  [`tools/edwards/`](../tools/edwards/README.md) — `leaves.py`, `img.sh`,
+  `BRIEF-1915.md`, `prep-1915.py`, `run-1915.sh`, `publish-1915.py`,
+  `fixes-1915.json` — and are not the same scripts as the `/mnt` ones named
+  above, which share two of the names. *Before starting a volume, check open
+  PRs and the dossier for a run already on it.*
 - **1916 volume (2026-12-18):** item
   `mccords-edwards-abstract-from-records_1917-01-02_no-5625-no-7429-no-7728` (the
   1916 issues, 1,192 page images in normal order; images 6 to 9 are a stray
@@ -421,6 +438,7 @@
   `mk_sections.py` (issue fronts from the OCR text), `mk_assign.py`,
   `prep-1916.py`, `publish-1916.py`, `hand-1916.py`, `force-num-1916.json`;
   readers' files in `out-1916/`.
+- **Verified:** 2026-12-18 (1915 supplement: 122 rows published on 79 pages `edwards-1915` had not reached, each checked to carry no `edwards-1915` entry; `check.py --landed` clean; `corner.py --retest` on the full reading 368 of 370 ok, the one that disagreed kept by name as the Claus Spreckels building).
 - **Verified:** 2026-12-18 (1916 volume: read 3,452 contracts and permits, 190 published on 190 pages, 171 held; every published row's street checked against its page's street, the eleven that differ being renamed streets (13th Avenue for Funston, Howard for South Van Ness), corner and through lots, and site-history parcels that now front another street; every owner named in the drafted text checked to be a firm or an institution; one doubtful reading checked against the image).
 - **Verified:** 2026-12-17 (1915 volume: read 3,316 contracts and permits, 162 published on 162 pages, 185 held; every published row's street checked against its page's street, the eight that differ being renamed streets (13th Avenue for Funston, Howard for South Van Ness), site-history parcels that now front another street, a through lot from Minna to Mission, and the corner of Jones and Vallejo, now Russian Hill Place; every owner named in the drafted text checked to be a firm or an institution).
 - **Verified:** 2026-12-16 (1914 volume: read 3,948 contracts and permits, 196 published on 196 pages, 214 held; every published row's street checked against its page's street, the five that differ being four site-history parcels and one withheld; two misprints the readers flagged checked against the image).
