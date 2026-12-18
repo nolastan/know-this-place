@@ -30,7 +30,7 @@
   (the date in the id is the volume's END). 1905 is
   `mccords-edwards-abstract-from-records_1905-12-30_no-4130-no-4433` (800
   leaves); 1904 is `…_1904-12-31_no-3825-no-4129` (706 leaves).
-- **How to get at it:** for the 1914-and-later volumes (contracts and permits) start with [`tools/edwards/vol.py`](../tools/edwards/vol.py), [`mk_assign.py`](../tools/edwards/mk_assign.py), [`crop.py`](../tools/edwards/crop.py) and [`BRIEF-1917.md`](../tools/edwards/BRIEF-1917.md): the 1914–1916 runs' scripts were never committed and the 1917 run rebuilt them there. The 1900–1913 runs' tools are in `/mnt/project-files/edwards-abstract/`, which is not in the repository and was not mounted for the 1906 run. **The 1906 run's tools are committed:** [`tools/edwards/`](../tools/edwards/) (reader brief, merge, repeats, folding) on top of [`tools/dpb/`](../tools/dpb/README.md), which now takes another source's id and title. Start there.
+- **How to get at it:** for the 1914-and-later volumes (contracts and permits) start with [`tools/edwards/vol.py`](../tools/edwards/vol.py), [`mk_assign.py`](../tools/edwards/mk_assign.py), [`crop.py`](../tools/edwards/crop.py) and [`BRIEF-1917.md`](../tools/edwards/BRIEF-1917.md): the 1917 run rebuilt the 1914–1916 runs' uncommitted scripts there; the 1915 supplement's scripts (`prep-1915.py`, `publish-1915.py`) are beside them. The 1900–1913 runs' tools are in `/mnt/project-files/edwards-abstract/`, which is not in the repository and was not mounted for the 1906 run. **The 1906 run's tools are committed:** [`tools/edwards/`](../tools/edwards/) (reader brief, merge, repeats, folding) on top of [`tools/dpb/`](../tools/dpb/README.md), which now takes another source's id and title. Start there.
   `words.py` turns the item's `_chocr.html.gz` into one row of OCR lines per
   leaf. The OCR cannot be read for content, but it finds the entries:
   `crops2.py` looks for "owner with … contractor architect" lines, groups
@@ -401,6 +401,23 @@
   writes their gap checks), `prep-1915.py`, `publish-1915.py`, `hand-1915.py`,
   `force-num-1915.json`; readers' files in `out-1915/`. The 1916 issues are
   the next item in the Internet Archive's list.
+- **1915 supplement (2026-12-16, merged after `edwards-1915`):** batch
+  `edwards-1915s`, the same source ids. A second session read the same 1915
+  volume in parallel (eighteen readers, 1,201 contracts and 2,174 permits on
+  299 filing days, 399 resolved) before either run had merged. Once
+  `edwards-1915` (PR 987) was in, this reading was cut to the **79 pages that
+  batch did not reach: 122 rows published there**, among them the Lewis
+  Packing Co plant at 990 Columbus (D. D. Kearns) and Rudgear-Merle Co's
+  1915 iron and bronze work in the Claus Spreckels building at 701 Market,
+  placed by name since `corner.py --retest` put the lot 125 ft off. On the
+  74 pages both runs reached, and wherever a page already dated the filing,
+  the second reading was declined; its held and unplaced rows are not kept
+  (`edwards-1915` records the same filings). **Its tools are committed** in
+  [`tools/edwards/`](../tools/edwards/README.md) — `leaves.py`, `img.sh`,
+  `BRIEF-1915.md`, `prep-1915.py`, `run-1915.sh`, `publish-1915.py`,
+  `fixes-1915.json` — and are not the same scripts as the `/mnt` ones named
+  above, which share two of the names. *Before starting a volume, check open
+  PRs and the dossier for a run already on it.*
 - **1916 volume (2026-12-18):** item
   `mccords-edwards-abstract-from-records_1917-01-02_no-5625-no-7429-no-7728` (the
   1916 issues, 1,192 page images in normal order; images 6 to 9 are a stray
@@ -452,6 +469,7 @@
   missing from the scans. Run it with the same tools: `EDW_YEAR`/`DPB_YEAR`
   and `EDW_VOL`/`DPB_VOL` set, a new brief only if the layout changed.
 - **Verified:** 2026-12-18 (1917 volume: read 2,381 contracts and permits, 102 published as 71 entries on 71 pages, 228 held, 107 declined as repeats; `corner.py --retest` 178 of 179 ok, the one disagreement retracted; every leaf's lines checked to be in exactly one reader's file and inside its range; every owner named in a published entry checked to be a firm or an institution).
+- **Verified:** 2026-12-18 (1915 supplement: 122 rows published on 79 pages `edwards-1915` had not reached, each checked to carry no `edwards-1915` entry; `check.py --landed` clean; `corner.py --retest` on the full reading 368 of 370 ok, the one that disagreed kept by name as the Claus Spreckels building).
 - **Verified:** 2026-12-18 (1916 volume: read 3,452 contracts and permits, 190 published on 190 pages, 171 held; every published row's street checked against its page's street, the eleven that differ being renamed streets (13th Avenue for Funston, Howard for South Van Ness), corner and through lots, and site-history parcels that now front another street; every owner named in the drafted text checked to be a firm or an institution; one doubtful reading checked against the image).
 - **Verified:** 2026-12-17 (1915 volume: read 3,316 contracts and permits, 162 published on 162 pages, 185 held; every published row's street checked against its page's street, the eight that differ being renamed streets (13th Avenue for Funston, Howard for South Van Ness), site-history parcels that now front another street, a through lot from Minna to Mission, and the corner of Jones and Vallejo, now Russian Hill Place; every owner named in the drafted text checked to be a firm or an institution).
 - **Verified:** 2026-12-16 (1914 volume: read 3,948 contracts and permits, 196 published on 196 pages, 214 held; every published row's street checked against its page's street, the five that differ being four site-history parcels and one withheld; two misprints the readers flagged checked against the image).

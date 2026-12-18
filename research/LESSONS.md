@@ -3411,7 +3411,9 @@ procedure is in [RUNBOOK.md](RUNBOOK.md).
   lost with its container; the next run spent its first hour rebuilding it.
   `research/tools/ocr_mentions.py` is now the newspaper mention pass for any
   djvu-text corpus (`extract <corpus> --items items.tsv --from --to`), and its
-  stderr line is the coverage note's counts. (2026-11-14)
+  stderr line is the coverage note's counts. (2026-11-14) It happened again in December 2026: the Edwards
+  1914 and 1915 runs kept their scripts in `/mnt/project-files/`; the 1915
+  pipeline is now committed in `research/tools/edwards/`.
 - **Parallel readers over-collect, so re-read every candidate yourself.** Four
   readers given a written brief returned 345 candidates from 646 East/West
   windows; 167 survived. What they took that a finding should not be: a
@@ -3794,6 +3796,28 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   other sources were repeats of entries already on the page (the trade paper
   had the same contract): read the page before publishing a held fact, not
   only the source. (2026-12-06)
+- **An Internet Archive item is named for its last issue — except when it
+  isn't.** In the Edwards Abstract collection the 1915 volume is
+  `…_1915-01-04_no-7427-no-7129`: named for its *first* issue, its numbers
+  printed high-to-low, and the scan bound backwards (31 December at image n5).
+  *Read the item's `year` field and two mastheads before planning batches;
+  never infer a volume's span or order from its identifier.* (2026-12-16,
+  [sources/edwards-abstract.md](sources/edwards-abstract.md))
+- **Two sessions can take the same volume.** The 1915 Edwards volume was
+  read twice in parallel, by two scheduled runs that each picked "the next
+  batch the dossier names" before either had merged; the second PR then
+  conflicted on 80 files and was cut to the 79 pages the first had not
+  reached (`edwards-1915s`). *Before starting a batch, list open PRs and
+  branches for its source id (`gh api repos/{owner}/{repo}/pulls`), and say
+  in the dossier's header which batch you have claimed while you read it.*
+  (2026-12-18, [sources/edwards-abstract.md](sources/edwards-abstract.md))
+- **An APN-less condominium page hides from the placement tools.** `place.py`
+  and `corner.py` look a parcel's page up by `data.json`'s `apn`; a
+  condominium page (1001 California, 2550 Gough) has none, so a fact placed
+  on its lot was held "for a page" it already had, and `check.py --held
+  pages`, which also knows the page by its lot, listed it as overdue at once.
+  *Run `--held pages` before closing a batch; whatever it lists from your own
+  batch is a page the placer missed.*
 - **An Internet Archive item is named for its last issue, not its first.**
   The Edwards Abstract dossier said for months that no 1906 volume was
   scanned; the item `…_1907-12-30_no-4539-no-5015` begins on 5 June 1906, and
