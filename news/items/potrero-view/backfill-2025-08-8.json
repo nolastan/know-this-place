@@ -1,0 +1,68 @@
+{
+  "source_id": "potrero-view",
+  "batch": "backfill-2025-08-8",
+  "read_on": "2026-12-18",
+  "notes": "7 queued item(s) read; 1 finding(s) kept.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 7,
+    "mentions": 16,
+    "remaining": "Nothing outstanding on this batch.",
+    "note": "Extracted from news/queue/backfill-2025-08-01-to-2025-08-31.json. Declined: SF-Marin Food Bank Preparing for Sharp Reduction in Federal Support: The article is a policy/organization news story about federal SNAP/CalFresh funding cuts and their projected impact on the SF-Marin Food Bank. The address 900 Pennsylvania Avenue appears only as background context (the food bank moved there in 1997). No building-level event (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is reported. This is a passing mention of the building as a location, not a fact worth reading on the building's page in 10 years. | Short Cuts: No address-level building facts. The article is a multi-topic staff column ('Short Cuts') covering SPCA layoffs, a political opinion piece about the Parks & Rec general manager, and an ICE raid at a Home Depot in San Rafael. None of these constitute a dated, sourced, address-level fact about a San Francisco building (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt). No addresses are detected. The content is a passing-mention roundup, not focused on any single building or business. | SF Funeral Home Offers Cremation by Fire or Water: No specific street address is detected (only 'Folsom Street' without a number), so the facts cannot be pinned to a building page. Additionally, the article is a business-services profile built around quoted owners (the Rivero family), which the privacy rule prohibits including; stripping those quotes leaves a generic description of cremation/aquamation services rather than a dated, address-level building event worth reading in 10 years. | Cathryn \"Cat\" Blum: Building Community on Potrero Hill: Headline names a private individual (Cathryn \"Cat\" Blum), who is a resident and community organizer, not an architect, builder, developer, or firm. Per Rule 2, this must be declined. Additionally, the article concerns a public median/green space at the 22nd and Carolina intersection rather than an address-level building, and no building-level fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is established. | Friends of Jackson Park Looking to Raise Another $10 Million: Fundraising update for a not-yet-built park renovation (Jackson Park, Potrero Hill). No address-level building fact is established: the project is still in the design/fundraising phase with a 2027 groundbreaking target, no structure has been sold, opened, closed, burned, landmarked, evicted, demolished, or rebuilt. The article reports a $10M fundraising goal and a block party—passing progress mentions, not durable building events. No addresses detected. | Community Calendar: August 2025: Roundup: This is a community calendar listing dozens of one-off events (workshops, concerts, fairs, camps) at various venues. No address-level building fact (sold, opened, closed, burned, landmarked, evicted, demolished, rebuilt) is established for any single property. Each address appears only as a venue for a passing event, which fails the 10-year building test."
+  },
+  "findings": [
+    {
+      "id": "backfill-2025-08-8-0001",
+      "date": "2025-08-19",
+      "date_precision": "day",
+      "kind": "construction_started",
+      "address_as_written": "300 De Haro Street",
+      "description": "Construction began on an 11-story, 425-unit studio building (280–300 sq ft units) at the triangular .62-acre lot at 16th and De Haro, developed by DM Development. The project is the first mixed-income development in San Francisco to proceed under Senate Bill 35 as amended by SB 423 (adopted 2023, sunsetting 2036), which grants streamlined ministerial approval to projects dedicating 10 percent of units to households at or below 50 percent of area median income; the building targets renters earning 30–70 percent AMI (roughly $41,000–$95,000). Former commercial tenants on the lot received 90-day lease-termination notices in January 2025, displacing a long line of small businesses that had occupied the site over the years. The project includes 6,000 sq ft of ground-floor retail and 7,000 sq ft of outdoor green space, with completion expected by summer 2027.",
+      "citation": {
+        "label": "Potrero View, “Hundreds of Studio Units Under Construction on De Haro Street,” 2025-08-19",
+        "url": "https://www.potreroview.net/hundreds-of-studio-units-under-construction-on-de-haro-street/",
+        "locator": "300 De Haro Street, San Francisco, CA"
+      },
+      "raw": {
+        "text": "Shovel is hitting dirt at 300 De Haro Street, where an 11-story building consisting of 425 280- to 300-square-foot studios is being constructed. … The 300 De Haro project is the first mixed-income project in San Francisco to utilize Senate Bill 35, amended by Senate Bill 423, and adopted in 2023. … Former businesses at 300 De Haro were given 90 days' notice last January. … DM Development notified former commercial tenants that they can return when construction is finished, expected by the summer"
+      },
+      "confidence": "medium",
+      "resolution": {
+        "status": "unresolved"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Queued from news/queue/backfill-2025-08-01-to-2025-08-31.json; run resolve_eas.py + seed-list + publish."
+      },
+      "street_number": "300",
+      "street_name": "DE HARO",
+      "street_type": "ST",
+      "extra": {
+        "developer": "DM Development",
+        "unit_count": 425,
+        "unit_type": "studios, 280–300 sq ft, furnished and unfurnished options (furnished units include queen Murphy beds, kitchenettes, ensuite bathrooms, work areas)",
+        "income_targeting": "30–70% AMI (~$41,000–$95,000); 10% of units at or below 50% AMI per SB 35/423",
+        "policy_milestone": "First SF mixed-income project under SB 35 as amended by SB 423 (2023, sunsets 2036)",
+        "lot_size_acres": 0.62,
+        "retail_sqft": 6000,
+        "outdoor_green_sqft": 7000,
+        "expected_completion": "summer 2027",
+        "former_tenants_notice": "90-day notice issued January 2025",
+        "former_businesses_on_lot": [
+          "Rustico",
+          "The Center for the Book",
+          "El Sur",
+          "Gitan",
+          "Sally's",
+          "Bunn Mike",
+          "My Good Pie",
+          "Roadster",
+          "Tip Toes Salon",
+          "Torraku Ramen",
+          "Cafe da Fonk"
+        ],
+        "neighborhood_context": "Potrero Hill; rents up ~20% year-over-year, studio rents up ~50%; average resident age 37; cost of living ~6% and rents ~9% above citywide averages"
+      }
+    }
+  ]
+}
