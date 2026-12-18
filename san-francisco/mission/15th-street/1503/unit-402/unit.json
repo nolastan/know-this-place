@@ -1,0 +1,35 @@
+{
+  "address": "1515 15th Street, San Francisco, CA 94103",
+  "path": "/san-francisco/mission/15th-street/1503/unit-402/",
+  "unit": "402",
+  "apn": "3553127",
+  "block": "3553",
+  "lot": "127",
+  "parcel": {
+    "building_area_sqft": 981,
+    "rooms": 4,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 456000,
+    "assessed_improvement_value": 456000,
+    "last_sale_date": "2014-08-06"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3553127&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3553&unit=402",
+      "retrieved": "2026-12-18"
+    }
+  ]
+}
