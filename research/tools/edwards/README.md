@@ -23,7 +23,8 @@ The steps of the 1906 and 1907 runs (batches `edwards-1906`, `edwards-1907`), on
 
 ## The 1915 volume (and the volumes after it)
 
-Batch `edwards-1915`. The scan's OCR is readable, the item is bound in reverse
+Batch `edwards-1915s` (published as a supplement to `edwards-1915`, which
+another run read in parallel with tools kept outside the repository). The scan's OCR is readable, the item is bound in reverse
 date order, and each issue prints both the Recorder's building contracts and
 the Board of Public Works' permits. RUN is a scratch directory.
 

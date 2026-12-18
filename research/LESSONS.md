@@ -3405,7 +3405,9 @@ procedure is in [RUNBOOK.md](RUNBOOK.md).
   lost with its container; the next run spent its first hour rebuilding it.
   `research/tools/ocr_mentions.py` is now the newspaper mention pass for any
   djvu-text corpus (`extract <corpus> --items items.tsv --from --to`), and its
-  stderr line is the coverage note's counts. (2026-11-14)
+  stderr line is the coverage note's counts. (2026-11-14) It happened again in December 2026: the Edwards
+  1914 and 1915 runs kept their scripts in `/mnt/project-files/`; the 1915
+  pipeline is now committed in `research/tools/edwards/`.
 - **Parallel readers over-collect, so re-read every candidate yourself.** Four
   readers given a written brief returned 345 candidates from 646 East/West
   windows; 167 survived. What they took that a finding should not be: a
@@ -3795,12 +3797,14 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   *Read the item's `year` field and two mastheads before planning batches;
   never infer a volume's span or order from its identifier.* (2026-12-16,
   [sources/edwards-abstract.md](sources/edwards-abstract.md))
-- **A run's tools outside the repository are gone next session.** The 1914
-  Edwards run kept its prep, publish and hand scripts and its readers' files
-  in `/mnt/project-files/`, which the next cloud session did not have; the
-  1915 run spent its first hour rebuilding them. *Commit the scripts a run
-  publishes with (not the corpus, not the readings) under `research/tools/`,
-  in the same PR, and name them in the dossier.*
+- **Two sessions can take the same volume.** The 1915 Edwards volume was
+  read twice in parallel, by two scheduled runs that each picked "the next
+  batch the dossier names" before either had merged; the second PR then
+  conflicted on 80 files and was cut to the 79 pages the first had not
+  reached (`edwards-1915s`). *Before starting a batch, list open PRs and
+  branches for its source id (`gh api repos/{owner}/{repo}/pulls`), and say
+  in the dossier's header which batch you have claimed while you read it.*
+  (2026-12-18, [sources/edwards-abstract.md](sources/edwards-abstract.md))
 - **An APN-less condominium page hides from the placement tools.** `place.py`
   and `corner.py` look a parcel's page up by `data.json`'s `apn`; a
   condominium page (1001 California, 2550 Gough) has none, so a fact placed

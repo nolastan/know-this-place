@@ -71,7 +71,9 @@ nobody published is the single most expensive state this module can be left in
 dossier's header names material someone else is reading — an external reader
 or a person — and since when. It is not in the queue at any rung of the
 ladder: take the next thing instead, and never read, re-read or "help with"
-claimed material. Only the person who set the claim lifts it.
+claimed material. Only the person who set the claim lifts it. **Skip a batch an open PR is already on**, too:
+list open PRs (`gh api repos/{owner}/{repo}/pulls`) and look for the source id
+before you start — the 1915 Edwards volume was read twice in parallel.
 
 Say which you picked and why in a line or two, then do it.
 
