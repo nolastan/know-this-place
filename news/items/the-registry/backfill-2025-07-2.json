@@ -28,11 +28,14 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "unresolved",
+        "checked_on": "2026-12-18",
+        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
+        "note": "The record locates it only as \"Arc Light Apartments, San Francisco\". Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-07-01-to-2025-07-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "The resolver did not place this address: The record locates it only as \"Arc Light Apartments, San Francisco\". Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "extra": {
         "units": 94,
@@ -62,11 +65,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0690043",
+        "path": "/san-francisco/nob-hill/daniel-burnham-court/1/",
+        "eas_address": "1 DANIEL BURNHAM CT",
+        "method": "EAS exact match on 1 DANIEL BURNHAM CT → parcel 0690043; sf-parcels has blklot 0690043 active, 1–1 DANIEL BURNHAM; the 2025 roll records it as single family residential, built 1988. Parcel 0690043 is one unit of a condominium (the 2025 roll classes this parcel as a Condominium with zero lot area and gives its location as unit 0224 of the building, which is a flat and not the building); the fact is the building's, and goes on the building's page at this path, which lists its units (#228).",
+        "checked_on": "2026-12-18"
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-07-01-to-2025-07-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "No usable date: the extractor gave 2025-07-28 (day) and the article's publication date could not be read."
       },
       "street_number": "1",
       "street_name": "DANIEL BURNHAM",
@@ -99,11 +107,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3735046",
+        "path": "/san-francisco/east-cut/hawthorne-street/55/",
+        "eas_address": "55 HAWTHORNE ST",
+        "method": "EAS exact match on 55 HAWTHORNE ST → parcel 3735046; sf-parcels has blklot 3735046 active, 55–55 HAWTHORNE; the 2025 roll records it as commercial office, built 1970.",
+        "checked_on": "2026-12-18"
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-07-01-to-2025-07-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "No usable date: the extractor gave 2025-07-22 (day) and the article's publication date could not be read."
       },
       "street_number": "55",
       "street_name": "HAWTHORNE",
@@ -140,11 +153,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0237014",
+        "path": "/san-francisco/nob-hill/sacramento-street/353/",
+        "eas_address": "353 SACRAMENTO ST",
+        "method": "EAS exact match on 353 SACRAMENTO ST → parcel 0237014; sf-parcels has blklot 0237014 active, 280–290 BATTERY; the 2025 roll records it as commercial office, built 1982.",
+        "checked_on": "2026-12-18",
+        "note": "No page at this path yet; the parcel is the publisher's to seed."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-07-01-to-2025-07-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "No usable date: the extractor gave 2025-07-11 (day) and the article's publication date could not be read."
       },
       "street_number": "353",
       "street_name": "SACRAMENTO",
@@ -174,11 +193,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3735059",
+        "path": "/san-francisco/east-cut/3rd-street/201/",
+        "eas_address": "201 03RD ST",
+        "method": "EAS exact match on 201 03RD ST → parcel 3735059; sf-parcels has blklot 3735059 active, 201–201 03RD; the 2025 roll records it as commercial office, built 1983. The record spells the street out as THIRD; EAS holds the numbered streets as zero-padded ordinals, so this is 03RD.",
+        "checked_on": "2026-12-18"
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-07-01-to-2025-07-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "No usable date: the extractor gave 2025-07-09 (day) and the article's publication date could not be read."
       },
       "street_number": "201",
       "street_name": "THIRD",
@@ -209,11 +233,21 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "3940003",
+        "path": "/san-francisco/dogpatch/illinois-street/409/",
+        "eas_address": "499 ILLINOIS ST",
+        "method": "EAS exact match on 499 ILLINOIS ST → parcel 3940003; sf-parcels has blklot 3940003 active, 409–409 ILLINOIS; the 2025 roll records it as commercial office, built 2008. Parcel 3940003 is one of 3 airspace parcels of one building (3940003, 3940004, 3940005); the fact is the building's, and goes on the building's page at this path, which lists its parcels. 499 ILLINOIS ST's coordinates fall in 3 active parcels that sf-parcels files under one map lot, 3940003: one building divided into airspace parcels; 3940003 stands for the building.",
+        "checked_on": "2026-12-18",
+        "building_lots": [
+          "003",
+          "004",
+          "005"
+        ]
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-07-01-to-2025-07-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "No usable date: the extractor gave 2025-07-08 (day) and the article's publication date could not be read."
       },
       "street_number": "499",
       "street_name": "ILLINOIS",
@@ -244,11 +278,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "6505020",
+        "path": "/san-francisco/mission/jersey-street/552/",
+        "eas_address": "552 JERSEY ST",
+        "method": "EAS exact match on 552 JERSEY ST → parcel 6505020; sf-parcels has blklot 6505020 active, 552–554 JERSEY; the 2025 roll records it as multi-family residential, built 1900. EAS puts 552, 554 JERSEY ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 552.",
+        "checked_on": "2026-12-18",
+        "note": "No page at this path yet; the parcel is the publisher's to seed."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-07-01-to-2025-07-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "No usable date: the extractor gave 2025-06-25 (day) and the article's publication date could not be read."
       },
       "street_number": "552",
       "street_name": "JERSEY",
@@ -279,11 +319,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0310024",
+        "path": "/san-francisco/union-square/geary-street/46/",
+        "eas_address": "46 GEARY ST",
+        "method": "EAS exact match on 46 GEARY ST → parcel 0310024; sf-parcels has blklot 0310024 active, 46–46 GEARY; the 2025 roll records it as commercial retail, built 1907.",
+        "checked_on": "2026-12-18"
       },
       "publish": {
-        "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-07-01-to-2025-07-31.json; run resolve_eas.py + seed-list + publish."
+        "status": "published",
+        "note": "Published on /san-francisco/union-square/geary-street/46/ as the-registry-2025-05."
       },
       "street_number": "46",
       "street_name": "GEARY",
@@ -323,11 +368,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0040017",
+        "path": "/san-francisco/north-beach/bay-street/295/",
+        "eas_address": "295 BAY ST",
+        "method": "EAS exact match on 295 BAY ST → parcel 0040017; sf-parcels has blklot 0040017 active, 295–299 BAY; the 2025 roll records it as commercial office, built 1968. EAS puts 295, 299 BAY ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 295.",
+        "checked_on": "2026-12-18"
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-07-01-to-2025-07-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "No usable date: the extractor gave 2025-07-03 (day) and the article's publication date could not be read."
       },
       "street_number": "295",
       "street_name": "BAY",
@@ -360,11 +410,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved"
+        "status": "resolved",
+        "apn": "0238002",
+        "path": "/san-francisco/financial-district/california-street/300/",
+        "eas_address": "300 CALIFORNIA ST",
+        "method": "EAS exact match on 300 CALIFORNIA ST → parcel 0238002; sf-parcels has blklot 0238002 active, 255–255 BATTERY; the 2025 roll records it as commercial office, built 1946. EAS puts 300, 320 CALIFORNIA ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 300.",
+        "checked_on": "2026-12-18",
+        "note": "No page at this path yet; the parcel is the publisher's to seed."
       },
       "publish": {
         "status": "pending",
-        "note": "Queued from news/queue/backfill-2025-07-01-to-2025-07-31.json; run resolve_eas.py + seed-list + publish."
+        "note": "No usable date: the extractor gave 2025-07-01 (day) and the article's publication date could not be read."
       },
       "street_number": "300",
       "street_name": "CALIFORNIA",

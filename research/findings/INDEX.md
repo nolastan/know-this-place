@@ -1012,6 +1012,7 @@ are listed so their size is visible before anyone opens one.
 | `news-2026-12-15-17.json` | 3 | 1 KB | `marina`, `pacific-heights`, `bernal-heights` |
 | `news-2026-12-16-11.json` | 2 | 1 KB | `hayes-valley`, `mission` |
 | `news-2026-12-17-6.json` | 4 | 6 KB | `nob-hill`, `hayes-valley`, `mission` +1 |
+| `news-backfill-2025-07-2.json` | 3 | 1 KB | `nob-hill`, `financial-district`, `mission` |
 | `news-backfill-2025-07.json` | 1 | 1 KB | `lone-mountain` |
 | `news-backfill-2025-08-2.json` | 2 | 1 KB | `chinatown`, `mission` |
 | `news-backfill-2025-08-3.json` | 3 | 1 KB | `bayview-hunters-point`, `inner-richmond` |
