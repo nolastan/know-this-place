@@ -7,7 +7,7 @@
 >
 > - **Kind:** daily legal abstract (scanned volumes, read from page images) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one 800-leaf scan per year whose OCR is unusable; nothing indexes a building in it.
-> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) January to December 1900 (the whole 1900 volume), 1908 to 1915, 5 June 1906 to 30 December 1907 (the whole 1906–07 item). No 1901–1903 volume, nor any issue of January to 4 June 1906, is scanned.
+> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) January to December 1900 (the whole 1900 volume), 1908 to 1916, 5 June 1906 to 30 December 1907 (the whole 1906–07 item). No 1901–1903 volume, nor any issue of January to 4 June 1906, is scanned.
 > - **Local corpus:** none committed (page images are fetched on demand)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -58,7 +58,7 @@
   building on the lot), 70 held for parcels with no page, 135 set aside as
   burned, the rest unmeasurable (no offset printed, a re-cut block, an
   irregular lot) or in conflict with the roll.
-- **Open:** the Notices of Acceptance; the issues of 2 January to 1 May 1907 (leaves about 585–977, overlapping the *Daily Pacific Builder*'s 1907 reel) and the 1916–1930 volumes (they overlap the newspaper and trade-weekly runs); issues whose contract column the OCR
+- **Open:** the Notices of Acceptance; the issues of 2 January to 1 May 1907 (leaves about 585–977, overlapping the *Daily Pacific Builder*'s 1907 reel) and the 1917–1930 volumes (they overlap the newspaper and trade-weekly runs); issues whose contract column the OCR
   missed entirely. `crops2.py` also misses a column's first entry when its
   "contractor" and "architect" fall on different lines; check each tile's
   top against the heading and recut with `crop1.py`.
@@ -401,6 +401,27 @@
   writes their gap checks), `prep-1915.py`, `publish-1915.py`, `hand-1915.py`,
   `force-num-1915.json`; readers' files in `out-1915/`. The 1916 issues are
   the next item in the Internet Archive's list.
+- **1916 volume (2026-12-18):** item
+  `mccords-edwards-abstract-from-records_1917-01-02_no-5625-no-7429-no-7728` (the
+  1916 issues, 1,192 page images in normal order; images 6 to 9 are a stray
+  issue of January 1910, already read with its own volume), batch
+  `edwards-1916`, source ids `edwards-abstract-1916-n<page image>`. 1,130
+  contracts and 2,322 permits read from the page images by eleven readers
+  (`BRIEF-1916.md`); 190 page entries on 190 pages, 171 held for a parcel
+  with no page, 244 already on their pages. Lessons: the cutter misses a
+  single "BUILDING CONTRACT" or "BUILDING PERMIT" and whole Saturday issues,
+  so each reader confirms every issue front in its range against the page;
+  a permit list can run in a shallow band across the tops of all four columns;
+  the permits of a day with no list are printed in the next issue under their
+  own dated sub-heading; a printed correction (image 943) can change only the
+  owner; the printer sometimes drops "All work except" (image 256), so a
+  whole-building price against a fixtures-only description is published as
+  "work on" the building; a job whose corner is printed three ways (the Ford
+  plant addition at Treat Avenue and 21st Street) is not published. Tools:
+  `mk_sections.py` (issue fronts from the OCR text), `mk_assign.py`,
+  `prep-1916.py`, `publish-1916.py`, `hand-1916.py`, `force-num-1916.json`;
+  readers' files in `out-1916/`.
+- **Verified:** 2026-12-18 (1916 volume: read 3,452 contracts and permits, 190 published on 190 pages, 171 held; every published row's street checked against its page's street, the eleven that differ being renamed streets (13th Avenue for Funston, Howard for South Van Ness), corner and through lots, and site-history parcels that now front another street; every owner named in the drafted text checked to be a firm or an institution; one doubtful reading checked against the image).
 - **Verified:** 2026-12-17 (1915 volume: read 3,316 contracts and permits, 162 published on 162 pages, 185 held; every published row's street checked against its page's street, the eight that differ being renamed streets (13th Avenue for Funston, Howard for South Van Ness), site-history parcels that now front another street, a through lot from Minna to Mission, and the corner of Jones and Vallejo, now Russian Hill Place; every owner named in the drafted text checked to be a firm or an institution).
 - **Verified:** 2026-12-16 (1914 volume: read 3,948 contracts and permits, 196 published on 196 pages, 214 held; every published row's street checked against its page's street, the five that differ being four site-history parcels and one withheld; two misprints the readers flagged checked against the image).
 - **Verified:** 2026-12-14 (held take-up: 25 overdue held facts on parcels that now have pages. 11 were trade contracts an earlier run had already folded into the main entry on the page: declined, not held. 14 published as 8 entries: the six 1904 contracts for William Mooser and Edward G. Bolles's brick residence at NE Scott and California (2698 California, written as an earlier building since the roll dates today's 1971) in one entry citing its four page images, and Sylvain Schnaittacher's 1912 addition to 394 Pacific.)
