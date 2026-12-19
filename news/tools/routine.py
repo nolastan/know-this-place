@@ -200,6 +200,11 @@ def still_open(where: dict, today: str, push: bool) -> None:
     head = free_branch(today)
     sh("git", "checkout", "--no-track", "-b", head)
     merge_main()
+    # Push it now. The commits it carries were made before the move, so no
+    # later commit_push may come to push them, and `gh pr create` refuses a
+    # head that is not on origin ("Head ref must be a branch", 18 Dec): the
+    # pass stopped, and the next run cut a fresh branch from main, without them.
+    push_branch(head)
     log(f"PR #{pr['number']} merged during this run; carrying on as {head}")
     where["branch"], where["pr"] = head, None
 
@@ -251,17 +256,35 @@ def take_branch(today: str, push: bool, base: str = "origin/main") -> tuple[str,
                     sh("git", "checkout", "-B", head, f"origin/{head}")
                     log(f"continuing on {head}, which a stopped run left without a PR")
                     break
-            elif not on_remote and sh("git", "rev-parse", "--verify", "--quiet",
-                                      f"refs/heads/{head}", check=False,
-                                      capture=True).returncode != 0:
-                sh("git", "checkout", "--no-track", "-b", head, base)
-                log(f"no news PR open; new branch {head}")
-                break
+            elif not on_remote:
+                if sh("git", "rev-parse", "--verify", "--quiet", f"refs/heads/{head}",
+                      check=False, capture=True).returncode != 0:
+                    sh("git", "checkout", "--no-track", "-b", head, base)
+                    log(f"no news PR open; new branch {head}")
+                    break
+                if push and git("rev-list", "--count", f"origin/main..refs/heads/{head}") != "0":
+                    # Only here: a run moved its work to this branch and stopped
+                    # before pushing it. Carry on there and push it, rather than
+                    # skip to a new name and leave the work behind.
+                    sh("git", "checkout", head)
+                    push_branch(head)
+                    log(f"continuing on {head}, which a stopped run left unpushed")
+                    break
             n += 1
             head = f"news/{today}-{n}"
     merge_main()
     prune_orphan_pages()
     return head, pr
+
+
+def push_branch(branch: str) -> None:
+    if branch in ("main", "master"):
+        raise Stop("refusing to push to main")
+    for attempt in range(4):
+        if sh("git", "push", "-u", "origin", branch, check=False).returncode == 0:
+            return
+        time.sleep(2 ** (attempt + 1))
+    raise Stop(f"push to {branch} failed four times")
 
 
 def commit_push(msg: str, branch: str, push: bool) -> bool:
@@ -271,14 +294,7 @@ def commit_push(msg: str, branch: str, push: bool) -> bool:
         return False
     sh("git", "commit", "-m", msg)
     if push:
-        if branch in ("main", "master"):
-            raise Stop("refusing to push to main")
-        for attempt in range(4):
-            if sh("git", "push", "-u", "origin", branch, check=False).returncode == 0:
-                break
-            time.sleep(2 ** (attempt + 1))
-        else:
-            raise Stop(f"push to {branch} failed four times")
+        push_branch(branch)
     return True
 
 
@@ -305,6 +321,9 @@ def requeue(q: Path, failed: list[dict]) -> list[dict]:
     data = json.loads(q.read_text(encoding="utf-8"))
     keep = []
     for item in failed:
+        if item.pop("untried", False):   # the model was down, not this story
+            keep.append(item)
+            continue
         item["extract_attempts"] = (item.get("extract_attempts") or 0) + 1
         if item["extract_attempts"] >= MAX_ATTEMPTS:
             data.setdefault("skipped", []).append(
@@ -332,14 +351,28 @@ def free_batch(today: str) -> str:  # noqa: D401 — `today` may be any base nam
     return batch
 
 
-def extract(q: Path, today: str, args, base: str | None = None) -> tuple[str, list[dict]]:
+def extract(q: Path, today: str, args, base: str | None = None, *, branch: str,
+            push: bool, queue: Path | None = None) -> tuple[str, list[dict]]:
+    """Read a queue file into a new batch. If the model stops answering part
+    way (extract_ollama.py exits 3), keep what was read, put the rest back on
+    `queue` (default `q`) without spending their attempts, commit, and stop:
+    every later story would only wait out its timeout too."""
     batch = free_batch(base or today)
     failed_out = STATE / f"failed-{batch}.json"
     STATE.mkdir(parents=True, exist_ok=True)
-    py("news/tools/extract_ollama.py", str(q.relative_to(REPO)), "--model", args.model,
-       "--batch", batch, "--read-on", today, "--quiet", "--skip-check",
-       "--failed-out", str(failed_out))
+    rc = py("news/tools/extract_ollama.py", str(q.relative_to(REPO)), "--model", args.model,
+            "--batch", batch, "--read-on", today, "--quiet", "--skip-check",
+            "--failed-out", str(failed_out), check=False).returncode
     failed = json.loads(failed_out.read_text(encoding="utf-8")) if failed_out.exists() else []
+    if rc == 3:
+        requeue(queue or q, failed)
+        commit_push(f"news: read part of {(queue or q).name} into {batch}; the model "
+                    "stopped answering", branch, push)
+        raise Stop(f"Ollama stopped answering part way through {(queue or q).name}; "
+                   "what was read is committed and the rest stays queued. Restart "
+                   "the Ollama app.")
+    if rc != 0:
+        raise Stop(f"`extract_ollama.py {q.name}` failed ({rc})")
     return batch, failed
 
 
@@ -590,7 +623,8 @@ def backlog(args, today: str, where: dict, push: bool, batches: list[str],
                     branch, push)
         q = NEWS / "queue" / f"backfill-{since}-to-{until}.json"
         if q.exists() and queue_items(q):
-            batch, failed = extract(q, today, args, base=f"backfill-{since[:7]}")
+            batch, failed = extract(q, today, args, base=f"backfill-{since[:7]}",
+                                    branch=branch, push=push)
             batches.append(batch)
             commit_push(f"news: backfill {fid} {since[:7]} read into {batch}", branch, push)
             py("news/tools/publish.py", "all", batch, "--on", today, "--model", args.model,
@@ -618,8 +652,8 @@ def run(args) -> int:
     push = not args.no_push
     lock = take_lock(args.lock_wait, daily=args.command == "run")  # noqa: F841 — held until run() returns
 
-    from llm import reachable  # noqa: E402
-    why = reachable(args.host, args.model)
+    from llm import generates, reachable  # noqa: E402
+    why = reachable(args.host, args.model) or generates(args.host, args.model)
     if why:
         raise Stop(why)
     if dirty():
@@ -645,7 +679,7 @@ def run(args) -> int:
         for q in queues():
             if not queue_items(q):
                 continue
-            batch, failed = extract(q, today, args)
+            batch, failed = extract(q, today, args, branch=branch, push=push)
             batches.append(batch)
             drained.append(batch)
             commit_push(f"news: read {q.name} into batch {batch}", branch, push)
@@ -678,10 +712,12 @@ def run(args) -> int:
                         part = STATE / f"queue-{today}-new.json"
                         part.write_text(json.dumps({**data, "items": new}, indent=2,
                                                    ensure_ascii=False) + "\n", encoding="utf-8")
-                        batch, failed = extract(part, today, args)
+                        batch, failed = extract(part, today, args, branch=branch,
+                                                push=push, queue=fresh)
                         leftover[fresh] = leftover.get(fresh, []) + failed
                     else:
-                        batch, failed = extract(fresh, today, args)
+                        batch, failed = extract(fresh, today, args, branch=branch,
+                                                push=push)
                         leftover[fresh] = failed
                     batches.append(batch)
                     commit_push(f"news: read {fresh.name} into batch {batch}", branch, push)
@@ -744,6 +780,7 @@ def run(args) -> int:
                 number, url = pr["number"], pr["url"]
             else:
                 body = run_report(today, args, counts, published, held, checks, None)
+                push_branch(branch)     # a branch with nothing new this run was never pushed
                 url = sh("gh", "pr", "create", "--base", "main", "--head", branch,
                          "--title", title_for(today, published, None), "--body", body,
                          capture=True).stdout.strip().splitlines()[-1]

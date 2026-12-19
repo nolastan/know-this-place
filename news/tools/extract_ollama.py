@@ -30,6 +30,7 @@ sys.path.insert(0, str(TOOLS_DIR))
 from poll import page_index, street_vocabulary  # noqa: E402
 from read import addresses_in, article_text, news_already_on, same_text  # noqa: E402
 from publish import split_street  # noqa: E402
+from llm import generates  # noqa: E402
 
 EXTRACTION_SCHEMA = {
     "type": "object",
@@ -412,6 +413,9 @@ def main() -> int:
     ap.add_argument("--timeout", type=int, default=240, help="Per-request Ollama timeout in seconds")
     ap.add_argument("--quiet", action="store_true", help="Less per-item detail; show only verdicts")
     ap.add_argument("--skip-check", action="store_true", help="Skip running news/tools/check.py")
+    ap.add_argument("--wedge-after", type=int, default=3,
+                    help="After this many failures in a row, check the model still "
+                         "answers at all; if not, stop reading (exit 3)")
     ap.add_argument("--failed-out", type=Path, default=None,
                     help="Write the queued items whose extraction failed to this JSON "
                          "file (a list), so they can stay queued for the next run")
@@ -447,7 +451,23 @@ def main() -> int:
         flush=True,
     )
 
+    streak: list[dict] = []     # the items of the current run of failures
+    wedged = False
     for idx, item in enumerate(items, 1):
+        if len(streak) >= args.wedge_after > 0:
+            why = generates(args.host, args.model)
+            if why:
+                # The failures were the model's, not the stories': hand them
+                # and every story not yet read back as untried, so the queue
+                # keeps them without spending one of their attempts.
+                wedged = True
+                untried = streak + items[idx - 1:]
+                failed = [f for f in failed if not any(f is u for u in streak)]
+                failed += [{**u, "untried": True} for u in untried]
+                print(style(f"\n{why}: stopping with {len(untried)} item(s) untried",
+                            "1;31", color), file=sys.stderr, flush=True)
+                break
+            streak = []
         feed_id = item["feed"]
         title = item.get("title") or "(untitled)"
         item_t0 = time.monotonic()
@@ -494,6 +514,7 @@ def main() -> int:
         except Exception as exc:
             counts["error"] += 1
             failed.append(item)
+            streak.append(item)
             err_sec = time.monotonic() - item_t0
             print(
                 style(f"    ✗ ERROR after {format_duration(err_sec)}: {exc}", "1;31", color),
@@ -509,6 +530,7 @@ def main() -> int:
             by_feed.setdefault(feed_id, []).append((item, ext, meta))
             continue
 
+        streak = []
         verdict = ext.get("verdict") or "decline"
         total_item_sec = time.monotonic() - item_t0
         avg_sec = (time.monotonic() - run_start) / idx
@@ -576,7 +598,7 @@ def main() -> int:
     if not args.skip_check:
         subprocess.run([sys.executable, str(TOOLS_DIR / "check.py")], check=False)
 
-    return 0
+    return 3 if wedged else 0
 
 
 if __name__ == "__main__":
