@@ -3920,3 +3920,12 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   dances and also took "a named building at a number". Where an exclusion
   and an inclusion can both claim a row, say which one wins in the brief. (2026-12-15)
 
+- **A "does the page already carry this name" check must flatten punctuation
+  on both sides.** The 1913-1940 directory run stripped punctuation from the
+  page text by deleting it, so "St. Thomas" became "st  thomas" with two
+  spaces and never matched the candidate "st thomas"; 53 names the pages
+  already carried came back as new, and `check.py --overlap` caught them at
+  100% only after they had been written. Replace punctuation with a space,
+  collapse runs of spaces, drop apostrophes (straight and curly) and dump the
+  page with `ensure_ascii=False` so `L’Ami` is not `l u ami`. Then run
+  `--overlap` before the write, not after. (2026-12-19)
