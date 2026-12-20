@@ -3929,3 +3929,16 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   collapse runs of spaces, drop apostrophes (straight and curly) and dump the
   page with `ensure_ascii=False` so `L’Ami` is not `l u ami`. Then run
   `--overlap` before the write, not after. (2026-12-19)
+
+- **A fiscal year is not a date, and "2010-11" is November 2010 to every
+  reader downstream.** A report bound by fiscal year invites `"date":
+  "2010-11"`, and a publisher that copies a finding's date onto the page
+  prints it as a month. The 2010-13 Public Works run did exactly that before
+  the diff showed it; the Park Commissioners batch had written 345 such dates
+  into its findings and was saved only because its pages were hand-written
+  as spans. `check.py` now refuses a `YYYY-YY` date whose second part is the
+  next year when its precision is not `month` or `day`. *Write a fiscal year
+  as the span `2010–2011`, in the finding and on the page.* About 38 page
+  entries carry the shape already; most are real months, but
+  `coast-review-1905-06`'s are fiscal years and render as June 1905.
+  (2026-12-20, [sources/dpw-annual-reports.md](sources/dpw-annual-reports.md))

@@ -7,7 +7,7 @@
 >
 > - **Kind:** PDF staff reports · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high: the packets are linked only from each hearing's "supporting documents" page.
-> - **Coverage:** 2019-2026 (see the register row).
+> - **Coverage:** 2019-2026, and 2015-2018 by record number (see the register row); the 2009-14 packets cannot be fetched.
 > - **Local corpus:** `research/corpora/hpc-packets/` (gitignored: `<md5[:12]>.txt` per packet, `index.json` hash → url, hearing date)
 >
 > Update this dossier at the end of every pass: the `Verified:` line, the
