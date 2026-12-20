@@ -101,6 +101,7 @@
   `force-num-1919.json`, `out-1919/`). Before reading 1920, claim it
   ([RUNBOOK → Picking the run](../RUNBOOK.md#picking-the-run)).
 - **Verified:** 2026-12-20 (1919 volume: read 2,294 contracts and issued permits, 114 entries on 114 pages, 41 held; every published row's street checked against its page's street; every owner named in an entry checked to be a firm or an institution).
+- **Claimed (2026-12-20):** batch `edwards-1920` (the 1920 volume, `mccords-edwards-abstract-from-records_1920-01-03_no-8632-no-8931`, issues No 8632 to 8931; the item's date is misnamed), by the project thread "Run Fable research continuously", branch `claude/project-thread-6r2w5x`.
 - **Open:** the Notices of Acceptance; the issues of 2 January to 1 May 1907 (leaves about 585–977, overlapping the *Daily Pacific Builder*'s 1907 reel) and the 1920–1930 volumes (they overlap the newspaper and trade-weekly runs); issues whose contract column the OCR
   missed entirely. `crops2.py` also misses a column's first entry when its
   "contractor" and "architect" fall on different lines; check each tile's
