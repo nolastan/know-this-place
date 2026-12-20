@@ -1022,12 +1022,54 @@ def drop_shadowed(events: list) -> list:
     return kept
 
 
-def dedupe(events: list) -> list:
+MIRROR_STOP = SHADOW_STOP | {"volunteer", "workday", "community", "site",
+                             "steward", "friends", "neighbors", "led"}
+
+
+def fold_mirrors(events: list, mirrors: dict) -> list:
+    """A source with `mirror_of` is the same publisher's second calendar —
+    Nature in the City posts its workdays on its own site and again on
+    Eventbrite, under reworded titles and sometimes a different start time.
+    A mirror's event on the same day as one of its primary's, with a
+    distinctive title word in common, is that event: the primary's listing
+    stays, and takes the mirror's pin, venue and end where it has none. What
+    only the mirror lists is kept as it is."""
+    if not mirrors:
+        return events
+
+    def words(ev):
+        return {w for w in norm(ev["title"]).split()
+                if len(w) >= 4 and w not in MIRROR_STOP}
+
+    by_day = {}
+    for ev in events:
+        if ev["source"] in mirrors.values():
+            by_day.setdefault((ev["source"], ev["start"][:10]), []).append(ev)
+    kept = []
+    for ev in events:
+        primary = mirrors.get(ev["source"])
+        twin = next((p for p in by_day.get((primary, ev["start"][:10]), [])
+                     if words(p) & words(ev)), None) if primary else None
+        if twin is None:
+            kept.append(ev)
+            continue
+        if ev.get("lat") and not twin.get("lat"):
+            for field in ("lat", "lng", "venue", "path"):
+                if ev.get(field):
+                    twin[field] = ev[field]
+        if not twin.get("end") and ev.get("end"):
+            twin["end"] = ev["end"]
+        twin["also_listed_by"] = sorted(set(
+            twin.get("also_listed_by", [twin["source"]]) + [ev["source"]]))
+    return kept
+
+
+def dedupe(events: list, mirrors: dict | None = None) -> list:
     # Two calendars can list one event — SF Rec & Park hosts the Sunset Dunes
     # series the Friends of Sunset Dunes also post. Same normalized title and
     # start time is the same event; a pin the source set on the event beats a
     # venue centroid from the register.
-    events = drop_shadowed(events)
+    events = fold_mirrors(drop_shadowed(events), mirrors or {})
     merged = {}
     for ev in events:
         key = (norm(ev["title"]), ev["start"])
@@ -1126,7 +1168,9 @@ def main() -> int:
         if kept:
             events += kept
             print(f"  (kept {len(kept)} events from sources not read this run)")
-    events = dedupe(events)
+    all_sources = json.loads(SOURCES.read_text(encoding="utf-8"))["sources"]
+    events = dedupe(events, {s["id"]: s["mirror_of"] for s in all_sources
+                             if s.get("mirror_of")})
 
     if args.command == "venues":
         seen = sorted({(ev.get("venue") or "(none)") for ev in events})
