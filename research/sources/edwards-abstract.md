@@ -469,6 +469,23 @@
   missing from the scans. Run it with the same tools: `EDW_YEAR`/`DPB_YEAR`
   and `EDW_VOL`/`DPB_VOL` set, a new brief only if the layout changed.
 - **Verified:** 2026-12-18 (1917 volume: read 2,381 contracts and permits, 102 published as 71 entries on 71 pages, 228 held, 107 declined as repeats; `corner.py --retest` 178 of 179 ok, the one disagreement retracted; every leaf's lines checked to be in exactly one reader's file and inside its range; every owner named in a published entry checked to be a firm or an institution).
+- **1917 supplement (2026-12-20, merged after `edwards-1917`):** batch
+  `edwards-1917s`, the same source ids. The project thread that read 1915 and
+  1916 read the 1917 volume too (eight readers, 893 contracts and 1,489
+  permits, within one row of `edwards-1917`'s count) while PR 990 was still
+  open, without knowing of it. Once `edwards-1917` was in, this reading was
+  cut to the **65 pages that batch did not reach, one entry each**, among
+  them the Sunset Branch Library's six contracts of 11 April 1917 (G. Albert
+  Lansburgh, architect; P. J. Lynch, general contractor, $26,555), Miss
+  Burke's School at 3065 Jackson (Julia Morgan; D. B. Farquharson, $40,308)
+  and the Regents' store and loft building at 130 Sutter (Willis Polk & Co).
+  Wherever a page already carried an `edwards-1917` entry or another contract
+  entry of mid-1916 to 1918 the second reading was declined; its held and
+  unplaced rows are not kept. Lesson: two sessions mine this source, so
+  before downloading a volume check the open pull requests and the dossier
+  on `main` for it. Its scripts are the `/mnt/project-files/edwards-abstract/`
+  ones (`prep-1917.py`, `publish-1917.py`, `hand-1917.py`, `out-1917/`).
+- **Verified:** 2026-12-20 (1917 supplement: 65 entries on 65 pages, each checked to carry no `edwards-1917` entry; every published row's street checked against its page's street, the six that differ being site-history parcels and a through lot; every owner named checked to be a firm or an institution).
 - **Verified:** 2026-12-18 (1915 supplement: 122 rows published on 79 pages `edwards-1915` had not reached, each checked to carry no `edwards-1915` entry; `check.py --landed` clean; `corner.py --retest` on the full reading 368 of 370 ok, the one that disagreed kept by name as the Claus Spreckels building).
 - **Verified:** 2026-12-18 (1916 volume: read 3,452 contracts and permits, 190 published on 190 pages, 171 held; every published row's street checked against its page's street, the eleven that differ being renamed streets (13th Avenue for Funston, Howard for South Van Ness), corner and through lots, and site-history parcels that now front another street; every owner named in the drafted text checked to be a firm or an institution; one doubtful reading checked against the image).
 - **Verified:** 2026-12-17 (1915 volume: read 3,316 contracts and permits, 162 published on 162 pages, 185 held; every published row's street checked against its page's street, the eight that differ being renamed streets (13th Avenue for Funston, Howard for South Van Ness), site-history parcels that now front another street, a through lot from Minna to Mission, and the corner of Jones and Vallejo, now Russian Hill Place; every owner named in the drafted text checked to be a firm or an institution).
