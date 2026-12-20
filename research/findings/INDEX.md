@@ -227,7 +227,7 @@ sit in — the three it touched most, and how many in all.
 | `dpw-annual-reports/public-works-1966-1978.json` | 31 | 50 KB | 1966–1978 | 31 | 31 | `bayview-hunters-point`, `golden-gate-park`, `oceanview-merced-ingleside` +13 |
 | `dpw-annual-reports/public-works-1979-2006.json` | 23 | 36 KB | 1980–2006 | 23 | 23 | `golden-gate-park`, `mission`, `sunset-parkside` +12 |
 | `dpw-annual-reports/public-works-1988-1995.json` | 9 | 16 KB | 1990–1995 | 9 | 9 | `mission`, `tenderloin`, `inner-richmond` +3 |
-| `dpw-annual-reports/public-works-2010-2013.json` | 35 | 50 KB | 1999–2014 | 29 | 0 | `outer-richmond`, `bayview-hunters-point`, `marina` +16 |
+| `dpw-annual-reports/public-works-2010-2013.json` | 35 | 51 KB | 1999–2014 | 29 | 24 | `outer-richmond`, `bayview-hunters-point`, `marina` +16 |
 | `dpw-annual-reports/unsafe-schools-1974-1976.json` | 14 | 27 KB | 1974–1976 | 14 | 14 | `outer-richmond`, `noe-valley`, `castro` +9 |
 | `dpw-post-quake-restoration/loma-prieta-1990.json` | 31 | 47 KB | 1989 | 31 | 31 | `mission`, `tenderloin`, `south-of-market` +14 |
 | `east-west-journal/1967-1969.json` | 51 | 98 KB | 1937–1969 | 39 | 33 | `chinatown`, `north-beach`, `nob-hill` +5 |
