@@ -93,6 +93,12 @@ rather than branching fresh — the workflow does the same.
   rows parsed" or "no … link", the sheet or the page changed shape.
 - **Squarespace (Nature in the City, Sunset Dunes)** — an unset pin is the
   platform default in New York; `fetch.py` drops it.
+- **Nature in the City on Eventbrite** (`natureinthecity-eventbrite`) — the
+  same workdays as its site, retitled ("Friends of …", "Neighbors of …") and
+  sometimes a half hour off, plus a few the site lacks. `mirror_of:
+  natureinthecity` folds the shared ones into the site's listing; if
+  duplicates of one workday appear, the titles have stopped sharing a
+  distinctive word — widen `MIRROR_STOP` rather than dropping the source.
 - **Alemany Farm** — hand-written HTML, `Crawl-Delay: 20`: one request a run.
 - **Yerba Buena Gardens Festival** — The Events Calendar (WordPress). Its
   robots.txt disallows any URL with a query string, so neither `?ical=1` nor

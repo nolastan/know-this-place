@@ -88,7 +88,10 @@ calendar whose parser has stopped matching.
   agent's. A calendar for one venue sets `location`, which an event naming
   no place of its own takes so the register can resolve it; `drop` lists
   title patterns that are notices rather than events ("Closed for
-  Thanksgiving").
+  Thanksgiving"). A publisher's second calendar sets `mirror_of` to its
+  first's id: an event both list on the same day, with a distinctive title
+  word in common, is folded into the first's listing, so only what the second
+  alone has is added (Nature in the City's site and its Eventbrite page).
 - **`venues.json`** is the venue register — how a calendar's free-text
   location becomes a named place with coordinates and, where the place has a
   page, the `path` of that page. Matching is substring on the normalized
