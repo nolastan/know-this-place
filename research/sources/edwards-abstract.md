@@ -7,7 +7,7 @@
 >
 > - **Kind:** daily legal abstract (scanned volumes, read from page images) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one 800-leaf scan per year whose OCR is unusable; nothing indexes a building in it.
-> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) January to December 1900 (the whole 1900 volume), 1908 to 1917, 5 June 1906 to 30 December 1907 (the whole 1906–07 item). No 1901–1903 volume, nor any issue of January to 4 June 1906, is scanned.
+> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) January to December 1900 (the whole 1900 volume), 1908 to 1918, 5 June 1906 to 30 December 1907 (the whole 1906–07 item). No 1901–1903 volume, nor any issue of January to 4 June 1906, is scanned.
 > - **Local corpus:** none committed (page images are fetched on demand)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -58,8 +58,26 @@
   building on the lot), 70 held for parcels with no page, 135 set aside as
   burned, the rest unmeasurable (no offset printed, a re-cut block, an
   irregular lot) or in conflict with the roll.
-- **Claimed (2026-12-20):** batch `edwards-1918` (the 1918 volume, `mccords-edwards-abstract-from-records_1919-01-02_no-8037-no-8330`), by the project thread "Run Fable research continuously", branch `claude/project-thread-6r2w5x`. Two sessions mine this source and have twice read one volume in parallel (1915, 1917): claim a later volume the same way before reading it ([RUNBOOK → Picking the run](../RUNBOOK.md#picking-the-run)).
-- **Open:** the Notices of Acceptance; the issues of 2 January to 1 May 1907 (leaves about 585–977, overlapping the *Daily Pacific Builder*'s 1907 reel) and the 1917–1930 volumes (they overlap the newspaper and trade-weekly runs); issues whose contract column the OCR
+- **1918 volume (2026-12-20):** item
+  `mccords-edwards-abstract-from-records_1919-01-02_no-8037-no-8330` (1,068
+  leaves, 9 January to 31 December 1918), batch `edwards-1918`, source ids
+  `edwards-abstract-1918-n<page image>`. 418 contracts and 947 permits read
+  from the page images by eight readers (`BRIEF-1918.md`, the 1916 run's
+  tools). A war year: the permit lists run to two to five entries a day and
+  many issues print no contract at all. 55 rows published as 54 entries on 54
+  pages, 17 held, 92 left out because the page already had the contract or
+  permit from another source, 30 folded into a building's summary entry. No
+  issue for the filings of 27 August or 12 September 1918 is in the scan.
+  The theater at Clement and 9th Avenue (Reid Brothers, seven contracts,
+  February to September 1918) is on 745 Clement's page as site history: the
+  assessor dates that parcel 2002. Readings and tools:
+  `/mnt/project-files/edwards-abstract/` (`readings-1918.txt`,
+  `permits-1918.txt`, `prep-1918.py`, `publish-1918.py`, `hand-1918.py`,
+  `force-num-1918.json`, `out-1918/`). Before reading 1919, claim it
+  ([RUNBOOK → Picking the run](../RUNBOOK.md#picking-the-run)): two sessions
+  mine this source.
+- **Verified:** 2026-12-20 (1918 volume: read 1,365 contracts and permits, 54 entries on 54 pages, 17 held; every published row's street checked against its page's street; every owner named in an entry checked to be a firm or an institution, three family "Bros" owners taken out).
+- **Open:** the Notices of Acceptance; the issues of 2 January to 1 May 1907 (leaves about 585–977, overlapping the *Daily Pacific Builder*'s 1907 reel) and the 1919–1930 volumes (they overlap the newspaper and trade-weekly runs); issues whose contract column the OCR
   missed entirely. `crops2.py` also misses a column's first entry when its
   "contractor" and "architect" fall on different lines; check each tile's
   top against the heading and recut with `crop1.py`.
