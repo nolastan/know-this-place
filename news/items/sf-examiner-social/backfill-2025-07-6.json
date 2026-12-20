@@ -1,0 +1,88 @@
+{
+ "source_id": "sf-examiner-social",
+ "batch": "backfill-2025-07-6",
+ "read_on": "2026-12-20",
+ "notes": "Backfill window 2025-07-01..2025-07-31 of the Examiner's Bluesky account: 296 posts queued, about 60 distinct articles. One finding published (the Counterculture Museum, 1485 Haight, on 600 Ashbury) and one declined as already carried (111 Taylor). 67 posts (22 articles) answered HTTP 429 on every pass and stay in the queue.",
+ "coverage": {
+  "unit": "articles",
+  "examined": 229,
+  "mentions": 18,
+  "remaining": "67 queued posts (22 articles) could not be fetched (HTTP 429) and remain in news/queue/backfill-2025-07-01-to-2025-07-31.json.",
+  "note": "Read and declined (address in passing, a profile, or a plan): These high rises could soon dot the SF skyline (a roundup of stalled tower projects); Housing situation could make it feel like 2012 again in The City; SF wants upzoning to deliver a wave of new homes — but will they look any good?; How SF is shifting shelter focus from quantity to quality; Supe subpoenas operator of halfway house at historic LGBTQ site (a hearing after a resident's death — about people, not the building; the site's use ruling is carried by the Compton's story); Pelosi vows to win back the House; Outdoor booze ‘entertainment zones’ spread across The City; Sutter Health ‘doubling down in’ SF with under-construction campus (the June groundbreaking is placed only at César Chávez and Valencia streets, no street address; 45 Castro is a quoted doctor's clinic); Weekly summer party brings 'pure joy' downtown; Dacha, with inspiration from Eastern Europe, creates sense of ‘home’ (a profile of a bar open since 2023); ‘Artists’ playground’ raising funds to ready for big move (the Box Shop's move from 951 Hudson to 1265 Van Dyke is a plan being funded, not made); Location of state’s data centers linked to polluted areas; San Francisco’s second-oldest bar embodies its past and present; Low-alcohol cocktails offer much-needed respite at Arbor; The Summer Place feels like home in lower Nob Hill (a bar profile at 801 Bush); and some 25 more with no street address in the text (policy, homelessness, upzoning, food and neighbourhood features). | Not read — the Examiner answered HTTP 429 on three passes, and the posts are left in the queue for a later run: Figma IPO; rent-price-setting software ban; upzoning displacement; permit-fraud amnesty; unpermitted rental homes; shelter location law (two); bayside office/housing development split; Parks Alliance; 16th Avenue Tiled Steps mosaic; an ICE-response organizer profile; RV parking limit; Haight Street Gen Z stores; voter-approved shelter funds; Church of 8 Wheels roller rink at Presidio Building 937; housing bill and zoning; tech layoffs; how quickly upzoning leads to homes; library climate events; Asian American history education; Night Navigation Team; SF Heritage's call for ideas on its Haight and Ashbury building."
+ },
+ "findings": [
+  {
+   "id": "backfill-2025-07-6-0001",
+   "date": "2025-07-16",
+   "date_precision": "day",
+   "kind": "approval",
+   "address_as_written": "111 Taylor St.",
+   "street_number": "111",
+   "street_name": "TAYLOR",
+   "street_type": "ST",
+   "description": "The Board of Appeals voted 4–1 on Wednesday 16 July 2025 to uphold a letter of determination letting 111 Taylor Street — the site of the 1966 Compton's Cafeteria riot — continue in use as group (transitional) housing.",
+   "extra": {
+    "vote": "4-1",
+    "historic_note": "site of the Compton's Cafeteria riot, August 1966",
+    "share_title": "Compton’s Cafeteria site remains halfway home"
+   },
+   "citation": {
+    "label": "San Francisco Examiner, “Compton’s Cafeteria site to remain transitional housing,” 17 July 2025",
+    "url": "https://www.sfexaminer.com/news/the-city/comptons-cafeteria-riot-site-still-halfway-house-in-ruling/article_436ea057-e7c9-42ce-b20b-c13292dcb0e9.html",
+    "locator": "body"
+   },
+   "raw": {
+    "text": "the San Francisco Board of Appeals upheld its designation of 111 Taylor St. — the site of the Compton’s Cafeteria riot in 1966"
+   },
+   "confidence": "high",
+   "publish": {
+    "status": "declined",
+    "note": "One event, one entry: the 16 July 2025 Board of Appeals ruling is already on /san-francisco/tenderloin/taylor-street/101/, from the board's minutes and as Mission Local's “Activists want S.F. to oust prison operator from site of historic trans riot” (mission-local-2025-07-16)."
+   },
+   "resolution": {
+    "status": "resolved",
+    "apn": "0339003",
+    "path": "/san-francisco/tenderloin/taylor-street/101/",
+    "eas_address": "101 TAYLOR ST",
+    "method": "EAS exact match on 111 TAYLOR ST → parcel 0339003; sf-parcels has blklot 0339003 active, 101–121 TAYLOR; the 2025 roll records it as commercial hotel, built 1907. EAS puts 101, 103, 105, 107, 109, 111, 113, 115, 117, 119, 121 TAYLOR ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 101.",
+    "checked_on": "2026-12-20"
+   }
+  },
+  {
+   "id": "backfill-2025-07-6-0002",
+   "date": "2025-07-14",
+   "date_precision": "day",
+   "kind": "opened",
+   "address_as_written": "1485 Haight St.",
+   "street_number": "1485",
+   "street_name": "HAIGHT",
+   "street_type": "ST",
+   "description": "The Counterculture Museum, a collection of 1960s posters, books, magazines and memorabilia, had recently opened at 1485 Haight Street.",
+   "extra": {
+    "opening_day": "not printed ('recently opened'); dated by publication",
+    "privacy": "the founders are named in the article and carried nowhere"
+   },
+   "citation": {
+    "label": "San Francisco Examiner, “New Haight museum pays homage to SF’s countercultural history,” 14 July 2025",
+    "url": "https://www.sfexaminer.com/news/the-city/new-haight-museum-pays-homage-to-sf-s-countercultural-history/article_2cc2b1a1-bacf-4020-b9d9-20aa00ea085e.html",
+    "locator": "body"
+   },
+   "raw": {
+    "text": "the Counterculture Museum, which recently opened at 1485 Haight St."
+   },
+   "confidence": "high",
+   "publish": {
+    "status": "published",
+    "note": "Published on the existing page /san-francisco/haight-ashbury/ashbury-street/600/ (EAS puts 1483 and 1485 Haight on parcel 1244022, filed by the assessor as 600–614 Ashbury) as sf-examiner-2025-07-14, dated by publication since the article gives no opening day. A backfilled entry, older than the grid's twelve: no card."
+   },
+   "resolution": {
+    "status": "resolved",
+    "apn": "1244022",
+    "path": "/san-francisco/haight-ashbury/ashbury-street/600/",
+    "eas_address": "1483 HAIGHT ST",
+    "method": "EAS exact match on 1485 HAIGHT ST → parcel 1244022; sf-parcels has blklot 1244022 active, 600–614 ASHBURY; the 2025 roll records it as multi-family residential, built 1907. The assessor files the parcel as 600–614 ASHBURY ST. EAS puts 1483, 1485 HAIGHT ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 1483.",
+    "checked_on": "2026-12-20"
+   }
+  }
+ ]
+}
