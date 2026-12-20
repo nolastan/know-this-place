@@ -75,6 +75,32 @@ claimed material. Only the person who set the claim lifts it. **Skip a batch an 
 list open PRs (`gh api repos/{owner}/{repo}/pulls`) and look for the source id
 before you start — the 1915 Edwards volume was read twice in parallel.
 
+**Claim a long read on `main` before you start it.** The open-PR check cannot
+see a read that has no PR yet, and a volume read from page images runs for
+hours before it has one: the 1917 Edwards volume was read twice that way, a
+week after the 1915 one. So when a batch will take more than an hour to read,
+before acquiring anything:
+
+1. `git fetch origin main`, and read the dossier **on `origin/main`**, not on
+   your branch, for a claim on the batch. List the open PRs and the remote
+   branches touched in the last few days
+   (`git for-each-ref --sort=-committerdate refs/remotes/origin | head -30`)
+   and look in each for the source id.
+2. Add one line to the dossier, in exactly this shape, in a PR that holds
+   nothing else, and merge it as soon as `validate` is green:
+
+   `- **Claimed (YYYY-MM-DD):** batch `<batch-id>` (<what it is, with the item id>), by <who>, branch `<branch>`.`
+
+3. Fetch `main` again after the merge. If another claim on the same batch got
+   there first, yours is the one to withdraw.
+
+The PR that publishes the batch deletes the line. `check.py` fails while a
+dated claim and a findings file for its batch both exist, so a second reader's
+PR goes red and the claimant cannot forget to lift the claim. A dated claim
+lapses 14 days after its date; renew the date if the read is still going. If
+you find a batch someone else claimed half-read on your own disk, stop and
+keep only what their batch turns out to lack, as a supplement.
+
 Say which you picked and why in a line or two, then do it.
 
 ---

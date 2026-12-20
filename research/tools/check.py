@@ -74,6 +74,7 @@ additionalProperties, items, enum, pattern, and local $ref.
 from __future__ import annotations
 
 import argparse
+import datetime
 import functools
 import json
 import re
@@ -185,6 +186,7 @@ def check_register(ids: set[str]) -> None:
             err(f"research/sources/{sid}.md", f"first heading should start '# {sid} —'")
         if "**Verified:**" not in text and "**Verified:" not in text:
             err(f"research/sources/{sid}.md", "no Verified: line — every dossier records its last pass")
+        check_claims(sid, text)
     # A source someone has read has a findings file, however small the pass.
     # Three sources once reached pages with none, and rebuilding their chain of
     # custody from the pages was a run of its own (#422). `reference` sources
@@ -194,6 +196,45 @@ def check_register(ids: set[str]) -> None:
         if status in ("open", "done") and not any((ROOT / "findings" / sid).glob("*.json")):
             err("research/SOURCES.md", f"`{sid}` is {status} but has no findings file — "
                 "write one even for a pass read straight off a web page")
+
+
+CLAIM = re.compile(r"\*\*Claimed \((\d{4}-\d{2}-\d{2})\):\*\*\s*(.*)")
+CLAIM_BATCH = re.compile(r"batch `([a-z0-9-]+)`")
+CLAIM_DAYS = 14
+
+
+def check_claims(sid: str, text: str) -> None:
+    """A dated claim reserves one batch for one reader (RUNBOOK, Picking the run).
+
+    Two sessions read the 1915 and then the 1917 Edwards volume in parallel,
+    each unaware of the other until its PR opened. A claim line on main is the
+    only thing both can see before either has a PR, so it is held to a shape a
+    script can read, and a findings file for a batch still under claim fails:
+    that is either a second reader, or the claimant forgetting to lift it.
+    """
+    where = f"research/sources/{sid}.md"
+    for line in text.splitlines():
+        m = CLAIM.search(line)
+        if not m:
+            continue
+        day, rest = m.groups()
+        b = CLAIM_BATCH.search(rest)
+        if not b or "branch `" not in rest:
+            err(where, f"the claim dated {day} must name its batch and branch: "
+                "'- **Claimed (YYYY-MM-DD):** batch `<batch-id>` (...), by <who>, branch `<branch>`.'")
+            continue
+        try:
+            age = (datetime.date.today() - datetime.date.fromisoformat(day)).days
+        except ValueError:
+            err(where, f"the claim's date {day!r} is not a date")
+            continue
+        if age > CLAIM_DAYS:
+            continue  # lapsed: the batch is back in the queue
+        batch = b.group(1)
+        if (ROOT / "findings" / sid / f"{batch}.json").exists():
+            err(where, f"batch `{batch}` is under a claim dated {day} and has a findings file. "
+                "If the claim is yours, delete the line in this PR; if not, the batch "
+                "was someone else's to read (RUNBOOK, Picking the run)")
 
 
 def register_statuses() -> dict[str, str]:

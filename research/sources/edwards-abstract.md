@@ -58,7 +58,7 @@
   building on the lot), 70 held for parcels with no page, 135 set aside as
   burned, the rest unmeasurable (no offset printed, a re-cut block, an
   irregular lot) or in conflict with the roll.
-- **Claimed (2026-12-20):** the 1918 volume (`mccords-edwards-abstract-from-records_1919-01-02_no-8037-no-8330`) is being read by the project thread "Run Fable research continuously" (branch `claude/project-thread-6r2w5x`). Two sessions mine this source and have twice read one volume in parallel (1915, 1917): another session should not start 1918, and whoever starts a later volume writes a line like this one on `main` first.
+- **Claimed (2026-12-20):** batch `edwards-1918` (the 1918 volume, `mccords-edwards-abstract-from-records_1919-01-02_no-8037-no-8330`), by the project thread "Run Fable research continuously", branch `claude/project-thread-6r2w5x`. Two sessions mine this source and have twice read one volume in parallel (1915, 1917): claim a later volume the same way before reading it ([RUNBOOK → Picking the run](../RUNBOOK.md#picking-the-run)).
 - **Open:** the Notices of Acceptance; the issues of 2 January to 1 May 1907 (leaves about 585–977, overlapping the *Daily Pacific Builder*'s 1907 reel) and the 1917–1930 volumes (they overlap the newspaper and trade-weekly runs); issues whose contract column the OCR
   missed entirely. `crops2.py` also misses a column's first entry when its
   "contractor" and "architect" fall on different lines; check each tile's
