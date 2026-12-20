@@ -457,6 +457,16 @@ def check_rules(rel: Path, data: dict) -> None:
                           f"never says where the fact came from; the Sources "
                           f"footer is the attribution. State the fact instead.")
 
+        # A fiscal year written "2010-11" is an ISO month to every reader and
+        # renderer downstream: the page prints November 2010. A YYYY-MM date whose
+        # month is the next year's last two digits is that slip; write the span "2010–2011".
+        fy = re.fullmatch(r"(\d{4})-(\d{2})", str(f.get("date") or ""))
+        if (fy and (int(fy.group(1)) + 1) % 100 == int(fy.group(2))
+                and f.get("date_precision") not in ("month", "day")):
+            err(str(rel), f"{fid}: date {f.get('date')!r} is a fiscal year in "
+                          f"the shape of an ISO month — write it as a span, "
+                          f"e.g. '2010–2011'")
+
         # A fact placed on a parcel that has no page is *held*, and held means
         # unresolved with extra.placed_apn: `--held` looks for nothing else.
         # 97 Planning Commission decisions of 2023-26 were left resolved and

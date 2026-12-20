@@ -77,6 +77,11 @@ def check_sources():
             err("events/sources.json", f"{sid}: an ical-multi source needs a "
                                        "'feeds' list")
         sources[sid] = s
+    for sid, s in sources.items():
+        primary = s.get("mirror_of")
+        if primary and (primary not in sources or sources[primary].get("mirror_of")):
+            err("events/sources.json", f"{sid}: mirror_of {primary!r} must name "
+                                       "another source that is not itself a mirror")
     return sources
 
 
