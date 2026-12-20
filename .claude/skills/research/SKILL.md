@@ -57,6 +57,11 @@ take the first thing that has something in it: an open publish loop, an open
 issue naming a specific document, the next batch a dossier names, an unaudited
 first batch, a prospecting run, or a fix to the module itself.
 
+Before a read that will take more than an hour, check `origin/main`'s dossier
+for a `**Claimed (date):**` line on the batch, and land your own claim line on
+`main` first. Another session may be reading the same source, and neither sees
+the other until a PR opens. The runbook section above gives the steps.
+
 ### `/research <request>` — the request belongs to this module
 
 Treat it as research work rather than a generic coding task. Requests rarely
