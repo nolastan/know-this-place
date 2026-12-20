@@ -7,7 +7,7 @@
 >
 > - **Kind:** daily legal abstract (scanned volumes, read from page images) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one 800-leaf scan per year whose OCR is unusable; nothing indexes a building in it.
-> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) January to December 1900 (the whole 1900 volume), 1908 to 1918, 5 June 1906 to 30 December 1907 (the whole 1906–07 item). No 1901–1903 volume, nor any issue of January to 4 June 1906, is scanned.
+> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) January to December 1900 (the whole 1900 volume), 1908 to 1919, 5 June 1906 to 30 December 1907 (the whole 1906–07 item). No 1901–1903 volume, nor any issue of January to 4 June 1906, is scanned.
 > - **Local corpus:** none committed (page images are fetched on demand)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -77,8 +77,31 @@
   ([RUNBOOK → Picking the run](../RUNBOOK.md#picking-the-run)): two sessions
   mine this source.
 - **Verified:** 2026-12-20 (1918 volume: read 1,365 contracts and permits, 54 entries on 54 pages, 17 held; every published row's street checked against its page's street; every owner named in an entry checked to be a firm or an institution, three family "Bros" owners taken out).
-- **Claimed (2026-12-20):** batch `edwards-1919` (the 1919 volume, `mccords-edwards-abstract-from-records_1920-01-02_no-8331-no-8631`), by the project thread "Run Fable research continuously", branch `claude/project-thread-6r2w5x`.
-- **Open:** the Notices of Acceptance; the issues of 2 January to 1 May 1907 (leaves about 585–977, overlapping the *Daily Pacific Builder*'s 1907 reel) and the 1919–1930 volumes (they overlap the newspaper and trade-weekly runs); issues whose contract column the OCR
+- **1919 volume (2026-12-20):** item
+  `mccords-edwards-abstract-from-records_1920-01-02_no-8331-no-8631` (1,176
+  leaves, 2 January 1919 to 2 January 1920), batch `edwards-1919`, source ids
+  `edwards-abstract-1919-n<page image>`. 649 contracts and 1,645 issued
+  permits read from the page images by twelve readers (`BRIEF-1919.md`). 114
+  entries on 114 pages, 41 held, 156 left out because the page already had
+  the contract or permit from another source, 41 folded into a building's
+  summary entry. The Miscellaneous Papers pages of the issues of 14 March and
+  22 December 1919 are not in the scan. In this volume every page carries a
+  dated running head, the issue's and the filing day's by turns, so
+  `mk_sections.py`'s fronts must be thinned to one per three images. The
+  cutter's tiles are unreliable from image 1036 on (the page gains a second
+  list); the last three readers cut their own from the cached pages.
+  **From 20 November 1919 each issue also prints "Applications for building
+  permits filed with the Board of Public Works"**, with architect and
+  contractor, beside the permits issued. 150 of them were read (20 November
+  to 5 December and 20 to 31 December; `applications-1919.txt`) and none is
+  published: the applications of 6 to 19 December are unread, and the list
+  wants its own pass, in this volume and every later one. Readings and tools:
+  `/mnt/project-files/edwards-abstract/` (`readings-1919.txt`,
+  `permits-1919.txt`, `prep-1919.py`, `publish-1919.py`, `hand-1919.py`,
+  `force-num-1919.json`, `out-1919/`). Before reading 1920, claim it
+  ([RUNBOOK → Picking the run](../RUNBOOK.md#picking-the-run)).
+- **Verified:** 2026-12-20 (1919 volume: read 2,294 contracts and issued permits, 114 entries on 114 pages, 41 held; every published row's street checked against its page's street; every owner named in an entry checked to be a firm or an institution).
+- **Open:** the Notices of Acceptance; the issues of 2 January to 1 May 1907 (leaves about 585–977, overlapping the *Daily Pacific Builder*'s 1907 reel) and the 1920–1930 volumes (they overlap the newspaper and trade-weekly runs); issues whose contract column the OCR
   missed entirely. `crops2.py` also misses a column's first entry when its
   "contractor" and "architect" fall on different lines; check each tile's
   top against the heading and recut with `crop1.py`.
