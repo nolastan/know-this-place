@@ -1017,6 +1017,7 @@ are listed so their size is visible before anyone opens one.
 | `news-2026-12-15-17.json` | 3 | 1 KB | `marina`, `pacific-heights`, `bernal-heights` |
 | `news-2026-12-16-11.json` | 2 | 1 KB | `hayes-valley`, `mission` |
 | `news-2026-12-17-6.json` | 4 | 6 KB | `nob-hill`, `hayes-valley`, `mission` +1 |
+| `news-2026-12-20.json` | 2 | 1 KB | `haight-ashbury`, `ingleside-terraces` |
 | `news-backfill-2025-07-2.json` | 3 | 1 KB | `nob-hill`, `financial-district`, `mission` |
 | `news-backfill-2025-07-4.json` | 1 | 1 KB | `mission` |
 | `news-backfill-2025-07.json` | 1 | 1 KB | `lone-mountain` |
@@ -1046,6 +1047,7 @@ are listed so their size is visible before anyone opens one.
 | `news-backfill-2026-02-2.json` | 2 | 1 KB | `financial-district` |
 | `news-backfill-2026-02-4.json` | 1 | 1 KB | `nob-hill` |
 | `news-backfill-2026-02-5.json` | 1 | 1 KB | `tenderloin` |
+| `news-backfill-2026-02-7.json` | 1 | 1 KB | `mission-bay` |
 | `news-backfill-2026-02-9.json` | 1 | 1 KB | `pacific-heights` |
 | `news-backfill-2026-03-12.json` | 1 | 1 KB | `inner-richmond` |
 | `news-backfill-2026-03-2.json` | 2 | 1 KB | `north-beach`, `south-of-market` |
