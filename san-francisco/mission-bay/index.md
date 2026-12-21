@@ -25,6 +25,7 @@ Northeast Mission Historic Resource Survey, adopted in 2011.
 - [Connecticut Street](connecticut-street/) — 2 buildings, built 1919–1922.
 - [De Haro Street](de-haro-street/) — 3 buildings, built 1946–1984.
 - [Division Street](division-street/) — 1 building, built 1950.
+- [Dr Maya Angelou Lane](dr-maya-angelou-lane/) — 1 building, built 2024.
 - [Henry Adams Street](henry-adams-street/) — 3 buildings, built 1906–1994; 2 in the Showplace Square Heavy Timber and Steel-frame Brick Warehouse and Factory Historic District.
 - [Hooper Street](hooper-street/) — 1 building, built 2008.
 - [Hubbell Street](hubbell-street/) — 1 building, built 1900.
