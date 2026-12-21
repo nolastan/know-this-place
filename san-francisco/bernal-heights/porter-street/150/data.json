@@ -1,0 +1,79 @@
+{
+  "address": "150 Porter Street, San Francisco, CA 94110",
+  "path": "/san-francisco/bernal-heights/porter-street/150/",
+  "apn": "5827011",
+  "block": "5827",
+  "lot": "011",
+  "eas_baseid": "384657",
+  "coordinates": {
+    "lat": 37.733206,
+    "lng": -122.418457
+  },
+  "parcel": {
+    "lot_area_sqft": 1751,
+    "use": "Miscellaneous/Mixed-Use",
+    "property_class": "Vacant Lot Residential",
+    "construction_type_code": "NA",
+    "zoning": "RH-2",
+    "supervisor_district": 9,
+    "assessor_neighborhood": "Bernal Heights",
+    "analysis_neighborhood": "Bernal Heights",
+    "property_location_raw": "0000 0150 PORTER              ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 10743,
+    "last_sale_date": "1999-12-16"
+  },
+  "historic_status": {
+    "ceqa_status_code": "B",
+    "ceqa_status_code_article_10_11": "B",
+    "ceqa_status_label": "Unevaluated",
+    "reason": "No evaluation and 45 years or older",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=PORTER&street_type=ST&address_number=150",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=5827011&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=5827&lot=011",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=5827011",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "id": "sfyimby-2025-06-04",
+      "name": "San Francisco YIMBY, “Formal Application For 150 Porter Street in Bernal Heights, San Francisco,” 4 June 2025",
+      "query": "https://sfyimby.com/2025/06/formal-application-for-150-porter-street-in-bernal-heights-san-francisco.html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2025-06-04",
+      "kind": "proposal",
+      "headline": "Formal Application For 150 Porter Street in Bernal Heights, San Francisco",
+      "outlet": "San Francisco YIMBY",
+      "url": "https://sfyimby.com/2025/06/formal-application-for-150-porter-street-in-bernal-heights-san-francisco.html",
+      "source": "sfyimby-2025-06-04"
+    }
+  ]
+}

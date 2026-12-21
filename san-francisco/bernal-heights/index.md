@@ -62,6 +62,7 @@ A hilly residential district south of the Mission, built up from the late 19th c
 - [Putnam Street](putnam-street/) — 1 building, built 1928.
 - [Richland Avenue](richland-avenue/) — 1 building, built 1907.
 - [Ripley Street](ripley-street/) — 2 buildings, built 1917–1940.
+- [Roscoe Street](roscoe-street/) — 1 building.
 - [Rutledge Street](rutledge-street/) — 1 building, built 1973.
 - [Samoset Street](samoset-street/) — 1 building, built 1949.
 - [San Jose Avenue](san-jose-avenue/) — 1 building, built 1908.
