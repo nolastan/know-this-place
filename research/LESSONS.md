@@ -3956,3 +3956,15 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   entries carry the shape already; most are real months, but
   `coast-review-1905-06`'s are fiscal years and render as June 1905.
   (2026-12-20, [sources/dpw-annual-reports.md](sources/dpw-annual-reports.md))
+
+- **An institution's own periodical prints its officers' home addresses in
+  every issue, and those are the densest street numbers in it.** The
+  *Pacific Churchman*'s masthead, auxiliary and committee lists give a
+  member's house number on nearly every page; a numbered-address screen
+  surfaces them first and a building screen still trips on them. *Screen an
+  institutional paper on the institution's names plus a building word, never
+  on street numbers, and drop the lists unread.* Its building facts are by
+  parish name and corner, so the placement is the church-class parcel at the
+  corner (`corner.py`) with the roll year as the check — and the numbers it
+  does print were wrong twice in 33 (a neighbour's house, the wrong street).
+  (2026-12-21, [sources/pacific-churchman.md](sources/pacific-churchman.md))
