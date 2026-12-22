@@ -526,6 +526,24 @@ def confirm_headline(headline: str, candidates: list[str]) -> str | None:
     return next((c for c in cands if same_text(c, headline)), None)
 
 
+NUMBER_WORDS = dict(zip("1 2 3 4 5 6 7 8 9 10".split(),
+                       "one two three four five six seven eight nine ten".split()))
+
+
+def address_printed(f: dict, text: str) -> bool:
+    """Does the article print the street number this finding was resolved on?
+
+    An extractor asked for an address will supply one the story never gave: it
+    put Transamerica Pyramid stories on three California Street buildings and
+    San Francisco Centre stories on Bush and Post Streets."""
+    n = str(f.get("street_number") or "").strip()
+    if not n:
+        return True
+    if re.search(rf"(?<!\d){re.escape(n)}(?!\d)", text):
+        return True
+    return n in NUMBER_WORDS and bool(re.search(rf"\b{NUMBER_WORDS[n]}\b", text, re.I))
+
+
 def news_entries(rec: dict) -> list[dict]:
     return [e for e in rec.get("historical_record") or [] if e.get("outlet")]
 
@@ -656,6 +674,10 @@ def publish_one(f: dict, doc: dict, reg: dict, titles: dict, seeded: dict,
                            "not a registered feed, so there is no outlet name to credit.")
     outlet = reg[fid]["outlet"]
     text, how, h1, canonical, shared = article_text(url, fid)
+    if text and not address_printed(f, text):
+        return "pending", (f"The article does not print {f.get('address_as_written')}; the "
+                           "address is the extractor's. A person has to confirm which "
+                           "building the story is about.")
     when, date_note = entry_date(f, text, page_published(url))
     if not when or when > today:
         return "pending", (f"No usable date: the extractor gave {f.get('date') or 'none'} "
