@@ -672,7 +672,9 @@ file when it changes.
 - `seed` runs `seed-list` and records each parcel's outcome. A parcel it refuses
   leaves its finding `pending` with the seeder's own line as the note.
 - `publish` writes the entry and its citation, and holds or declines on any
-  doubt: the article already on the page (declined, naming the entry); a date
+  doubt: the article never prints the street number the finding resolved on
+  (pending: an extractor will supply an address the story did not give, which
+  once put Transamerica Pyramid stories on three other buildings); the article already on the page (declined, naming the entry); a date
   in the future; a site with no registered feed to name as the outlet; an
   event day the article does not print (the entry takes the article's own
   publication date instead, since a model will turn "in 2025" into 2025-01-01); a
