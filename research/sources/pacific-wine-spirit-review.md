@@ -18,3 +18,4 @@
 - **Citation label:** "Pacific Wine and Spirit Review, June 20, 1913" with the item URL.
 
 - **Verified:** 2026-11-30 (12 volumes swept: 66 building sentences, most out of town or advertisements; 7 numbered findings → 1 published (568 Howard, 1913), 1 held, 5 unresolved (pre-1909 or gone addresses). Low yield).
+- **Verified:** 2026-12-22 (the held 1913 fact taken up: a wine and spirit firm's new quarters at 242-246 Jackson published on 220 Jackson, parcel 0173007, whose 244 is the only number of the range EAS still has and whose roll dates the building 1913.)

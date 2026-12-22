@@ -3968,3 +3968,16 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   corner (`corner.py`) with the roll year as the check — and the numbers it
   does print were wrong twice in 33 (a neighbour's house, the wrong street).
   (2026-12-21, [sources/pacific-churchman.md](sources/pacific-churchman.md))
+- **Held facts pile up behind pipelines that seed pages without `--held`.**
+  A week after the 79-fact take-up, `--held pages` listed 29 more on 24
+  pages, every one seeded since by the news or merchants pipeline (a sale, a
+  lease, a restaurant opening), and nothing on the dashboard said so: `--stats`
+  counted only resolved-and-unpublished findings, so rung 1 of the ladder read
+  empty while finished reading sat waiting. *`--stats` now prints the overdue
+  held count under the table, and rung 1 includes it.* The take-up itself
+  still needs the page read first: two placements were confirmed by the roll
+  alone (a 1908 three-storey dwelling on a 1908 three-storey roll row; an
+  Edwards lot whose metes and bounds come to the parcel's area to the square
+  foot), one stayed held on a storey conflict the page could not settle, and
+  one dataset sentence ("built here from 2023 to August 2026") had to be
+  rewritten because the page already dated the opening to 2025. (2026-12-22)
