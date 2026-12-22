@@ -17,7 +17,7 @@
       "url": "https://sfrecpark.org/calendar.aspx?CID=43,34,28,39,35,22,37,14,30,32,42,40,33,29&showPastEvents=false",
       "kind": "ical-multi",
       "access": "open",
-      "note": "CivicPlus. Each calendar in the issue's CID list has its own iCalendar feed at common/modules/iCalendar/iCalendar.aspx?catID=<id>&feed=calendar; several are empty by design. LOCATION is 'Venue - address' text, occasionally wrapped in <p> tags. robots.txt disallows /RSS.aspx and /map.aspx but not calendar.aspx or the iCalendar feed.",
+      "note": "CivicPlus. Each calendar in the issue's CID list has its own iCalendar feed at common/modules/iCalendar/iCalendar.aspx?catID=<id>&feed=calendar; several are empty by design. LOCATION is 'Venue - address' text, occasionally wrapped in <p> tags. The site now redirects to recpark.sf.gov, whose robots.txt (read 2026-12-22; the line is under a comment dated 2026-10-21) disallows /common/modules/icalendar/ for every crawler — the feeds this entry reads — and asks Crawl-delay: 10. Setting `access` to needs-human is a human's decision, still to be made.",
       "feeds": [
         "https://sfrecpark.org/common/modules/iCalendar/iCalendar.aspx?catID=43&feed=calendar",
         "https://sfrecpark.org/common/modules/iCalendar/iCalendar.aspx?catID=34&feed=calendar",
@@ -65,6 +65,7 @@
       "url": "https://sfrecpark.org/1310/Tentative-Calendars-of-Special-Events",
       "kind": "pdf-table",
       "access": "open",
+      "crawl_delay": 10,
       "note": "The Permits & Reservations office's tentative calendars of special events: the page links the year's special-event master spreadsheet as PDFs, one per area and one with every area ('<year> RPD Special Event Master ALL'). The files are replaced (new DocumentCenter ids) as the year fills in, so fetch.py reads the page for the current link on every run, and a new year's file is picked up the day it is linked — that is how this page is re-checked for updates. One row per permit, site and day; only rows whose status is P or I are approved, and rows carry dates but no times, so every event is all-day and gives way to a timed listing of the same event on the venue's own calendar. robots.txt disallows neither the page nor /DocumentCenter."
     },
     {
@@ -83,9 +84,10 @@
       "page": "https://madroneartbar.com/calendar/",
       "kind": "ical",
       "access": "open",
-      "note": "Music venue at 500 Divisadero. WordPress with The Events Calendar; the ?ical=1 export carries each event's own URL and a LOCATION naming the bar. robots.txt disallows only /wp-admin/. Checked live 2026-11-22: 21 upcoming events. 'Bar is Closed' is a notice, not an event; `drop` removes it.",
+      "note": "Music venue at 500 Divisadero. WordPress with The Events Calendar; the ?ical=1 export carries each event's own URL and a LOCATION naming the bar. robots.txt disallows only /wp-admin/. Checked live 2026-11-22: 21 upcoming events. 'Bar is Closed' and a bare all-day 'Happy Holidays' (24 and 25 December) are notices, not events; `drop` removes them.",
       "drop": [
-        "^\\s*bar is closed\\b"
+        "^\\s*bar is closed\\b",
+        "^\\s*happy holidays\\s*$"
       ]
     },
     {

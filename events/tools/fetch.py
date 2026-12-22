@@ -709,7 +709,7 @@ def fetch_rpd_master(source: dict) -> list:
     out = []
     by_year = {year: href for href, year in links}
     for year, href in sorted(by_year.items()):
-        time.sleep(DELAY_S)
+        time.sleep(max(DELAY_S, source.get("crawl_delay", 0)))
         pdf = fetch(urllib.parse.urljoin(base, href))
         if not pdf.startswith(b"%PDF"):
             raise RuntimeError(f"{href} is not a PDF")
