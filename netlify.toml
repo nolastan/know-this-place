@@ -26,9 +26,12 @@
   #   photo, 40-odd a session, and each was a full build of the site.
   #   .github/workflows/photo-preview.yml builds them in Actions instead, once
   #   the photos stop coming, and uploads that one preview here.
+  # - Know This Photo's travel drafts (`travel/` branches). They hold photos
+  #   from cities with no pages yet, under `pending/`, which validate.py
+  #   refuses, so there is nothing to preview until they are finished.
   ignore = '''
     [ "$CONTEXT" = "production" ] && exit 0
     [ "$BRANCH" = "main" ] && exit 0
-    case "$HEAD" in photo/*) exit 0 ;; esac
+    case "$HEAD" in photo/*|travel/*) exit 0 ;; esac
     exit 1
   '''

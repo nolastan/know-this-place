@@ -1113,8 +1113,24 @@ def check_hub_thumbs(content: Path) -> None:
                       "run scripts/seed_pages.py city-map --city san-francisco")
 
 
+def check_no_pending_photos() -> None:
+    """Fail while `pending/` exists. Know This Photo holds a photo taken in a
+    city the site has no pages for yet under `pending/<city>/…`, on a draft
+    `travel/<city>-<timestamp>` PR, until someone builds its page and moves the
+    photo onto it (REFERENCE.md → photo). This check is what makes that draft
+    unmergeable as it stands."""
+    pending = ROOT / "pending"
+    if not pending.exists():
+        return
+    held = sorted(p.parent.relative_to(pending).as_posix() for p in pending.rglob("pending.json"))
+    err(pending, f"{len(held)} travel photo(s) still held here, starting "
+                 f"{held[0] if held else '(none)'} — build their pages and move the photos "
+                 "onto them, then delete pending/ (REFERENCE.md → photo, travel photos)")
+
+
 def main() -> int:
     content = ROOT / "san-francisco"
+    check_no_pending_photos()
     check_build_is_complete(content)
     check_room_decisions()
     check_days_label()
