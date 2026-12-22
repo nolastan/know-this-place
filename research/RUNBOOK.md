@@ -55,6 +55,11 @@ nobody published is the single most expensive state this module can be left in
 1. **An open loop.** `python3 research/tools/check.py --stats` prints an
    `open` column: resolved findings with nowhere marked. That is finished work
    sitting unpublished. Clear it first — it is the cheapest value on disk.
+   The same footer counts **held facts whose parcel now has a page**
+   (`check.py --held pages` lists them): the news and merchants pipelines seed
+   pages without taking held facts up, so these collect between runs. They are
+   the same kind of loop; take them up as `research/AGENTS.md` → Facts held
+   for a page says.
 2. **An open issue** naming a specific document, batch or report. Prefer a
    source already `open` in the register: its dossier records the traps you'd
    otherwise pay to learn.

@@ -580,6 +580,7 @@ def check_rules(rel: Path, data: dict) -> None:
 
 def stats(files: list[Path]) -> None:
     per: dict[str, dict] = {}
+    held_apns: dict[str, int] = {}  # parcel -> held facts nobody has judged
     for path in files:
         try:
             data = json.loads(path.read_text(encoding="utf-8"))
@@ -601,6 +602,10 @@ def stats(files: list[Path]) -> None:
                 s["declined"] += 1
             elif st == "resolved":
                 s["open"] += 1
+            apn = str((f.get("extra") or {}).get("placed_apn") or "").upper()
+            if apn and st == "unresolved" and \
+                    JUDGED not in ((f.get("resolution") or {}).get("note") or ""):
+                held_apns[apn] = held_apns.get(apn, 0) + 1
 
     if not per:
         print("No findings files yet. research/findings/README.md says how to add one.")
@@ -622,6 +627,15 @@ def stats(files: list[Path]) -> None:
     else:
         print("No open publish loops: every resolved finding is published or "
               "declined.")
+
+    # Held facts whose parcel has since got a page — usually from the news or
+    # merchants pipelines, which seed pages without running --held — are the
+    # same kind of to-do: finished reading, waiting only for someone to look.
+    pages = pages_by_apn() if held_apns else {}
+    overdue = sum(n for a, n in held_apns.items() if a in pages)
+    if overdue:
+        print(f"{overdue} held fact(s) sit on parcels that now have a page: "
+              "check.py --held pages lists them. Take them up first.")
 
 
 def _page_before_batch(rel: str, batch_commits: set[str]) -> dict:

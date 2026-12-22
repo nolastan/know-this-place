@@ -587,3 +587,4 @@
 - **Verified:** 2026-12-05 (2 November – 31 December 1912: every issue's
   index checked against its paragraphs by the readers; `corner.py
   --retest` 73 of 73 ok.)
+- **Verified:** 2026-12-22 (held take-up: the 1908 contract for a three-storey frame dwelling at NW California and Sixth Avenue published on 189 6th Avenue, roll 1908 and three storeys; the 1912 contract at N Jackson 66 E Battery kept back on 220 Jackson, where the roll's four storeys of 1913 and a record with no lot size leave the building in doubt.)
