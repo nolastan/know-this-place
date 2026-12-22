@@ -632,8 +632,8 @@
         "checked_on": "2026-12-11"
       },
       "publish": {
-        "status": "pending",
-        "note": "No usable date: the extractor gave 2026-07-09 (day) and the article's publication date could not be read."
+        "status": "declined",
+        "note": "Declined: one event, one entry — the pivot is already on the page as the Chronicle's 2026-07-08 entry."
       },
       "street_number": "490",
       "street_name": "AVENUE OF THE PALMS",
@@ -669,7 +669,7 @@
       "date": "2026-07-09",
       "date_precision": "day",
       "kind": "deal_abandoned",
-      "address_as_written": "500 Post Street",
+      "address_as_written": "San Francisco Centre (865 Market Street)",
       "description": "Presidio Bay Ventures and Prado Group abandoned their winning bid to redevelop the shuttered San Francisco Centre, a roughly 1.5-million-square-foot downtown landmark, after a failed ground-lease renegotiation with the San Francisco Unified School District and capital-raising headwinds rendered the project untenable. The collapse of the deal returns the long-vacant property to the open market.",
       "citation": {
         "label": "The Registry, “Presidio Bay Ventures and Prado Group Walk Away From San Francisco Centre Mall Redevelopment Deal, Returning Shuttered 1.5MM-SQFT Landmark to Market,” 2026-07-09",
@@ -682,20 +682,19 @@
       "confidence": "medium",
       "resolution": {
         "status": "resolved",
-        "apn": "0297028",
-        "path": "/san-francisco/tenderloin/post-street/500/",
-        "eas_address": "500 POST ST",
-        "method": "EAS exact match on 500 POST ST → parcel 0297028; sf-parcels has blklot 0297028 active, 515–515 MASON; the 2025 roll records it as commercial hotel, built 1987.",
-        "checked_on": "2026-12-11",
-        "note": "No page at this path yet; the parcel is the publisher's to seed."
+        "apn": "3705042",
+        "path": "/san-francisco/south-of-market/market-street/865/",
+        "eas_address": "865 MARKET ST",
+        "method": "EAS exact match on 865 MARKET ST → parcel 3705042; sf-parcels has blklot 3705042 active, 865–885 MARKET; the 2025 roll records it as commercial retail, built 1908. EAS puts 865, 885 MARKET ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 865.",
+        "checked_on": "2026-11-18"
       },
       "publish": {
-        "status": "published",
-        "note": "Published on /san-francisco/tenderloin/post-street/500/ as the-registry-2026-07-09. The parcel was seeded from research/manifests/news-backfill-2026-07-2.json in the same PR. Building fields from the article: name.",
+        "status": "declined",
+        "note": "Removed from /san-francisco/tenderloin/post-street/500/ on 2026-12-22: wrong building. One event, one entry: /san-francisco/south-of-market/market-street/865/ already carries it as the Standard's 2026-07-08 “Dead mall back on market: Buyers walk away from distressed sale of San Francisco Centre”.",
         "pr": "https://github.com/nolastan/know-this-place/pull/965"
       },
-      "street_number": "500",
-      "street_name": "POST",
+      "street_number": "865",
+      "street_name": "MARKET",
       "street_type": "ST",
       "extra": {
         "building_name": "San Francisco Centre",
@@ -719,7 +718,8 @@
           "JPMorgan Chase",
           "Unibail-Rodamco-Westfield"
         ],
-        "paywall_note": "Article body beyond the opening paragraph is behind a subscription paywall; only the lede paragraph is visible."
+        "paywall_note": "Article body beyond the opening paragraph is behind a subscription paywall; only the lede paragraph is visible.",
+        "address_correction": "Corrected 2026-12-22: the extractor gave “500 Post Street”, which is not this building; it was published on /san-francisco/tenderloin/post-street/500/ and has been taken off that page."
       }
     },
     {
