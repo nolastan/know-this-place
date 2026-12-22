@@ -1,0 +1,50 @@
+{
+  "source_id": "sf-chronicle",
+  "batch": "2026-12-21",
+  "read_on": "2026-12-21",
+  "notes": "3 queued item(s) read; 1 finding(s) kept.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 3,
+    "mentions": 1,
+    "remaining": "Nothing outstanding on this batch.",
+    "note": "Extracted from news/queue/2026-12-21.json. Declined: Massive steel face sculpture overlooking San Francisco draws eyes to city park: a temporary art installation in Alta Plaza Park; no building. | Three displaced in San Francisco house fire: no street address in the article (also declined 2026-12-20)."
+  },
+  "findings": [
+    {
+      "id": "2026-12-21-0001",
+      "date": "2026-12-18",
+      "date_precision": "day",
+      "kind": "lease",
+      "address_as_written": "535 Florida St.",
+      "street_name": "FLORIDA",
+      "street_type": "ST",
+      "description": "Two Pitchers Brewing Co. leased an 8,000-square-foot space at 535 Florida St. in the Mission District for its largest taproom, to open in 2027 with a Roman-style slice shop from the Psychic Pie team in its kitchen. The article says the lease was signed in 2026 but gives no day, so the entry takes the article's publication date.",
+      "citation": {
+        "label": "San Francisco Chronicle, “This Bay Area brewery is known for wildly popular food partnerships. Now, it’s turning to pizza,” 2026-12-18",
+        "url": "https://www.sfchronicle.com/food/restaurants/article/slice-wolf-pizza-two-pitchers-22583070.php",
+        "locator": "535 Florida St., Mission District"
+      },
+      "raw": {
+        "text": "signed the lease on a huge, 8,000-square-foot space at 535 Florida St. in the Mission District"
+      },
+      "confidence": "high",
+      "extra": {
+        "found_via": "sf-chronicle Bluesky post https://bit.ly/4AEulIK; headline read off the article's <h1>"
+      },
+      "street_number": "535",
+      "resolution": {
+        "status": "resolved",
+        "apn": "4017002",
+        "path": "/san-francisco/mission/bryant-street/1900/",
+        "eas_address": "505 FLORIDA ST",
+        "method": "EAS exact match on 535 FLORIDA ST → parcel 4017002; sf-parcels has blklot 4017002 active, 1900–1900 BRYANT; the 2025 roll records it as commercial retail, built 1923. The assessor files the parcel as 1900 BRYANT ST. EAS puts 505, 535 FLORIDA ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 505.",
+        "checked_on": "2026-12-21"
+      },
+      "publish": {
+        "status": "declined",
+        "note": "Declined: one event, one entry. Two Pitchers' lease at 535 Florida St is already on /san-francisco/mission/bryant-street/1900/ as the Chronicle's 2026-07-15 entry (“A San Francisco craft beer boom? A unique Bay Area brewery is opening another location in the city”). The Slice Wolf partnership this story adds is a detail of the same tenancy."
+      }
+    }
+  ]
+}
