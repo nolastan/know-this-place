@@ -74,5 +74,5 @@ To look at the result: `python3 scripts/build_site.py --serve` and open
 to it.
 
 Branch names are `feedback/issue-<N>`, `refresh/<YYYY-MM-DD>`,
-`seed/<area-slug>`, or `photo/<street>-<number>-<timestamp>` from the Know
-This Photo app. One concern per PR. Never push to `main`.
+`seed/<area-slug>`, or `photo/<street>-<number>-<timestamp>` and draft
+`travel/<city>-<timestamp>` from the Know This Photo app. One concern per PR. Never push to `main`.

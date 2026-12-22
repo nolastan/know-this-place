@@ -349,6 +349,21 @@ neighborhood hubs, because every one of them draws its picture through
   the check that it found them all. The `via` name comes from
   `seed_pages.PHOTO_SOURCES` by host, so an Unsplash or Pexels photo is
   credited to its own site rather than to Commons.
+- **Or held for a city with no pages yet** — the app also matches photos in
+  cities the site doesn't cover (Paris and Amsterdam so far), against the
+  official address registers (BAN, BAG) it carries. Those have no
+  `data.json` to go into, so the app commits each to `pending/<city>/<street>/<number>/`
+  (`…/landmark/<name>/` for a landmark matched by name in Apple Maps) as
+  `photo.jpg` plus a `pending.json` holding the address, the register entry
+  it came from (id, URL, licence, retrieval date), where the photographer
+  stood, and the `photo` object ready to paste. They go on one **draft** PR
+  per city, `travel/<city>-<timestamp>`, apart from the San Francisco ones.
+  `validate.py` fails while `pending/` exists, so the draft can't be merged
+  as it stands. Finishing one: build the city's pages (a later seeding job),
+  give each photo's building its page with the register entry in `sources`,
+  move the photo and its `photo` object onto it, delete `pending/`, and mark
+  the PR ready. A landmark's name came from Apple Maps, which is a matching
+  hint, not a source: cite an open one before the page says anything.
 - **Or the site's own** — a photo Stan took himself carries `"own": true` and
   only `file`, `width`, `height` and `retrieved` (the day it was taken): no
   author, no license, and no credit line under the picture. It is still cut,
