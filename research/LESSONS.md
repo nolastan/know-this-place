@@ -3660,7 +3660,13 @@ procedure is in [RUNBOOK.md](RUNBOOK.md).
   meeting date, so a case-blind date matcher moved 19 of 448 measures to the
   wrong meeting. *Match only the upper-case page head ("MONDAY, OCTOBER 24,
   1966"), and check it against the next head after the measure.*
-  (2026-11-26, [sources/sf-supervisors-journal.md](sources/sf-supervisors-journal.md))
+  From about 1985 the head is printed in title case ("Monday, May 6, 1996"),
+  so case is no longer the test: *take a head only from a line that holds
+  nothing else, and only in a year most of the item's heads carry* (an OCR
+  "1964" in a 1984 volume otherwise dates its measures twenty years early).
+  And *dehyphenate only lowercase-hyphen-newline-lowercase*: joining every
+  line-final hyphen swallowed the head lines whole (7 of 261 found).
+  (2026-11-26, 2026-12-23, [sources/sf-supervisors-journal.md](sources/sf-supervisors-journal.md))
 - **A council's own leases are an address index of public use.** Zoning was
   the obvious target in the Supervisors' Journal and yields almost nothing
   before 1960 (rezonings were written by frontage); the city's leases of

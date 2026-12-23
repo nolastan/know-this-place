@@ -7,7 +7,7 @@
 >
 > - **Kind:** printed minutes of the Board's meetings (scanned, Internet Archive OCR) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — scanned volumes in the SFPL collection, no index on the web.
-> - **Coverage:** 157 volumes 1906–1999 on IA (`sanfranciscopubliclibrary`). 1967–1997 (71 items, volumes 62–92) read for zoning actions at an address on 2026-11-26. 1946–1966 (22 items, volumes 41–61) read the same day for every measure at a numbered address (`board-actions-1946-1966`). 1926–1931 (vols 21–26) read on 2026-11-28 for the Board's garage, filling-station and parking-station permits (`board-permits-1926-1931`). 1926–1945 (vols 21–40) read the same day for every other measure at a numbered address (`board-measures-1926-1945`). 1906–1925 (vols 1–20, all but vol 6 of 1911, which is not on IA) read on 2026-12-15 for every measure at a numbered address (`board-measures-1906-1925`); leases and other non-zoning measures in 1967–1997 not read.
+> - **Coverage:** 157 volumes 1906–1999 on IA (`sanfranciscopubliclibrary`). 1967–1997 (71 items, volumes 62–92) read for zoning actions at an address on 2026-11-26. 1946–1966 (22 items, volumes 41–61) read the same day for every measure at a numbered address (`board-actions-1946-1966`). 1926–1931 (vols 21–26) read on 2026-11-28 for the Board's garage, filling-station and parking-station permits (`board-permits-1926-1931`). 1926–1945 (vols 21–40) read the same day for every other measure at a numbered address (`board-measures-1926-1945`). 1906–1925 (vols 1–20, all but vol 6 of 1911, which is not on IA) read on 2026-12-15 for every measure at a numbered address (`board-measures-1906-1925`); 1967–1997 read again on 2026-12-23 for every other measure at a numbered address — the city's leases, sites approved for clinics, purchases, transfers and sales (`board-measures-1967-1997`) — and for condominium map approvals, 1975–1997 (`board-condo-maps-1975-1997`).
 > - **Local corpus:** `research/corpora/sf-supervisors-journal/` (IA `_djvu.txt`, one per item)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -256,4 +256,67 @@ batch, 2232 Webster's 1967 rezoning, was taken up on a page seeded here.)
   school and street land and numbers the city no longer has. Two held facts
   on seeded parcels taken up: 1531 Golden Gate's 2007 LPAB approval and 1440
   Clement's 1919 alteration, read against the page image.)
+
+- **1967–1997: the other measures and the condominium maps** (2026-12-23).
+  65 items re-fetched (`journalofproceed93sanfrich`, catalogued as 1994, is
+  the first half of 1998 and was left to the Legistar batches). Scripts are
+  committed, for once: `research/tools/sf-supervisors-journal/` (`scan.py` →
+  `maps.py` for the condominium maps; `scan.py` → `measures.py` → `leases.py` → `curate.py`
+  for the rest; `publish.py` writes the pages and holds the unpaged).
+  `scan.py` keeps every paragraph that opens "Resolution", "Ordinance" or
+  "Motion" and carries a street number, with the block that follows it up to
+  the next measure: 3,311 titles.
+  - **Condominium maps.** Until about 1983 the Board approved a map by
+    resolution ("Resolution approving map of 637 Powell Street, a
+    condominium"), then by motion ("Motion approving final map of …, a
+    condominium subdivision/project"); from about 1990 the title adds "being a
+    resubdivision of Lot N in Assessor's Block M", which `maps.py` keeps as the
+    recorded block and lot. 547 approvals, 475 with an adoption in the record,
+    451 addresses: 175 published on 174 existing pages, 247 held for a page, 1
+    declined (3620 19th Street, whose 1981 map the roll's 2008 building
+    replaced), 28 unresolved. A page often already has the Planning
+    Commission's tentative-map approval of a year before: that is a separate
+    event, not a duplicate. 830 and 840 Lake Street share a page and had a map
+    each; the 840 entry names its lot.
+  - **Leases.** From 1967 a lease title reads "Resolution authorizing
+    (extension of | renewal of | amendment of)? lease of real property at
+    <address> (from <lessor>, lessor,)? for (use by)? <department>". The
+    lessor is usually a person: `curate.py` redacts every lessor from
+    `raw.text` (OCR spells "with" as "vnth", "Mith" and ">vith"; the redaction
+    catches those), and only public bodies (the School District, Hastings,
+    the California Hall Association …) are named in a description. One row
+    per building and department: the earliest adopted new lease, otherwise
+    the earliest extension. 480 adopted lease titles → 284 drafts, 21 naming no
+    use dropped. The template's wording was fixed by hand where the title was
+    garbled (`FIXD`, keyed by address and date).
+  - **The rest, read by hand:** about sixty "Resolution approving <address> as
+    site for use as a mental health facility / substance abuse facility by
+    <agency>" (1978–1987, the Department of Public Health's contract
+    programmes), the city's purchases and transfers of jurisdiction, open-space
+    acquisitions, Redevelopment sales for low-income housing, the naming of
+    the Hall of Justice (1994) and the 1994 move into the Veterans Building.
+    Assessment-cost confirmations for code-enforcement work on private
+    buildings, nuisance abatements, liquor-licence findings, street closings,
+    tax cancellations and janitorial-contract certifications were left out.
+  - **Cautions.** (1) The dates. The volumes from about 1985 print the running
+    head in title case ("Monday, May 6, 1996"), and the text is full of other
+    dates in the same form ("the Journal of Proceedings for Monday, April 15,
+    1996"); take a head only from a line that holds nothing else, and only in
+    a year the item's heads mostly carry — a case-blind match put 1984
+    measures in 1964. (2) Dehyphenate only a lowercase letter, hyphen, newline,
+    lowercase letter: joining every line-final hyphen swallowed the running
+    heads in the 1990s volumes (7 heads found in an item that has 261). (3) A
+    1990s title is often cut by a blank line before the department ("for the
+    Department of" / "Public Health"); read the purpose from the title plus
+    its continuation up to the file number. (4) An extension or renewal of a
+    lease the 1946–1966 batch already put on the page is declined: three were.
+    (5) EAS places many department leases on the big parcel's page (25 Van
+    Ness on the Masonic Temple, 11–35; 170 Fell and 275 Hayes on the High
+    School of Commerce, 135 Van Ness; 401 Van Ness on the Veterans Building,
+    301–401); check the page's address range before trusting the path.
+- **Verified:** 2026-12-23 (volumes 62–92, 1967–1997, 65 items: 3,311
+  address-bearing measure titles; condominium maps 451 findings, 176 resolved,
+  175 published on 174 pages, 247 held; other measures 1,038 titles, 911 after
+  duplicates, 338 findings, 254 resolved, 246 published on 151 pages, 8
+  declined, 45 held. 325 pages gained an entry; none seeded.)
 
