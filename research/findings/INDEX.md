@@ -649,7 +649,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-supervisors-journal/board-legislation-liquor-1998-2016.json` | 136 | 268 KB | 2000–2016 | 112 | 112 | `east-cut`, `mission`, `nob-hill` +25 |
 | `sf-supervisors-journal/board-measures-1906-1925.json` | 584 | 1008 KB | 1906–1925 | 115 | 64 | `south-of-market`, `financial-district`, `mission` +17 |
 | `sf-supervisors-journal/board-measures-1926-1945.json` | 46 | 76 KB | 1926–1945 | 24 | 23 | `tenderloin`, `financial-district`, `south-of-market` +9 |
-| `sf-supervisors-journal/board-measures-1967-1997.json` | 338 | 639 KB | 1972–1997 | 254 | 246 | `south-of-market`, `tenderloin`, `mission` +26 |
+| `sf-supervisors-journal/board-measures-1967-1997.json` | 338 | 638 KB | 1972–1997 | 254 | 246 | `south-of-market`, `tenderloin`, `mission` +26 |
 | `sf-supervisors-journal/board-minutes-2009-2013.json` | 124 | 277 KB | 2009–2013 | 99 | 95 | `nob-hill`, `south-of-market`, `mission` +26 |
 | `sf-supervisors-journal/board-minutes-2016-2026.json` | 367 | 835 KB | 2016–2026 | 315 | 276 | `mission`, `south-of-market`, `tenderloin` +34 |
 | `sf-supervisors-journal/board-permits-1926-1931.json` | 315 | 459 KB | 1926–1931 | 85 | 85 | `tenderloin`, `mission`, `south-of-market` +19 |
