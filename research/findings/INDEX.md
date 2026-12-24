@@ -390,7 +390,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-business/industries-1920-1932.json` | 40 | 60 KB | 1920–1932 | 40 | 40 | `south-of-market`, `east-cut`, `tenderloin` +9 |
 | `sf-chamber-activities/industrial-news-1917-1920.json` | 19 | 30 KB | 1917–1920 | 8 | 8 | `financial-district`, `south-of-market`, `east-cut` |
 | `sf-chamber-reports/building-rehabilitation-1970.json` | 6 | 10 KB | 1970 | 6 | 6 | `south-of-market`, `mission`, `mission-bay` |
-| `sf-city-property-valuations/valuation-1941.json` | 292 | 417 KB | 1876–1941 | 120 | 33 | `mission`, `russian-hill`, `hayes-valley` +27 |
+| `sf-city-property-valuations/valuation-1941.json` | 292 | 420 KB | 1876–1941 | 120 | 33 | `mission`, `russian-hill`, `hayes-valley` +27 |
 | `sf-civic-art-collection/civic-art-2024.json` | 349 | 557 KB | 1814–2020 | 299 | 112 | `mission`, `west-of-twin-peaks`, `north-beach` +32 |
 | `sf-civic-art-collection/civic-art-places-2024.json` | 105 | 161 KB | 1814–2017 | 105 | 33 | `golden-gate-park`, `financial-district`, `lakeshore` +17 |
 | `sf-context-statements/african-american-hcs.json` | 248 | 515 KB | 1853–2024 | 191 | 186 | `bayview-hunters-point`, `western-addition`, `pacific-heights` +26 |
