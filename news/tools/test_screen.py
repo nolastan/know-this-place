@@ -63,6 +63,8 @@ ADDRESSES = [
      "address", "the address is in the summary, not the headline"),
     (item("North Beach Renters Fight Eviction After New Owners Invoke Ellis Act"),
      "shape", "an eviction story usually carries its address in the body"),
+    (item("Bottom of the Hill To Change Ownership"),
+     "shape", "a business changing hands was skipped for want of a sale word"),
     (item("Meet the District 8 candidates: Should S.F. allow taller buildings?"),
      "shape", "'building' is a weak signal, and NOT_LOCAL outranks it"),
 ]

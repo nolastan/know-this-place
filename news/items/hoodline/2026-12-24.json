@@ -1,0 +1,81 @@
+{
+  "source_id": "hoodline",
+  "batch": "2026-12-24",
+  "read_on": "2026-12-24",
+  "notes": "6 item(s) read; 2 finding(s) kept.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 6,
+    "mentions": 2,
+    "remaining": "Nothing outstanding on this batch.",
+    "note": "Declined without a finding: scaffolding falling on 18th Street (no street number, closed for hours), a free-coffee cafe profile, an arts-grant list and a Peninsula lawsuit."
+  },
+  "findings": [
+    {
+      "id": "2026-12-24-hl-0001",
+      "date": "2026-12-22",
+      "date_precision": "day",
+      "kind": "fire",
+      "address_as_written": "2060 Revere Ave.",
+      "street_number": "2060",
+      "street_name": "REVERE",
+      "street_type": "AVE",
+      "description": "A two-alarm fire on the 2000 block of Revere Avenue near Silver Avenue badly damaged a house and damaged the one beside it.",
+      "citation": {
+        "label": "Hoodline, “Fire Tears Through Silver Terrace Home, Firefighters Battle Blaze on Revere Avenue,” 23 December 2026",
+        "url": "https://hoodline.com/2026/12/fire-tears-through-silver-terrace-home-firefighters-battle-blaze-on-revere-avenue/"
+      },
+      "raw": {
+        "text": "A Citizen alert placed the fire at 2060 Revere Avenue … an unconfirmed incident at that address"
+      },
+      "confidence": "low",
+      "extra": {
+        "other_account": "San Francisco Chronicle, https://www.sfchronicle.com/sf/article/bayview-house-fire-22594614.php — gives the 2000 block only"
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Blocked on the street number. It comes only from a Citizen alert that calls the report unconfirmed; the Chronicle, ABC7 and Patch give the 2000 block, and the Fire Department's call record (nuek-vuh3) gives Revere/Silver. The department's incident dataset (wr8u-xric) had no row for it on 2026-12-24; re-check there for the address."
+      },
+      "resolution": {
+        "status": "resolved",
+        "apn": "5335016",
+        "path": "/san-francisco/bayview-hunters-point/revere-avenue/2060/",
+        "eas_address": "2060 REVERE AVE",
+        "method": "EAS exact match on 2060 REVERE AVE → parcel 5335016; sf-parcels has blklot 5335016 active, 2060–2060 REVERE; the 2025 roll records it as miscellaneous/mixed-use, built 1938.",
+        "checked_on": "2026-12-24",
+        "note": "No page at this path yet; the parcel is the publisher's to seed."
+      }
+    },
+    {
+      "id": "2026-12-24-hl-0002",
+      "date": "2026-12-23",
+      "date_precision": "day",
+      "kind": "development",
+      "address_as_written": "95 Hawthorne Street",
+      "street_number": "95",
+      "street_name": "HAWTHORNE",
+      "street_type": "ST",
+      "description": "A second account of the 30-story apartment filing at 95 Hawthorne Street.",
+      "citation": {
+        "label": "Hoodline, “SoMa Developer Shrinks 95 Hawthorne Tower From 42 Stories to 30, Adds Affordable Units,” 23 December 2026",
+        "url": "https://hoodline.com/2026/12/soma-developer-shrinks-95-hawthorne-tower-from-42-stories-to-30-adds-affordable-units/"
+      },
+      "raw": {
+        "text": "According to San Francisco YIMBY, which first reported the filing"
+      },
+      "confidence": "high",
+      "publish": {
+        "status": "declined",
+        "note": "One event, one entry: relays the SF YIMBY story of 23 December 2026, which the page already carries."
+      },
+      "resolution": {
+        "status": "resolved",
+        "apn": "3735012",
+        "path": "/san-francisco/east-cut/hawthorne-street/95/",
+        "eas_address": "95 HAWTHORNE ST",
+        "method": "EAS exact match on 95 HAWTHORNE ST → parcel 3735012; sf-parcels has blklot 3735012 active, 95–95 HAWTHORNE; the 2025 roll records it as commercial office, built 1908.",
+        "checked_on": "2026-12-24"
+      }
+    }
+  ]
+}
