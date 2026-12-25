@@ -15,6 +15,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from poll import (address_signal, bare_addresses, elsewhere_signal,  # noqa: E402
                   screen, sf_signal)
+from read import addresses_in  # noqa: E402
 
 # A small stand-in for the site's street vocabulary; the real one comes from
 # shared/addresses.geojson and has thousands of names in it.
@@ -134,6 +135,13 @@ def main() -> int:
         print(f"\n{failed} of {total} case(s) failed.")
         return 1
     print(f"screen: OK — {total} case(s).")
+
+    # An ordinal spelled either way must reach the page (SFist, 24 December 2026).
+    index = {"444 6th street": "/a/", "2071 third street": "/b/"}
+    for text, page in (("opened in May at 444 Sixth St.: an area", "/a/"),
+                       ("the site at 444 6th St. in SoMa", "/a/"),
+                       ("the site at 2071 3rd Street today", "/b/")):
+        assert [h["page"] for h in addresses_in(text, STREETS, index)] == [page], text
 
     # The signal helpers, spot-checked on their own trap.
     assert sf_signal(item("South San Francisco housing")) is None

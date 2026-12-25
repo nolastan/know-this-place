@@ -173,6 +173,27 @@ def untyped_index(pages: dict[str, str]) -> dict[str, str]:
     return out
 
 
+# An outlet writes "444 Sixth St." for the building the site files at "444 6th
+# Street", so a lookup on the article's own spelling reported "no page" for a building that has one, and
+# with it none of the news entries already there. Both spellings are tried.
+ORDINALS = {word: digits for digits, word in (
+    ("1st", "first"), ("2nd", "second"), ("3rd", "third"), ("4th", "fourth"),
+    ("5th", "fifth"), ("6th", "sixth"), ("7th", "seventh"), ("8th", "eighth"),
+    ("9th", "ninth"), ("10th", "tenth"), ("11th", "eleventh"), ("12th", "twelfth"))}
+ORDINALS.update({digits: word for word, digits in list(ORDINALS.items())})
+
+
+def page_for(key: str, pages: dict[str, str]) -> str | None:
+    """The page for a lowercased address, whichever way its ordinal is spelled."""
+    if key in pages:
+        return pages[key]
+    number, _, rest = key.partition(" ")
+    name, _, tail = rest.partition(" ")
+    if name in ORDINALS:
+        return pages.get(" ".join(filter(None, (number, ORDINALS[name], tail))))
+    return None
+
+
 def addresses_in(text: str, streets: set[str], pages: dict) -> list[dict]:
     """Every street address in the article, with the page it belongs to."""
     out, seen = [], set()
@@ -187,7 +208,7 @@ def addresses_in(text: str, streets: set[str], pages: dict) -> list[dict]:
             "as_written": f"{number} {name}",
             "street": name,
             "on_a_site_street": True,
-            "page": bare_pages.get(key),
+            "page": page_for(key, bare_pages),
             "at": round(100 * m.start() / max(1, len(text))),
             "evidence": sentence_around(text, m.start(), m.end()),
         })
@@ -217,14 +238,14 @@ def addresses_in(text: str, streets: set[str], pages: dict) -> list[dict]:
                     # Show the typed form the article used; keep the page the
                     # untyped pass already found.
                     row["as_written"] = written
-                    row["page"] = row["page"] or pages.get(key)
+                    row["page"] = row["page"] or page_for(key, pages)
             continue
         seen.add(key)
         out.append({
             "as_written": written,
             "street": m.group(2),
             "on_a_site_street": m.group(2).lower() in streets,
-            "page": pages.get(key),
+            "page": page_for(key, pages),
             "at": round(100 * m.start() / max(1, len(text))),
             "evidence": sentence_around(text, m.start(), m.end()),
         })
