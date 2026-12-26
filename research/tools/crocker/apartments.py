@@ -6,6 +6,7 @@ in /mnt/project-files and lost with their container).
 
     python3 research/tools/crocker/apartments.py parse    # -> scratch entries.jsonl
     python3 research/tools/crocker/apartments.py match --era 1916-1918 --out cand-1916-1918.json
+    python3 research/tools/crocker/apartments.py match --era 1916-1918 --section hotels --out hot-1916-1918.json
     python3 research/tools/crocker/apartments.py merge cand-*.json --out merged.json
     python3 research/tools/crocker/curate.py merged.json <batch> <pr> [--write]
 
@@ -39,6 +40,22 @@ ITEMS = [
     ('polkscrockerlang1938dire', 1938, 'apartments', 903897, 906397),
     ('polkscrockerlang1939dire', 1939, 'apartments', 786407, 789104),
     ('polkscrockerlang1940dire', 1940, 'apartments', 802927, 805517),
+    # the classified Hotels lists (2026-12-26): heading to the next classified heading
+    # (House Movers, Household Goods, Ice Cream, House Furnishing Goods)
+    ('crockerlangleysa1913sanfrich', 1913, 'hotels', 581311, 581631),
+    ('crockerlangleysa1914sanfrich', 1914, 'hotels', 662740, 663369),
+    ('crockerlangleysa1916sanfrich', 1916, 'hotels', 658445, 660884),
+    ('crockerlangleysa1917sanf',     1917, 'hotels', 647936, 650203),
+    ('crockerlangleysa1918sanfrich', 1918, 'hotels', 615158, 617206),
+    ('crockerlangleysa1923rlporich', 1923, 'hotels', 644075, 646115),
+    ('crockerlangleysa0000vari_s0a0', 1925, 'hotels', 839846, 841608),
+    ('polkscrockerlang1930dire', 1930, 'hotels', 841824, 842727),
+    ('polkscrockerlang1931dire', 1931, 'hotels', 792549, 793246),
+    ('polkscrockerlang1932dire', 1932, 'hotels', 798300, 798933),
+    ('polkscrockerlang1933dire', 1933, 'hotels', 697095, 697953),
+    ('polkscrockerlang1938dire', 1938, 'hotels', 948965, 949750),
+    ('polkscrockerlang1939dire', 1939, 'hotels', 829971, 830637),
+    ('polkscrockerlang1940dire', 1940, 'hotels', 845999, 846604),
 ]
 LABEL = {
     1913: 'Crocker-Langley San Francisco Directory, 1913',
@@ -73,7 +90,9 @@ ENTRY = re.compile(r"^(?P<name>[A-Z][A-Za-z'&.\- ]{1,40}?)[ ,.]+(?:Apartments?|A
 
 
 def norm_name(n):
-    n = re.sub(r'\b(Apartments?|Apts|The|Hotel)\b', ' ', n)
+    # case-blind: 1939-40 print 'HOTEL MARK HOPKINS' in capitals, and a case-sensitive strip
+    # left 'hotel' in the key, so the page's 'Mark Hopkins' never matched it
+    n = re.sub(r'\b(Apartments?|Apts|The|Hotel)\b', ' ', n, flags=re.I)
     n = re.sub(r'[^A-Za-z& ]', '', n)
     return ' '.join(n.split()).lower()
 
@@ -151,9 +170,9 @@ def pick(idx, base, num, suffix):
     return cands[0][1] if len(cands) == 1 else None
 
 
-def match(entries, era, scratch):
+def match(entries, era, scratch, section='apartments'):
     years = ERAS[era]
-    es = [e for e in entries if e['year'] in years]
+    es = [e for e in entries if e['year'] in years and e['section'] == section]
     groups = collections.defaultdict(dict)
     for e in es:
         groups[(e['name_key'], e['num'], e['base'])].setdefault(e['year'], e)
@@ -232,6 +251,7 @@ if __name__ == '__main__':
     ap.add_argument('--entries', default='entries.jsonl')
     ap.add_argument('--era')
     ap.add_argument('--out')
+    ap.add_argument('--section', default='apartments', choices=['apartments', 'hotels'])
     a = ap.parse_args()
     if a.cmd == 'parse':
         with open(a.entries, 'w') as fh:
@@ -241,5 +261,5 @@ if __name__ == '__main__':
         json.dump(merge(a.files), open(a.out, 'w'), indent=1)
     else:
         entries = [json.loads(l) for l in open(a.entries)]
-        res = match(entries, a.era, None)
+        res = match(entries, a.era, None, a.section)
         json.dump(res, open(a.out, 'w'), indent=1)
