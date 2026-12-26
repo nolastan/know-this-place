@@ -489,7 +489,7 @@ sit in — the three it touched most, and how many in all.
 | `sf-municipal-record/public-buildings-1909-1924.json` | 26 | 40 KB | 1909–1924 | 26 | 26 | `mission`, `russian-hill`, `potrero-hill` +11 |
 | `sf-municipal-record/public-buildings-1929-1937.json` | 10 | 18 KB | 1914–1932 | 10 | 10 | `tenderloin`, `portola`, `marina` +3 |
 | `sf-municipal-record/stables-laundries-1908-1925.json` | 204 | 278 KB | 1908–1925 | 113 | 113 | `mission`, `castro`, `inner-richmond` +19 |
-| `sf-municipal-record/trades-1910-1925.json` | 68 | 96 KB | 1910–1925 | 6 | 6 | `south-of-market`, `castro`, `east-cut` |
+| `sf-municipal-record/trades-1910-1925.json` | 68 | 97 KB | 1910–1925 | 6 | 6 | `south-of-market`, `castro`, `east-cut` |
 | `sf-municipal-record/undertakers-1909-1911.json` | 3 | 5 KB | 1910–1911 | 2 | 2 | `mission` |
 | `sf-municipal-reports/bond-accounts-1913-1914.json` | 6 | 10 KB | 1914 | 6 | 6 | `mission`, `inner-sunset`, `noe-valley` +2 |
 | `sf-municipal-reports/city-architect-1907-1913.json` | 72 | 120 KB | 1908–1913 | 39 | 39 | `russian-hill`, `chinatown`, `inner-richmond` +17 |
