@@ -1,0 +1,93 @@
+{
+  "address": "701 Illinois Street, San Francisco, CA 94107",
+  "path": "/san-francisco/dogpatch/illinois-street/701/",
+  "apn": "3941041",
+  "block": "3941",
+  "lot": "041",
+  "eas_baseid": "505993",
+  "coordinates": {
+    "lat": 37.762951,
+    "lng": -122.387239
+  },
+  "parcel": {
+    "lot_area_sqft": 929570,
+    "use": "Industrial",
+    "property_class": "Industrial Gov Mixed/Other Use",
+    "construction_type_code": "NA",
+    "zoning": "P",
+    "supervisor_district": 10,
+    "assessor_neighborhood": "Central Waterfront/Dogpatch",
+    "analysis_neighborhood": "Potrero Hill",
+    "property_location_raw": "0000 0000 MICHIGAN            ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025
+  },
+  "historic_status": {
+    "ceqa_status_code": "A",
+    "ceqa_status_code_article_10_11": "A",
+    "ceqa_status_label": "Historic resource",
+    "reason": "National Register Historic District, California Register Historic District, Historic Resource Evaluation Response",
+    "yearbuilt": "1885",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historic_district": {
+    "name": "Union Iron Works Historic District",
+    "california_register_status": "Listed",
+    "national_register_status": "Listed",
+    "article_10_11_status": "No local landmark protection",
+    "local_landmark_protection": false,
+    "period_of_significance": "1884–1945",
+    "source": "sf-historic-districts"
+  },
+  "permits": [],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=ILLINOIS&street_type=ST&address_number=701",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=3941041&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=3941&lot=041",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=3941041",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "id": "sf-historic-districts",
+      "name": "SF Planning Department — Historic Districts via DataSF",
+      "query": "https://data.sfgov.org/resource/63x5-g3m4.json?$where=intersects(the_geom,%20%27POINT(-122.38723873948486%2037.762951388857665)%27)",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "id": "gazetteer-sf-2026-09-12",
+      "name": "Gazetteer SF, “Chula Cafe brings a 150-year legacy of coffee to the Dogpatch,” 12 September 2026",
+      "query": "https://sf.gazetteer.co/chula-cafe-brings-a-150-year-legacy-of-coffee-to-the-dogpatch",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "historical_record": [
+    {
+      "date": "2026-09-12",
+      "kind": "opened",
+      "headline": "Chula Cafe brings a 150-year legacy of coffee to the Dogpatch",
+      "outlet": "Gazetteer SF",
+      "url": "https://sf.gazetteer.co/chula-cafe-brings-a-150-year-legacy-of-coffee-to-the-dogpatch",
+      "source": "gazetteer-sf-2026-09-12"
+    }
+  ]
+}

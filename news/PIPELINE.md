@@ -736,6 +736,14 @@ resolver, same rule that an entry is never deleted once written:
   title and an archivist's note that has no meaning here. A story that
   disagrees with itself about a building's size or its acreage records that in
   `extra`, not in `conflict`.
+- **A story that names a building but not its number can still be placed.** If
+  one page's own data already gives the building that name (`git grep -l -F
+  "<name>" -- 'san-francisco/**/data.json'`), write `address_as_written` as
+  `Central Tower (701 Market Street)`, set the street fields to that page's
+  number, keep the original wording in `extra.address_first_recorded`, and
+  resolve it. A story about a park or plaza goes on its `place.json` the way
+  research/RUNBOOK.md → "A place in a park, not the parcel" says. Several
+  dozen findings sat `pending` for want of a number a page already held.
 - An item whose address has no page is a page to seed, not an item to shelve;
   the resolver's "the parcel is the publisher's to seed" note is addressed to
   this pipeline. Record the seeding in `publish.note`, naming the manifest, so

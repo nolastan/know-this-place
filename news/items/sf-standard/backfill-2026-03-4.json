@@ -34,8 +34,8 @@
         "note": "The address does not exist today, so there is no page it can go on. The nearest surviving numbers on the street are 200. Per \"The evidence bar\" in research/AGENTS.md this is a street-hub fact: a dated record of a building at a number the city no longer has."
       },
       "publish": {
-        "status": "pending",
-        "note": "The resolver did not place this address: The address does not exist today, so there is no page it can go on. The nearest surviving numbers on the street are 200. Per \"The evidence bar\" in research/AGENTS.md this is a street-hub fact: a dated record of a building at a number the city no longer has."
+        "status": "declined",
+        "note": "One event, one entry: /san-francisco/chinatown/montgomery-street/600/ already carries it — the San Francisco Chronicle's 2026-03-31 entry on the sale closing."
       },
       "street_number": "198",
       "street_name": "BUSH",
@@ -506,10 +506,10 @@
       "date": "2026-03-04",
       "date_precision": "day",
       "kind": "sold",
-      "address_as_written": "not stated in article",
+      "address_as_written": "San Francisco Centre (865 Market Street)",
       "description": "The San Francisco Centre Mall, a 1.2-million-square-foot property that opened in 1988 and had been branded under names including Westfield and Emporium, was foreclosed upon by lenders in November 2025 after anchor tenant Nordstrom departed in 2023. In February 2026 a partnership of local developers Presidio Bay and Prado Group was awarded the property after a bidding process; the firms still needed to close the deal as of the March 4, 2026 report. The mall, the largest in San Francisco and once noted for the country's first spiral escalator and a historic Tiffany dome skylight, had been empty for months before the sale.",
       "citation": {
-        "label": "The San Francisco Standard, “San Francisco's dead downtown mall to be sold to local developers,” 2026-03-04",
+        "label": "The San Francisco Standard, “San Francisco’s dead downtown mall to be sold to local developers,” 4 March 2026",
         "url": "https://sfstandard.com/2026/03/04/san-francisco-centre-mall-sold/",
         "locator": "San Francisco Centre Mall, 150 Stockton St (address not stated in article; well-known location in Union Square)"
       },
@@ -518,14 +518,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-12-21",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record locates it only as \"not stated in article\". Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
+        "status": "resolved",
+        "apn": "3705042",
+        "path": "/san-francisco/south-of-market/market-street/865/",
+        "eas_address": "865 MARKET ST",
+        "method": "EAS exact match on 865 MARKET ST → parcel 3705042; sf-parcels has blklot 3705042 active, 865–885 MARKET; the 2025 roll records it as commercial retail, built 1908. EAS puts 865, 885 MARKET ST on that parcel, so per the directory contract the fact belongs on one page at the lowest, 865.",
+        "checked_on": "2026-12-23"
       },
       "publish": {
-        "status": "pending",
-        "note": "The resolver did not place this address: The record locates it only as \"not stated in article\". Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
+        "status": "published",
+        "note": "Published on /san-francisco/south-of-market/market-street/865/ as sf-standard-2026-03-04. Placed on 2026-12-23: the story names the building, not its number, and the page or its records identify the building by that name."
       },
       "extra": {
         "sale_status": "Awarded to Presidio Bay / Prado Group partnership after February 2026 bidding; closing not yet completed as of publication.",
@@ -533,8 +535,12 @@
         "redevelopment_intentions": "Sources said the group intends to convert parts of the mall to office space while preserving portions of retail. These are stated intentions, not yet permitted or built.",
         "foreclosure": "Lenders foreclosed on the property in November 2025; prior owners Unibail-Rodamco-Westfield and Brookfield Properties had defaulted on their loan.",
         "other_addresses_mentioned": "88 Spear St. and 333 Valencia St. are other Presidio Bay properties, not the mall itself.",
-        "building_history": "Opened 1988; 1.2 million sq ft; largest mall in SF; featured the country's first spiral escalator and a historic Tiffany dome skylight; branded as Westfield and Emporium at various points."
-      }
+        "building_history": "Opened 1988; 1.2 million sq ft; largest mall in SF; featured the country's first spiral escalator and a historic Tiffany dome skylight; branded as Westfield and Emporium at various points.",
+        "address_first_recorded": "not stated in article"
+      },
+      "street_number": "865",
+      "street_name": "MARKET",
+      "street_type": "ST"
     },
     {
       "id": "backfill-2026-03-4-0013",
