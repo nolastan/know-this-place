@@ -3968,3 +3968,17 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   corner (`corner.py`) with the roll year as the check — and the numbers it
   does print were wrong twice in 33 (a neighbour's house, the wrong street).
   (2026-12-21, [sources/pacific-churchman.md](sources/pacific-churchman.md))
+- **A name key must be case-blind as well as punctuation-blind.** The
+  directory parser stripped *Hotel* from a name with a case-sensitive regex,
+  so a 1939 entry printed in capitals, `HOTEL MARK HOPKINS`, kept "hotel" in
+  its key and came back as new to a page that already named the Mark Hopkins.
+  Strip words with `re.I`, and lowercase before comparing. (2026-12-26)
+- **Don't pipe a script that writes into `head`.** `curate.py … --write |
+  head -1` printed its first line and exited clean: `head` closed the pipe,
+  the script died of SIGPIPE on its next print, and neither the findings file
+  nor a single page was written. Send a writer's output to a file and read
+  the file. (2026-12-26)
+- **A merge glob can swallow its own last output.** `merge hot-*.json --out
+  hot-merged.json` read the previous `hot-merged.json` back in on the rerun,
+  and a candidate the fixed matcher had dropped came back from it. Give the
+  output a name the glob cannot match, or delete it before rerunning. (2026-12-26)
