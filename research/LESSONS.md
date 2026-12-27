@@ -3981,3 +3981,20 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   foot), one stayed held on a storey conflict the page could not settle, and
   one dataset sentence ("built here from 2023 to August 2026") had to be
   rewritten because the page already dated the opening to 2025. (2026-12-22)
+
+- **A record that gives an assessor block and a land area, but no street
+  number, can be placed as firmly as an address — if the page agrees.** The
+  1941 city property valuation prints only block, building and square feet;
+  the roll's `lot_area` on the same block matched the printed area to the
+  square foot for most schools and firehouses. Two area-only matches (no name
+  on the page) were a store building and a commercial block, so the
+  firehouse stood on another lot of the block. *Require the block, the area
+  within 3%, and the page naming the building or its use; with area alone,
+  read the page's timeline before writing.*
+  ([sources/sf-city-property-valuations.md](sources/sf-city-property-valuations.md), 2026-12-24)
+- **Write a dated fact's sentence without its year.** `--overlap`'s "by its
+  own date" scan flags every description that repeats the year the timeline
+  label prints, and taking the year out afterwards can leave a sentence that
+  no longer says what it meant ("A school building stood here in 1941" under
+  a 1918 label). *Draft the sentence for the label from the start: "was put up
+  here; it still stood in 1941."* (2026-12-24)

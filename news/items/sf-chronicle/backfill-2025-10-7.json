@@ -553,8 +553,8 @@
         "note": "The street the record names is not a street in the city's address registry today; the record may name a private way, a renamed street or a spelling this pass could not match."
       },
       "publish": {
-        "status": "pending",
-        "note": "The resolver did not place this address: The street the record names is not a street in the city's address registry today; the record may name a private way, a renamed street or a spelling this pass could not match."
+        "status": "declined",
+        "note": "One event, one entry: /san-francisco/south-beach/the-embarcadero/140/ already carries it — the same San Francisco Chronicle article, already entered."
       },
       "street_number": "1",
       "street_name": "FERRY BUILDING",
@@ -613,13 +613,13 @@
     },
     {
       "id": "backfill-2025-10-7-0015",
-      "date": "2025-10-17",
+      "date": "2025-10-10",
       "date_precision": "day",
       "kind": "opened",
-      "address_as_written": "1 Ferry Building, San Francisco",
+      "address_as_written": "Ferry Building (140 The Embarcadero)",
       "description": "Arquet, a casual California-cuisine restaurant linked to the Michelin-starred Sorrel, opened October 17, 2025 in the 8,500-square-foot former Slanted Door space at the Ferry Building. The corner dining room overlooking the Bay Bridge was gutted and rebuilt by Berkeley firm Studio KDA into a 220-seat room with a wood-fired hearth kitchen, curved doorways, and arched cut-outs. The restaurant operates under a 15-year lease from landlord Hudson Pacific Properties, which has been steering the Ferry Building's post-pandemic revival toward a nighttime food destination. The opening filled the building's most prominent waterfront space, vacant since Slanted Door closed in 2020 and never reopened.",
       "citation": {
-        "label": "San Francisco Chronicle, “Exclusive: Inside the Ferry Building's most exciting restaurant opening of the year,” 2025-10-17",
+        "label": "San Francisco Chronicle, “Exclusive: Inside the Ferry Building’s most exciting restaurant opening of the year,” 10 October 2025",
         "url": "https://www.sfchronicle.com/food/restaurants/article/arquet-ferry-building-restaurant-21078436.php",
         "locator": "Ferry Building"
       },
@@ -628,17 +628,19 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-12-21",
-        "method": "sf-eas-addresses holds no street named FERRY BUILDING, under that spelling or any spelling of it, so the address cannot be looked up.",
-        "note": "The street the record names is not a street in the city's address registry today; the record may name a private way, a renamed street or a spelling this pass could not match."
+        "status": "resolved",
+        "apn": "9900274",
+        "path": "/san-francisco/south-beach/the-embarcadero/140/",
+        "eas_address": "140 THE EMBARCADERO",
+        "method": "EAS exact match on 140 THE EMBARCADERO (neither the record nor EAS gives this street a type) → parcel 9900274; sf-parcels has blklot 9900274 active, 140–140 THE EMBARCADERO; the 2025 roll records it as industrial, built 1896.",
+        "checked_on": "2026-12-23"
       },
       "publish": {
-        "status": "pending",
-        "note": "The resolver did not place this address: The street the record names is not a street in the city's address registry today; the record may name a private way, a renamed street or a spelling this pass could not match."
+        "status": "published",
+        "note": "Published on /san-francisco/south-beach/the-embarcadero/140/ as sf-chronicle-2025-10-10. Placed on 2026-12-23: the story names the building, not its number, and the page or its records identify the building by that name."
       },
-      "street_number": "1",
-      "street_name": "FERRY BUILDING",
+      "street_number": "140",
+      "street_name": "THE EMBARCADERO",
       "extra": {
         "design_firm": "Studio KDA (Berkeley)",
         "landlord": "Hudson Pacific Properties",
@@ -648,7 +650,8 @@
         "previous_tenant": "Slanted Door (closed 2020, never reopened)",
         "ferry_building_revival_context": "At least eight new food businesses opened in the 18 months prior; record Q1 2025 foot traffic of 2.5 million visitors; landlord expects to exceed 2019 rates.",
         "upcoming_changes": "A Mediterranean restaurant to replace Boulettes Larder; A16 owners planning to revive another long-vacant space.",
-        "note": "Article published Oct 10, 2025; opening date Oct 17, 2025. At publication the restaurant had not yet opened but the lease was signed and the build-out complete."
+        "note": "Article published Oct 10, 2025; opening date Oct 17, 2025. At publication the restaurant had not yet opened but the lease was signed and the build-out complete.",
+        "address_first_recorded": "1 Ferry Building, San Francisco"
       }
     },
     {
