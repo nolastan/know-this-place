@@ -167,8 +167,8 @@
         "note": "The street the record names is not a street in the city's address registry today; the record may name a private way, a renamed street or a spelling this pass could not match."
       },
       "publish": {
-        "status": "pending",
-        "note": "The resolver did not place this address: The street the record names is not a street in the city's address registry today; the record may name a private way, a renamed street or a spelling this pass could not match."
+        "status": "declined",
+        "note": "One event, one entry: /san-francisco/chinatown/montgomery-street/600/ already carries it — The Registry's 2026-02-24 entry on the deal."
       },
       "street_number": "1",
       "street_name": "EMBARCADERO CENTER",
@@ -465,13 +465,13 @@
     },
     {
       "id": "backfill-2026-02-7-0012",
-      "date": "2026-02-03",
+      "date": "2026-02-09",
       "date_precision": "day",
       "kind": "fire",
-      "address_as_written": "Lombard Street, Marina District",
+      "address_as_written": "Mel's Drive-In, Lombard Street (2165 Lombard Street)",
       "description": "An early-morning fire on February 3, 2026, originating in the kitchen flue and spreading into the attic, caused severe interior damage to the Mel's Drive-In diner on Lombard Street in the Marina District. The blaze, which injured no one, forced the closure of the restaurant; its white facade was subsequently boarded with plywood and the entrance sealed with caution tape. The Lombard Street location, which opened in 1985, is the longest continuously operating site of the Mel's Drive-In chain, whose original Van Ness Avenue restaurant dates to 1947. The business, operated by the Weiss family across nine locations, stated it expected to reopen within a few months after repairs.",
       "citation": {
-        "label": "San Francisco Chronicle, “San Francisco's Mel's Drive-In promises to reopen after Lombard Street fire,” 2026-02-03",
+        "label": "San Francisco Chronicle, “San Francisco’s Mel’s Drive-In promises to reopen after Lombard Street fire,” 9 February 2026",
         "url": "https://www.sfchronicle.com/food/restaurants/article/mels-drive-in-lombard-fire-21343260.php",
         "locator": "Marina District, San Francisco"
       },
@@ -480,14 +480,16 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-12-21",
-        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
-        "note": "The record locates it only as \"Lombard Street, Marina District\" — the street (LOMBARD ST). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
+        "status": "resolved",
+        "apn": "0510049",
+        "path": "/san-francisco/marina/lombard-street/2165/",
+        "eas_address": "2165 LOMBARD ST",
+        "method": "EAS exact match on 2165 LOMBARD ST → parcel 0510049; sf-parcels has blklot 0510049 active, 2165–2165 LOMBARD; the 2025 roll records it as commercial retail, built 1950.",
+        "checked_on": "2026-12-23"
       },
       "publish": {
-        "status": "pending",
-        "note": "The resolver did not place this address: The record locates it only as \"Lombard Street, Marina District\" — the street (LOMBARD ST). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
+        "status": "published",
+        "note": "Published on /san-francisco/marina/lombard-street/2165/ as sf-chronicle-2026-02-09. Placed on 2026-12-23: the story names the building, not its number, and the page or its records identify the building by that name."
       },
       "street_name": "LOMBARD",
       "street_type": "ST",
@@ -498,8 +500,10 @@
         "reopening_promise": "owners stated hope to reopen within a few months with a celebratory community event; not yet confirmed as a date",
         "historical_context": "Lombard Street location opened 1985; longest continuously operating Mel's Drive-In; original chain location on Van Ness Avenue opened 1947; chain associated with George Lucas' American Graffiti",
         "operator": "Weiss family (multiple generations), nine locations",
-        "source_note": "No specific street number detected in article text; building identified by name and street only"
-      }
+        "source_note": "No specific street number detected in article text; building identified by name and street only",
+        "address_first_recorded": "Lombard Street, Marina District"
+      },
+      "street_number": "2165"
     },
     {
       "id": "backfill-2026-02-7-0013",
@@ -524,8 +528,8 @@
         "note": "The record locates it only as \"Lombard Street between Fillmore and Steiner, San Francisco\" — the street (LOMBARD ST). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
       },
       "publish": {
-        "status": "pending",
-        "note": "The resolver did not place this address: The record locates it only as \"Lombard Street between Fillmore and Steiner, San Francisco\" — the street (LOMBARD ST). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
+        "status": "declined",
+        "note": "One event, one entry: /san-francisco/marina/lombard-street/2165/ already carries it — the San Francisco Chronicle's 2026-02-09 entry on the fire."
       },
       "street_name": "LOMBARD",
       "street_type": "ST",
