@@ -3978,6 +3978,6 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   upright with `research/tools/sf-housing-inventory/ocr_page.py`).* Even the
   re-OCR drops table cells, so transcribe numbers from the image. And check a
   housing source's placements against `sf-mohcd-affordable-portfolio` by date,
-  not wording: the overlap scan missed 17 affordable completions the pages
+  not wording: the overlap scan missed 16 affordable completions the pages
   already carried. (2026-12-27,
   [sources/sf-housing-inventory.md](sources/sf-housing-inventory.md))

@@ -6,7 +6,7 @@
 >
 > - **Kind:** PDF report (scanned annual series) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — see the register for what that rates.
-> - **Coverage:** projects completed 1982-1998 read from the 1983-84 through 1998 reports: 152 findings, 115 placed, 47 published on 47 pages, 47 held for a page
+> - **Coverage:** projects completed 1982-1998 read from the 1983-84 through 1998 reports: 152 findings, 115 placed, 42 published on 42 pages, 26 declined, 47 held for a page
 > - **Local corpus:** `research/corpora/sf-housing-inventory/`
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -52,7 +52,7 @@
 - **Cautions:**
   - **The affordable projects are already on the pages.** The MOHCD portfolio
     (`sf-mohcd-affordable-portfolio`) dates nearly every nonprofit completion to
-    the month; 17 of this run's placements repeated one and were declined. The
+    the month; 16 of this run's placements repeated one and were declined. The
     wording overlap scan does not catch these: compare against any completion
     entry within two years. What this source adds is the market-rate side —
     condominiums, live/work lofts, rentals, with their first prices.
@@ -83,8 +83,8 @@
   the images); List 5A live/work completions 1987-1999 (leaves 157-159,
   236-237); the 2001-2014 reports (born-digital, `rows.py` reads them cleanly).
 - **Verified:** 2026-12-27 (first run, promoted from the SFPL sweep: 7 reports'
-  completion lists read, 152 projects found, 115 placed, 47 published on 47
-  pages, 21 declined as repeats or another building, 47 held for a page, 37
+  completion lists read, 152 projects found, 115 placed, 42 published on 42
+  pages, 26 declined (repeats, bare unit counts, another building), 47 held for a page, 37
   unresolved. Learned: landscape tables in IA scans read as noise in
   `_djvu.txt`, so a title-and-grep sweep calls a list-heavy report
   statistical; re-OCR the image before judging.)
