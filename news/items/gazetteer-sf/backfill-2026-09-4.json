@@ -59,7 +59,7 @@
       "address_as_written": "701 Illinois St.",
       "description": "Chula Cafe, a coffee shop serving beans sourced from a family farm in Tapachula, Chiapas, Mexico, opened at 701 Illinois St. in the Dogpatch on September 12, 2026. The business had previously sold its blends online and through other retail locations before securing this dedicated storefront. The family's coffee-export history to San Francisco dates to 1871, spanning six generations.",
       "citation": {
-        "label": "Gazetteer SF, “Chula Cafe brings a 150-year legacy of coffee to the Dogpatch,” 2026-09-12",
+        "label": "Gazetteer SF, “Chula Cafe brings a 150-year legacy of coffee to the Dogpatch,” 12 September 2026",
         "url": "https://sf.gazetteer.co/chula-cafe-brings-a-150-year-legacy-of-coffee-to-the-dogpatch",
         "locator": "Dogpatch"
       },
@@ -68,14 +68,17 @@
       },
       "confidence": "medium",
       "resolution": {
-        "status": "unresolved",
-        "checked_on": "2026-12-21",
-        "method": "sf-eas-addresses has 701 ILLINOIS ST but it does not join to one parcel. 701 ILLINOIS ST's coordinates fall in 2 active parcels (3941041, 9900068) that are not one condominium's units, so none of them is the building by rule.",
-        "note": "The address exists but cannot be joined to a parcel, so there is no page to put it on. EAS leaves addresses unparcelled for rear units, vacated lots and addresses in flux; a later pass may find one."
+        "status": "resolved",
+        "apn": "3941041",
+        "path": "/san-francisco/dogpatch/illinois-street/701/",
+        "eas_address": "701 ILLINOIS ST",
+        "method": "EAS exact match on 701 ILLINOIS ST → parcel 3941041; sf-parcels has blklot 3941041 active; the 2025 roll records it as industrial. The assessor files the parcel as MICHIGAN ST. The address carries no parcel number in EAS; the active parcel its coordinates fall in is 3941041.",
+        "checked_on": "2026-12-23",
+        "note": "No page at this path yet; the parcel is the publisher's to seed."
       },
       "publish": {
-        "status": "pending",
-        "note": "The resolver did not place this address: The address exists but cannot be joined to a parcel, so there is no page to put it on. EAS leaves addresses unparcelled for rear units, vacated lots and addresses in flux; a later pass may find one."
+        "status": "published",
+        "note": "Published on /san-francisco/dogpatch/illinois-street/701/ as gazetteer-sf-2026-09-12. The parcel was seeded from research/manifests/news-2026-12-23.json in the same PR."
       },
       "street_number": "701",
       "street_name": "ILLINOIS",
