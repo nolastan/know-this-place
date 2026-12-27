@@ -786,7 +786,7 @@ PLACE_WORDS = [
     "planning commission", "landmark", "historic", "preservation", "demolition",
     "demolish", "fire", "blaze", "collapse", "evict", "eviction", "tenant",
     "landlord", "lease", "leases", "leased", "sold", "sells", "sale", "buys",
-    "acquire", "acquisition", "listing", "square feet", "sq ft", "sqft",
+    "acquire", "acquisition", "ownership", "listing", "square feet", "sq ft", "sqft",
     "affordable", "shelter", "navigation center", "vacant", "vacancy",
     "restaurant space", "food hall", "mural", "sidewalk", "parklet",
 ]

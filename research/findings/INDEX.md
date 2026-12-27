@@ -1023,6 +1023,7 @@ are listed so their size is visible before anyone opens one.
 | `news-2026-12-17-6.json` | 4 | 6 KB | `nob-hill`, `hayes-valley`, `mission` +1 |
 | `news-2026-12-20.json` | 2 | 1 KB | `haight-ashbury`, `ingleside-terraces` |
 | `news-2026-12-21.json` | 1 | 1 KB | `mission-bay` |
+| `news-2026-12-23.json` | 1 | 1 KB | `dogpatch` |
 | `news-backfill-2025-06-8.json` | 5 | 2 KB | `bernal-heights`, `tenderloin`, `pacific-heights` +1 |
 | `news-backfill-2025-07-2.json` | 3 | 1 KB | `nob-hill`, `financial-district`, `mission` |
 | `news-backfill-2025-07-4.json` | 1 | 1 KB | `mission` |
