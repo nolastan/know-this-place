@@ -1,4 +1,6 @@
-"""Publish decisions for valuation-1941, made by hand after reading each target page.
+"""Kept as the record of the 1941 batch's hand decisions (it ran before run.py existed; later editions put theirs in decisions/<batch>.json).
+
+Publish decisions for valuation-1941, made by hand after reading each target page.
 
 DESC: final wording (and kind) for every finding published. Anything resolved
 and not in DESC is declined: either the page already dates the same work
