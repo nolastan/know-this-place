@@ -13,6 +13,21 @@ procedure is in [RUNBOOK.md](RUNBOOK.md).
 
 ---
 
+- **"Mission and Eureka Valley did not move in 1909" is a block-by-block claim,
+  not a street-by-street one.** The Spring Valley tap ledger for Liberty Street
+  bears it out below 200 and in the 500 block, and then strikes 439 for 459,
+  467 for 477 and 435 for 455 in October 1907: the 400 block (Castro to Noe)
+  moved. A source that carries its own corrections is the place to see this;
+  prove each block's numbers against parcels the roll dates to the record
+  (a row of same-year houses at exactly the recorded numbers is the cleanest
+  test) and take only the blocks proven. `spring-valley-taps`, `place.py`'s
+  `STREET_EVIDENCE`.
+- **A hand-read ledger is read two columns at a time.** Cropping the date and
+  street-number columns side by side at full resolution, a third of a leaf per
+  image, made handwritten digits legible that the whole-leaf view did not;
+  the name column, which the privacy limits keep out of a finding anyway, is
+  never in the crop. `research/tools/spring-valley-taps/cols.py`.
+
 - **A script outside the repo is gone by the next session — commit it under
   `research/tools/<source>/`.** 58 dossiers point at `/mnt/project-files/...`
   for the sweep or curate script their run used; cloud sessions have no such
