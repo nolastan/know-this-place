@@ -3985,3 +3985,14 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   no longer says what it meant ("A school building stood here in 1941" under
   a 1918 label). *Draft the sentence for the label from the start: "was put up
   here; it still stood in 1941."* (2026-12-24)
+- **The weekday in a dated row checks its month, except February against
+  March.** Fire tables, contract lists and minutes print "Tues. 18th" under a
+  month heading that may sit on an earlier leaf. Computing the weekday settles
+  the month (it moved a "July" row at 708 Castro to August 2, 1900), but in a
+  non-leap year February and March share every weekday. *There, read the row's
+  position against the heading line instead.*
+  ([sources/underwriters-fire-patrol.md](sources/underwriters-fire-patrol.md), 2026-12-30)
+- **View a sideways table leaf whole instead of cropping rows.** Cropping a
+  row by Tesseract's word box or line index landed on the wrong row five times
+  in seven; a whole 3,400-pixel leaf at 55% scale is legible and costs one
+  read. *Crop only after you've seen where the row actually is.* (2026-12-30)
