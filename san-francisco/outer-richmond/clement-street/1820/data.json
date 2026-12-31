@@ -1,0 +1,144 @@
+{
+  "address": "1820 Clement Street, San Francisco, CA 94121",
+  "path": "/san-francisco/outer-richmond/clement-street/1820/",
+  "apn": "1414020",
+  "block": "1414",
+  "lot": "020",
+  "eas_baseid": "302916",
+  "coordinates": {
+    "lat": 37.782537,
+    "lng": -122.478911
+  },
+  "parcel": {
+    "year_built": 1912,
+    "stories": 1,
+    "rooms": 4,
+    "bathrooms": 2,
+    "lot_area_sqft": 2495,
+    "building_area_sqft": 1088,
+    "use": "Commercial Retail",
+    "property_class": "Commercial Stores",
+    "construction_type_code": "D",
+    "zoning": "OTCLEM",
+    "supervisor_district": 1,
+    "assessor_neighborhood": "Central Richmond",
+    "analysis_neighborhood": "Outer Richmond",
+    "property_location_raw": "0000 1820 CLEMENT             ST0000"
+  },
+  "assessment": {
+    "roll_year": 2025,
+    "assessed_land_value": 476300,
+    "assessed_improvement_value": 317530,
+    "last_sale_date": "2010-06-25"
+  },
+  "historic_status": {
+    "ceqa_status_code": "C",
+    "ceqa_status_code_article_10_11": "C",
+    "ceqa_status_label": "Not a historical resource",
+    "reason": "Historic Survey Result",
+    "yearbuilt": "1912",
+    "in_article_10_11_historic_district": false,
+    "source": "sf-planning"
+  },
+  "historical_record": [
+    {
+      "date": "1912-03-14",
+      "kind": "building contract",
+      "description": "A building contract was recorded for a one-storey frame store, at $1,000.",
+      "source": "daily-pacific-builder-1912-03-14-n251"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "occupancy",
+      "headline": "Georgian Cheese Boat To Open Second San Francisco Restaurant",
+      "outlet": "What Now San Francisco",
+      "url": "https://whatnow.com/san-francisco/restaurants/georgian-cheese-boat-to-open-second-san-francisco-restaurant/",
+      "source": "whatnow-sf-2026-12-30"
+    }
+  ],
+  "permits": [
+    {
+      "number": "202405293142",
+      "type": "sign - erect",
+      "status": "complete",
+      "filed": "2024-05-29",
+      "status_date": "2024-07-16",
+      "estimated_cost": 1,
+      "revised_cost": 1,
+      "description": "to comply with awning amnesty program. (ace king bbq)",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201203226649",
+      "type": "otc alterations permit",
+      "status": "complete",
+      "filed": "2012-03-22",
+      "status_date": "2012-05-22",
+      "estimated_cost": 10000,
+      "revised_cost": 10000,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "201001204999",
+      "type": "otc alterations permit",
+      "status": "issued",
+      "filed": "2010-01-20",
+      "status_date": "2010-01-21",
+      "estimated_cost": 9000,
+      "revised_cost": 9000,
+      "description": "to comply w/ nov #201031110 & 201030842, kitchen sink installation & grease trap.",
+      "source": "sf-building-permits"
+    },
+    {
+      "number": "200306167125",
+      "type": "otc alterations permit",
+      "status": "expired",
+      "filed": "2003-06-16",
+      "status_date": "2006-07-20",
+      "estimated_cost": 4500,
+      "revised_cost": 4500,
+      "description": "reroofing",
+      "source": "sf-building-permits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sf-eas-addresses",
+      "name": "SF Enterprise Addressing System via DataSF",
+      "query": "https://data.sfgov.org/resource/3mea-di5p.json?street_name=CLEMENT&street_type=ST&address_number=1820",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "id": "sf-assessor-roll",
+      "name": "SF Office of the Assessor-Recorder via DataSF (2025 secured roll)",
+      "query": "https://data.sfgov.org/resource/wv5m-vpq2.json?parcel_number=1414020&$order=closed_roll_year%20DESC&$limit=1",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "id": "sf-building-permits",
+      "name": "SF Dept. of Building Inspection via DataSF",
+      "query": "https://data.sfgov.org/resource/i98e-djp9.json?block=1414&lot=020",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "id": "sf-planning",
+      "name": "SF Planning Department — Historic Resource Status by Parcel via DataSF",
+      "query": "https://data.sfgov.org/resource/3tsw-4idn.json?apn=1414020",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "id": "whatnow-sf-2026-12-30",
+      "name": "What Now San Francisco, “Georgian Cheese Boat To Open Second San Francisco Restaurant,” 30 December 2026",
+      "query": "https://whatnow.com/san-francisco/restaurants/georgian-cheese-boat-to-open-second-san-francisco-restaurant/",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "id": "daily-pacific-builder-1912-03-14-n251",
+      "name": "Daily Pacific Builder, 14 March 1912",
+      "label": "Daily Pacific Builder, San Francisco Public Library (Internet Archive)",
+      "query": "https://archive.org/details/dailypacificbuil1912fwdo/page/n251/mode/1up",
+      "retrieved": "2026-12-31"
+    }
+  ]
+}
