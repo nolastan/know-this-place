@@ -262,7 +262,7 @@ batch, 2232 Webster's 1967 rezoning, was taken up on a page seeded here.)
   the first half of 1998 and was left to the Legistar batches). Scripts are
   committed, for once: `research/tools/sf-supervisors-journal/` (`scan.py` →
   `maps.py` for the condominium maps; `scan.py` → `measures.py` → `leases.py` → `curate.py`
-  for the rest; `publish.py` writes the pages and holds the unpaged).
+  for the rest; `publish.py` writes the pages and holds the unpaged; `reapply.py` re-adds them to a page after a merge conflict).
   `scan.py` keeps every paragraph that opens "Resolution", "Ordinance" or
   "Motion" and carries a street number, with the block that follows it up to
   the next measure: 3,311 titles.
