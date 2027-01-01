@@ -183,6 +183,7 @@
   `publish-1922.py`, `hand-1922.py`, `force-num-1922.json`). Before reading
   1923, claim it.
 - **Verified:** 2026-12-31 (1922 volume: read 9,921 contracts, permits and applications, 292 entries on 292 pages, 152 held; every published row's street checked against its page's street, the few that differ being through lots and site-history parcels; every firm named as filing an application, taking a permit or owning the work checked to be a firm or an institution; entries on large, late-built or placeholder-year parcels checked by hand).
+- **Claimed (2026-12-31):** batch `edwards-1923a` (the first 1923 volume, `mccords-edwards-abstract-from-records_1923-07-02_no-9533-no-9684`, issues No 9533 to 9684), by the project thread "Run Fable research continuously", branch `claude/project-thread-6r2w5x`.
 - **Open:** the Notices of Acceptance; the issues of 2 January to 1 May 1907 (leaves about 585–977, overlapping the *Daily Pacific Builder*'s 1907 reel) and the 1923–1930 volumes (they overlap the newspaper and trade-weekly runs); issues whose contract column the OCR
   missed entirely. `crops2.py` also misses a column's first entry when its
   "contractor" and "architect" fall on different lines; check each tile's
