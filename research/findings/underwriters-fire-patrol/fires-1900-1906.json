@@ -1,0 +1,213 @@
+{
+ "source_id": "underwriters-fire-patrol",
+ "batch": "fires-1900-1906",
+ "read_on": "2026-12-30",
+ "notes": "The Patrol's 'Fires and Alarms' tables for 1900-1906 (one SFPL volume, annualreportofun19001906u), printed sideways. Each table leaf was rotated and OCR'd whole with tesseract --psm 6 (it reads well enough at the scan's own resolution, about 2.5 s a leaf, so the column-isolation trick of the 1907-1910 pass was not needed); street-and-number pairs were matched against corpus.jsonl, kept where the roll dates the standing building at or before the fire, and every surviving row was read by eye on the page image. Columns: date, time, box, construction, location, occupancy, cause, insurance on building, loss, insurance on contents, loss, loss not insured. No owners or occupants are named in the tables.",
+ "coverage": {
+  "unit": "table pages",
+  "examined": 261,
+  "mentions": 6,
+  "remaining": "261 table leaves (1900-1905 whole years, 1906 January to December), about 8,000 rows. 347 rows matched a page's street and number; 68 of those pages have a roll year at or before the fire. Of the 68: rows outside the Mission and Eureka Valley (Pacific Heights, Western Addition, Hayes Valley, Japantown, Noe Valley, Haight, Richmond, Marina, Presidio Heights, Dogpatch) were left for the 1909 renumbering, 37 rows (one of them, 526 Seventh, is Seventh Street read as Seventh Avenue); of the 31 Mission and Eureka Valley rows (30 fires), 6 published, the rest under the ~$450 building-loss bar (chimney fires, $1-$115 losses, still alarms with no loss) or with no roll year. Rows whose address OCR garbled are unmatched; the street index at the back of each year (legible) was not used.",
+  "note": "Scripts in the session scratchpad: fetch.sh (fetch, rotate, OCR one leaf), match.py (street-and-number match to corpus.jsonl). Table leaves: n31-65 (1900), n103-141 (1901), n181-223 (1902), n267-310 (1903), n358-403 (1904), n447-491 (1905), n535-561 (1906); street indexes follow each."
+ },
+ "findings": [
+  {
+   "id": "fires-1900-1906-0001",
+   "date": "1900-07-01",
+   "date_precision": "day",
+   "kind": "fire",
+   "address_as_written": "55 Brosnan",
+   "description": "A fire of unknown cause in the frame dwelling then at this address did $460 damage to the building and $500 to its contents.",
+   "extra": {
+    "leaf": 39,
+    "report_year": 1900,
+    "item": "annualreportofun19001906u"
+   },
+   "citation": {
+    "label": "Twenty-Sixth Annual Report of the Underwriters' Fire Patrol of San Francisco, for the year ending December 31, 1900",
+    "url": "https://archive.org/details/annualreportofun19001906u/page/n39/mode/1up",
+    "locator": "fires and alarms table, leaf n39 (rotated page image)"
+   },
+   "raw": {
+    "text": "Sun. 1st | 4:00 a. m | Box 361 | Frame bldg. | 55 Brosnan | Dwelling | Unknown | 2,770 00 | 460 00 | 1,000 00 | 500 00 | —"
+   },
+   "confidence": "high",
+   "resolution": {
+    "status": "resolved",
+    "apn": "3533034",
+    "path": "/san-francisco/mission/brosnan-street/55/",
+    "method": "Placed by hand: the street number is the page's own address, on a Mission or Eureka Valley street, where every cross-street check this module has run resolves a pre-1909 number to today's number (RUNBOOK, 'The renumbering traps'; the same rule published the Fire Department's 1883-95 rows here). The roll dates the standing building at or before the fire and its use fits; the weekday printed in the row agrees with the month heading above it.",
+    "checked_on": "2026-12-30"
+   },
+   "publish": {
+    "status": "published",
+    "pr": "1025"
+   }
+  },
+  {
+   "id": "fires-1900-1906-0002",
+   "date": "1900-08-02",
+   "date_precision": "day",
+   "kind": "fire",
+   "address_as_written": "708 Castro",
+   "description": "The insurers' fire patrol put the damage to this building at $2,554.40 and to its contents at $728.50.",
+   "extra": {
+    "leaf": 41,
+    "report_year": 1900,
+    "item": "annualreportofun19001906u"
+   },
+   "citation": {
+    "label": "Twenty-Sixth Annual Report of the Underwriters' Fire Patrol of San Francisco, for the year ending December 31, 1900",
+    "url": "https://archive.org/details/annualreportofun19001906u/page/n41/mode/1up",
+    "locator": "fires and alarms table, leaf n41 (rotated page image)"
+   },
+   "raw": {
+    "text": "Thurs. 2d | 4:17 | Box 277 | Frame bldg. | 708 Castro | Dwelling | Sparks from chimney | 12,500 00 | 2,554 40 | 2,600 00 | 728 50 | 500 00"
+   },
+   "confidence": "high",
+   "resolution": {
+    "status": "resolved",
+    "apn": "2752004",
+    "path": "/san-francisco/castro/castro-street/708/",
+    "method": "Placed by hand: the street number is the page's own address, on a Mission or Eureka Valley street, where every cross-street check this module has run resolves a pre-1909 number to today's number (RUNBOOK, 'The renumbering traps'; the same rule published the Fire Department's 1883-95 rows here). The roll dates the standing building at or before the fire and its use fits; the weekday printed in the row agrees with the month heading above it.",
+    "checked_on": "2026-12-30"
+   },
+   "publish": {
+    "status": "published",
+    "pr": "1025"
+   }
+  },
+  {
+   "id": "fires-1900-1906-0003",
+   "date": "1902-03-28",
+   "date_precision": "day",
+   "kind": "fire",
+   "address_as_written": "3175 Seventeenth",
+   "description": "A fire in the broom factory then at this address, put down to spontaneous combustion, did $3,380 damage to the frame building and $7,919.16 to its stock.",
+   "extra": {
+    "leaf": 184,
+    "report_year": 1902,
+    "item": "annualreportofun19001906u"
+   },
+   "citation": {
+    "label": "Twenty-Eighth Annual Report of the Underwriters' Fire Patrol of San Francisco, for the year ending December 31, 1902",
+    "url": "https://archive.org/details/annualreportofun19001906u/page/n184/mode/1up",
+    "locator": "fires and alarms table, leaf n184 (rotated page image)"
+   },
+   "raw": {
+    "text": "Fri. 28th | 5:24 | Box 144 | \" [Frame bldg.] | 3175 Seventeenth | Broom factory | Spontaneous combust'n | 4,000 00 | 3,380 00 | 10,000 00 | 7,919 16 | —"
+   },
+   "confidence": "high",
+   "resolution": {
+    "status": "resolved",
+    "apn": "3574048",
+    "path": "/san-francisco/mission/17th-street/3175/",
+    "method": "Placed by hand: the street number is the page's own address, on a Mission or Eureka Valley street, where every cross-street check this module has run resolves a pre-1909 number to today's number (RUNBOOK, 'The renumbering traps'; the same rule published the Fire Department's 1883-95 rows here). The roll dates the standing building at or before the fire and its use fits; the weekday printed in the row agrees with the month heading above it.",
+    "checked_on": "2026-12-30"
+   },
+   "publish": {
+    "status": "published",
+    "pr": "1025"
+   }
+  },
+  {
+   "id": "fires-1900-1906-0004",
+   "date": "1902-02-18",
+   "date_precision": "day",
+   "kind": "fire",
+   "address_as_written": "4522 Twentieth",
+   "description": "A fire started by a defective chimney did $475 damage to the frame dwelling here and $87.55 to its contents.",
+   "extra": {
+    "leaf": 182,
+    "report_year": 1902,
+    "item": "annualreportofun19001906u"
+   },
+   "citation": {
+    "label": "Twenty-Eighth Annual Report of the Underwriters' Fire Patrol of San Francisco, for the year ending December 31, 1902",
+    "url": "https://archive.org/details/annualreportofun19001906u/page/n182/mode/1up",
+    "locator": "fires and alarms table, leaf n182 (rotated page image)"
+   },
+   "raw": {
+    "text": "Tues. 18th | 4:05 | Box 367 | \" [Frame bldg.] | 4522 Twentieth | Dwelling | Defective chimney | 3,200 00 | 475 00 | 1,800 00 | 87 55 | —"
+   },
+   "confidence": "high",
+   "resolution": {
+    "status": "resolved",
+    "apn": "2699022",
+    "path": "/san-francisco/castro/20th-street/4522/",
+    "method": "Placed by hand: the street number is the page's own address, on a Mission or Eureka Valley street, where every cross-street check this module has run resolves a pre-1909 number to today's number (RUNBOOK, 'The renumbering traps'; the same rule published the Fire Department's 1883-95 rows here). The roll dates the standing building at or before the fire and its use fits; the weekday printed in the row agrees with the month heading above it.",
+    "checked_on": "2026-12-30"
+   },
+   "publish": {
+    "status": "published",
+    "pr": "1025"
+   }
+  },
+  {
+   "id": "fires-1900-1906-0005",
+   "date": "1906-04-03",
+   "date_precision": "day",
+   "kind": "fire",
+   "address_as_written": "1253 Guerrero",
+   "description": "Two weeks before the earthquake, sparks from the chimney set fire to the frame dwelling here, doing $500 damage to the building.",
+   "extra": {
+    "leaf": 542,
+    "report_year": 1906,
+    "item": "annualreportofun19001906u"
+   },
+   "citation": {
+    "label": "Thirty-Second Annual Report of the Underwriters' Fire Patrol of San Francisco, for the year ending December 31, 1906",
+    "url": "https://archive.org/details/annualreportofun19001906u/page/n542/mode/1up",
+    "locator": "fires and alarms table, leaf n542 (rotated page image)"
+   },
+   "raw": {
+    "text": "Tues. 3 | 8:46 p.m. | Box 274 | Frame bldg. | 1253 Guerrero | Dwelling | Sparks, chimney | 2,000 00 | 500 00 | — | — | —"
+   },
+   "confidence": "high",
+   "resolution": {
+    "status": "resolved",
+    "apn": "6513016",
+    "path": "/san-francisco/mission/guerrero-street/1253/",
+    "method": "Placed by hand: the street number is the page's own address, on a Mission or Eureka Valley street, where every cross-street check this module has run resolves a pre-1909 number to today's number (RUNBOOK, 'The renumbering traps'; the same rule published the Fire Department's 1883-95 rows here). The roll dates the standing building at or before the fire and its use fits; the weekday printed in the row agrees with the month heading above it.",
+    "checked_on": "2026-12-30"
+   },
+   "publish": {
+    "status": "published",
+    "pr": "1025"
+   }
+  },
+  {
+   "id": "fires-1900-1906-0006",
+   "date": "1906-12-23",
+   "date_precision": "day",
+   "kind": "fire",
+   "address_as_written": "2700 Mission",
+   "description": "A fire of unknown cause in the ladies' and children's underwear store then here did $1,425 damage to the frame building.",
+   "extra": {
+    "leaf": 556,
+    "report_year": 1906,
+    "item": "annualreportofun19001906u"
+   },
+   "citation": {
+    "label": "Thirty-Second Annual Report of the Underwriters' Fire Patrol of San Francisco, for the year ending December 31, 1906",
+    "url": "https://archive.org/details/annualreportofun19001906u/page/n556/mode/1up",
+    "locator": "fires and alarms table, leaf n556 (rotated page image)"
+   },
+   "raw": {
+    "text": "Sun. 23 | 3:40 a.m. | Box 143 | Frame bldg. | 2700 Mission | Lad. & Chil. Ud. | Unknown | 25,000 00 | 1,425 00 | 6,586 20 | — | 4,860 15"
+   },
+   "confidence": "high",
+   "resolution": {
+    "status": "resolved",
+    "apn": "3643053",
+    "path": "/san-francisco/mission/mission-street/2700/",
+    "method": "Placed by hand: the street number is the page's own address, on a Mission or Eureka Valley street, where every cross-street check this module has run resolves a pre-1909 number to today's number (RUNBOOK, 'The renumbering traps'; the same rule published the Fire Department's 1883-95 rows here). The roll dates the standing building at or before the fire and its use fits; the weekday printed in the row agrees with the month heading above it.",
+    "checked_on": "2026-12-30"
+   },
+   "publish": {
+    "status": "published",
+    "pr": "1025"
+   }
+  }
+ ]
+}
