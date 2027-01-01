@@ -7,7 +7,7 @@
 >
 > - **Kind:** daily legal abstract (scanned volumes, read from page images) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — one 800-leaf scan per year whose OCR is unusable; nothing indexes a building in it.
-> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) January to December 1900 (the whole 1900 volume), 1908 to 1920, 5 June 1906 to 30 December 1907 (the whole 1906–07 item). No 1901–1903 volume, nor any issue of January to 4 June 1906, is scanned.
+> - **Coverage:** building contracts filed January to 30 December 1905 read (the whole 1905 volume), January to December 1904 (the whole 1904 volume) January to December 1900 (the whole 1900 volume), 1908 to 1922, 5 June 1906 to 30 December 1907 (the whole 1906–07 item). No 1901–1903 volume, nor any issue of January to 4 June 1906, is scanned.
 > - **Local corpus:** none committed (page images are fetched on demand)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -131,8 +131,60 @@
   `out-1920/`). The 1919 applications (20 November on) could be joined the
   same way. Before reading 1921, claim it.
 - **Verified:** 2026-12-21 (1920 volume: read 5,243 contracts, permits and applications, 122 entries on 122 pages, 23 held; every published row's street checked against its page's street; every firm named as filing an application or taking a permit checked to be a firm or an institution; entries on vacant or placeholder-year parcels checked by hand).
-- **Claimed (2026-12-21):** batch `edwards-1921` (the 1921 volume, `mccords-edwards-abstract-from-records_1922-01-03_no-8933-no-9233`, issues No 8933 to 9233), by the project thread "Run Fable research continuously", branch `claude/project-thread-6r2w5x`.
-- **Open:** the Notices of Acceptance; the issues of 2 January to 1 May 1907 (leaves about 585–977, overlapping the *Daily Pacific Builder*'s 1907 reel) and the 1921–1930 volumes (they overlap the newspaper and trade-weekly runs); issues whose contract column the OCR
+- **The 1921 volume** (batch `edwards-1921`, read 2026-12-21 to 31): item
+  `mccords-edwards-abstract-from-records_1922-01-03_no-8933-no-9233`
+  (issues No 8933 to 9233, 3 January to 31 December 1921, 1,414 leaves).
+  Each issue carries one "Building News" band, normally on its last page,
+  with the applications, the permits issued and the contracts in that order.
+  Read from the page images by 18 readers working straight from the pages
+  (no pre-cut tiles): 609 contracts, 2,813 permits issued and 2,820
+  applications, every issue. Applications are joined to their permits as in
+  1920 (2,209 joined; 611 applications alone). 4,033 rows in all: 141
+  entries on 141 pages, 56 held for parcels with no page, 245 already on
+  their pages from another source, the rest not measured to one parcel or
+  not matching the roll year. No issue on the holidays (12 and 22 February,
+  30 May, 4 July, 5 and 9 September, 12 October, 11 and 24 November, 26
+  December). The inner edge of many band pages is lost in the binding, so
+  the day of an applications heading is often taken from the permits heading
+  beside it, and some names and figures in the gutter column are marked
+  doubtful in the readings; several issues are bound out of page order, and
+  permits headings are sometimes misprinted "filed with" for "issued by".
+  One placement was withdrawn by hand (gravel bunkers on a parcel whose roll
+  year is the 1900 placeholder). Tools in
+  `/mnt/project-files/edwards-abstract/` (`BRIEF` and readers' files in
+  `out-1921/`, `readings-1921.txt`, `permits-1921.txt`,
+  `applications-1921.txt`, `join-apps-1921.py`, `prep-1921.py`,
+  `publish-1921.py`, `hand-1921.py`, `force-num-1921.json`). Before reading
+  1922, claim it.
+- **Verified:** 2026-12-31 (1921 volume: read 6,242 contracts, permits and applications, 141 entries on 141 pages, 56 held; every published row's street checked against its page's street; every firm named as filing an application, taking a permit or owning the work checked to be a firm or an institution; entries on vacant or placeholder-year parcels checked by hand).
+- **The 1922 volume** (batch `edwards-1922`, read 2026-12-31): item
+  `mccords-edwards-abstract-from-records_1922-12-30_no-9234-no-9531`
+  (issues No 9234 to 9531, 4 January to 30 December 1922, 1,674 leaves).
+  One "Building News" band an issue, as in 1921. Read from the page images
+  by 22 readers working straight from the pages: 1,156 contracts, 4,516
+  permits issued and 4,249 applications, every issue in the scan.
+  Applications are joined to their permits (3,206 joined; 1,043 applications
+  alone). 6,715 rows in all: 292 entries on 292 pages, 152 held for parcels
+  with no page, 441 already on their pages from another source, the rest
+  not measured to one parcel or not matching the roll year. No issue on the
+  holidays (13 and 22 February, 30 May, 4 July, 4 and 9 September, 12
+  October, 7, 11 and 30 November, 25 December); the issue of 29 August is
+  absent from the scan, the issue of 13 June prints lists dated the 12th,
+  and those of 23 and 24 October print no permits lists. The same binding
+  losses as 1921 (gutter column, headings, pages out of order); some
+  contracts are printed twice in different issues. Permits for signs and
+  marquees are not published. Withdrawn by hand: a lot of flats on Hemway
+  Terrace that falls in the university campus parcel, altered stores on the
+  corner that is now the federal building parcel, and a corner with three
+  permits that cannot be told apart. Tools in
+  `/mnt/project-files/edwards-abstract/` (`BRIEF` and readers' files in
+  `out-1922/`, `readings-1922.txt`, `permits-1922.txt`,
+  `applications-1922.txt`, `join-apps-1922.py`, `prep-1922.py`,
+  `publish-1922.py`, `hand-1922.py`, `force-num-1922.json`). Before reading
+  1923, claim it.
+- **Verified:** 2026-12-31 (1922 volume: read 9,921 contracts, permits and applications, 292 entries on 292 pages, 152 held; every published row's street checked against its page's street, the few that differ being through lots and site-history parcels; every firm named as filing an application, taking a permit or owning the work checked to be a firm or an institution; entries on large, late-built or placeholder-year parcels checked by hand).
+- **Claimed (2026-12-31):** batch `edwards-1923a` (the first 1923 volume, `mccords-edwards-abstract-from-records_1923-07-02_no-9533-no-9684`, issues No 9533 to 9684), by the project thread "Run Fable research continuously", branch `claude/project-thread-6r2w5x`.
+- **Open:** the Notices of Acceptance; the issues of 2 January to 1 May 1907 (leaves about 585–977, overlapping the *Daily Pacific Builder*'s 1907 reel) and the 1923–1930 volumes (they overlap the newspaper and trade-weekly runs); issues whose contract column the OCR
   missed entirely. `crops2.py` also misses a column's first entry when its
   "contractor" and "architect" fall on different lines; check each tile's
   top against the heading and recut with `crop1.py`.
