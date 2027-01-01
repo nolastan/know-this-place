@@ -4012,6 +4012,15 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   within 3%, and the page naming the building or its use; with area alone,
   read the page's timeline before writing.*
   ([sources/sf-city-property-valuations.md](sources/sf-city-property-valuations.md), 2026-12-24)
+- **Check that the next edition prints the column before choosing it.** The
+  valuation dossier named a late edition (1963 or 1968) as the next batch for
+  the buildings it would add; no edition after 1941 prints a date built, so
+  that batch would have yielded nothing. Grepping each edition's `_djvu.txt`
+  for the header words (`BUILT`, `CONSTR`) took one fetch apiece and found
+  the two editions that do (1934, bound inside the item named for 1932, and
+  1937). *Before taking a serial's next volume, test its layout across every
+  volume from the OCR headers, and look at one page image.* (2026-12-28,
+  [sources/sf-city-property-valuations.md](sources/sf-city-property-valuations.md))
 
 - **Write a dated fact's sentence without its year.** `--overlap`'s "by its
   own date" scan flags every description that repeats the year the timeline
