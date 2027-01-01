@@ -2,6 +2,7 @@
 """Hand-read decisions for the 1913-1940 apartment lists, and the writer.
 
     python3 research/tools/crocker/curate.py <merged.json> <batch> <pr> [--write]
+    python3 research/tools/crocker/curate.py <merged.json> <batch> <pr> --section hotels [--write]
 
 <merged.json> is apartments.py's candidates for every era merged by page and
 name (the run's scratch file). Each candidate is published, declined as a
@@ -14,8 +15,10 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import pagejson
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
-TODAY = '2026-12-19'
-EXAMINED = 14374  # entries apartments.py parsed from the 14 lists
+SECTION = 'hotels' if '--section' in sys.argv and sys.argv[sys.argv.index('--section') + 1] == 'hotels' else 'apartments'
+TODAY = '2026-12-26' if SECTION == 'hotels' else '2026-12-19'
+# entries apartments.py parsed from the 14 lists
+EXAMINED = 5958 if SECTION == 'hotels' else 14374
 
 ITEM = {1913: 'crockerlangleysa1913sanfrich', 1914: 'crockerlangleysa1914sanfrich',
         1916: 'crockerlangleysa1916sanfrich', 1917: 'crockerlangleysa1917sanf',
@@ -35,6 +38,8 @@ def label(y):
 
 
 def locator(y):
+    if SECTION == 'hotels':
+        return 'classified section, Hotels'
     return 'classified section, Apartment Buildings' if y >= 1930 else 'classified section, Apartment Houses'
 
 
@@ -42,7 +47,10 @@ def locator(y):
 FIX = {'Alvlna': 'Alvina', 'Terba Buena': 'Yerba Buena', 'ZInkand': 'Zinkand',
        'Lafavette': 'Lafayette', 'Northclifle': 'Northcliffe', 'Tremalne': 'Tremaine',
        'Carlwav': 'Carlway', 'Del Rev': 'Del Rey', 'Luxboroueh': 'Luxborough',
-       'Plnehurst': 'Pinehurst'}
+       'Plnehurst': 'Pinehurst',
+       # hotels, 2026-12-26: OCR, and a bare name printed with "Hotel" in the other years
+       'Hotel Bravton': 'Hotel Brayton', 'Worlds Fair Hotel': "World's Fair Hotel", 'DelGiglio': 'Del Giglio',
+       'Bank': 'Hotel Bank', 'Anderson': 'Hotel Anderson', 'Prince': 'Prince Hotel', 'Richelieu': 'Hotel Richelieu'}
 
 # one building, one name, printed two ways in two eras: fold the second into the first
 MERGE = {"Cross Ways": "Crossways", "Wilkins": "Wilkens", "Del Rey": "Del Rey",
@@ -66,11 +74,15 @@ REJECT = {
     'Burke-Lewis': "reads as people's names rather than the building's",
     'Ross-Early': "reads as people's names rather than the building's",
 }
+if SECTION == 'hotels':
+    # Perramont at 2162 Market is the same dispute as in the apartment lists, so it stays out here too
+    REJECT['Perramont'] = 'printed Parramont in the 1913-14 apartment lists and Perramont in 1916-18 and in the 1930-33 hotel lists; the apartment run left the name off for that reason'
+KIND = 'a hotel' if SECTION == 'hotels' else 'an apartment house'
 NO_THE = re.compile(r"^(El|La|Le|Los|Casa|Chateau|De|Del|Te|Lady|L')\b")
 
 
 def styled(n):
-    n = re.sub(r'^St ', 'St. ', n)
+    n = re.sub(r'\bSt ', 'St. ', n)
     return n if NO_THE.match(n) else 'the ' + n
 
 
@@ -118,11 +130,11 @@ def main():
                               f"and match the page's address exactly; the roll dates the building {x['year_built']}, "
                               "and the page did not yet carry the name." + (f" OCR read the name as {x['name']}." if x['name'] != name else ''))}
             pub = {'status': 'published', 'pr': str(pr)}
-        desc = (f"In {y0} the building was an apartment house called {styled(name)}; it still carried the name in {y1}."
-                if y1 != y0 else f"In {y0} the building was an apartment house called {styled(name)}.")
+        desc = (f"In {y0} the building was {KIND} called {styled(name)}; it still carried the name in {y1}."
+                if y1 != y0 else f"In {y0} the building was {KIND} called {styled(name)}.")
         f = {'id': f'{batch}-{n:04d}', 'date': str(y0), 'date_precision': 'year', 'kind': 'occupancy',
              'address_as_written': f"{x['num']} {x['path'].split('/')[3]}", 'description': desc,
-             'extra': {'items': [ITEM[y] for y in ys], 'years': ys, 'section': 'apartments',
+             'extra': {'items': [ITEM[y] for y in ys], 'years': ys, 'section': SECTION,
                        'name_as_printed': printed, 'lines': x['alllines'], 'year_built': x['year_built'],
                        'also_printed': {k: v for k, v in x['allraw'].items() if k != str(y0)}},
              'citation': {'label': label(y0), 'url': f'https://archive.org/details/{ITEM[y0]}',
@@ -162,7 +174,25 @@ def main():
 
 if __name__ == '__main__':
     fs = main()
-    if '--write' in sys.argv:
+    if '--write' in sys.argv and SECTION == 'hotels':
+        batch = sys.argv[2]
+        out = {'source_id': 'crocker-langley-directories', 'batch': batch, 'read_on': TODAY,
+               'notes': ('The classified Hotels lists of the Crocker-Langley and Polk\'s Crocker-Langley directories for '
+                         '1913, 1914, 1916, 1917, 1918, 1923, 1925, 1930-1933 and 1938-1940, read in the same five eras as '
+                         'the apartment lists. Kept only names whose name, number and street read the same in at least two '
+                         'directories of an era, on pages the roll dates before the era began, that the page did not already '
+                         'carry; the candidates were read by hand. Parsed by research/tools/crocker/apartments.py '
+                         '(--section hotels), decided by research/tools/crocker/curate.py --section hotels.'),
+               'coverage': {'unit': 'list entries', 'examined': EXAMINED, 'mentions': len(fs),
+                            'remaining': ('Hotels lists of 1919-1922, 1924, 1927-1928, 1934, 1936 and 1942-1944; the '
+                                          'about 1,170 agreeing hotel names at numbers with no page; entries the OCR '
+                                          'garbled in every year of an era.'),
+                            'note': 'Scripts research/tools/crocker/apartments.py and curate.py.'},
+               'findings': fs}
+        p = os.path.join(ROOT, 'research/findings/crocker-langley-directories', batch + '.json')
+        json.dump(out, open(p, 'w'), indent=1, ensure_ascii=False)
+        open(p, 'a').write('\n')
+    elif '--write' in sys.argv:
         batch = sys.argv[2]
         out = {'source_id': 'crocker-langley-directories', 'batch': batch, 'read_on': TODAY,
                'notes': ('The classified Apartment Houses (from 1930 Apartment Buildings) lists of the Crocker-Langley '
