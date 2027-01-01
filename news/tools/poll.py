@@ -752,6 +752,7 @@ SF_PLACES = [
     "presidio", "treasure island", "mission bay", "embarcadero", "fisherman's wharf",
     "golden gate park", "the castro", "polk gulch", "russian hill", "sfmta",
     "sfpd", "sfusd", "sf city hall", "board of supervisors",
+    "laurel heights", "presidio heights",
 ]
 
 # Street types as a headline writes them.

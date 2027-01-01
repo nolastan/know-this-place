@@ -32,6 +32,8 @@ def item(title, summary="", categories=()):
 
 GEOGRAPHY = [
     # (item, feed, expected verdict, what the case is about)
+    (item("Laurel Heights Residents Mourn Loss of 197 Mature Trees as Housing Project Advances"),
+     BAY, "read", "a neighborhood missing from SF_PLACES read as no city at all"),
     (item("Redwood City Police Say Liquor Store Manager Chained Himself",
           categories=["San Francisco", "Bay Area"]), SF, "skip",
      "a feed tagging everything San Francisco must not outvote the headline"),
