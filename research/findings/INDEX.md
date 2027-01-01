@@ -198,7 +198,7 @@ sit in — the three it touched most, and how many in all.
 | `daily-pacific-builder/1911-may-jun.json` | 947 | 1.6 MB | 1911 | 168 | 124 | `nob-hill`, `inner-richmond`, `mission` +24 |
 | `daily-pacific-builder/1912-jan-feb.json` | 797 | 1.3 MB | 1912 | 144 | 123 | `tenderloin`, `mission`, `inner-richmond` +18 |
 | `daily-pacific-builder/1912-jul-aug.json` | 843 | 1.4 MB | 1912 | 107 | 87 | `south-of-market`, `inner-sunset`, `mission` +23 |
-| `daily-pacific-builder/1912-mar-apr.json` | 983 | 1.6 MB | 1912 | 145 | 121 | `nob-hill`, `mission`, `russian-hill` +22 |
+| `daily-pacific-builder/1912-mar-apr.json` | 983 | 1.6 MB | 1912 | 146 | 122 | `nob-hill`, `mission`, `russian-hill` +22 |
 | `daily-pacific-builder/1912-may-jun.json` | 1,004 | 1.7 MB | 1912 | 159 | 126 | `nob-hill`, `tenderloin`, `mission` +21 |
 | `daily-pacific-builder/1912-nov-dec.json` | 746 | 1.2 MB | 1912 | 87 | 66 | `nob-hill`, `mission`, `south-of-market` +19 |
 | `daily-pacific-builder/1912-sep-oct.json` | 921 | 1.5 MB | 1912 | 136 | 112 | `nob-hill`, `mission`, `pacific-heights` +25 |
@@ -1027,6 +1027,7 @@ are listed so their size is visible before anyone opens one.
 | `news-2026-12-20.json` | 2 | 1 KB | `haight-ashbury`, `ingleside-terraces` |
 | `news-2026-12-21.json` | 1 | 1 KB | `mission-bay` |
 | `news-2026-12-23.json` | 1 | 1 KB | `dogpatch` |
+| `news-2026-12-31.json` | 1 | 1 KB | `outer-richmond` |
 | `news-backfill-2025-06-8.json` | 5 | 2 KB | `bernal-heights`, `tenderloin`, `pacific-heights` +1 |
 | `news-backfill-2025-07-2.json` | 3 | 1 KB | `nob-hill`, `financial-district`, `mission` |
 | `news-backfill-2025-07-4.json` | 1 | 1 KB | `mission` |
