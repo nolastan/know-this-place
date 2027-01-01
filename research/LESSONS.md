@@ -2204,7 +2204,12 @@ procedure is in [RUNBOOK.md](RUNBOOK.md).
   `kearny-street/1/`. An `ls san-francisco/*/<street>/<number>` before
   resolving reported all three as missing, and planning around that would have
   seeded duplicates and skipped the overlap scan. *Resolve first, then read
-  the page at `resolution.path`.*
+  the page at `resolution.path`.* It recurred: the first theatre-research run
+  wrote off the Community Playhouse at 609 Sutter "for want of a page", and
+  609 is on the Marines' Memorial's parcel, page `sutter-street/601/`. A
+  parcel the roll calls a vacant lot in public use may be a park's: grep the
+  `place.json` files for the APN, and a house that stood there goes on the
+  place page framed as gone (1470 Washington, 2026-12-25).
 
 - **Test a whole group before generalising a fetch failure from one item.**
   A dossier recorded that nine-digit National Register reference numbers serve
