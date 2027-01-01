@@ -525,3 +525,4 @@
   1922 permit is $2,500, not $2,300; 1267 43rd Avenue's item is (850), not
   (830). Two contractors sharing the owner's surname (735 11th Avenue, 936
   Capp) were cut, per the 2026-11-15 rule.
+- **Verified:** 2026-12-22 (held take-up: three held permits whose parcels had got pages from the news and merchants pipelines, each read against its page image and published — 498 Hayes's banking-quarters remodel for the French American Bank (1926), 501 Hayes's market alteration (1920) and 659 12th Avenue's dwelling (1924), whose $6,000 cost the OCR had lost.)
