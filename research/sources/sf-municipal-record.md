@@ -7,7 +7,7 @@
 >
 > - **Kind:** municipal weekly (scanned volumes, Internet Archive OCR) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — 18 volumes of about 3.5 MB of OCR text each, reachable only item by item; nothing indexes a building in them.
-> - **Coverage:** the Board of Supervisors' garage, filling-station and parking-station permits on final passage, 1910-1925 (18 volumes), read; public-building dedications, cornerstones, contracts and acceptances 1909-1924 swept (154 windows) and in the 1929-1937 monthly; everything else unread.
+> - **Coverage:** the Board of Supervisors' permits on final passage, 1908-1925 (18 volumes), read for garages, filling and parking stations, stables, laundries, undertakers, boilers and oil tanks, and the trades (cabinet shops, planing mills, woodworking shops, furnaces, dyeing and cleaning works); public-building dedications, cornerstones, contracts and acceptances 1909-1924 swept (154 windows) and in the 1929-1937 monthly; the Board of Public Works and Board of Education digests unread.
 > - **Local corpus:** `research/corpora/sf-municipal-record/` (IA `_djvu.txt`, one file per volume)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -36,7 +36,12 @@
   years are `sanfranciscomuni…` items titled *San Francisco Municipal Record*
   (1929-1937, a monthly; vols 3, 5-7, 9-11 in the set). Download `https://archive.org/download/<id>/<id>_djvu.txt`;
   cite `https://archive.org/details/<id>`.
-- **How to get at it:** `/mnt/project-files/municipal-record/`: `permits.py`
+- **How to get at it:** the 2026-12-26 trades pass is committed in
+  `research/tools/sf-municipal-record/` (`trades.py` reads the lists,
+  `mk_trades.py` holds the hand-read sites, `place_trades.py` applies the
+  roll-year rule and the corner calls, `pub_trades.py` writes the pages);
+  start from it for any other permit kind. The earlier passes' scripts were in
+  `/mnt/project-files/municipal-record/` and are lost with it: `permits.py`
   reads every "Permits Granted and Finally Passed" / "Final Passage" list (up
   to the next "Referred", "Denied", "Passed to Print" or capitalised heading),
   splits it at its kind headings ("Public Garage —", "Automobile Supply —") and
@@ -67,6 +72,20 @@
     The finding is dated to the issue.
   - Permit grants to an existing building say nothing about when it was built;
     the corner and offset tests take any roll year up to the permit's.
+  - **A list's stage is the last short stage line above the entry, and two
+    kinds of line fake one.** An entry's own words ("permit granted by
+    Resolution No. 19984 to ..." in a transfer) read as a "Granted" heading
+    unless lines carrying "Resolution", "granted by/to" or an em-dash kind
+    heading are skipped; and "PERMITS GRANTED BY BOARD OF SUPERVISORS" is a
+    section title followed by its own "Referred to Fire Committee" sub-list.
+    One issue (7 December 1922) prints its grant list as "Permits Recommended
+    and Finally Passed", so test for a grant before testing for "Recommended".
+    The same entry then appears in two consecutive weeks: the first is the
+    passed-to-print list, the second the grant; date the finding to the second.
+  - Every list runs its entries together after one kind heading, split by
+    semicolons, and a heading may be lowercase or mangled ("Fu'rnacr",
+    "Wood Working ExIablUilimeiil"): match the heading loosely and
+    case-blind.
 - **People:** permittees are mostly individuals and are left out; a firm
   (Standard Oil Company, Union Oil Company, a "… Garage" or "… Motor Co.") is
   named. Laundry and stable permits name private people almost without
@@ -74,8 +93,9 @@
 - **Citation label:** "Municipal Record (San Francisco), March 18, 1920" with the
   item URL.
 - **Coverage:** permits of 1910-1925 read for garages, supply stations and
-  parking stations (`permits-1908-1925`). Not read: the laundry, boiler,
-  oil-tank, stable and furnace permits; the Board of Public Works and Board of
+  parking stations (`permits-1908-1925`); stables and laundries, undertakers,
+  boilers and oil tanks, and the trades are their own batches below. Not read:
+  the Board of Public Works and Board of
   Education digests (school and firehouse contracts, which may overlap
   `sf-municipal-reports`); the 1929-1937 *San Francisco Municipal Record* beyond its public buildings (`public-buildings-1929-1937`, 7 volumes swept the same way). Public buildings
   (`public-buildings-1909-1924`): a regex sweep for a named school, library,
@@ -111,6 +131,11 @@
   cornerstone. Learned: the monthly is mostly essays and advertising; it
   carries one Bureau of Architecture construction report (May 1930), and no
   permit lists, so the garage-permit method does not carry over.)
+- **Verified:** 2026-12-26 (trade permits, 18 volumes: 254 entries, 90 on
+  final passage, 68 sites → 6 published on 6 pages, 4 held. Learned: the
+  stage traps above, and that the yield is set by the roll year — most of the
+  foundries and cleaning works stood on lots rebuilt since, so a placed
+  number is usually a later building.)
 - **Verified:** 2026-12-01 (stable and laundry permits. The permit lists
   carry "Stable —" and "Laundry —" headings beside the garage ones: "Stable —
   Charles Harley Co., west side Seventh street ... for twenty horses; J. H.
@@ -122,6 +147,24 @@
   and year (`stables-laundries-1908-1925.json`, `pubst.py`). People who
   held a permit are never named; firms (French laundries, bakeries,
   livery stables) are.)
+
+**Trade permits (2026-12-26).** Cabinet shops, planing mills, woodworking
+shops ("Wood Working Shop", "Wood-Working Establishment"), furnaces, cupola
+furnaces and dyeing and cleaning works, in all 18 volumes: 254 entries under
+those headings, 90 in a final-passage list, 9 of them spur tracks (read and
+left: a spur track crosses a street into a block, never one parcel). The 81
+other grants make 68 sites, one finding per site and trade at the earliest
+grant. A permit held by a person is a use of the building and is kept, with
+the person left out of every field, raw text included; a firm is named (M.
+Levin & Sons, Sonnenschein Bros., the Magnolia Metal Co., the California
+Cleaning and Dyeing Works). 6 published on 6 pages; 4 held for a page (a
+standing building of the right age, no page); 8 on parcels the roll dates
+after the permit; 2 on parcels with no roll year; 21 numbers gone from EAS
+(most of the South of Market foundries and smelters); 14 corners and offsets
+that no parcel passes; and 13 others: corners with no quadrant, block faces
+with no offset, streets not in EAS (Louisa alley, Alice, Springdale), a number
+the scan lost, a range now split across parcels, a condominium unit and a
+point short of its address. Batch `trades-1910-1925`.
 
 **Undertaking-parlor permits (2026-12-03).** Every "Undertaking Parlor" or
 "Undertaking Establishment" entry in the 25 volumes: seven sites, all
