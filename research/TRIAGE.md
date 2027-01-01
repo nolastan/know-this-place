@@ -217,7 +217,7 @@ the creator field. None is worth a run, for the reasons given:
   (1907 Southern Pacific booklet, promotional); *Behind the Seawall* (1981,
   artifact archaeology); the Fort Mason FM-201 historic structure report
   (federal land, no page); the EIRs already in `sf-environmental-review`;
-  citizen, travel, housing-inventory and health surveys. Candidate list in
+  citizen, travel and health surveys (the housing-inventory series, passed over here too, was taken up on 2026-12-27 as `sf-housing-inventory`: its completed-project lists are landscape tables the scan's text reads as noise). Candidate list in
   `research/corpora/sfpl-sweep/candidates.tsv`.
   Second look, 2026-12-01: taken up the 1953 first edition of the art survey
   and two WPA *Theatre Research* volumes (12, 15); passed over the Golden Gate

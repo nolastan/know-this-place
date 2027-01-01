@@ -3974,6 +3974,19 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   does print were wrong twice in 33 (a neighbour's house, the wrong street).
   (2026-12-21, [sources/pacific-churchman.md](sources/pacific-churchman.md))
 
+- **A landscape table in an Internet Archive scan reads as noise in its
+  `_djvu.txt`, so a grep sweep calls a list-heavy report "statistical".** The
+  SFPL sweep of 2026-11-30 passed over SF Planning's *Housing Inventory*
+  because its text held almost no street numbers; the completed-project lists
+  were all there, printed sideways. *Before writing a scanned report off for
+  want of addresses, look at the page images of its tables (or re-OCR them
+  upright with `research/tools/sf-housing-inventory/ocr_page.py`).* Even the
+  re-OCR drops table cells, so transcribe numbers from the image. And check a
+  housing source's placements against `sf-mohcd-affordable-portfolio` by date,
+  not wording: the overlap scan missed 16 affordable completions the pages
+  already carried. (2026-12-27,
+  [sources/sf-housing-inventory.md](sources/sf-housing-inventory.md))
+
 - **A record that gives an assessor block and a land area, but no street
   number, can be placed as firmly as an address — if the page agrees.** The
   1941 city property valuation prints only block, building and square feet;
@@ -3984,6 +3997,7 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   within 3%, and the page naming the building or its use; with area alone,
   read the page's timeline before writing.*
   ([sources/sf-city-property-valuations.md](sources/sf-city-property-valuations.md), 2026-12-24)
+
 - **Write a dated fact's sentence without its year.** `--overlap`'s "by its
   own date" scan flags every description that repeats the year the timeline
   label prints, and taking the year out afterwards can leave a sentence that
