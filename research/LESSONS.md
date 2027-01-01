@@ -4019,3 +4019,20 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   no longer says what it meant ("A school building stood here in 1941" under
   a 1918 label). *Draft the sentence for the label from the start: "was put up
   here; it still stood in 1941."* (2026-12-24)
+- **A possessive slips past the source-voice check.** "The city's 1909
+  inventory of its property put the cost of this firehouse at…" reached four
+  pages: `SOURCE_VOICE` wants *the/this/its/a* before the noun and has no
+  *put*. Widening it to any possessive fires on 84 existing pages ("the city's
+  survey identifies…", most of them North Beach context-statement facts), so
+  only the inventory shape is checked now (`SOURCE_VOICE_POSSESSIVE`) and the
+  general one is a backlog issue. *Before you widen a phrasing check, run it
+  over the corpus: a pattern that fails the build on day one gets reverted.*
+  (2027-01-01, [sources/sf-municipal-reports.md](sources/sf-municipal-reports.md))
+- **A city property inventory places land, and land fits a place page or a
+  whole-block parcel.** The 1909 *Real Estate Owned by the City* bounds each
+  park or lot by its four streets; 17 of the 24 pages it reached were park
+  place pages, and the others were public buildings standing on a whole
+  former city block or tract (135 Van Ness is all of the 1905 library block).
+  *Check a four-street entry against the place page or a block-sized parcel;
+  a single lot bought into a park is not placed unless today's lot lines
+  match.* (2027-01-01)

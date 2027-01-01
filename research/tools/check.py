@@ -306,6 +306,15 @@ SOURCE_VOICE_PASSIVE = re.compile(
     r"|\bgiven\s+as\s+an\s+example\b|\bcaptioned\b", re.I)
 
 
+# A possessive in place of the determiner, with the verb "put": "The city's
+# 1909 inventory of its property put the cost of this firehouse at $7,380"
+# reached four pages past both patterns above. The general possessive form
+# ("the city's survey identifies") is a known backlog of 84 pages and is not
+# checked yet; this narrow shape is, so it cannot come back.
+SOURCE_VOICE_POSSESSIVE = re.compile(
+    r"\b[a-z]+['\u2019]s\s+(?:\d{4}\s+)?inventory\b[^.]{0,40}?\bput\b", re.I)
+
+
 @functools.lru_cache(maxsize=1)
 def pages_by_apn() -> dict:
     """Every address page on disk, keyed by the parcel it documents.
@@ -491,7 +500,8 @@ def check_rules(rel: Path, data: dict) -> None:
         # before a grep caught them. State the fact, or drop the hedge and let
         # date_precision carry it.
         desc = f.get("description") or ""
-        hit = SOURCE_VOICE.search(desc) or SOURCE_VOICE_PASSIVE.search(desc)
+        hit = (SOURCE_VOICE.search(desc) or SOURCE_VOICE_PASSIVE.search(desc)
+               or SOURCE_VOICE_POSSESSIVE.search(desc))
         if hit:
             err(str(rel), f"{fid}: description names its own source "
                           f"({hit.group(0)!r}) — a page body "

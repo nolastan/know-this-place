@@ -7,7 +7,7 @@
 >
 > - **Kind:** annual reports (scanned volumes, Internet Archive OCR) · **Tier:** primary · **Status:** open
 > - **Search-invisibility:** high — thousand-page volumes whose OCR text is reachable only item by item; no index names a building.
-> - **Coverage:** the City Architect's reports for fiscal years 1907-08 through 1912-13 (vols 57-62) read; the Park Commissioners' reports in every volume from FY1869-70 to FY1906-07 read (47 volumes on disk, FY1859-60 onward). The pre-1906 schools, fire and public-works reports are unread.
+> - **Coverage:** the City Architect's reports for fiscal years 1907-08 through 1912-13 (vols 57-62) read; the Park Commissioners' reports in every volume from FY1869-70 to FY1906-07 read (47 volumes on disk, FY1859-60 onward). *Real Estate Owned by the City* (1909) read whole (schools, fire lots, and parks, squares and other property). The pre-1906 schools, fire and public-works reports are unread.
 > - **Local corpus:** `research/corpora/sf-municipal-reports/` (IA `_djvu.txt`, one file per volume)
 >
 > Update this dossier at the end of every pass — the `Verified:` line, the
@@ -146,11 +146,44 @@
   with no date; 6 facts on 6 firehouse pages (Engine 31 Green St, 35 Bluxome,
   7 16th St, 33 Broad, 30 Waller, 22 Tenth Ave), each matched by block face,
   corner distance and engine company. Lots whose firehouse has moved (Bush
-  St, Engine 2) or whose page lacks one were not placed. **Open:** the parks,
-  squares and other property (parks are mostly covered by the Park
-  Commissioners' reports). Parser and scripts:
+  St, Engine 2) or whose page lacks one were not placed. The parks, squares and other property were read on
+  2027-01-01 (below). Parser and scripts:
   `/mnt/project-files/sfpl-sweep/re_parse.py`, `re_schools.py`,
   `city_property.py`, `city_property_fire.py`.)
+- **Verified:** 2027-01-01 (`city-real-estate-1909-parks`: *Real Estate
+  Owned by the City*, the section "Parks, Squares and Other Property",
+  pp. 44-125, about 150 headed entries, read whole by three parallel readers
+  (OCR lines 2871-9100) and every quote checked against the OCR. 409 facts;
+  40 published on 24 pages (17 place pages, 7 address pages), 79 folded into
+  the published entries, 290 unresolved, almost all because the property has
+  no page: tide-land market places, city-slip and Mission Creek lots, roads,
+  charity lots of the 1870s, the old City Hall, the Sailors' Home. What landed:
+  acquisition and dedication dates with prices for Mission Dolores Park (the
+  two blocks bought from Congregations Emanu-El and Sherith Israel in 1905),
+  Pioneer Park (the 1876 gift), Duboce Park, Holly Park, Garfield Square, South
+  Park, St. Mary's Square, Columbia Square (now Victoria Manalo Draves Park),
+  the North Beach playground (Joe DiMaggio), the Park Presidio extension,
+  Balboa Park (the House of Refuge tract), Lincoln Park (the City Cemetery's
+  1892 condemnation, the 1894 Japanese section, the 1908 removal order) and
+  Twin Peaks (the 1906 reservoir purchase and the Burnham Bungalow); on
+  address pages, the Almshouse and Relief Home at 375 Laguna Honda, the 1872
+  City and County Hospital at 1001 Potrero, the playground land under the Hall
+  of Justice at 850 Bryant, the old Hall of Justice at 750 Kearny, the pumping
+  station lot at 100 Townsend, the Park Branch Library lot at 1833 Page and the
+  1905 main-library block, now 135 Van Ness.
+  Learned: (1) the section is an address book of *land*, not buildings — an
+  entry's bounds name four streets, and a park's place page or a whole-block
+  parcel (135 Van Ness is parcel 0815001, all of Western Addition Block 73) is
+  what they fit; single lots bought for a park (Telegraph Hill, 1905-06; the
+  Park Lane Tract lots for the Ashbury tank) were not placed, because their fit
+  to today's lots is a guess. (2) Seller names sit between the date and the
+  price in every purchase line, so a reader's quote has to skip them; brief
+  readers to quote the clause after the name. (3) Pioneer Park's donors are
+  1876 public figures (Hearst, Mills, Sloss, Coleman) and were named; every
+  other private party was not. (4) The fire-lot batch's descriptions opened
+  "The city's 1909 inventory of its property put…", naming the source on four
+  pages; reworded here, and check.py's source-voice pattern does not catch a
+  possessive determiner or the verb "put".)
 - **Checked 2026-12-01:** FY1914-15 to 1916-17 (`munisanfrancisco64`-`66sanfrich`)
   have no City Architect building list: the Bureau of Architecture appears
   only as salary and budget lines, and the one narrative credit (John Reid
