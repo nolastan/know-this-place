@@ -4028,6 +4028,18 @@ none on different parcels either. ([sources/daily-pacific-builder.md](sources/da
   general one is a backlog issue. *Before you widen a phrasing check, run it
   over the corpus: a pattern that fails the build on day one gets reverted.*
   (2027-01-01, [sources/sf-municipal-reports.md](sources/sf-municipal-reports.md))
+  *Closed 2027-01-02 (#1030):* `SOURCE_VOICE` now takes any possessive and
+  the verbs *puts, documents, names, treats, uses*; `SOURCE_VOICE_POSSESSIVE`
+  is gone, folded into it. Widening the verbs found 144 more entries than the
+  issue counted ("whose North Beach work the city's survey documents" alone was
+  97), so **count a widened pattern's hits before you scope the fix**, not after.
+- **A page's copy of a description drifts from its finding.** Replacing each
+  flagged finding's old sentence on its page missed pages whose text had been
+  reworded since publication (20 California carried "the city's survey names
+  it the Marine Building", which its finding no longer said), and two pages
+  carried the slip under findings that were already clean. *After a
+  findings-driven rewrite, grep the pages for the offending phrase itself* —
+  `check.py` only reads findings, and `validate.py` does not know the pattern.
 - **A city property inventory places land, and land fits a place page or a
   whole-block parcel.** The 1909 *Real Estate Owned by the City* bounds each
   park or lot by its four streets; 17 of the 24 pages it reached were park
