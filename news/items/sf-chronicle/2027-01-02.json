@@ -1,0 +1,82 @@
+{
+  "source_id": "sf-chronicle",
+  "batch": "2027-01-02",
+  "read_on": "2027-01-02",
+  "notes": "5 item(s) read; 2 finding(s) kept.",
+  "coverage": {
+    "unit": "articles",
+    "examined": 5,
+    "mentions": 2,
+    "remaining": "Two findings are pending, each on a decision about a page that does not exist.",
+    "note": "Three posts from the daily queue, and two more from a backfill of 31 December to 1 January: the Greenwich Steps, and HomeRise, which the daily screen had skipped (the third queued there repeats the parks story). The El Buen Comer finding was followed from a queued Standard story. Declined without a finding: Marin home prices (outside the city); a homicide in a Hayes Valley home (not a building fact, no address); “S.F. parks are set for a busy year of openings in 2027”, a roundup of projects mostly still to open; “S.F. speeding to replace troubled nonprofit HomeRise at supportive housing sites”, a change of operator across eight complexes, not yet final, under a headline that names none of them."
+  },
+  "findings": [
+    {
+      "id": "2027-01-02-sc-0001",
+      "date": "2026-12-31",
+      "date_precision": "day",
+      "kind": "damage",
+      "address_as_written": "Greenwich Steps, at a cul-de-sac on Montgomery Street",
+      "street_name": "GREENWICH",
+      "street_type": "ST",
+      "description": "Part of the ornate brick wall at the landing of the Greenwich Steps, facing the Montgomery Street cul-de-sac, collapsed during the week's rainstorms. Public Works cordoned off the area and sent crews to install supporting frames.",
+      "citation": {
+        "label": "San Francisco Chronicle, “Telegraph Hill stairway in S.F. partially collapses during stormy week,” 31 December 2026",
+        "url": "https://www.sfchronicle.com/sf/article/greenwich-steps-collapse-telegraph-hill-22605175.php"
+      },
+      "raw": {
+        "text": "An ornate brick wall facing a cul-de-sac on Montgomery Street near the recently reopened Julius Castle restaurant appears to have partially collapsed"
+      },
+      "confidence": "high",
+      "extra": {
+        "related": "Says Julius' Castle has recently reopened, without a date; that restaurant is held in backfill-2026-07-6 because 1541 Montgomery Street has no address record."
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Blocked: a public stairway in the street right-of-way, with no street number, no parcel and no place page. Telegraph Hill/Pioneer Park has a page, but the wall is at the Montgomery Street landing below it, not in the park. Needs a human to decide whether the Greenwich Steps should have a place page."
+      },
+      "resolution": {
+        "status": "unresolved",
+        "checked_on": "2027-01-02",
+        "method": "The record states no street number, so there is nothing to look up in sf-eas-addresses.",
+        "note": "The record locates it only as \"Greenwich Steps, at a cul-de-sac on Montgomery Street\" — the street (GREENWICH ST). Kept so the record is not read again; per the evidence bar in research/AGENTS.md it cannot become a page."
+      }
+    },
+    {
+      "id": "2027-01-02-sc-0002",
+      "date": "2026-10-23",
+      "date_precision": "day",
+      "kind": "occupancy",
+      "address_as_written": "1 Warriors Way, Suite 205",
+      "street_number": "1",
+      "street_name": "WARRIORS",
+      "street_type": "WAY",
+      "description": "El Buen Comer signed a lease for a second restaurant at Thrive City, in the space last occupied by Taco Primo.",
+      "citation": {
+        "label": "San Francisco Chronicle, “This beloved homestyle S.F. Mexican restaurant is expanding for the first time. Here’s where,” 23 October 2026",
+        "url": "https://www.sfchronicle.com/food/restaurants/article/el-buen-comer-chase-center-sf-22491344.php"
+      },
+      "raw": {
+        "text": "A business license registration for El Buen Comer was filed this week for 1 Warriors Way, Suite 205"
+      },
+      "confidence": "high",
+      "extra": {
+        "found_through": "The San Francisco Standard's January openings roundup, 1 January 2027, which gives an opening date of 8 January 2027; then What Now San Francisco, 6 November 2026, which relays the Chronicle.",
+        "original": "The Chronicle credits the San Francisco Business Times, which this module does not poll (access: needs-human).",
+        "permit": "Sign permit 202504255239 for Taco Primo is filed at 1 Warriors Way, lot 8722021."
+      },
+      "publish": {
+        "status": "pending",
+        "note": "Blocked on which building. The resolver lands on 1655 3rd Street only because, of the 20 active parcels under 1 Warriors Way, it is the one with a page. City records put the suite elsewhere: the address record and the previous tenant's sign permit are on lot 8722021, now retired, and the 2025 roll files 1 Warriors Way as 8722026, in the arena complex. 1655 3rd Street's own page says the complex at 1 Warriors Way is separate. Needs a page for the Chase Center complex, which is a human's call while 1655 3rd Street already documents part of the same condominium map."
+      },
+      "resolution": {
+        "status": "resolved",
+        "apn": "8722063",
+        "path": "/san-francisco/mission-bay/3rd-street/1655/",
+        "eas_address": "1 WARRIORS WAY",
+        "method": "EAS exact match on 1 WARRIORS WAY → parcel 8722063; sf-parcels has blklot 8722063 active, 1655–1655 03RD; the 2025 roll records it as commercial office. The assessor files the parcel as 1655 03RD ST0000A. 1 WARRIORS WAY's coordinates fall in 20 active parcels; 8722063 is the one with a page.",
+        "checked_on": "2027-01-02"
+      }
+    }
+  ]
+}
