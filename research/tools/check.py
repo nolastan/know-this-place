@@ -285,12 +285,15 @@ def check_findings_file(path: Path, schema: dict, ids: set[str]) -> dict | None:
 
 # The source talking about itself, in a field that becomes page prose. Matches
 # "the volume records", "this statement dates", "the survey gives" and friends —
-# a determiner, one of the source nouns, and a reporting verb.
+# a determiner or a possessive ("the city's survey identifies", "the city's 1909
+# inventory ... put"), one of the source nouns, and a reporting verb. The
+# possessive and the verbs documents/names/treats/uses/puts came in with #1030,
+# which reworded the 248 findings and ~190 pages they caught.
 SOURCE_VOICE = re.compile(
-    r"\b(?:the|this|its|a)\s+(?:same\s+)?"
+    r"\b(?:the|this|its|a|[a-z]+['\u2019]s)\s+(?:\d{4}\s+)?(?:same\s+)?"
     r"(?:volume|statement|survey|report|archive|newsletter|document|guide|nomination|inventory)\b"
     r"[^.]{0,40}?\b(?:says?|said|states?|records?|recorded|gives?|dates?|notes?|lists?|"
-    r"describes?|identifies|credits?|calls?|marks?|reports?|mentions?|shows?|holds?|"
+    r"describes?|identifies|credits?|calls?|marks?|reports?|mentions?|shows?|holds?|puts?|documents?|names?|treats?|uses?|"
     r"attributes?|according)\b", re.I)
 
 # The same slip with the noun elided. "Illustrated as a good example of Greek
@@ -304,15 +307,6 @@ SOURCE_VOICE_PASSIVE = re.compile(
     r"\b(?:illustrated|pictured|depicted|reproduced|photographed)\s+"
     r"(?:above|below|here|opposite)?\s*as\b"
     r"|\bgiven\s+as\s+an\s+example\b|\bcaptioned\b", re.I)
-
-
-# A possessive in place of the determiner, with the verb "put": "The city's
-# 1909 inventory of its property put the cost of this firehouse at $7,380"
-# reached four pages past both patterns above. The general possessive form
-# ("the city's survey identifies") is a known backlog of 84 pages and is not
-# checked yet; this narrow shape is, so it cannot come back.
-SOURCE_VOICE_POSSESSIVE = re.compile(
-    r"\b[a-z]+['\u2019]s\s+(?:\d{4}\s+)?inventory\b[^.]{0,40}?\bput\b", re.I)
 
 
 @functools.lru_cache(maxsize=1)
@@ -500,8 +494,7 @@ def check_rules(rel: Path, data: dict) -> None:
         # before a grep caught them. State the fact, or drop the hedge and let
         # date_precision carry it.
         desc = f.get("description") or ""
-        hit = (SOURCE_VOICE.search(desc) or SOURCE_VOICE_PASSIVE.search(desc)
-               or SOURCE_VOICE_POSSESSIVE.search(desc))
+        hit = SOURCE_VOICE.search(desc) or SOURCE_VOICE_PASSIVE.search(desc)
         if hit:
             err(str(rel), f"{fid}: description names its own source "
                           f"({hit.group(0)!r}) — a page body "
